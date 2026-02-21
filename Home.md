@@ -1,4 +1,6 @@
-![](https://i.postimg.cc/Y0yWt3PJ/Overview.png)Difficulty, Immersion, Quality (DIQ) is _probably_ the most polished publicly available large scale mod list for Baldur's Gate 3 (BG3), it has been consistently curated over the course of 2+ years in an attempt to capture a specific vision that's still being worked towards.\
+![](https://i.postimg.cc/Y0yWt3PJ/Overview.png)
+
+Difficulty, Immersion, Quality (DIQ) is _probably_ the most polished publicly available large scale mod list for Baldur's Gate 3 (BG3), it has been consistently curated over the course of 2+ years in an attempt to capture a specific vision that's still being worked towards.\
 \
 My hope with DIQ is to try and move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid RPG bones underneath.
 
@@ -51,8 +53,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 # All Of My Collections
 
 </summary>
-
- Baldur's Gate 3:
+Baldur's Gate 3:
 
 - [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) My primary collection, a full overhaul of Baldur's Gate 3.
 - [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) A basic collection comprised of the building blocks for most mod lists.\
