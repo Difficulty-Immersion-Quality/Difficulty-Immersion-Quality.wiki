@@ -4,7 +4,11 @@ Difficulty, Immersion, Quality (DIQ) is _probably_ the most polished publicly av
 \
 My hope with DIQ is to try and move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid RPG bones underneath.
 
-# Difficulty:
+> [!note]
+>
+> This page has been ported from the original [collection page on Nexus](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) and will be updated further.
+
+Difficulty:
 
 - DIQ is a list focused on bringing a greater challenge for players with a background in CRPGs, tabletop, or even those unfamiliar who just like a punch in the nuts every now and then.
 - Difficulty isn't _only_ increased through the buffing of numbers, it's enhanced by the addition of systematic changes that truly change the game and the way you play it. From adjusting [help](https://www.nexusmods.com/baldursgate3/mods/10340) and [healing potions](https://www.nexusmods.com/baldursgate3/mods/15391), to [having NPCs with improved class functionality](https://www.nexusmods.com/baldursgate3/mods/15535), or adding a whole new system for [injuries, exhaustion and madness](https://www.nexusmods.com/baldursgate3/mods/14863) there should be plenty to make your playthrough challenging and satisfying.
