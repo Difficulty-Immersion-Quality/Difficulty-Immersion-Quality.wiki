@@ -59,12 +59,12 @@ Baldur's Gate 3:
 - [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) A basic collection comprised of the building blocks for most mod lists.\
   **Note:** This is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv).
 
-[:white_check_mark:Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons:
+:white_check_mark: [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons:
 
 - [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) A supplemental collection focused on adding more customisation options.
 - [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) A supplemental collection focused on adding _adult activities_.
 
-:x:[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons - Support discontinued as of Revision 138:
+:x: [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons - Support discontinued as of Revision 138:
 
 - [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) A supplemental collection focused on adding further build options.
 - [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf) A supplemental collection focused on adding more equipment.
