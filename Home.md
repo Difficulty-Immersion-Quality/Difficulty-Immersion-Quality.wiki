@@ -29,7 +29,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 - :question: If you have a general question it's likely already answered on this page.
 - :trophy: You can earn achievements with this collection installed thanks to [Script Extender](https://github.com/Norbyte/bg3se)!
 - :bulb: A decent portion of the collection's size is found in the optional mods.
-- :writing_hand_tone1: Most mods are not translated to languages other than English, some comprehension of English is basically required.
+- :writing_hand_tone1:Most mods are not translated to languages other than English, some comprehension of English is basically required.
 
 # THE DO NOTS:
 
@@ -54,8 +54,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 # All Of My Collections
 
 </summary>
-
- Baldur's Gate 3:
+Baldur's Gate 3:
 
 - [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) My primary collection, a full overhaul of Baldur's Gate 3.
 - [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) A basic collection comprised of the building blocks for most mod lists.\
