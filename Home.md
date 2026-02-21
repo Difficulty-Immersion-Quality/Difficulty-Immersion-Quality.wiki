@@ -31,7 +31,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 - :bulb: A decent portion of the collection's size is found in the optional mods.
 - :writing_hand_tone1: Most mods are not translated to languages other than English, some comprehension of English is basically required.
 
-# :x: THE DO NOTS
+# THE DO NOTS:
 
 * :x: Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or this collection page, do not report bugs to authors when using the collection. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time, instead:\
   :white_check_mark: Report issues to me, I will diagnose things and filter more accurate information to relevant authors.
@@ -40,7 +40,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 * :exclamation: I do not recommend playing **_Honour Mode_**, it's bad enough in vanilla where bugs still exist, pile hundreds of mods on top and you're really gambling. BG3 is a long game, previous saves are a useful commodity; **instead** play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine.
 * :exclamation: New games only, don't install this collection for an existing playthrough, especially an existing modded playthrough.
 
-# :smiling_face_with_hearts:[Discord](https://discord.gg/baldursgoonsacks), [Ko-fi](https://ko-fi.com/baldursgoonsack) and the [Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
+# [Discord](https://discord.gg/baldursgoonsacks), [Ko-fi](https://ko-fi.com/baldursgoonsack) and the [Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
 
 > I'm consistently patching and working on my own mods, learning and implementing all of this is incredibly time consuming. A lot goes into this pet project, all contributions to my [Ko-fi](https://ko-fi.com/baldursgoonsack) are greatly appreciated!
 
@@ -51,10 +51,11 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 <details>
 <summary>
 
-# :scroll: All Of My Collections
+# All Of My Collections
 
 </summary>
-Baldur's Gate 3:
+
+ Baldur's Gate 3:
 
 - [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) My primary collection, a full overhaul of Baldur's Gate 3.
 - [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) A basic collection comprised of the building blocks for most mod lists.\
