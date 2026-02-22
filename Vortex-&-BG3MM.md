@@ -37,6 +37,78 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ---
 
+### Storage Requirements
+
+- Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.\
+  This is primarily so [Vortex](https://www.nexusmods.com/about/vortex/) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
+
+> [!tip]
+>
+> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
+
+- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.
+
+> [!caution]
+>
+> The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
+
+> [!tip]
+>
+> [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
+
+- As a general rule of them you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
+
+  ![](https://i.postimg.cc/FsFXx35D/Screenshot-2024-08-27-011852.png)
+
+---
+
+### Memory Requirements
+
+> [!note]
+>
+> Your PC likely comes with the page file enabled for the C: drive by default, with Windows managing the size dynamically. In most cases this is preferred and it's unlikely you will have to change anything.
+
+- To play the collection with 16GB of Random Access Memory (RAM) you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your page file (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied upon long-term.
+- A functional page file may be required even if you have a large quantity of RAM, but it's 100% non-negotiable if you don't have adequate RAM; you will experience crashes, and you may not even be able to reach the main menu.
+
+> [!caution]
+>
+> Your page file should be on the same storage device as your operating system e.g.: drive (C:) if you're using Windows, as for an unknown reason it will not allocate the page file from other drives to the game's process. If you have more information on this conundrum please share it with me!
+
+> [!tip]
+>
+> Video: [How to Set and Adjust Virtual Memory In Windows 11 \[Guide\]](https://www.youtube.com/watch?v=xh91YywWaEo)
+>
+> [Learn more about page files and virtual memory.](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file)
+
+---
+
+### Navigating file explorer
+
+- You'll need to be able to view hidden files to easily access appdata folders etc.
+  1. Search "hidden files" and select the following.\
+     \
+     ![](https://i.postimg.cc/xdXmv642/Screenshot-2024-07-17-130344.png){width="415" height="272"}
+  2. **Enable "Show hidden and system files".**
+
+     > [!tip]
+     >
+     > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
+
+     ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
+
+---
+
+### 3rd Party Applications
+
+- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
+
+  > [!caution]
+  >
+  > The above mods are not foolproof and can also damage saves depending on how they're used.
+
+---
+
 <details>
 <summary>
 
@@ -102,79 +174,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 > Video: [How to be a Linux User](https://www.youtube.com/watch?v=cC1CqyCN9Q0)
 
 </details>
-
----
-
-### Storage Requirements
-
-- Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.\
-  This is primarily so [Vortex](https://www.nexusmods.com/about/vortex/) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
-
-> [!tip]
->
-> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
-
-- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.
-
-> [!caution]
->
-> The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
-
-> [!tip]
->
-> [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
-
-- As a general rule of them you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
-
-  ![](https://i.postimg.cc/FsFXx35D/Screenshot-2024-08-27-011852.png)
-
----
-
-### Memory Requirements
-
-> [!note]
->
-> Your PC likely comes with the page file enabled for the C: drive by default, with Windows managing the size dynamically. In most cases this is preferred and it's unlikely you will have to change anything.
-
-- To play the collection with 16GB of Random Access Memory (RAM) you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your page file (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied upon long-term.
-- A functional page file may be required even if you have a large quantity of RAM, but it's 100% non-negotiable if you don't have adequate RAM; you will experience crashes, and you may not even be able to reach the main menu.
-
-> [!caution]
->
-> Your page file should be on the same storage device as your operating system e.g.: drive (C:) if you're using Windows, as for an unknown reason it will not allocate the page file from other drives to the game's process. If you have more information on this conundrum please share it with me!
-
-> [!tip]
->
-> Video: [How to Set and Adjust Virtual Memory In Windows 11 \[Guide\]](https://www.youtube.com/watch?v=xh91YywWaEo)
->
-> [Learn more about page files and virtual memory.](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file)
-
----
-
-### Navigating file explorer
-
-- You'll need to be able to view hidden files to easily access appdata folders etc.
-  1. Open **_File Explorer_** from the taskbar.
-  2. Select **_View_** \> **_Show_** \> **_Hidden items_**.\
-     \
-     ![](https://i.postimg.cc/VkBZykf6/Screenshot-2024-07-17-125957.png){width="505" height="450"}
-
-     You can also just search "hidden files" and select the following.\
-     \
-     ![](https://i.postimg.cc/xdXmv642/Screenshot-2024-07-17-130344.png){width="415" height="272"}
-  3. **Bonus:** Seeing file extensions is very handy as well, if you don't have that enabled do it now.\
-     \
-     ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
-
----
-
-### 3rd Party Applications
-
-- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
-
-  > [!caution]
-  >
-  > The above mods are not foolproof and can also damage saves depending on how they're used.
 
 ---
 
