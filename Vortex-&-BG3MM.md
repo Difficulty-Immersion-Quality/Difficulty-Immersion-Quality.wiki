@@ -1,6 +1,6 @@
 # :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
 
-> [!warning]
+> [!important]
 >
 > If you're looking to install DIQ via Wabbajack, please see the other page.
 
@@ -562,41 +562,53 @@ THANKS AND HAVE FUN!
 
 # :warning: 2: Updating Guide - Collection & Game Updates
 
+> [!warning]
+>
+> :construction_site:This section is under construction.
+
 ---
 
-![](https://i.postimg.cc/B6VLCp1f/2-Updating-Guide-Collection-Game-Updates.png):warning:Proceed with caution when updating in the middle of a playthrough, follow instructions. :x:**DO NOT UPDATE YOUR GAME PRIOR TO A MATCHING COLLECTION REVISION BECOMING AVAILABLE!**
+> [!caution]
+>
+> * Proceed with caution when updating in the middle of a playthrough, follow instructions.
+> * Do no update your game prior to a matching collection revision getting released.
 
 <details>
 <summary>
 
-## :bulb:Collection Updates - Step by Step
+## :bulb: Collection Updates - Step by Step
 
- 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:\
-    \
-    1. Deactivate **ALL** toggle passives on your hotbars, and use the **_Remove Automation Toggles_** as shown in the GIF below.\
-    **Note:** **_Remove Automation Toggles_** is now inside the **_Utility Spells_** spell container (AKA the big red exclamation mark), and named **_Toggle Remove (Animate Dead++ Toggles)_**.\
-    .\
-    2. Respec characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating.\
-    **Note:** This includes companions, hirelings, Tavs and Durges, both actively in the party and at camp.\
-    .\
-    3. Long rest to remove other temporary statuses and just for the sake of ruling weirdness out.\
-    \
-    Failure to do so can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.\
-    ![](https://i.postimg.cc/FsnDMTJf/Untitled-1000-x-250-px.gif)
+ 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
+    * [ ] Deactivate **ALL** toggle passives on your hotbars, and use the **_Remove Automation Toggles_** as shown in the GIF below.\
+      **Note:** **_Remove Automation Toggles_** is now inside the **_Utility Spells_** spell container (AKA the big red exclamation mark), and named **_Toggle Remove (Animate Dead++ Toggles)_**.
+
+      ![](https://i.postimg.cc/FsnDMTJf/Untitled-1000-x-250-px.gif)
+    * [ ] Respec characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating.
+
+      > [!note]
+      >
+      > This includes companions, hirelings, Tavs and Durges, both actively in the party and at camp.
+    * [ ] Long rest to remove other temporary statuses and just for the sake of ruling weirdness out.
+
+      > [!caution]
+      >
+      > Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load. 
+
+      ---
  2. Read the [changelog](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog), not just the most recent; but all changelogs from the revision you are currently on, up to the most recent.\
     \
     For mid-playthrough updating you must follow any specific instructions found on the [changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog). This may consist of things such as: Respeccing character classes, unequipping or deleting items and uninstalling a mod through [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701).\
     \
     [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) allows you to remove mods via the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) interface, making it easier to cleanly uninstall mods that add items, passives, statuses etc. by removing them from the game world, for that saved game specifically.\
     \
-    **Using **[**Mod Uninstaller**](https://www.nexusmods.com/baldursgate3/mods/9701)**:**\
-    1. Open the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) in game while loaded into the save you wish to continue playing on\
-    2. Select the [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) tab and wait for data to be analyzed\
-    3. Select the mod(s) you want to uninstall, click **_uninstall_**.\
+    **Using **[**Mod Uninstaller**](https://www.nexusmods.com/baldursgate3/mods/9701)**:**\\
+    1. Open the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) in game while loaded into the save you wish to continue playing on\\
+    2. Select the [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) tab and wait for data to be analyzed\\
+    3. Select the mod(s) you want to uninstall, click **_uninstall_**.\\
     4. Save your game and exit, the mods are now ready to be safely removed outside of the game.\
-    \
-    _Example of using_ [_Mod Uninstaller_](https://www.nexusmods.com/baldursgate3/mods/9701): (The interface looks a bit different nowadays)\
-    ![](https://i.imgur.com/ZWL1YkP.gif)
+       \
+       _Example of using_ [_Mod Uninstaller_](https://www.nexusmods.com/baldursgate3/mods/9701): (The interface looks a bit different nowadays)\
+       ![](https://i.imgur.com/ZWL1YkP.gif)
  3. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collections_** tab.![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png)
  4. When prompted with **_Remove mods from old revision?_** select **_Remove All_**.\
     ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png)
@@ -652,11 +664,7 @@ THANKS AND HAVE FUN!
 > There's good reason for this, for example Patch #7/Hotfix #27 was so busted it required using a hex editor on the game's .exe files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
 
 <details>
-<summary>
-
-:question:Staying on Patch #6/Hotfix #25?
-
-</summary>
+<summary>:question:Staying on Patch #6/Hotfix #25?</summary>
 
 > [!warning]
 >
@@ -666,7 +674,7 @@ THANKS AND HAVE FUN!
 * **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**
 * **REVISION 7 OF **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**
 * **STAY ON PATCH #6/HOTFIX #25! It's easily done through **[**Steam**](https://store.steampowered.com/about/)** betas**
-* Open your [Steam](https://store.steampowered.com/about/) **_Library_**, right click **_Baldur's Gate 3_** and head to **_Properties_** -\> **_Betas_** -\> **_Beta Participation_** and select **_release_patch6_hf9_** from the drop down menu.\
+* Open your [Steam](https://store.steampowered.com/about/) **_Library_**, right click **_Baldur's Gate 3_** and head to **_Properties_** -\> **_Betas_** -\> **_Beta Participation_** and select **_release_patch6_hf9_** from the drop down menu.\\
   - Wait for [Steam](https://store.steampowered.com/about/) to install Hotfix #25.
 * **STAY ON **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** Release **[**1.0.10.0**](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)**! NOT 1.0.11.0 +**\
   You may need to delete your `modsettings.lsx` in `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` if downgrading/updating [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager). But realistically you should have already cleaned the install.
