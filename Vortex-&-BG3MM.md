@@ -6,6 +6,10 @@
 
 ---
 
+[[_TOC_]]
+
+---
+
 # :computer: Video Guide - OLD!
 
 Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
@@ -337,7 +341,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 # :inbox_tray: Vortex: Download & Installation - Step #4
 
-1. Click the orange **_Add collection_** button at the top of this page to begin the collection download. 
+1. Click the orange **_Add collection_** button at the top of this page to begin the collection download.
 
    > [!note]
    >
@@ -497,7 +501,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
     ![](https://i.postimg.cc/HxHhyqC9/image.png)
 
     ---
- 9. When you go to **_Export_** the load order for the first time you will get the following popup, you can ignore it and select **_Ok_**. 
+ 9. When you go to **_Export_** the load order for the first time you will get the following popup, you can ignore it and select **_Ok_**.
 
     > [!note]
     >
