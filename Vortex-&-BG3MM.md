@@ -815,7 +815,7 @@ The first thing you should be doing if there's pretty much any problem, especial
 
 ---
 
-### :zap: Soft Rebooting Your Vortex Collection Install
+### Soft Rebooting Your Vortex Collection Install
 
 This is generally followed for resolving [Vortex](https://www.nexusmods.com/about/vortex/) installation issues. It should also be done if you've previously had the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) installed when you shouldn't have, and are now stuck getting a warning about a "corrupt load order".
 
