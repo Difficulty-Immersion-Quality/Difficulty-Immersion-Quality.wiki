@@ -64,26 +64,18 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ## :game_die: Baldur's Gate 3 :game_die:
 
----
-
 :fire: [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):fire: \
 My primary collection, a full overhaul of Baldur's Gate 3. \
 :white_check_mark: [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) :white_check_mark: \
 A basic collection comprised of the building blocks for most mod lists. \
 :notebook:[BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv). :notebook:
 
----
-
 ### :fire: :100: Supported [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons :100: :fire:
-
----
 
 :sparkles: [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) :sparkles: \
 A supplemental collection focused on adding more customisation options. \
 :hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
 A supplemental collection focused on adding _adult activities_.
-
----
 
 ### :x: Unsupported [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
 
