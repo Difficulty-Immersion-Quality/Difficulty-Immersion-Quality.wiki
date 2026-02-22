@@ -207,117 +207,182 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.\
    \
    ![](https://i.postimg.cc/MpFWwv5C/image.png)![](https://i.postimg.cc/cChSbH65/image.png)
+
+   ---
 4. Again in the **_Larian launcher_**, use **_DirectX 11_** instead of **_Vulkan_** as your game's API.\
    This is a general recommendation for performance and mod functionality, I've seen very few users have a better time with **_Vulkan_**.\
    \
    ![](https://i.postimg.cc/VLNQNzJm/image.png)
-5. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.\
-   \
-   **Note:** Being signed out of in-game accounts is not harmful to multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+
+   ---
+5. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+
+   > [!note]
+   >
+   > Being signed out of in-game accounts is not harmful to multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+
+   ---
 6. Launch into the game at least once on a clean game install to generate files. This includes going through character creation and into the tutorial level to make sure it's working as intended.
+
+   ---
 7. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.\
    Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.\
    \
    ![](https://i.postimg.cc/FFBGjvP9/image.png)
+
+   ---
 8. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
    \
    ![](https://i.postimg.cc/HnxZTsBN/image.png)
+
+   ---
 9. For future convenience, in [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** \> **_General_** \> **_Launch Options_** type **_--skip-launcher_**.\
    \
    ![](https://i.postimg.cc/G23zjmwp/image33333333333333333333333333333333333.png)
+
+---
 
 # :bulb: Vortex: Setup - Step #3
 
  1. Download and install [Vortex](https://www.nexusmods.com/about/vortex/). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if not point [Vortex](https://www.nexusmods.com/about/vortex/) it to the game's install.\
     \
     ![](https://i.postimg.cc/nL1GD6zZ/image.png)
+
+    ---
  2. **WARNING:** DO NOT install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex/), **_Uninstall_** it if need be do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex/) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex/) touching the load order. [Vortex](https://www.nexusmods.com/about/vortex/) runs much faster without it.\
     \
     If you needed to uninstall the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please restart [Vortex](https://www.nexusmods.com/about/vortex/) before continuing with the installation.\
     \
     ![](https://i.postimg.cc/0ydpH1CK/image.png)
+
+    ---
  3. **NOTE:** The location of these is very important, putting them inside any of the game's folders will cause serious issues.\
     \
     In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Download_** set the **_Downloads Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
     \
     ![](https://i.postimg.cc/SxgKYdh3/image.png)
+
+    ---
  4. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set the **_Mod Staging Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
     \
     ![](https://i.postimg.cc/4dLnC18p/image.png)
+
+    ---
  5. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**. \
     **_Hardlink Deployment_** is the default, however **_Symlink Deployment_** is used when the Vortex staging folder is on a different storage device to the game's folders (including both the appdata folder and the game install). **_Symlink Deployment_** will also save you storage space, and is what I choose to use.\
     \
     **WARNING:** Always **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/) prior to changing **_Deployment Methods_**. Otherwise mods already deployed to the game's folders could fail to be managed by [Vortex](https://www.nexusmods.com/about/vortex/), and you will have to remove them manually just as you may have done towards the beginning of this guide.\
     \
     ![](https://i.postimg.cc/sXZbyjmK/image.png)
+
+    ---
  6. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
     \
     ![](https://i.postimg.cc/brhNbFF0/image.png)
+
+    ---
  7. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
     \
     ![](https://i.postimg.cc/G28n2JLF/image.png)
+
+    ---
  8. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
     \
     ![](https://i.postimg.cc/wTbYYGcW/image.png)
+
+    ---
  9. **Restart your PC for changes to take affect.**\
     \
     ![](https://i.postimg.cc/3JWJGptc/image.png)
+
+    ---
 10. **REMINDER:** If you uninstalled the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please close and re-open [Vortex](https://www.nexusmods.com/about/vortex/) before continuing with the installation.\
     \
     You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex/), just don't get tricked into installing it.\
     \
     ![](https://i.postimg.cc/DyqFLgq5/image.png)
 
+---
+
 # :inbox_tray: Vortex: Download & Installation - Step #4
 
 1. Click the orange **_Add collection_** button at the top of this page to begin the collection download. If you have [Nexus Premium](https://next.nexusmods.com/premium) it will begin downloading all of the mods, if not you will have to click through the download prompts for each mod.\
    \
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png)
+
+   ---
 2. If you get stuck at 100% install/download, mods are missing, or anything weird happens during the download and installation that does not resolve itself, please follow :zap:**_Soft Rebooting Your Vortex Collection Install_** under **_3: Troubleshooting Guides_**:zap:.\
    \
    ![](https://i.postimg.cc/4ykzRZXx/image-2024-06-02-221319767.png)
+
+   ---
 3. Read over **_5: Optional Mods_**:toolbox: for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
    \
-   ![](https://i.postimg.cc/SsWFRMxK/9-Optional-Archived-Mods.png)This step ensures you won't have question such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"\
+   ![](https://i.postimg.cc/SsWFRMxK/9-Optional-Archived-Mods.png)
+
+   This step ensures you won't have question such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"\
    \
    When downloading optional mods you can hold the **_CTRL key_** and left click mods you wish to install, before installing them from the bar at the bottom of your screen. This saves time as [Vortex](https://www.nexusmods.com/about/vortex/) will automatically **_Deploy_** whenever an optional mod is installed.\
    \
    **Note:** **_Deploy_** means sending the mods are being sent to the game files from [Vortex](https://www.nexusmods.com/about/vortex/)'s staging folders.\
    \
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
+
+   ---
 4. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex/) (updating etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!\
    \
    **Note:** **_Purging_** removes mods from the game files, it doesn't delete them permanently or harm your install. It increases the efficiency of [Vortex](https://www.nexusmods.com/about/vortex/), and reduces the potential for issues to occur.\
    \
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
+
+   ---
 5. It's at this point you may also wish to install [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv). Just like the previous step explains you should **Purge** mods prior to adding these addon collections.\
    \
    These addon collections can be added at a later date if you just want to try the base collection first.\
    \
    **Note:** The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex/).
+
+   ---
 6. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when updating the collection in the future.\
    Also toggle the column for **_Mod Type_** just for easier access to some of the more important mods, such as [Script Extender](https://github.com/Norbyte/bg3se), [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
    \
    ![](https://i.postimg.cc/rmF30Gqn/Screenshot-2024-02-29-115337.png)
+
+   ---
 7. Make sure to **_Deploy_** mods before moving on from [Vortex](https://www.nexusmods.com/about/vortex/).\
    \
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
+
+   ---
 8. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)). Do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order.
+
+   ---
 9. Proceed to the next drop down menu: :floppy_disk: **_Manual Installation: Configuration Files - Step #5_**.
 
-:floppy_disk: Manual Installation: Configuration Files - Step #5
+---
+
+# :floppy_disk: Manual Installation: Configuration Files - Step #5
 
 While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they will not have any of the custom settings which are **critical** for the functionality of DIQ.
 
 1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%AppData%\Local\Larian Studios\Baldur's Gate 3`
+
+   ---
 2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_**:bookmark_tabs:**_bg3-configs_**.
+
+   ---
 3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%AppData%\Local\Larian Studios\Baldur's Gate 3`
+
+   ---
 4. Overwrite the existing files and `Script Extender` folder if they exist, if it doesn't exist then extracting the `.zip` will create it.
+
+   ---
 5. It should look like the following, with a bunch of different files and folders inside:\
    `Local Disk C:\Users\(Your account)\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
-6. Proceed to the next drop down menu: :clipboard:**_BG3MM: Load Order Management - Step #6_**.
 
-:clipboard: BG3MM: Load Order Management - Step #6
+---
+
+# :clipboard: BG3MM: Load Order Management - Step #6
 
 **Note:** Before doing the following, have the collection(s) installed, including optional mods which you want to use from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv), [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm).\
 \
@@ -331,38 +396,57 @@ If you decide to add more optional mods afterwards, or install [DIQ Extras](http
     Patch #6: [1.0.10.0](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0) \
     \
     ![](https://i.postimg.cc/0jHzLyRC/image-2025-09-15-114606159.png)
+
+    ---
  2. **_Under Settings_** \> **_Preferences_** \> **_General_** check that your **_Game Data Path_** and **_Game Executable Path_** are correct, and match where you installed the game.\
     \
     ![](https://i.postimg.cc/FHVWQPSf/Screenshot-2024-03-22-041956.png)
+
+    ---
  3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_**:bookmark_tabs:**_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
     \
     (You may need to create the `Orders` folder yourself, or select **_Save As_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to create a load order file and generate the folder.)\
     \
     ![](https://i.postimg.cc/5tjDpDQs/image-10.png)![](https://i.postimg.cc/sfGPLsH1/Screenshot-2024-07-30-215439.png)
+
+    ---
  4. Open or **_Refresh_** [BG3MM](https://github.com/LaughingLeader/BG3ModManager).\
     \
     ![](https://i.postimg.cc/nzw67dVR/image.png)
+
+    ---
  5. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager), select the `.json` file on the **_Mod Order_** drop-down menu. Make sure you've always got the correct load order selected, matching the collection revision you have installed.\
     \
     ![](https://i.postimg.cc/7LNCxzPY/image.png)
+
+    ---
  6. When prompted with **_Missing Mods in Load Order_** select **_REMOVE ALL MISSING_**, then **_OK_**. \
     \
     This will show all of the optional mods, as well as mods from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) that you don't have installed, enabled, and deployed through [Vortex](https://www.nexusmods.com/about/vortex/).\
     \
-    ![](https://i.postimg.cc/fbsK2Ygw/image.png)It won't provide any feedback for selecting **_REMOVE ALL MISSING_**; you can confirm that it's worked by saving the load order and refreshing [BG3MM](https://github.com/LaughingLeader/BG3ModManager), you will not get the popup again.\
-    .
+    ![](https://i.postimg.cc/fbsK2Ygw/image.png)It won't provide any feedback for selecting **_REMOVE ALL MISSING_**; you can confirm that it's worked by saving the load order and refreshing [BG3MM](https://github.com/LaughingLeader/BG3ModManager), you will not get the popup again.
+
+    ---
  7. **_Save_** the load order.\
     \
     ![](https://i.postimg.cc/x1zxFffP/image.png)
+
+    ---
  8. **_Export_** the load order to game. You must do this anytime the load order changes, collection updates etc. No such thing as too much here, click it every time you launch into the game if you wish.\
     \
     ![](https://i.postimg.cc/HxHhyqC9/image.png)
+
+    ---
  9. When you go to **_Export_** the load order for the first time you will get the following popup. You can ignore it, and select **_Ok_**. [Script Extender](https://github.com/Norbyte/bg3se) has been installed through [Vortex](https://www.nexusmods.com/about/vortex/), but it won't complete the install until you've launched into the game at least once. After reaching the game's main menu exit the game.\
     \
     ![](https://i.postimg.cc/N0CTwTjq/image.png)
+
+    ---
 10. We want to be particular about how we launch the game, so you should copy my [BG3MM](https://github.com/LaughingLeader/BG3ModManager) settings from below (with the exception of my **_Game Data Path_** and **_Game Executable Path_**), and launch the game from there. While you can launch from [Steam](https://store.steampowered.com/about/) or the .exe files directly (not [Vortex](https://www.nexusmods.com/about/vortex/)), this comes recommended for the average user; and I don't really trust the launcher settings for confirming that you are indeed using the DX11 API.\
     \
     ![](https://i.postimg.cc/FHHgWXtv/Screenshot-2025-10-01-220052.png)![](https://i.postimg.cc/vBBJbN6V/Screenshot-2025-10-01-215227.png)![](https://i.postimg.cc/FRzH8GrS/image-2025-10-01-221220889.png)
+
+---
 
 # :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #7
 
