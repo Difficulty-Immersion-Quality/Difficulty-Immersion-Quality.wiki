@@ -55,43 +55,63 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 <summary>
 
 # All Of My Collections
-
+___
 </summary>
 
- Baldur's Gate 3:
+___
+ # :game_die: Baldur's Gate 3 :game_die:
+___
+:fire: [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):fire: <br>
+My primary collection, a full overhaul of Baldur's Gate 3.
+<br>
+<br>
+:white_check_mark: [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) :white_check_mark: <br> A basic collection comprised of the building blocks for most mod lists.
+<br>
+<br>
+:notebook:[BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv). :notebook:
+___ 
+### :fire: :100: <u> Supported [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons <u> :100: :fire:
+___
+:sparkles: [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) :sparkles:
+<br>
+A supplemental collection focused on adding more customisation options.
+<br>
+<br>
+:hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: 
+<br>
+A supplemental collection focused on adding _adult activities_.
+___
+### :x: Unsupported [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
 
-- [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) My primary collection, a full overhaul of Baldur's Gate 3.
-- [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) A basic collection comprised of the building blocks for most mod lists.\
-  **Note:** This is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv).
+:rocket: [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) :rocket: <br>
+A supplemental collection focused on adding further build options.
 
-:white_check_mark: [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons:
+:shield: [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf) :shield: <br>
+A supplemental collection focused on adding more equipment.
+___
+## :file_cabinet: Miscellaneous :file_cabinet:
+:package: [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) :package: <br>
+Where I lay mods to rest after removal from the other collections. <br>:notebook: Not for general use. :notebook: <br>
 
-- [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) A supplemental collection focused on adding more customisation options.
-- [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) A supplemental collection focused on adding _adult activities_.
+:test_tube: [Goon Test Cave](https://www.nexusmods.com/games/baldursgate3/collections/x7rwye) :test_tube: <br>
+ Where I store a whole host of stuff as a backup.\
+:notebook: Not for general use. :notebook:
+___
+# :mage: Oblivion Remastered :mage:
 
-:x: [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons - Support discontinued as of Revision 138:
+:hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: <br>
+ A currently abandoned WIP I made after release.
+___
+# :person_fencing: Battle Brothers :person_fencing:
 
-- [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) A supplemental collection focused on adding further build options.
-- [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf) A supplemental collection focused on adding more equipment.
+:crossed_swords: [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) :crossed_swords: <br>
+ A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
+___
+# :magic_wand: Hogwarts Legacy :magic_wand:
 
-Baldur's Gate 3 - Other:
-
-- [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) Where I lay mods to rest after removal from the other collections. \
-  **Note:** Not for general use.
-- [Goon Test Cave](https://www.nexusmods.com/games/baldursgate3/collections/x7rwye) Where I store a whole host of stuff as a backup.\
-  **Note:** Not for general use.
-
-Oblivion Remastered:
-
-- [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) A currently abandoned WIP I made after release.
-
-Battle Brothers:
-
-- [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
-
-Hogwarts Legacy:
-
-- [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) A small QoL list that you can still earn achievements with.
-
+:zap: [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) :zap: <br>
+A small QoL list that you can still earn achievements with.
+___
 </details>
 
+</div>
