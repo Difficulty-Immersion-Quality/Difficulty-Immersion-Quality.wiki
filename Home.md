@@ -62,7 +62,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ---
 
-# :game_die: Baldur's Gate 3 :game_die:
+## :game_die: Baldur's Gate 3 :game_die:
 
 ---
 
