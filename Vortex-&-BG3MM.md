@@ -101,9 +101,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 </details>
 
-- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.\
-  **Note:** The above mods are not foolproof and can also damage saves depending on how they're used.
-
 > [!tip]
 >
 > Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
@@ -165,6 +162,15 @@ on the main setup popup that appears when first running the app, Set `Game Data 
   3. **Bonus:** Seeing file extensions is very handy as well, if you don't have that enabled do it now.\
      \
      ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
+
+### 3rd Party Applications
+
+- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
+
+  > [!caution]
+  >
+  > The above mods are not foolproof and can also damage saves depending on how they're used.
+- 
 
 ---
 
