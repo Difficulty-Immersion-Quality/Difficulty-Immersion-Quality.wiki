@@ -8,7 +8,7 @@
 
 # :computer: Video Guide - OLD!
 
-[BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
+Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
 > [!caution]
 >
@@ -184,13 +184,19 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
 
    ---
-3. Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC: [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
+3. Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC!
+
+   > [!tip]
+   >
+   > [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
 
 ---
 
 # :bulb: Game: Setup - Step #2
 
 1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
+
+   ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png)
 
    > [!caution]
    >
@@ -200,19 +206,22 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    >
    > For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.
 
-   ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png)
-
    ---
-2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete, and download any files it needs.\
-   \
-   **Note:** I've even seen fresh installs get fixed from doing this, you are not above this step!\
-   \
-   **ALSO:** If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.\
-   \
+2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
+
    ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
 
+   > [!note]
+   >
+   > I've even seen fresh installs get fixed from doing this, you are not above this step!
+
+   > [!caution]
+   >
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.
+
    ---
-3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.\
+3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
+
    \
    ![](https://i.postimg.cc/VLNQNzJm/image.png)![](https://i.postimg.cc/MpFWwv5C/image.png)![](https://i.postimg.cc/cChSbH65/image.png)
 
@@ -235,9 +244,12 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > This includes going through character creation and into the tutorial level!
 
    ---
-6. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.\
-   Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.\
-   \
+6. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.
+
+   > [!note]
+   >
+   > Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
+
    ![](https://i.postimg.cc/FFBGjvP9/image.png)
 
    ---
@@ -245,10 +257,9 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    \
    ![](https://i.postimg.cc/HnxZTsBN/image.png)
 
-   ---
-8. For future convenience, in [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** \> **_General_** \> **_Launch Options_** type **_--skip-launcher_**.\
-   \
-   ![](https://i.postimg.cc/G23zjmwp/image33333333333333333333333333333333333.png)
+   > [!important]
+   >
+   > Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
 
 ---
 
