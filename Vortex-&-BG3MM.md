@@ -358,12 +358,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png)
 
    ---
-2. If you get stuck at 100% install/download, mods are missing, or anything weird happens during the download and installation that does not resolve itself, please follow :zap:**_Soft Rebooting Your Vortex Collection Install_** under **_3: Troubleshooting Guides_**:zap:.\
-   \
-   ![](https://i.postimg.cc/4ykzRZXx/image-2024-06-02-221319767.png)
-
-   ---
-3. Read over **_5: Optional Mods_**:toolbox: for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
+2. Read over **_5: Optional Mods_**:toolbox: for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
    \
    ![](https://i.postimg.cc/SsWFRMxK/9-Optional-Archived-Mods.png)
 
@@ -380,7 +375,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
    ---
-4. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex/) (updating etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
+3. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex/) (updating etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
 
    > [!note]
    >
@@ -389,7 +384,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
    ---
-5. It's at this point you may also wish to install [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
+4. It's at this point you may also wish to install [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
 
    > [!note]
    >
@@ -404,18 +399,18 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex/).
 
    ---
-6. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when updating the collection in the future.\
+5. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when updating the collection in the future.\
    Also toggle the column for **_Mod Type_** just for easier access to some of the more important mods, such as [Script Extender](https://github.com/Norbyte/bg3se), [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
    \
    ![](https://i.postimg.cc/rmF30Gqn/Screenshot-2024-02-29-115337.png)
 
    ---
-7. Make sure to **_Deploy_** mods before moving on from [Vortex](https://www.nexusmods.com/about/vortex/).\
+6. Make sure to **_Deploy_** mods before moving on from [Vortex](https://www.nexusmods.com/about/vortex/).\
    \
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
    ---
-8. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)).
+7. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)).
 
    > [!warning]
    >
@@ -572,7 +567,7 @@ THANKS AND HAVE FUN!
 >
 > * Do no update your game prior to a matching collection revision getting released.
 
-## [**:zap:**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#zap-pre-install-system-prerequisites---step-0)** Pre-Update:** Mid-Playthrough Updating - Step #0
+## [**:zap:**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#zap-pre-install-system-prerequisites---step-0) Pre-Update: Mid-Playthrough Updating - Step #0
 
 > [!note]
 >
@@ -645,7 +640,7 @@ THANKS AND HAVE FUN!
     > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
 
     ---
- 5. Go through the process of downloading updates, just like initial installation.
+ 5. Go through the process of downloading updates, much the same as [**📥 Vortex: Download & Installation - Step #4**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#inbox_tray-vortex-download--installation---step-4)**.**
 
     ---
  6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
