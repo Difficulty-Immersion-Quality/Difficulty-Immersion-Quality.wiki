@@ -692,7 +692,7 @@ THANKS AND HAVE FUN!
 
 > [!warning]
 >
-> The two following sections need updating and are not currently relevant. 
+> The two following sections need updating and are not currently relevant.
 
 ### :zap: Game Updates + Rolling Back Your Game Version
 
@@ -766,6 +766,8 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
    **Command:** `download_depot 1086940 1419652 6054390892227846984`
 3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 5004287504333497038\
    **Command:** `download_depot 1086940 1419653 5004287504333497038`
+
+---
 
 ### :warning: Script Extender Updates + Rolling Back Your [Script Extender](https://github.com/Norbyte/bg3se) Version
 
