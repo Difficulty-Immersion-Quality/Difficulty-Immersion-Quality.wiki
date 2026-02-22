@@ -265,63 +265,73 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 # :bulb: Vortex: Setup - Step #3
 
- 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex/). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if not point [Vortex](https://www.nexusmods.com/about/vortex/) it to the game's install.\
-    \
-    ![](https://i.postimg.cc/nL1GD6zZ/image.png)
+1. Download and install [Vortex](https://www.nexusmods.com/about/vortex/). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
+   \
+   ![](https://i.postimg.cc/nL1GD6zZ/image.png)
 
-    ---
- 2. **WARNING:** DO NOT install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex/), **_Uninstall_** it if need be do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex/) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex/) touching the load order. [Vortex](https://www.nexusmods.com/about/vortex/) runs much faster without it.\
-    \
-    If you needed to uninstall the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please restart [Vortex](https://www.nexusmods.com/about/vortex/) before continuing with the installation.\
-    \
-    ![](https://i.postimg.cc/0ydpH1CK/image.png)
+   ---
+2. **DO NOT** install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex/), **_Uninstall_** it if need be and do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex/) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex/) touching the load order and the application runs much faster without it overall.
 
-    ---
- 3. **NOTE:** The location of these is very important, putting them inside any of the game's folders will cause serious issues.\
-    \
-    In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Download_** set the **_Downloads Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
-    \
-    ![](https://i.postimg.cc/SxgKYdh3/image.png)
+   ![](https://i.postimg.cc/DyqFLgq5/image.png)
 
-    ---
- 4. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set the **_Mod Staging Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
-    \
-    ![](https://i.postimg.cc/4dLnC18p/image.png)
+   > [!caution]
+   >
+   > If you needed to uninstall the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please restart [Vortex](https://www.nexusmods.com/about/vortex/) before continuing with the installation.
 
-    ---
- 5. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**. \
-    **_Hardlink Deployment_** is the default, however **_Symlink Deployment_** is used when the Vortex staging folder is on a different storage device to the game's folders (including both the appdata folder and the game install). **_Symlink Deployment_** will also save you storage space, and is what I choose to use.\
-    \
-    **WARNING:** Always **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/) prior to changing **_Deployment Methods_**. Otherwise mods already deployed to the game's folders could fail to be managed by [Vortex](https://www.nexusmods.com/about/vortex/), and you will have to remove them manually just as you may have done towards the beginning of this guide.\
-    \
-    ![](https://i.postimg.cc/sXZbyjmK/image.png)
+   > [!important]
+   >
+   > You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex/), just don't get tricked into installing it.
 
-    ---
- 6. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
-    \
-    ![](https://i.postimg.cc/brhNbFF0/image.png)
+   ---
+3. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Download_** set the **_Downloads_** folder outside of the game files. Default path is fine, below is where I have mine located.
 
-    ---
- 7. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
-    \
-    ![](https://i.postimg.cc/G28n2JLF/image.png)
+   ![](https://i.postimg.cc/SxgKYdh3/image.png)
 
-    ---
- 8. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
-    \
-    ![](https://i.postimg.cc/wTbYYGcW/image.png)
+   > [!caution]
+   >
+   > If you're setting up a custom location it's important to not put them inside any of the game's folders, or any protected folders as it may cause issues.
 
-    ---
- 9. **Restart your PC for changes to take affect.**\
-    \
-    ![](https://i.postimg.cc/3JWJGptc/image.png)
+   > [!tip]
+   >
+   > [Learn more about protected folders.](https://learn.microsoft.com/en-us/defender-endpoint/controlled-folders)
 
-    ---
-10. **REMINDER:** If you uninstalled the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please close and re-open [Vortex](https://www.nexusmods.com/about/vortex/) before continuing with the installation.\
-    \
-    You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex/), just don't get tricked into installing it.\
-    \
-    ![](https://i.postimg.cc/DyqFLgq5/image.png)
+   ---
+4. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set the **_Mod Staging Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
+   \
+   ![](https://i.postimg.cc/4dLnC18p/image.png)
+
+   ---
+5. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**. 
+
+   > [!important]
+   >
+   > **_Hardlink Deployment_** is the default, however **_Symlink Deployment_** is used when the Vortex staging folder is on a different storage device to the game's folders (including both the appdata folder and the game install). **_Symlink Deployment_** will also save you storage space, and is what I choose to use.
+
+   ![](https://i.postimg.cc/sXZbyjmK/image.png)
+
+   > [!warning]
+   >
+   > Always **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/) prior to changing **_Deployment Methods_**. Otherwise mods already deployed to the game's folders could fail to be managed by [Vortex](https://www.nexusmods.com/about/vortex/), and you will have to remove them manually just as you may have done towards the beginning of this guide.
+
+   ---
+6. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
+   \
+   ![](https://i.postimg.cc/brhNbFF0/image.png)
+
+   ---
+7. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
+   \
+   ![](https://i.postimg.cc/G28n2JLF/image.png)
+
+   ---
+8. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
+   \
+   ![](https://i.postimg.cc/wTbYYGcW/image.png)
+
+   ---
+9. **Restart your PC for changes to take affect.**\
+   \
+   ![](https://i.postimg.cc/3JWJGptc/image.png)
 
 ---
 
@@ -341,27 +351,41 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    \
    ![](https://i.postimg.cc/SsWFRMxK/9-Optional-Archived-Mods.png)
 
-   This step ensures you won't have question such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"\
-   \
-   When downloading optional mods you can hold the **_CTRL key_** and left click mods you wish to install, before installing them from the bar at the bottom of your screen. This saves time as [Vortex](https://www.nexusmods.com/about/vortex/) will automatically **_Deploy_** whenever an optional mod is installed.\
-   \
-   **Note:** **_Deploy_** means sending the mods are being sent to the game files from [Vortex](https://www.nexusmods.com/about/vortex/)'s staging folders.\
-   \
+   This step ensures you won't have question such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"
+
+   > [!tip]
+   >
+   > When downloading optional mods you can hold the **_CTRL key_** and left click mods you wish to install, before installing them from the bar at the bottom of your screen. This saves time as [Vortex](https://www.nexusmods.com/about/vortex/) will automatically **_Deploy_** whenever an optional mod is installed.
+
+   > [!note]
+   >
+   > **_Deploy_** means to send the mods (or symlinks for the mods) to the game files from [Vortex](https://www.nexusmods.com/about/vortex/)'s staging folders.
+
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
    ---
-4. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex/) (updating etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!\
-   \
-   **Note:** **_Purging_** removes mods from the game files, it doesn't delete them permanently or harm your install. It increases the efficiency of [Vortex](https://www.nexusmods.com/about/vortex/), and reduces the potential for issues to occur.\
-   \
+4. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex/) (updating etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
+
+   > [!note]
+   >
+   > **_Purging_** removes mods from the game files, it doesn't delete them permanently or harm your install. It increases the efficiency of [Vortex](https://www.nexusmods.com/about/vortex/), and reduces the potential for issues to occur.
+
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
    ---
-5. It's at this point you may also wish to install [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv). Just like the previous step explains you should **Purge** mods prior to adding these addon collections.\
-   \
-   These addon collections can be added at a later date if you just want to try the base collection first.\
-   \
-   **Note:** The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex/).
+5. It's at this point you may also wish to install [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv). 
+
+   > [!note]
+   >
+   > Just like the previous step explains you should **Purge** mods prior to adding these addon collections.
+
+   > [!tip]
+   >
+   > These addon collections can be added mid-playthrough and at a later date if you just want to try the base collection first.
+
+   > [!important]
+   >
+   > The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex/).
 
    ---
 6. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when updating the collection in the future.\
@@ -375,10 +399,11 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
    ---
-8. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)). Do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order.
+8. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)).
 
-   ---
-9. Proceed to the next drop down menu: :floppy_disk: **_Manual Installation: Configuration Files - Step #5_**.
+   > [!warning]
+   >
+   > Do not attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order.
 
 ---
 
