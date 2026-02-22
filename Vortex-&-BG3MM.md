@@ -690,9 +690,11 @@ THANKS AND HAVE FUN!
 
 ---
 
-## :exclamation: These two included drop-downs need updating and are not currently relevant.
+> [!warning]
+>
+> The two following sections need updating and are not currently relevant. 
 
-:zap: Game Updates + Rolling Back Your Game Version
+### :zap: Game Updates + Rolling Back Your Game Version
 
 > [!note]
 >
@@ -719,14 +721,14 @@ THANKS AND HAVE FUN!
 
 ![](https://i.postimg.cc/vT3dpz9G/Screenshot-2024-09-06-105734.png)
 
-#### Preventing the updates without using Steam's beta branch:
+Preventing the updates without using Steam's beta branch:
 
 - If [Steam](https://store.steampowered.com/about/) is not open, you don't use a [Steam](https://store.steampowered.com/about/) shortcut for the game executable, and you don't have **_Launch Through Steam_** enabled in [BG3MM](https://github.com/LaughingLeader/BG3ModManager), [Steam](https://store.steampowered.com/about/) will not open and no updates will be downloaded.
 - If [Steam](https://store.steampowered.com/about/) is open it **HAS** to be in in **_Offline Mode_** prior to launching the game, in addition to **_Automatic Updates_** being set to **_Only update this game when I launch it_** per the setup instructions for this collection.
 - **_Verifying integrity of game files_** will fetch files from the latest release, don't do it. If your install is cooked you'll have to use the [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) guide to get previous patch/hotfix data.
 - If your copy of BG3 is from [GOG](https://www.gog.com/galaxy) it's much easier to avoid updating. From the game's page in your [GOG Galaxy](https://www.gog.com/galaxy) library select **_Manage Installation_** then **_Configure..._**, underneath **_Installation_** untick the box for **_Automatically update to newest version_**.
 
-#### To double down on removing [Steam's](https://store.steampowered.com/about/) ability to update the game:
+To double down on removing [Steam's](https://store.steampowered.com/about/) ability to update the game:
 
 I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open so you'll be launching directly from the game's executable and will have to use **_Direct Connect_** for multiplayer.
 
@@ -737,7 +739,7 @@ I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even l
 
 ---
 
-#### You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) to roll back your game version through depot downloads below listed below, or those found yourself if looking for a different game version.
+You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) to roll back your game version through depot downloads below listed below, or those found yourself if looking for a different game version.
 
 > [!note]
 >
@@ -756,7 +758,7 @@ I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even l
 >
 > For **_Patch #7/Hotfix #25_** there's an exception to the rule, it's easier to just opt in to the [Steam](https://store.steampowered.com/about/) beta branch as shown above in :question:**_Staying on Patch #6/Hotfix #25?_**
 
-# **Patch #7/Hotfix #25 files:** **Game ID:** 1086940
+**Patch #7/Hotfix #25 files:** **Game ID:** 1086940
 
 1. (Game files) Gustav Content: **Package ID:** 1086941 **ManifestID:** 4016443084035836922\
    **Command:** `download_depot 1086940 1086941 4016443084035836922`
@@ -765,7 +767,7 @@ I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even l
 3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 5004287504333497038\
    **Command:** `download_depot 1086940 1419653 5004287504333497038`
 
-### :warning:Script Extender Updates + Rolling Back Your [Script Extender](https://github.com/Norbyte/bg3se) Version
+### :warning: Script Extender Updates + Rolling Back Your [Script Extender](https://github.com/Norbyte/bg3se) Version
 
 > [!note]
 >
@@ -781,7 +783,7 @@ I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even l
 
 ---
 
-#### [BG3MM](https://github.com/LaughingLeader/BG3ModManager) rollback for Patch #6/Hotfix #25 [Script Extender](https://github.com/Norbyte/bg3se) compatibility:
+[BG3MM](https://github.com/LaughingLeader/BG3ModManager) rollback for Patch #6/Hotfix #25 [Script Extender](https://github.com/Norbyte/bg3se) compatibility:
 
 1. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager) under **_Settings_** select **_Open Preferences_**.\
    ![](https://i.postimg.cc/FRRfV0WJ/Screenshot-2024-09-06-132322.png)
@@ -793,7 +795,7 @@ I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even l
 
 ---
 
-#### Ghetto Rollback
+Ghetto Rollback
 
 - After launching into the game exit out and head to **_AppData \> Local \> BG3ScriptExtender \> ScriptExtender_** put the contents of the **_19.0.0.0_** folder into the **_20.0.0.0_** folder and overwrite.
 - Whenever you actually want to update [Script Extender](https://github.com/Norbyte/bg3se) just delete the **_19.0.0.0_** folder, the real one will be fetched on launch.
