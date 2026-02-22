@@ -87,8 +87,6 @@ A supplemental collection focused on adding more equipment.
 
 ---
 
----
-
 ## :mage: Oblivion Remastered :mage:
 
 :hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: \
