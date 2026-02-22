@@ -6,13 +6,13 @@
 
 ---
 
-# :books: Table of Contents
+## :books: Table of Contents
 
 [[_TOC_]]
 
 ---
 
-## :computer: Video Guide - OLD!
+## :computer: Video Guide (Deprecated)
 
 Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
