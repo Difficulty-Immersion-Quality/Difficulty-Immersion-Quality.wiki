@@ -624,7 +624,7 @@ THANKS AND HAVE FUN!
     ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png)
 
     ---
- 3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you. 
+ 3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you.
 
     > [!note]
     >
@@ -673,27 +673,35 @@ THANKS AND HAVE FUN!
     ---
  9. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.\
     Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. Toggle the little box in the bottom right to delete archives.\
-    ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png)If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.\
-    ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)Once you've cleaned things out properly **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).\
-    .
+    ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png)
+
+    If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.\
+    ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)
+
+    Once you've cleaned things out properly **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
 10. Extract new configuration files if they've been updated.\
-    If you need a refresher on the configuration files please view **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:-\>:floppy_disk:**_Manual Installation: Configuration Files - Step #5_**.\
-    .
+    If you need a refresher on the configuration files please view **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:-\>:floppy_disk:**_Manual Installation: Configuration Files - Step #5_**.
+
+    ---
 11. Export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).\
     If you need a refresher on the load order please view **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb: -\>:clipboard:**_BG3MM: Load Order Management - Step #6_**.
+
+    ---
 12. The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
+
+---
 
 <details>
 <summary>
 
-## :exclamation:These two included drop-downs need updating and are not currently relevant.
+## :exclamation: These two included drop-downs need updating and are not currently relevant.
 
 </summary>
 
 <details>
 <summary>
 
-:zap:Game Updates + Rolling Back Your Game Version
+:zap: Game Updates + Rolling Back Your Game Version
 
 > [!note]
 >
