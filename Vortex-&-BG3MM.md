@@ -785,7 +785,7 @@ Ghetto Rollback
 
 ---
 
-# :bookmark_tabs: Troubleshooting Guides
+# :bookmark_tabs: 3: Troubleshooting Guides
 
 > [!important]
 >
