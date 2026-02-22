@@ -564,7 +564,7 @@ THANKS AND HAVE FUN!
 
 > [!warning]
 >
-> :construction_site:This section is under construction.
+> :construction_site: This section is under construction.
 
 ---
 
@@ -573,16 +573,10 @@ THANKS AND HAVE FUN!
 > * Proceed with caution when updating in the middle of a playthrough, follow instructions.
 > * Do no update your game prior to a matching collection revision getting released.
 
-<details>
-<summary>
-
 ## :bulb: Collection Updates - Step by Step
 
  1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
-    * [ ] Deactivate **ALL** toggle passives on your hotbars, and use the **_Remove Automation Toggles_** as shown in the GIF below.\
-      **Note:** **_Remove Automation Toggles_** is now inside the **_Utility Spells_** spell container (AKA the big red exclamation mark), and named **_Toggle Remove (Animate Dead++ Toggles)_**.
-
-      ![](https://i.postimg.cc/FsnDMTJf/Untitled-1000-x-250-px.gif)
+    * [ ] Deactivate ALL toggle passives on your hotbars.
     * [ ] Respec characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating.
 
       > [!note]
@@ -592,45 +586,74 @@ THANKS AND HAVE FUN!
 
       > [!caution]
       >
-      > Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load. 
+      > Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.
 
       ---
- 2. Read the [changelog](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog), not just the most recent; but all changelogs from the revision you are currently on, up to the most recent.\
-    \
-    For mid-playthrough updating you must follow any specific instructions found on the [changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog). This may consist of things such as: Respeccing character classes, unequipping or deleting items and uninstalling a mod through [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701).\
-    \
+ 2. Read the [changelog](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog), not just the most recent; but all changelogs from the revision you are currently on, up to the most recent.
+
+    > [!important]
+    >
+    > For mid-playthrough updating you must follow any specific instructions found on the [changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog). This may consist of things such as: Respeccing character classes, unequipping or deleting items and uninstalling a mod through [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701).
+
     [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) allows you to remove mods via the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) interface, making it easier to cleanly uninstall mods that add items, passives, statuses etc. by removing them from the game world, for that saved game specifically.\
     \
-    **Using **[**Mod Uninstaller**](https://www.nexusmods.com/baldursgate3/mods/9701)**:**\\
-    1. Open the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) in game while loaded into the save you wish to continue playing on\\
-    2. Select the [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) tab and wait for data to be analyzed\\
-    3. Select the mod(s) you want to uninstall, click **_uninstall_**.\\
+    **Using **[**Mod Uninstaller**](https://www.nexusmods.com/baldursgate3/mods/9701)**:**
+    1. Open the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) in game while loaded into the save you wish to continue playing on
+    2. Select the [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) tab and wait for data to be analyzed
+    3. Select the mod(s) you want to uninstall, click **_uninstall_**
     4. Save your game and exit, the mods are now ready to be safely removed outside of the game.\
        \
        _Example of using_ [_Mod Uninstaller_](https://www.nexusmods.com/baldursgate3/mods/9701): (The interface looks a bit different nowadays)\
        ![](https://i.imgur.com/ZWL1YkP.gif)
- 3. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collections_** tab.![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png)
- 4. When prompted with **_Remove mods from old revision?_** select **_Remove All_**.\
+
+       ---
+ 3. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collections_** tab.
+
+    ![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png)
+
+    ---
+ 4. When prompted with **_Remove mods from old revision?_** select **_Remove All_**.
+
+    \
     ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png)
+
+    ---
  5. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you. It's completely optional, and can be skipped assuming all other instructions are followed.\
     The primary benefit is the ability to swap between the **_Revision_** you've updated to, and the **_Revision_** you were on via **_Profiles_**; helpful if you run into any issues, e.g.: you didn't respec a character using an updated class mod.\
     **NOTE:** Always put your addon collections into the same profile as the main collection, just like original installation.\
     ![](https://i.postimg.cc/Px1YTkYP/image-11.webp)
+
+    ---
  6. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex/) has just removed many mod files.\
     You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.\
-    If you get this prompt under different circumstances I'd recommend selecting **_Revert change (restore file)_**. E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.\
+    If you get this prompt under different circumstances I'd recommend selecting **_Revert change (restore file)_**. E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
+
+    \
     ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png)![](https://i.postimg.cc/hGKYzFnb/Screenshot-2024-03-08-184000.png)
- 7. Go through the process of downloading updates, just like initial installation.\
-    .
- 8. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collection_** page and download any new versions of optional mods you were using. In certain cases when updating it will not grab the new file for an optional mod, it will just delete it. This is due to file changes in the mod and [Vortex](https://www.nexusmods.com/about/vortex/) not understanding that it's a new iteration of the same mod.\
-    .
- 9. If optional mods included in the current revision which you were using have been **_Uninstalled_** or **_Disabled_**, please **_Install_** or **_Enable_** them. This just happens on occasion, it's hit or miss. Read [changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog) so you're aware of what has actually been removed, many optional mods are not safe to remove mid-playthrough.\
-    .
-10. You'll have mods grouped by **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, assuming you followed installation instructions shown again just below.\
-    ![](https://i.postimg.cc/rmF30Gqn/Screenshot-2024-02-29-115337.png)Remove leftover mod files from the group titled **_Unspecified_**.\
-    Either uninstall or disable them, preferably uninstall/delete them to save storage space and keep things organised.\
-    ![](https://i.postimg.cc/FKxQ8sPS/image.png)The only exception is the **_Enabled_** collection itself, don't remove that! While you're there smash the **_Endorse_** button!\
-    ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png)
+
+    ---
+ 7. Go through the process of downloading updates, just like initial installation.
+
+    ---
+ 8. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collection_** page and download any new versions of optional mods you were using. In certain cases when updating it will not grab the new file for an optional mod, it will just delete it. This is due to file changes in the mod and [Vortex](https://www.nexusmods.com/about/vortex/) not understanding that it's a new iteration of the same mod.
+
+    ---
+ 9. If optional mods included in the current revision which you were using have been **_Uninstalled_** or **_Disabled_**, please **_Install_** or **_Enable_** them. This just happens on occasion, it's hit or miss. Read [changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog) so you're aware of what has actually been removed, some mods cannot simply be removed mid-playthrough.
+
+    ---
+10. Uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
+
+    > [!note]
+    >
+    > You'll have mods grouped by **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, per the 6th step in [**:inbox_tray: Vortex: Download & Installation - Step #4**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#inbox_tray-vortex-download--installation---step-4)**.**
+
+    > [!warning]
+    >
+    > The only exception is the **_Enabled_** collection itself, don't remove that! While you're there smash the **_Endorse_** button!
+    >
+    > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png)
+
+    ---
 11. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.\
     Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. Toggle the little box in the bottom right to delete archives.\
     ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png)If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.\
@@ -642,8 +665,6 @@ THANKS AND HAVE FUN!
 13. Export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).\
     If you need a refresher on the load order please view **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb: -\>:clipboard:**_BG3MM: Load Order Management - Step #6_**.
 14. The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
-
-</summary></details>
 
 <details>
 <summary>
