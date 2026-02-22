@@ -572,7 +572,7 @@ THANKS AND HAVE FUN!
 >
 > * Do no update your game prior to a matching collection revision getting released.
 
-## [**:zap:**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#zap-pre-install-system-prerequisites---step-0)**Pre-Update:** Mid-Playthrough Updating - Step #0
+## [**:zap:**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#zap-pre-install-system-prerequisites---step-0)** Pre-Update:** Mid-Playthrough Updating - Step #0
 
 > [!note]
 >
@@ -694,32 +694,14 @@ THANKS AND HAVE FUN!
 >
 > The two following sections need updating and are not currently relevant.
 
-### :zap: Game Updates + Rolling Back Your Game Version
+## :zap: Game Updates + Rolling Back Your Game Version
+
+* If you update your game before there's a matching collection revision available it's out of my scope, and any issues which arise from playing the scrambled install are not my fault or responsibility. If the update is not benign for the functionality of the collection you will have to wait or downgrade.
+* At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue.
 
 > [!note]
 >
-> If you update your game before there's a matching collection revision available it's out of my scope and any issues which arise from playing the scrambled install are not my fault or responsibility. You'll either have to wait, downgrade, or attempt to maintain the updates for mods yourself which I would highly discourage.
->
-> There's good reason for this, for example Patch #7/Hotfix #27 was so busted it required using a hex editor on the game's .exe files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
-
-:question: Staying on Patch #6/Hotfix #25?
-
-> [!warning]
->
-> Shouldn't have to be said but if you're not intending to play an old version of the game or collection no downgrading is required, you will use the latest version of [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager), and as of Revision 110 any changes to the [**Script Extender**](https://github.com/Norbyte/bg3se) version will be overwritten by the collection and the most recent release acquired on launch.
-
-* **REVISION 107 OF **[**Difficulty, Immersion, Quality**](https://next.nexusmods.com/baldursgate3/collections/pns4qv)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**
-* **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**
-* **REVISION 7 OF **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**
-* **STAY ON PATCH #6/HOTFIX #25! It's easily done through **[**Steam**](https://store.steampowered.com/about/)** betas**
-* Open your [Steam](https://store.steampowered.com/about/) **_Library_**, right click **_Baldur's Gate 3_** and head to **_Properties_** -\> **_Betas_** -\> **_Beta Participation_** and select **_release_patch6_hf9_** from the drop down menu.\\
-  - Wait for [Steam](https://store.steampowered.com/about/) to install Hotfix #25.
-* **STAY ON **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** Release **[**1.0.10.0**](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)**! NOT 1.0.11.0 +**\
-  You may need to delete your `modsettings.lsx` in `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` if downgrading/updating [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager). But realistically you should have already cleaned the install.
-* **STAY ON **[**Script Extender**](https://github.com/Norbyte/bg3se)** V19! Easily done through **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)**!**\
-  View:warning:**_script extender updates + rolling back your script extender version_** in the below drop down.
-
-![](https://i.postimg.cc/vT3dpz9G/Screenshot-2024-09-06-105734.png)
+> For example **_Patch #7/Hotfix #27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
 
 Preventing the updates without using Steam's beta branch:
 
