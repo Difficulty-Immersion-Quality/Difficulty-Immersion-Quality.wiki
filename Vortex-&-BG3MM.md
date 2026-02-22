@@ -301,7 +301,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    ![](https://i.postimg.cc/4dLnC18p/image.png)
 
    ---
-5. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**. 
+5. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
    > [!important]
    >
@@ -373,7 +373,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
    ---
-5. It's at this point you may also wish to install [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv). 
+5. It's at this point you may also wish to install [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv).
 
    > [!note]
    >
@@ -466,11 +466,17 @@ If you decide to add more optional mods afterwards, or install [DIQ Extras](http
     ![](https://i.postimg.cc/7LNCxzPY/image.png)
 
     ---
- 6. When prompted with **_Missing Mods in Load Order_** select **_REMOVE ALL MISSING_**, then **_OK_**. \
-    \
-    This will show all of the optional mods, as well as mods from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) that you don't have installed, enabled, and deployed through [Vortex](https://www.nexusmods.com/about/vortex/).\
-    \
-    ![](https://i.postimg.cc/fbsK2Ygw/image.png)It won't provide any feedback for selecting **_REMOVE ALL MISSING_**; you can confirm that it's worked by saving the load order and refreshing [BG3MM](https://github.com/LaughingLeader/BG3ModManager), you will not get the popup again.
+ 6. When prompted with **_Missing Mods in Load Order_** select **_REMOVE ALL MISSING_**, then **_OK_**. 
+
+    > [!note]
+    >
+    > This will show all of the optional mods, as well as mods from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) that you don't have installed, enabled, and deployed through [Vortex](https://www.nexusmods.com/about/vortex/).
+
+    ![](https://i.postimg.cc/fbsK2Ygw/image.png)
+
+    > [!caution]
+    >
+    > It won't provide any feedback for selecting **_REMOVE ALL MISSING_**. You can confirm that it's worked by saving the load order and refreshing [BG3MM](https://github.com/LaughingLeader/BG3ModManager), you will not get the popup again.
 
     ---
  7. **_Save_** the load order.\
