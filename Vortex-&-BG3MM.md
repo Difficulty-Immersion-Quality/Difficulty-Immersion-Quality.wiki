@@ -25,9 +25,14 @@
 > - :gear: You must use both [Vortex](https://www.nexusmods.com/about/vortex/) and [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)) for this collection.
 > - :warning: Please do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order, use [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
-:question: Linux stuff provided by DIQ users in thigh highs
+<details>
+<summary>
 
-Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911) \\ \\ \*\*Note:\*\* Because there's a Linux version of Baldur's Gate 3 now, you \*\*must\*\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex/) functionality.\\ \\ !\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
+### :question: Linux stuff provided by DIQ users in thigh highs
+
+</summary>
+
+Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911) \\\\ \\\\ \\\*\\\*Note:\\\*\\\* Because there's a Linux version of Baldur's Gate 3 now, you \\\*\\\*must\\\*\\\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex/) functionality.\\\\ \\\\ !\\\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
 
 :question: Kyozel's Endeavours to Play DIQ on EndeavourOS
 
@@ -80,6 +85,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 >
 > Video: [How to be a Linux User](https://www.youtube.com/watch?v=cC1CqyCN9Q0)
 
+</details>
+
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.\
   **Note:** The above mods are not foolproof and can also damage saves depending on how they're used.
 - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted [Solid State Drives (SSD)](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1) as the storage device(s) for your modded install.\
@@ -89,11 +96,13 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 >
 > Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
 
+### Memory and Storage Requirements
+
 - As a general rule of them you should consider Larian's **recommended** specs as this collection's **minimum** specs, however you will absolutely need additional storage for the mods.
-  - The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.\
-    ![](https://i.postimg.cc/FsFXx35D/Screenshot-2024-08-27-011852.png)
-  - To play the collection with 16GB of RAM you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your [Page File](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied on long-term.
-  - Your [Page File](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) (virtual memory) should be on the same storage device as your operating system e.g.: drive (C:). This is 100% non-negotiable if you don't have adequate RAM, you will experience crashes, you may not even reach the main menu.
+- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.\
+  ![](https://i.postimg.cc/FsFXx35D/Screenshot-2024-08-27-011852.png)
+- To play the collection with 16GB of RAM you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your [Page File](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied on long-term.
+- Your [Page File](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) (virtual memory) should be on the same storage device as your operating system e.g.: drive (C:). This is 100% non-negotiable if you don't have adequate RAM, you will experience crashes, you may not even reach the main menu.
 
 > [!caution]
 >
@@ -103,16 +112,20 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 >
 > Video: [How to Set and Adjust Virtual Memory In Windows 11 \[Guide\]](https://www.youtube.com/watch?v=xh91YywWaEo)
 
+### Navigating file explorer
+
 - You'll need to be able to view hidden files to easily access appdata folders etc.
   1. Open **_File Explorer_** from the taskbar.
   2. Select **_View_** \> **_Show_** \> **_Hidden items_**.\
      \
-     ![](https://i.postimg.cc/VkBZykf6/Screenshot-2024-07-17-125957.png)You can also just search "hidden files" and select the following.\
+     ![](https://i.postimg.cc/VkBZykf6/Screenshot-2024-07-17-125957.png){width=505 height=450}
+
+     You can also just search "hidden files" and select the following.\
      \
-     ![](https://i.postimg.cc/xdXmv642/Screenshot-2024-07-17-130344.png)**Bonus:** Seeing file extensions is very handy as well, if you don't have that enabled do it now.\
+     ![](https://i.postimg.cc/xdXmv642/Screenshot-2024-07-17-130344.png){width=415 height=272}
+  3. **Bonus:** Seeing file extensions is very handy as well, if you don't have that enabled do it now.\
      \
-     ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png)
-- **Bonus:** Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC: [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
+     ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width=790 height=150}
 
 # :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
 
@@ -128,6 +141,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!\
    \
    ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
+3. Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC: [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
 
 # :bulb: Game: Setup - Step #2
 
