@@ -4,7 +4,9 @@
 >
 > If installing DIQ via Wabbajack, refer to the Wabbajack install guide on the other page.
 
-# ![](https://i.postimg.cc/tJjD992g/1-Installation-Guide-Vortex-BG3-MM-Configs.png):computer: Video Guide - OLD!
+---
+
+# :computer: Video Guide - OLD!
 
 [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
@@ -176,7 +178,11 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!\
    \
    ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
+
+   ---
 3. Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC: [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
+
+---
 
 # :bulb: Game: Setup - Step #2
 
@@ -187,6 +193,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.\
    \
    ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png)
+
+   ---
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete, and download any files it needs.\
    \
    **Note:** I've even seen fresh installs get fixed from doing this, you are not above this step!\
@@ -194,6 +202,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    **ALSO:** If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.\
    \
    ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
+
+   ---
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.\
    \
    ![](https://i.postimg.cc/MpFWwv5C/image.png)![](https://i.postimg.cc/cChSbH65/image.png)
