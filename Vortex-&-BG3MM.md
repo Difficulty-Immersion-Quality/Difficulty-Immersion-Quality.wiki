@@ -691,15 +691,7 @@ THANKS AND HAVE FUN!
 
 ---
 
-<details>
-<summary>
-
 ## :exclamation: These two included drop-downs need updating and are not currently relevant.
-
-</summary>
-
-<details>
-<summary>
 
 :zap: Game Updates + Rolling Back Your Game Version
 
@@ -709,8 +701,7 @@ THANKS AND HAVE FUN!
 >
 > There's good reason for this, for example Patch #7/Hotfix #27 was so busted it required using a hex editor on the game's .exe files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
 
-<details>
-<summary>:question:Staying on Patch #6/Hotfix #25?</summary>
+:question: Staying on Patch #6/Hotfix #25?
 
 > [!warning]
 >
@@ -728,8 +719,6 @@ THANKS AND HAVE FUN!
   View:warning:**_script extender updates + rolling back your script extender version_** in the below drop down.
 
 ![](https://i.postimg.cc/vT3dpz9G/Screenshot-2024-09-06-105734.png)
-
-</details>
 
 #### Preventing the updates without using Steam's beta branch:
 
@@ -750,8 +739,6 @@ I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even l
 ---
 
 #### You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) to roll back your game version through depot downloads below listed below, or those found yourself if looking for a different game version.
-
-</summary>
 
 > [!note]
 >
@@ -778,12 +765,6 @@ I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even l
    **Command:** `download_depot 1086940 1419652 6054390892227846984`
 3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 5004287504333497038\
    **Command:** `download_depot 1086940 1419653 5004287504333497038`
-
-</details>
-
-
-<details>
-<summary>
 
 ### :warning:Script Extender Updates + Rolling Back Your [Script Extender](https://github.com/Norbyte/bg3se) Version
 
@@ -813,15 +794,8 @@ I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even l
 
 ---
 
-</summary>
-
 #### Ghetto Rollback
 
 - After launching into the game exit out and head to **_AppData \> Local \> BG3ScriptExtender \> ScriptExtender_** put the contents of the **_19.0.0.0_** folder into the **_20.0.0.0_** folder and overwrite.
 - Whenever you actually want to update [Script Extender](https://github.com/Norbyte/bg3se) just delete the **_19.0.0.0_** folder, the real one will be fetched on launch.
 - If another version comes out you will have to do this again, just overwrite the latest folder with the desired version of [Script Extender](https://github.com/Norbyte/bg3se).
-
-</details>
-
-</details>
-
