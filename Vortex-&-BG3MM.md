@@ -216,7 +216,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!important]
    >
-   > For more information please read :warning:2: Updating Guide - Collection & Game Updates.
+   > For more information please read [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
 
    ---
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
@@ -229,7 +229,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!caution]
    >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
 
    ---
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
@@ -550,7 +550,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 - The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
 - Don't sleep on further information provided on this page if you have questions, such as **_4: Everything Else You Need to Know!_** :pushpin: and **_3: Troubleshooting Guides_**:zap:if something goes wrong.
-- Don't update mid-playthrough without reading **_2: Updating Guide - Collection & Game Updates_**:warning: and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
+- Don't update mid-playthrough without reading [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
@@ -576,7 +576,7 @@ THANKS AND HAVE FUN!
 
 > [!note]
 >
-> If you are starting a new game skip to [**💡 Vortex: Updating - Step #1**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bulb-vortex-updating---step-1)**.**
+> If you are starting a new game skip to [**:bulb: Vortex: Updating - Step #1**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bulb-vortex-updating---step-1)**.**
 
 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
    * [ ] Deactivate ALL toggle passives on your hotbars.
