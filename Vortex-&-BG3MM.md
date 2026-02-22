@@ -1,14 +1,14 @@
-# :books: Table of Contents
-
-[[_TOC_]]
-
----
-
-# :bookmark_tabs: Installation Guide
+# :bookmark_tabs: Vortex & BG3MM Installation Guide
 
 > [!warning]
 >
 > If you're looking to install DIQ via Wabbajack, please see the other page.
+
+---
+
+# :books: Table of Contents
+
+[[_TOC_]]
 
 ---
 
