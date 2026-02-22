@@ -4,14 +4,14 @@
 >
 > If installing DIQ via Wabbajack, refer to the Wabbajack install guide on the other page.
 
-# ![](https://i.postimg.cc/tJjD992g/1-Installation-Guide-Vortex-BG3-MM-Configs.png)Vortex & BG3MM Install
+# ![](https://i.postimg.cc/tJjD992g/1-Installation-Guide-Vortex-BG3-MM-Configs.png)
 
 > [!caution]
 >
 > * :gear: You must use both [Vortex](https://www.nexusmods.com/about/vortex/) and [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)) for this collection.
 > * :warning: Please do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order, use [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
-### :computer: Video Guide - OLD!
+# :computer: Video Guide - OLD!
 
 [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
@@ -80,8 +80,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 > Video: [How to be a Linux User](https://www.youtube.com/watch?v=cC1CqyCN9Q0)
 
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.\
-  **Note:** The above mods are not foolproof and can also damage saves depending on how they're used.\
-  .
+  **Note:** The above mods are not foolproof and can also damage saves depending on how they're used.
 - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted [Solid State Drives (SSD)](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1) as the storage device(s) for your modded install.\
   This is primarily so [Vortex](https://www.nexusmods.com/about/vortex/) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
 
@@ -89,15 +88,15 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 >
 > Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
 
-- As a general rule of them you should consider Larian's **recommended** specs as this collection's **minimum** specs, however you will absolutely need additional storage for the mods.\
-  \\
+- As a general rule of them you should consider Larian's **recommended** specs as this collection's **minimum** specs, however you will absolutely need additional storage for the mods.
   - The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.\
-    \
-    ![](https://i.postimg.cc/FsFXx35D/Screenshot-2024-08-27-011852.png)- To play the collection with 16GB of RAM you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your [Page File](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied on long-term.\
-    \\
-  - Your [Page File](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) (virtual memory) should be on the same storage device as your operating system e.g.: drive (C:). This is 100% non-negotiable if you don't have adequate RAM, you will experience crashes, you may not even reach the main menu.\
-    \
-    **Note:** For some reason Windows will not allocate virtual memory from other drives to the game's process, if you have more information on this conundrum please share it with me.
+    ![](https://i.postimg.cc/FsFXx35D/Screenshot-2024-08-27-011852.png)
+  - To play the collection with 16GB of RAM you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your [Page File](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied on long-term.
+  - Your [Page File](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file) (virtual memory) should be on the same storage device as your operating system e.g.: drive (C:). This is 100% non-negotiable if you don't have adequate RAM, you will experience crashes, you may not even reach the main menu.
+
+> [!caution]
+>
+> For some reason Windows will not allocate virtual memory from other drives to the game's process, if you have more information on this conundrum please share it with me.
 
 > [!tip]
 >
@@ -236,8 +235,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    \
    These addon collections can be added at a later date if you just want to try the base collection first.\
    \
-   **Note:** The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex/).\
-   .
+   **Note:** The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex/).
 6. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when updating the collection in the future.\
    Also toggle the column for **_Mod Type_** just for easier access to some of the more important mods, such as [Script Extender](https://github.com/Norbyte/bg3se), [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
    \
@@ -245,25 +243,19 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 7. Make sure to **_Deploy_** mods before moving on from [Vortex](https://www.nexusmods.com/about/vortex/).\
    \
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
-8. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)). Do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order.\
-   .
+8. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)). Do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order.
 9. Proceed to the next drop down menu: :floppy_disk: **_Manual Installation: Configuration Files - Step #5_**.
 
 :floppy_disk: Manual Installation: Configuration Files - Step #5
 
 While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they will not have any of the custom settings which are **critical** for the functionality of DIQ.
 
-1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%AppData%\Local\Larian Studios\Baldur's Gate 3`\
-   .
-2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_**:bookmark_tabs:**_bg3-configs_**.\
-   .
-3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%AppData%\Local\Larian Studios\Baldur's Gate 3`\
-   .
-4. Overwrite the existing files and `Script Extender` folder if they exist, if it doesn't exist then extracting the `.zip` will create it.\
-   .
+1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%AppData%\Local\Larian Studios\Baldur's Gate 3`
+2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_**:bookmark_tabs:**_bg3-configs_**.
+3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%AppData%\Local\Larian Studios\Baldur's Gate 3`
+4. Overwrite the existing files and `Script Extender` folder if they exist, if it doesn't exist then extracting the `.zip` will create it.
 5. It should look like the following, with a bunch of different files and folders inside:\
-   `Local Disk C:\Users\(Your account)\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`\
-   .
+   `Local Disk C:\Users\(Your account)\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
 6. Proceed to the next drop down menu: :clipboard:**_BG3MM: Load Order Management - Step #6_**.
 
 :clipboard: BG3MM: Load Order Management - Step #6
@@ -312,9 +304,8 @@ If you decide to add more optional mods afterwards, or install [DIQ Extras](http
 10. We want to be particular about how we launch the game, so you should copy my [BG3MM](https://github.com/LaughingLeader/BG3ModManager) settings from below (with the exception of my **_Game Data Path_** and **_Game Executable Path_**), and launch the game from there. While you can launch from [Steam](https://store.steampowered.com/about/) or the .exe files directly (not [Vortex](https://www.nexusmods.com/about/vortex/)), this comes recommended for the average user; and I don't really trust the launcher settings for confirming that you are indeed using the DX11 API.\
     \
     ![](https://i.postimg.cc/FHHgWXtv/Screenshot-2025-10-01-220052.png)![](https://i.postimg.cc/vBBJbN6V/Screenshot-2025-10-01-215227.png)![](https://i.postimg.cc/FRzH8GrS/image-2025-10-01-221220889.png)
-11. Proceed to the next drop down menu: :face_holding_back_tears:**_IMPORTANT: Creating a New Game! - Step #7_**.
 
-:face_holding_back_tears:IMPORTANT: Creating a New Game! - Step #7
+# :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #7
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
