@@ -13,6 +13,8 @@
 > * :exclamation: It's essential to follow along the with written guides for clarity and updated information.
 > * :warning: Consider this video complimentary, it's not a full replacement for reading.
 
+---
+
 # :zap: Pre-Install: System Prerequisites - Step #0
 
 > [!warning]
@@ -156,6 +158,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
      \
      ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
 
+---
+
 # :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
 
 1. If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled.\
@@ -165,6 +169,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    If in doubt, follow my guide :zap: **_Cleaning Out Your BG3 Game Install, Appdata and Caches_** under **_3: Troubleshooting Guides_** :zap: prior to continuing with the installation.\
    \
    ![](https://i.postimg.cc/4ykzRZXx/image-2024-06-02-221319767.png)
+
+   ---
 2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.\
    \
    Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!\
