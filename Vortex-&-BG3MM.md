@@ -6,13 +6,17 @@
 
 ---
 
-# 📑 Table of Contents
+# 📚 Table of Contents
 
 [[_TOC_]]
 
 ---
 
-# :computer: Video Guide - OLD!
+# 📑 Installation Guide
+
+---
+
+## :computer: Video Guide - OLD!
 
 Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
@@ -23,7 +27,7 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ---
 
-# :zap: Pre-Install: System Prerequisites - Step #0
+## :zap: Pre-Install: System Prerequisites - Step #0
 
 > [!warning]
 >
@@ -168,7 +172,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-# :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
+## :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
 
 1. If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled.
 
@@ -198,7 +202,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-# :bulb: Game: Setup - Step #2
+## :bulb: Game: Setup - Step #2
 
 1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
 
@@ -269,7 +273,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-# :bulb: Vortex: Setup - Step #3
+## :bulb: Vortex: Setup - Step #3
 
 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex/). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
    \
@@ -341,7 +345,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-# :inbox_tray: Vortex: Download & Installation - Step #4
+## :inbox_tray: Vortex: Download & Installation - Step #4
 
 1. Click the orange **_Add collection_** button at the top of this page to begin the collection download.
 
@@ -417,7 +421,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-# :floppy_disk: Manual Installation: Configuration Files - Step #5
+## :floppy_disk: Manual Installation: Configuration Files - Step #5
 
 While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they will not have any of the custom settings which are **critical** for the functionality of DIQ.
 
@@ -438,7 +442,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
 ---
 
-# :clipboard: BG3MM: Load Order Management - Step #6
+## :clipboard: BG3MM: Load Order Management - Step #6
 
 > [!important]
 >
@@ -518,7 +522,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
 ---
 
-# :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #7
+## :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #7
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
