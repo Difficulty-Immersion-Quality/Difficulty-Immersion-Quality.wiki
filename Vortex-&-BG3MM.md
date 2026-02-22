@@ -535,7 +535,9 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 > [!warning]
 >
-> **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby. Given that my recommendation is to play **_Custom difficulty_** with **_honour rules_** toggled you should do so by setting up the game solo, then getting your homie(s) to join via **_direct connect_**. Double check once you're in the game that **_honour rules_** are active.
+> **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby, you should do so by set up the game solo then get your homie(s) to join via **_direct connect_**.
+>
+> Double check once you're in the game that **_honour ruleset_** is active.
 
 **Congratulations** on reaching the end of my somewhat exhaustive, positively handholding and hopefully helpful enough guide!
 
