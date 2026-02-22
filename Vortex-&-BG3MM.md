@@ -98,6 +98,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 >
 > Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
 
+---
+
 ### Storage Requirements
 
 - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.\
@@ -115,6 +117,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 - As a general rule of them you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
 
   ![](https://i.postimg.cc/FsFXx35D/Screenshot-2024-08-27-011852.png)
+
+---
 
 ### Memory Requirements
 
@@ -134,6 +138,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 > Video: [How to Set and Adjust Virtual Memory In Windows 11 \[Guide\]](https://www.youtube.com/watch?v=xh91YywWaEo)
 >
 > [Learn more about page files and virtual memory.](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file)
+
+---
 
 ### Navigating file explorer
 
