@@ -785,7 +785,7 @@ Ghetto Rollback
 
 ---
 
-# :zap: Troubleshooting Guides
+# :bookmark_tabs: Troubleshooting Guides
 
 > [!important]
 >
@@ -815,7 +815,7 @@ The first thing you should be doing if there's pretty much any problem, especial
 
 ---
 
-### :zap:Soft Rebooting Your Vortex Collection Install
+### :zap: Soft Rebooting Your Vortex Collection Install
 
 This is generally followed for resolving [Vortex](https://www.nexusmods.com/about/vortex/) installation issues. It should also be done if you've previously had the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) installed when you shouldn't have, and are now stuck getting a warning about a "corrupt load order".
 
@@ -984,27 +984,27 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 1. You did something incorrectly when handling the load order in [BG3MM](https://github.com/LaughingLeader/BG3ModManager):\
    \
-   Go over **_1: Installation Guide - Vortex, BG3MM & Configs_**💡\> 📋**_BG3MM: Load Order Management - Step #6_** again.\
+   Go over **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:\> :clipboard:**_BG3MM: Load Order Management - Step #6_** again.\
    \
-   ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp){width="inherit" height="inherit"}
+   ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp)
 
    ---
 2. Dirty or modified installation with a bad egg mod:\
    \
    Patch #7 exposed many mods as having malformed UUIDs and such in their `meta.lsx` files and they simply will not work in the active load order, in addition, [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts are no longer relevant as of that patch and are destructive unless housed in a `ForceRecompile.txt` file specifically. If you've been intentionally customising your install you will have to go through a process of elimination, removing the potential causes.\
    \
-   ![](https://i.postimg.cc/fTNjxY1S/image-2025-09-25-173136376.png){width="inherit" height="inherit"}
+   ![](https://i.postimg.cc/fTNjxY1S/image-2025-09-25-173136376.png)
 
    ---
 3. You need to delete any **_Debug_** profiles found in `%AppData%\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles`:\
    \
    I don't believe these simply existing is harmful anymore, but the information is here anyway. \
-   They can be created from a few things, such as: \
-   - Having ANY [Achievement Enabler](https://www.nexusmods.com/baldursgate3/mods/668) files installed (including any log files), as it conflicts with [Script Extender](https://github.com/Norbyte/bg3se)'s achievement enabling functionality\
-   - Having multiple instances of the game running (can include hidden background processes), check task manager and force close them or just restart your PC\
+   They can be created from a few things, such as: \\
+   - Having ANY [Achievement Enabler](https://www.nexusmods.com/baldursgate3/mods/668) files installed (including any log files), as it conflicts with [Script Extender](https://github.com/Norbyte/bg3se)'s achievement enabling functionality\\
+   - Having multiple instances of the game running (can include hidden background processes), check task manager and force close them or just restart your PC\\
    - Refresh [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and check the **_Profile_** drop down menu, it should just show **_Public_**.\
-   \
-   ![](https://i.postimg.cc/fbrJBhLg/image-2025-09-25-172633134.png){width="inherit" height="inherit"}
+     \
+     ![](https://i.postimg.cc/fbrJBhLg/image-2025-09-25-172633134.png)
 
    ---
 4. You need to delete your `modsettings.lsx` found in `%AppData%\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public`:
