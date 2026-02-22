@@ -120,7 +120,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 > [!note]
 >
-> Your PC likely comes with the page file enabled for the C: drive by default, with Windows managing the size dynamically. In most cases this is preferred and you likely will not have to change anything.
+> Your PC likely comes with the page file enabled for the C: drive by default, with Windows managing the size dynamically. In most cases this is preferred and it's unlikely you will have to change anything.
 
 - To play the collection with 16GB of Random Access Memory (RAM) you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your page file (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied upon long-term.
 - A functional page file may be required even if you have a large quantity of RAM, but it's 100% non-negotiable if you don't have adequate RAM; you will experience crashes, and you may not even be able to reach the main menu.
