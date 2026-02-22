@@ -4,7 +4,7 @@
 >
 > Thoroughly read this guide.
 
-# Section 1: Requirements:
+# Section 1: Requirements
 
 * Windows operating system, as MacOS is not supported. Linux is supported using [**Proton or Wine**](https://www.reddit.com/r/linux4noobs/comments/1gmsxkx/how_to_download_steam_and_protonwine)﻿, but I am not able to help with troubleshooting as I am not a Linux user. Consider Linux voiding warranty.
 * \~195GB of space for install. You can save \~88GB of space by deleting the downloaded archives after installation. 
