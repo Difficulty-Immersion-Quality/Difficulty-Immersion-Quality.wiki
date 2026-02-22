@@ -89,7 +89,7 @@ To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldu
 
 > [!important]
 >
-> Be sure to read any changelogs provided on the [**Discord**](https://discord.gg/baldursgoonsacks) by [**BaldursGoonsack**](https://next.nexusmods.com/profile/BaldursGoonsack)﻿ or [**Vexorant**](https://next.nexusmods.com/profile/vexorant)﻿ to ensure you follow all updating instructions needed for current playthroughs.
+> Be sure to read any changelogs provided on the [**Discord**](https://discord.gg/baldursgoonsacks) by [**BaldursGoonsack**](https://www.nexusmods.com/profile/BaldursGoonsack)﻿ or [**Vexorant**](https://www.nexusmods.com/profile/vexorant)﻿ to ensure you follow all updating instructions needed for current playthroughs.
 
 > [!warning]
 >

@@ -49,7 +49,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 > You can view the [DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1) for a better idea of what's in development!
 
-> [Discord](https://discord.gg/baldursgoonsacks) is the best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
+> [Discord](https://discord.gg/baldursgoonsacks) is the best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
 
 <details>
 <summary>
@@ -64,25 +64,25 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ## :game_die: Baldur's Gate 3 :game_die:
 
-:fire: [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):fire: \
+:fire: [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: \
 My primary collection, a full overhaul of Baldur's Gate 3. \
-:white_check_mark: [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) :white_check_mark: \
+:white_check_mark: [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
 A basic collection comprised of the building blocks for most mod lists. \
-:notebook:[BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv). :notebook:
+:notebook:[BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv). :notebook:
 
-### :fire: :100: Supported [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons :100: :fire:
+### :fire: :100: Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons :100: :fire:
 
-:sparkles: [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) :sparkles: \
+:sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles: \
 A supplemental collection focused on adding more customisation options. \
 :hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
 A supplemental collection focused on adding _adult activities_.
 
-### :x: Unsupported [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
+### :x: Unsupported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
 
-:rocket: [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) :rocket: \
+:rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) :rocket: \
 A supplemental collection focused on adding further build options.
 
-:shield: [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf) :shield: \
+:shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) :shield: \
 A supplemental collection focused on adding more equipment.
 
 ---
