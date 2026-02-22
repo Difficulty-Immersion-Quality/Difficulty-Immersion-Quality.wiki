@@ -1,18 +1,14 @@
-> [!warning]
->
-> Under construction. If installing DIQ via Vortex refer to the [original collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
->
-> If installing DIQ via Wabbajack, refer to the Wabbajack install guide on the other page.
-
----
-
-# 📚 Table of Contents
+# :books: Table of Contents
 
 [[_TOC_]]
 
 ---
 
-# 📑 Installation Guide
+# :bookmark_tabs: Installation Guide
+
+> [!warning]
+>
+> If you're looking to install DIQ via Wabbajack, please see the other page.
 
 ---
 
