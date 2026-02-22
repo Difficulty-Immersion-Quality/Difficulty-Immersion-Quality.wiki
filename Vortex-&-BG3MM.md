@@ -555,7 +555,7 @@ THANKS AND HAVE FUN!
 
 ---
 
-# [**:bookmark_tabs:**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) 2: Updating Guide - Collection & Game Updates
+#  :bookmark_tabs: 2: Updating Guide - Collection & Game Updates
 
 > [!warning]
 >
@@ -567,7 +567,7 @@ THANKS AND HAVE FUN!
 >
 > * Do no update your game prior to a matching collection revision getting released.
 
-## [**:zap:**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#zap-pre-install-system-prerequisites---step-0) Pre-Update: Mid-Playthrough Updating - Step #0
+##  :zap: Pre-Update: Mid-Playthrough Updating - Step #0
 
 > [!note]
 >
@@ -694,7 +694,7 @@ THANKS AND HAVE FUN!
 
 ---
 
-## [**:warning:**](https://github.com/Norbyte/bg3se) Game & Script Extender Updates
+##  :warning: Game & Script Extender Updates
 
 > [!warning]
 >
@@ -759,7 +759,7 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
 
 ---
 
-### [Script Extender](https://github.com/Norbyte/bg3se) Version Control
+### Script Extender Version Control
 
 > [!note]
 >
