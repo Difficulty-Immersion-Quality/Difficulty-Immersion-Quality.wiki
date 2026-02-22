@@ -44,6 +44,10 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 </summary>
 
+> [!warning]
+>
+> Sorry Linux users, I gotta refactor this lol.
+
 Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911) \\\\ \\\\ \\\*\\\*Note:\\\*\\\* Because there's a Linux version of Baldur's Gate 3 now, you \\\*\\\*must\\\*\\\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex/) functionality.\\\\ \\\\ !\\\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
 
 :question: Kyozel's Endeavours to Play DIQ on EndeavourOS
