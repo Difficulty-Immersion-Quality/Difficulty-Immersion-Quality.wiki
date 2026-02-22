@@ -555,7 +555,7 @@ THANKS AND HAVE FUN!
 
 ---
 
-#  :bookmark_tabs: 2: Updating Guide - Collection & Game Updates
+# :bookmark_tabs: 2: Updating Guide - Collection & Game Updates
 
 > [!warning]
 >
@@ -567,7 +567,7 @@ THANKS AND HAVE FUN!
 >
 > * Do no update your game prior to a matching collection revision getting released.
 
-##  :zap: Pre-Update: Mid-Playthrough Updating - Step #0
+## :zap: Pre-Update: Mid-Playthrough Updating - Step #0
 
 > [!note]
 >
@@ -663,14 +663,24 @@ THANKS AND HAVE FUN!
    > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png)
 
    ---
-8. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.\
-   Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. Toggle the little box in the bottom right to delete archives.\
+8. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.
+
+   \
+   Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. When prompted, toggle the box in the bottom corner to delete archives.
+
+   \
    ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png)
 
-   If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.\
-   ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)
+   > [!note]
+   >
+   > If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.
+   >
+   > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)
 
-   Once you've cleaned things out properly **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+   ---
+9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex/).
+
+   ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67)
 
 ---
 
@@ -694,7 +704,7 @@ THANKS AND HAVE FUN!
 
 ---
 
-##  :warning: Game & Script Extender Updates
+## :warning: Game & Script Extender Updates
 
 > [!warning]
 >
