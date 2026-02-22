@@ -21,7 +21,7 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 > [!warning]
 >
-> - Mac operating systems (OS) are not supported **PERIOD** due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se) and game updates. Windows 10/11 work without much messing around, Linux systems have extra hoops to jump through, see the below drop down if you're a Linux user.
+> - Mac operating systems (OS) are not supported **PERIOD** due to lack of support from [Script Extender (SE)](https://github.com/Norbyte/bg3se) and game updates. Windows 10/11 work without much messing around, Linux systems have extra hoops to jump through, see the below drop down if you're a Linux user.
 > - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) requires [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer), the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) and [the latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed. You may already have them but it's best to check.
 
 > [!tip]
@@ -337,8 +337,12 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 # :inbox_tray: Vortex: Download & Installation - Step #4
 
-1. Click the orange **_Add collection_** button at the top of this page to begin the collection download. If you have [Nexus Premium](https://www.nexusmods.com/premium) it will begin downloading all of the mods, if not you will have to click through the download prompts for each mod.\
-   \
+1. Click the orange **_Add collection_** button at the top of this page to begin the collection download. 
+
+   > [!note]
+   >
+   > If you have [Nexus Premium](https://www.nexusmods.com/premium) it will begin downloading all of the mods, if not you will have to click through the download prompts for each mod.
+
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png)
 
    ---
@@ -430,17 +434,21 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
 # :clipboard: BG3MM: Load Order Management - Step #6
 
-**Note:** Before doing the following, have the collection(s) installed, including optional mods which you want to use from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm).\
-\
-If you decide to add more optional mods afterwards, or install [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) at a later date, you will want to get a fresh load order `.json` file so the mods are placed correctly.
+> [!important]
+>
+> Before continuing make sure to have the collection(s) installed in and deployed from [Vortex](https://www.nexusmods.com/about/vortex/), including any optional mods which you want to use from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), and/or the [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) addon collections.
+>
+> If you decide to add more optional mods afterwards, or install [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) at a later date, you will want to get a fresh load order `.json` file so the mods are placed correctly.
 
- 1. Get [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and extract it to your desktop, or somewhere else nice and easy. Not inside Vortex or game related folders. There is no installation executable, it's good to go upon extraction.\
-    \
-    **WARNING:** Make sure you have the appropriate version!\
-    Patch #8: [1.0.12.0](https://github.com/LaughingLeader/BG3ModManager/releases)+\
-    Patch #7: [1.0.11.1](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.11.1) \
-    Patch #6: [1.0.10.0](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0) \
-    \
+ 1. Get [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and extract it to your desktop, or somewhere else nice and easy. Not inside Vortex or game related folders. There is no installation executable, it's good to go upon extraction.
+
+    > [!warning]
+    >
+    > Make sure you have the appropriate version!\
+    > Patch #8+ - [1.0.12.0](https://github.com/LaughingLeader/BG3ModManager/releases)+\
+    > Patch #7 - [1.0.11.1](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.11.1) \
+    > Patch #6 - [1.0.10.0](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)
+
     ![](https://i.postimg.cc/0jHzLyRC/image-2025-09-15-114606159.png)
 
     ---
@@ -466,7 +474,7 @@ If you decide to add more optional mods afterwards, or install [DIQ Extras](http
     ![](https://i.postimg.cc/7LNCxzPY/image.png)
 
     ---
- 6. When prompted with **_Missing Mods in Load Order_** select **_REMOVE ALL MISSING_**, then **_OK_**. 
+ 6. When prompted with **_Missing Mods in Load Order_** select **_REMOVE ALL MISSING_**, then **_OK_**.
 
     > [!note]
     >
@@ -489,8 +497,12 @@ If you decide to add more optional mods afterwards, or install [DIQ Extras](http
     ![](https://i.postimg.cc/HxHhyqC9/image.png)
 
     ---
- 9. When you go to **_Export_** the load order for the first time you will get the following popup. You can ignore it, and select **_Ok_**. [Script Extender](https://github.com/Norbyte/bg3se) has been installed through [Vortex](https://www.nexusmods.com/about/vortex/), but it won't complete the install until you've launched into the game at least once. After reaching the game's main menu exit the game.\
-    \
+ 9. When you go to **_Export_** the load order for the first time you will get the following popup, you can ignore it and select **_Ok_**. 
+
+    > [!note]
+    >
+    > [Script Extender](https://github.com/Norbyte/bg3se)'s updater DLL has been installed through [Vortex](https://www.nexusmods.com/about/vortex/), but the updater won't download and install SE properly until the game is launched.
+
     ![](https://i.postimg.cc/N0CTwTjq/image.png)
 
     ---
@@ -504,14 +516,23 @@ If you decide to add more optional mods afterwards, or install [DIQ Extras](http
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
-**_Honour Ruleset_** does not make the game super scary, it introduces [balance changes](https://bg3.wiki/wiki/Guide:Undocumented_Patch_5_updates#Honour_mode) and gives bosses new [Legendary Actions](https://bg3.wiki/wiki/Legendary_actions). The collection is designed with this ruleset in mind so it will provide the most consistent experience.\
-**Note:** Having a single save file is not inherent with the **_Honour Ruleset_**, it's an optional setting just below it and otherwise a feature of the **_Honour Mode_** difficulty.\
-\
-_For further information on difficulty modes check out the _[_wiki page_](https://bg3.wiki/wiki/Difficulty)_._\
-\
-:exclamation:**WARNING:** **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby. Given that my recommendation is to play **_Custom difficulty_** with **_honour rules_** toggled you should do so by setting up the game solo, then getting your homie(s) to join via **_direct connect_**. Double check once you're in the game that **_honour rules_** are active.\
-\
-![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)**Congratulations** on reaching the end of my somewhat exhaustive, positively handholding and hopefully helpful enough guide!
+**_Honour Ruleset_** does not make the game super scary, it introduces [balance changes](https://bg3.wiki/wiki/Guide:Undocumented_Patch_5_updates#Honour_mode) and gives bosses new [Legendary Actions](https://bg3.wiki/wiki/Legendary_actions). The collection is designed with this ruleset in mind so it will provide the most consistent experience.
+
+> [!note]
+>
+> Having a single save file is not inherent with the **_Honour Ruleset_**, it's an optional setting just below it and otherwise a feature of the **_Honour Mode_** difficulty.
+
+> [!tip]
+>
+> _For further information on difficulty modes check out the _[_wiki page_](https://bg3.wiki/wiki/Difficulty)_._
+
+> [!warning]
+>
+> **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby. Given that my recommendation is to play **_Custom difficulty_** with **_honour rules_** toggled you should do so by setting up the game solo, then getting your homie(s) to join via **_direct connect_**. Double check once you're in the game that **_honour rules_** are active.
+
+![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)
+
+**Congratulations** on reaching the end of my somewhat exhaustive, positively handholding and hopefully helpful enough guide!
 
 Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you really enjoy and want to support the continued DIQ growth I have a [Ko-fi](https://ko-fi.com/baldursgoonsack) you can donate to!
 
@@ -521,4 +542,6 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
-# ![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp)THANKS AND HAVE FUN!
+![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp)
+
+THANKS AND HAVE FUN!
