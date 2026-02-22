@@ -580,11 +580,7 @@ THANKS AND HAVE FUN!
 
 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
    * [ ] Deactivate ALL toggle passives on your hotbars.
-   * [ ] Respec characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating.
-
-     > [!note]
-     >
-     > This includes companions, hirelings, Tavs and Durges, both actively in the party and at camp.
+   * [ ] Respec all characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating. This includes companions, hirelings, Tavs and Durges, both actively in the party and at camp.
    * [ ] Long rest to remove other temporary statuses and just for the sake of ruling weirdness out.
 
      > [!caution]
@@ -592,7 +588,7 @@ THANKS AND HAVE FUN!
      > Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.
 
      ---
-2. Read the [changelog](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog), not just the most recent; but all changelogs from the revision you are currently on, up to the most recent.
+2. Read the [changelog](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog), not just the most recent, but all changelogs from the revision you are currently on, up to the most recent.
 
    > [!important]
    >
@@ -652,13 +648,14 @@ THANKS AND HAVE FUN!
  5. Go through the process of downloading updates, just like initial installation.
 
     ---
- 6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collection_** page and download any new versions of optional mods you were using. In certain cases when updating it will not grab the new file for an optional mod, it will just delete it. This is due to file changes in the mod and [Vortex](https://www.nexusmods.com/about/vortex/) not understanding that it's a new iteration of the same mod.
+ 6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
+
+    > [!important]
+    >
+    > In many cases when updating the mods it will not grab the new file for an optional mod, it will just delete it. This is due to signature changes with the mod and/or just [Vortex](https://www.nexusmods.com/about/vortex/) not understanding that it's a new iteration of the same mod, for whatever reason.
 
     ---
- 7. If optional mods included in the current revision which you were using have been **_Uninstalled_** or **_Disabled_**, please **_Install_** or **_Enable_** them. This just happens on occasion, it's hit or miss. Read [changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog) so you're aware of what has actually been removed, some mods cannot simply be removed mid-playthrough.
-
-    ---
- 8. Uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
+ 7. Uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
 
     > [!note]
     >
@@ -671,7 +668,7 @@ THANKS AND HAVE FUN!
     > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png)
 
     ---
- 9. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.\
+ 8. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.\
     Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. Toggle the little box in the bottom right to delete archives.\
     ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png)
 
@@ -679,15 +676,17 @@ THANKS AND HAVE FUN!
     ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)
 
     Once you've cleaned things out properly **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
-10. Extract new configuration files if they've been updated.\
+
+    ---
+ 9. Extract new configuration files if they've been updated.\
     If you need a refresher on the configuration files please view **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:-\>:floppy_disk:**_Manual Installation: Configuration Files - Step #5_**.
 
     ---
-11. Export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).\
+10. Export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).\
     If you need a refresher on the load order please view **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb: -\>:clipboard:**_BG3MM: Load Order Management - Step #6_**.
 
     ---
-12. The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
+11. The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
 
 ---
 
