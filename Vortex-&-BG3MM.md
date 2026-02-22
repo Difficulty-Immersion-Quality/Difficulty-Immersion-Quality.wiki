@@ -560,7 +560,7 @@ THANKS AND HAVE FUN!
 
 ---
 
-# [**📑**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) 2: Updating Guide - Collection & Game Updates
+# [**:bookmark_tabs:**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) 2: Updating Guide - Collection & Game Updates
 
 > [!warning]
 >
@@ -572,11 +572,11 @@ THANKS AND HAVE FUN!
 >
 > * Do no update your game prior to a matching collection revision getting released.
 
-## [**⚡**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#zap-pre-install-system-prerequisites---step-0)**Pre-Update:** Mid-Playthrough Updating - Step #0
+## [**:zap:**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#zap-pre-install-system-prerequisites---step-0)**Pre-Update:** Mid-Playthrough Updating - Step #0
 
 > [!note]
 >
-> If you are starting a new game skip to 
+> If you are starting a new game skip to
 
 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
    * [ ] Deactivate ALL toggle passives on your hotbars.
@@ -611,7 +611,7 @@ THANKS AND HAVE FUN!
 
 ---
 
-### :bulb: Vortex: Updating - Step #1
+## :bulb: Vortex: Updating - Step #1
 
  1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collections_** tab.
 
