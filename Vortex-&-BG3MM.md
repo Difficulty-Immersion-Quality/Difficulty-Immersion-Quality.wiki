@@ -164,19 +164,23 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 # :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
 
-1. If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled.\
-   \
-   **Note:** Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. \
-   \
+1. If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled.
+
+   > [!caution]
+   >
+   > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
+
    If in doubt, follow my guide :zap: **_Cleaning Out Your BG3 Game Install, Appdata and Caches_** under **_3: Troubleshooting Guides_** :zap: prior to continuing with the installation.\
    \
    ![](https://i.postimg.cc/4ykzRZXx/image-2024-06-02-221319767.png)
 
    ---
-2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.\
-   \
-   Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!\
-   \
+2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
+
+   > [!tip]
+   >
+   > Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!
+
    ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
 
    ---
@@ -186,12 +190,16 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 # :bulb: Game: Setup - Step #2
 
-1. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.\
-   \
-   **Note:** There's a good reason for this, you don't want to update the game prior to collection revisions coming out, if there's an update available without a matching collection revision set [Steam](https://store.steampowered.com/about/) into **_Offline Mode_** prior to launching.\
-   \
-   For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.\
-   \
+1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
+
+   > [!caution]
+   >
+   > There's a good reason for this, you don't want to update the game prior to collection revisions coming out, if there's an update available without a matching collection revision set [Steam](https://store.steampowered.com/about/) into **_Offline Mode_** prior to launching.
+
+   > [!important]
+   >
+   > For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.
+
    ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png)
 
    ---
@@ -204,39 +212,41 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
 
    ---
-3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.\
+3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.\
    \
-   ![](https://i.postimg.cc/MpFWwv5C/image.png)![](https://i.postimg.cc/cChSbH65/image.png)
-
-   ---
-4. Again in the **_Larian launcher_**, use **_DirectX 11_** instead of **_Vulkan_** as your game's API.\
-   This is a general recommendation for performance and mod functionality, I've seen very few users have a better time with **_Vulkan_**.\
-   \
-   ![](https://i.postimg.cc/VLNQNzJm/image.png)
-
-   ---
-5. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+   ![](https://i.postimg.cc/VLNQNzJm/image.png)![](https://i.postimg.cc/MpFWwv5C/image.png)![](https://i.postimg.cc/cChSbH65/image.png)
 
    > [!note]
    >
-   > Being signed out of in-game accounts is not harmful to multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+   > These are general recommendation for performance and stability, I've seen very few users have a better time with **_Vulkan_**.
 
    ---
-6. Launch into the game at least once on a clean game install to generate files. This includes going through character creation and into the tutorial level to make sure it's working as intended.
+4. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+
+   > [!note]
+   >
+   > Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
 
    ---
-7. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.\
+5. Launch into the game at least once on a clean game install to generate files.
+
+   > [!important]
+   >
+   > This includes going through character creation and into the tutorial level!
+
+   ---
+6. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.\
    Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.\
    \
    ![](https://i.postimg.cc/FFBGjvP9/image.png)
 
    ---
-8. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
+7. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
    \
    ![](https://i.postimg.cc/HnxZTsBN/image.png)
 
    ---
-9. For future convenience, in [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** \> **_General_** \> **_Launch Options_** type **_--skip-launcher_**.\
+8. For future convenience, in [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** \> **_General_** \> **_Launch Options_** type **_--skip-launcher_**.\
    \
    ![](https://i.postimg.cc/G23zjmwp/image33333333333333333333333333333333333.png)
 
