@@ -576,7 +576,7 @@ THANKS AND HAVE FUN!
 
 > [!note]
 >
-> If you are starting a new game skip to
+> If you are starting a new game skip to [**💡 Vortex: Updating - Step #1**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bulb-vortex-updating---step-1)**.**
 
 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
    * [ ] Deactivate ALL toggle passives on your hotbars.
