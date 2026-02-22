@@ -640,7 +640,7 @@ THANKS AND HAVE FUN!
     > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
 
     ---
- 5. Go through the process of downloading updates, much the same as [**📥 Vortex: Download & Installation - Step #4**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#inbox_tray-vortex-download--installation---step-4)**.**
+ 5. Go through the process of downloading updates, much the same as [**:inbox_tray: Vortex: Download & Installation - Step #4**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#inbox_tray-vortex-download--installation---step-4)**.**
 
     ---
  6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
@@ -685,11 +685,15 @@ THANKS AND HAVE FUN!
 
 ---
 
+## [**⚠️**](https://github.com/Norbyte/bg3se) Game & Script Extender Updates
+
 > [!warning]
 >
 > The two following sections need updating and are not currently relevant.
 
-## :zap: Game Updates + Rolling Back Your Game Version
+---
+
+### BG3 Version Control
 
 * If you update your game before there's a matching collection revision available it's out of my scope, and any issues which arise from playing the scrambled install are not my fault or responsibility. If the update is not benign for the functionality of the collection you will have to wait or downgrade.
 * At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue.
@@ -746,7 +750,7 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
 
 ---
 
-### :warning: Script Extender Updates + Rolling Back Your [Script Extender](https://github.com/Norbyte/bg3se) Version
+### [Script Extender](https://github.com/Norbyte/bg3se) Version Control
 
 > [!note]
 >
