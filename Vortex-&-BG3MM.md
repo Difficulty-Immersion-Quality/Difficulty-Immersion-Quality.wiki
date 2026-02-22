@@ -555,17 +555,9 @@ THANKS AND HAVE FUN!
 
 ---
 
-# :bookmark_tabs: 2: Updating Guide - Collection & Game Updates
-
-> [!warning]
->
-> :construction_site: This section is under construction.
+# :bookmark_tabs: 2: Updating Guide - Collection Updates
 
 ---
-
-> [!caution]
->
-> * Do no update your game prior to a matching collection revision getting released.
 
 ## :zap: Pre-Update: Mid-Playthrough Updating - Step #0
 
@@ -714,28 +706,29 @@ THANKS AND HAVE FUN!
 
 ### BG3 Version Control
 
-* If you update your game before there's a matching collection revision available it's out of my scope, and any issues which arise from playing the scrambled install are not my fault or responsibility. If the update is not benign for the functionality of the collection you will have to wait or downgrade.
-* At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue.
-
-> [!note]
->
-> For example **_Patch #7/Hotfix #27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
-
-Preventing the updates without using Steam's beta branch:
+At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue. However, it's best to get confirmation from my posts or in the [Discord](https://discord.gg/baldursgoonsacks) prior to committing to updating the game to a version that the collection was not explicitly made for.
 
 - If [Steam](https://store.steampowered.com/about/) is not open, you don't use a [Steam](https://store.steampowered.com/about/) shortcut for the game executable, and you don't have **_Launch Through Steam_** enabled in [BG3MM](https://github.com/LaughingLeader/BG3ModManager), [Steam](https://store.steampowered.com/about/) will not open and no updates will be downloaded.
 - If [Steam](https://store.steampowered.com/about/) is open it **HAS** to be in in **_Offline Mode_** prior to launching the game, in addition to **_Automatic Updates_** being set to **_Only update this game when I launch it_** per the setup instructions for this collection.
 - **_Verifying integrity of game files_** will fetch files from the latest release, don't do it. If your install is cooked you'll have to use the [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) guide to get previous patch/hotfix data.
 - If your copy of BG3 is from [GOG](https://www.gog.com/galaxy) it's much easier to avoid updating. From the game's page in your [GOG Galaxy](https://www.gog.com/galaxy) library select **_Manage Installation_** then **_Configure..._**, underneath **_Installation_** untick the box for **_Automatically update to newest version_**.
 
-To double down on removing [Steam's](https://store.steampowered.com/about/) ability to update the game:
+> [!tip]
+>
+> To double down on removing [Steam's](https://store.steampowered.com/about/) ability to update the game:
+>
+> 1. Inside your `Steam\steamapps` folder find `appmanifest_1086940.acf`.
+> 2. Right click on `appmanifest_1086940.acf` and select **_Properties_** (or press **_Alt+Enter_**).
+> 3. In the **_Properties_** window underneath **_Attributes_** tick the box for **_Read-only_**.
+> 4. Select **_Apply_** before exiting to save the changes.
+>
+> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer; but that's already the best practice provided in [**:clipboard: BG3MM: Load Order Management - Step #6**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#clipboard-bg3mm-load-order-management---step-6)**.**
 
-I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open so you'll be launching directly from the game's executable and will have to use **_Direct Connect_** for multiplayer.
-
-1. Inside your `Steam\steamapps` folder find `appmanifest_1086940.acf`.
-2. Right click on `appmanifest_1086940.acf` and select **_Properties_** (or press **_Alt+Enter_**).
-3. In the **_Properties_** window underneath **_Attributes_** tick the box for **_Read-only_**.
-4. Select **_Apply_** before exiting to save the changes.
+> [!caution]
+>
+> If you update your game before there's a matching collection revision available it's out of my scope, and any issues which arise from playing the scrambled install are not my fault or responsibility. If the update is not benign for the functionality of the collection you will have to wait or downgrade.
+>
+> For example **_Patch #7/Hotfix #27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
 
 ---
 
@@ -753,19 +746,6 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
    **Command:** `download_depot 1086940 1419652 2842160510861147200`
 3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 1768323781032205484\
    **Command:** `download_depot 1086940 1419653 1768323781032205484`
-
-> [!note]
->
-> For **_Patch #7/Hotfix #25_** there's an exception to the rule, it's easier to just opt in to the [Steam](https://store.steampowered.com/about/) beta branch as shown above in :question:**_Staying on Patch #6/Hotfix #25?_**
-
-**Patch #7/Hotfix #25 files:** **Game ID:** 1086940
-
-1. (Game files) Gustav Content: **Package ID:** 1086941 **ManifestID:** 4016443084035836922\
-   **Command:** `download_depot 1086940 1086941 4016443084035836922`
-2. (Executables) Gustav Content - Bin: **Package ID:** 1419652 **ManifestID:** 6054390892227846984\
-   **Command:** `download_depot 1086940 1419652 6054390892227846984`
-3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 5004287504333497038\
-   **Command:** `download_depot 1086940 1419653 5004287504333497038`
 
 ---
 
