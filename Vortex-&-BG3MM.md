@@ -30,14 +30,12 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 > - Mac operating systems (OS) are not supported **PERIOD** due to lack of support from [Script Extender (SE)](https://github.com/Norbyte/bg3se) and game updates. Windows 10/11 work without much messing around, Linux systems have extra hoops to jump through, see the below drop down if you're a Linux user.
 > - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) requires [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer), the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) and [the latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed. You may already have them but it's best to check.
 
-> [!tip]
->
-> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
-
 > [!important]
 >
 > - :gear: You must use both [Vortex](https://www.nexusmods.com/about/vortex/) and [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)) for this collection.
 > - :warning: Please do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order, use [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
+
+---
 
 <details>
 <summary>
@@ -101,16 +99,17 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 </details>
 
-> [!tip]
->
-> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
-
 ---
 
 ### Storage Requirements
 
 - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.\
   This is primarily so [Vortex](https://www.nexusmods.com/about/vortex/) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
+
+> [!tip]
+>
+> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
+
 - The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.
 
 > [!caution]
@@ -163,6 +162,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
      \
      ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
 
+---
+
 ### 3rd Party Applications
 
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
@@ -170,7 +171,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
   > [!caution]
   >
   > The above mods are not foolproof and can also damage saves depending on how they're used.
-- 
 
 ---
 
@@ -216,7 +216,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!important]
    >
-   > For more information please read [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
+   > For more information please read [**:bookmark_tabs: 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
 
    ---
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
@@ -229,7 +229,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!caution]
    >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [**:bookmark_tabs: 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
 
    ---
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
@@ -550,7 +550,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 - The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
 - Don't sleep on further information provided on this page if you have questions, such as **_4: Everything Else You Need to Know!_** :pushpin: and **_3: Troubleshooting Guides_**:zap:if something goes wrong.
-- Don't update mid-playthrough without reading [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
+- Don't update mid-playthrough without reading [**:bookmark_tabs: 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM?edit=true#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
@@ -624,18 +624,29 @@ THANKS AND HAVE FUN!
     ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png)
 
     ---
- 3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you. It's completely optional, and can be skipped assuming all other instructions are followed.\
-    The primary benefit is the ability to swap between the **_Revision_** you've updated to, and the **_Revision_** you were on via **_Profiles_**; helpful if you run into any issues, e.g.: you didn't respec a character using an updated class mod.\
-    **NOTE:** Always put your addon collections into the same profile as the main collection, just like original installation.\
+ 3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you. 
+
+    > [!note]
+    >
+    > Creating a new profile is completely optional, and can be skipped assuming all other instructions are followed.\
+    > The primary benefit is the ability to swap between the **_Revision_** you've updated to, and the **_Revision_** you were on via **_Profiles_**; helpful if you run into any issues, e.g.: you didn't respec a character using an updated class mod.
+
+    > [!important]
+    >
+    > Always put your addon collections into the same profile as the main collection, just like original installation.
+
     ![](https://i.postimg.cc/Px1YTkYP/image-11.webp)
 
     ---
- 4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex/) has just removed many mod files.\
-    You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.\
-    If you get this prompt under different circumstances I'd recommend selecting **_Revert change (restore file)_**. E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
+ 4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex/) has just removed many mod files. You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
 
-    \
-    ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png)![](https://i.postimg.cc/hGKYzFnb/Screenshot-2024-03-08-184000.png)
+    ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png)
+
+    ![](https://i.postimg.cc/hGKYzFnb/Screenshot-2024-03-08-184000.png)
+
+    > [!tip]
+    >
+    > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
 
     ---
  5. Go through the process of downloading updates, just like initial installation.
