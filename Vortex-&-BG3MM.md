@@ -1,58 +1,36 @@
 > [!warning]
 >
-> Under construction. If installing DIQ via Vortex refer to the [original collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv). 
+> Under construction. If installing DIQ via Vortex refer to the [original collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
 >
 > If installing DIQ via Wabbajack, refer to the Wabbajack install guide on the other page.
 
-# ![](https://i.postimg.cc/tJjD992g/1-Installation-Guide-Vortex-BG3-MM-Configs.png)
+# ![](https://i.postimg.cc/tJjD992g/1-Installation-Guide-Vortex-BG3-MM-Configs.png)Vortex & BG3MM Install
 
-# Vortex & BG3MM Install
+> [!caution]
+>
+> * :gear: You must use both [Vortex](https://www.nexusmods.com/about/vortex/) and [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)) for this collection.
+> * :warning: Please do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order, use [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
-:gear: You must use both [Vortex](https://www.nexusmods.com/about/vortex/) and [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)) for this collection. :warning: Please do not even attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order, use [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
+### :computer: Video Guide - OLD!
 
-<details>
-<summary>
+[BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
-:computer: Video Guide - OLD!
+> [!warning]
+>
+> * :exclamation: It's essential to follow along the with written guides for clarity and updated information.
+> * :warning: Consider this video complimentary, it's not a full replacement for reading.
 
-</summary>
-
-\\# :computer: Video Guide - OLD!
-
-- :exclamation: It's essential to follow along the with written guides for clarity and updated information.
-- :warning: Consider this video complimentary, it's not a full replacement for reading.
-
-https://www.youtube.com/watch?v=5u67KMwlfQY
-
-</details>
-
-<details>
-<summary>
-
-:zap: Pre-Install: System Prerequisites - Step #0
-
-</summary>
-
-\# :zap: Pre-Install: System Prerequisites - Step #0
+# :zap: Pre-Install: System Prerequisites - Step #0
 
 - Mac operating systems (OS) are not supported **PERIOD** due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se) and game updates. Windows 10/11 work without much messing around, Linux systems have extra hoops to jump through, see the below drop down if you're a Linux user.
 
-<details>
-<summary>
-
 :question: Linux stuff provided by DIQ users in thigh highs
-
-</summary>
 
 Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911) \\ \\ \*\*Note:\*\* Because there's a Linux version of Baldur's Gate 3 now, you \*\*must\*\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex/) functionality.\\ \\ !\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
 
-<details>
-<summary>
-
 :question: Kyozel's Endeavours to Play DIQ on EndeavourOS
 
-</summary>
-\\\*\\\*Distro:\\\*\\\* EndeavourOS \\\*\\\*Setup:\\\*\\\*
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*Distro:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\* EndeavourOS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*Setup:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*
 
 - Steam through AUR
 - Nvidia GPU, using NVidia-open-dkms
@@ -77,9 +55,6 @@ Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Throu
 - This sets wine to install the runtime into the exported wineprefix,
 - Run Vortex, follow the settings from Modpack instructions, Validate Hardlink is enabled,
 - Follow rest of modpack instructions to download and install modpack,
-
-\<!----\>
-
 - Running Baldurs Gate 3 Mod Manager through Lutris/Bottles does work,,
 - Make sure to install .NET 8.0 and the latest C++ redistributable into the bottle or lutris profile containing [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
@@ -96,36 +71,13 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 - Flawless, consistently hit 165 fps no stutters inside Nautiloud and on beach
 
-</details>
-
-
-<details>
-<summary>
-
 :question: Guide for Linux From Lina
-
-</summary>
 
 1\. to all of the insane people trying to run this shit on linux here's a tip for you: when you're pointing vortex to the game on steam it has no idea that the actual mods folder is in the corresponding proton wineprefix for baldur's gate 3 and you have to symlink it manually in the vortex wineprefix 2. this is presuming that you're running vortex off its own wineprefix which you should be doing through say lutris 3. so the command would be \`ln -s $HOME/.local/share/Steam/steamapps/compatdata/1086940/pfx/drive_c/users/steamuser/AppData/Local/Larian\\ Studios/Baldur\\'s\\ Gate\\ 3/ $WINEPREFIX/drive_c/users/user/AppData/Local/Larian\\ Studios/Baldur\\'s\\ Gate\\ 3\` or something to this extent change the wineprefix and username paths to what corresponds to your system 4. this step has to happen before Vortex starts managing baldurs gate 3 5. and you have to do the same thing with [BG3MM](https://github.com/LaughingLeader/BG3ModManager) but it's easier with [BG3MM](https://github.com/LaughingLeader/BG3ModManager) you add this string \` "DocumentsFolderPathOverride": "Z:\\\\home\\\\\\\\.steam\\\\steam\\\\steamapps\\\\compatdata\\\\1086940\\\\pfx\\\\drive_c\\\\users\\\\steamuser\\\\AppData\\\\Local\\\\Larian Studios\\\\Baldur's Gate 3\\\\",\` to \`Data\\settings.json\`
 
-</details>
-
-
-<details>
-<summary>
-
-:question: Video: How to be a Linux User
-
-</summary>
-
-\\# :question: Video: How to be a Linux User
-
-https://www.youtube.com/watch?v=cC1CqyCN9Q0
-
-</details>
-
-</details>
-
+> [!tip]
+>
+> Video: [How to be a Linux User](https://www.youtube.com/watch?v=cC1CqyCN9Q0)
 
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.\
   **Note:** The above mods are not foolproof and can also damage saves depending on how they're used.\
@@ -133,19 +85,9 @@ https://www.youtube.com/watch?v=cC1CqyCN9Q0
 - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted [Solid State Drives (SSD)](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1) as the storage device(s) for your modded install.\
   This is primarily so [Vortex](https://www.nexusmods.com/about/vortex/) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
 
-<details>
-<summary>
-
-:question: Video: How to Initialize and Format a New Hard Drive in Windows 10
-
-</summary>
-
-\\# :question: Video: How to Initialize and Format a New Hard Drive in Windows 10
-
-https://www.youtube.com/watch?v=ZxV6IcNvbek
-
-</details>
-
+> [!tip]
+>
+> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
 
 - As a general rule of them you should consider Larian's **recommended** specs as this collection's **minimum** specs, however you will absolutely need additional storage for the mods.\
   \\
@@ -157,24 +99,13 @@ https://www.youtube.com/watch?v=ZxV6IcNvbek
     \
     **Note:** For some reason Windows will not allocate virtual memory from other drives to the game's process, if you have more information on this conundrum please share it with me.
 
-<details>
-<summary>
+> [!tip]
+>
+> Video: [How to Set and Adjust Virtual Memory In Windows 11 \[Guide\]](https://www.youtube.com/watch?v=xh91YywWaEo)
 
-:question: Video: How to Set and Adjust Virtual Memory In Windows 11
-
-</summary>
-
-\\# :question: Video: How to Set and Adjust Virtual Memory In Windows 11
-
-https://www.youtube.com/watch?v=xh91YywWaEo
-
-</details>
-
-
-- [BG3MM](https://github.com/LaughingLeader/BG3ModManager) requires [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer), the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) and [the latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed. You may already have them but it's best to check.\
-  .
-- You'll need to be able to view hidden files to easily access appdata folders etc.\\
-  1. Open **_File Explorer_** from the taskbar.\\
+- [BG3MM](https://github.com/LaughingLeader/BG3ModManager) requires [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer), the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) and [the latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed. You may already have them but it's best to check.
+- You'll need to be able to view hidden files to easily access appdata folders etc.
+  1. Open **_File Explorer_** from the taskbar.
   2. Select **_View_** \> **_Show_** \> **_Hidden items_**.\
      \
      ![](https://i.postimg.cc/VkBZykf6/Screenshot-2024-07-17-125957.png)You can also just search "hidden files" and select the following.\
@@ -184,15 +115,7 @@ https://www.youtube.com/watch?v=xh91YywWaEo
      ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png)
 - **Bonus:** Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC: [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
 
-### You're confident that your system is ready for the DIQ?
-
-- Proceed to the next drop down menu: :white_check_mark:**_Pre-Install: Having and Maintaining a Clean Install - Step #1_**.
-
-</details>
-
-<details>
-<summary>:white_check_mark:Pre-Install: Having and Maintaining a Clean Install - Step #1</summary>
-\\# :white_check_mark:Pre-Install: Having and Maintaining a Clean Install - Step #1
+# :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
 
 1. If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled.\
    \
@@ -206,68 +129,46 @@ https://www.youtube.com/watch?v=xh91YywWaEo
    Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!\
    \
    ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
-3. Proceed to the next drop down menu: :bulb: **_Game: Setup - Step #2_**.
 
-</details>
+# :bulb: Game: Setup - Step #2
 
-<details>
-<summary>
+1. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.\
+   \
+   **Note:** There's a good reason for this, you don't want to update the game prior to collection revisions coming out, if there's an update available without a matching collection revision set [Steam](https://store.steampowered.com/about/) into **_Offline Mode_** prior to launching.\
+   \
+   For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.\
+   \
+   ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png)
+2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete, and download any files it needs.\
+   \
+   **Note:** I've even seen fresh installs get fixed from doing this, you are not above this step!\
+   \
+   **ALSO:** If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.\
+   \
+   ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
+3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.\
+   \
+   ![](https://i.postimg.cc/MpFWwv5C/image.png)![](https://i.postimg.cc/cChSbH65/image.png)
+4. Again in the **_Larian launcher_**, use **_DirectX 11_** instead of **_Vulkan_** as your game's API.\
+   This is a general recommendation for performance and mod functionality, I've seen very few users have a better time with **_Vulkan_**.\
+   \
+   ![](https://i.postimg.cc/VLNQNzJm/image.png)
+5. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.\
+   \
+   **Note:** Being signed out of in-game accounts is not harmful to multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+6. Launch into the game at least once on a clean game install to generate files. This includes going through character creation and into the tutorial level to make sure it's working as intended.
+7. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.\
+   Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.\
+   \
+   ![](https://i.postimg.cc/FFBGjvP9/image.png)
+8. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
+   \
+   ![](https://i.postimg.cc/HnxZTsBN/image.png)
+9. For future convenience, in [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** \> **_General_** \> **_Launch Options_** type **_--skip-launcher_**.\
+   \
+   ![](https://i.postimg.cc/G23zjmwp/image33333333333333333333333333333333333.png)
 
-:bulb: Game: Setup - Step #2
-
-</summary>
-
-\\# :bulb: Game: Setup - Step #2
-
- 1. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.\
-    \
-    **Note:** There's a good reason for this, you don't want to update the game prior to collection revisions coming out, if there's an update available without a matching collection revision set [Steam](https://store.steampowered.com/about/) into **_Offline Mode_** prior to launching.\
-    \
-    For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.\
-    \
-    ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png)
- 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete, and download any files it needs.\
-    \
-    **Note:** I've even seen fresh installs get fixed from doing this, you are not above this step!\
-    \
-    **ALSO:** If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read **_2: Updating Guide - Collection & Game Updates_** :warning:.\
-    \
-    ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
- 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.\
-    \
-    ![](https://i.postimg.cc/MpFWwv5C/image.png)![](https://i.postimg.cc/cChSbH65/image.png)
- 4. Again in the **_Larian launcher_**, use **_DirectX 11_** instead of **_Vulkan_** as your game's API.\
-    This is a general recommendation for performance and mod functionality, I've seen very few users have a better time with **_Vulkan_**.\
-    \
-    ![](https://i.postimg.cc/VLNQNzJm/image.png)
- 5. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.\
-    \
-    **Note:** Being signed out of in-game accounts is not harmful to multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.\
-    .
- 6. Launch into the game at least once on a clean game install to generate files. This includes going through character creation and into the tutorial level to make sure it's working as intended.\
-    .
- 7. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.\
-    Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.\
-    \
-    ![](https://i.postimg.cc/FFBGjvP9/image.png)
- 8. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
-    \
-    ![](https://i.postimg.cc/HnxZTsBN/image.png)
- 9. For future convenience, in [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** \> **_General_** \> **_Launch Options_** type **_--skip-launcher_**.\
-    \
-    ![](https://i.postimg.cc/G23zjmwp/image33333333333333333333333333333333333.png)
-10. Proceed to the next drop down menu: :bulb: **_Vortex: Setup - Step #3_**.
-
-</details>
-
-<details>
-<summary>
-
-:bulb: Vortex: Setup - Step #3
-
-</summary>
-
-\\# :bulb: Vortex: Setup - Step #3
+# :bulb: Vortex: Setup - Step #3
 
  1. Download and install [Vortex](https://www.nexusmods.com/about/vortex/). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if not point [Vortex](https://www.nexusmods.com/about/vortex/) it to the game's install.\
     \
@@ -308,18 +209,8 @@ https://www.youtube.com/watch?v=xh91YywWaEo
     You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex/), just don't get tricked into installing it.\
     \
     ![](https://i.postimg.cc/DyqFLgq5/image.png)
-11. Proceed to the next drop down menu: :inbox_tray:**_Vortex: Download & Installation - Step #4_**.
 
-</details>
-
-<details>
-<summary>
-
-:inbox_tray: Vortex: Download & Installation - Step #4
-
-</summary>
-
-\\# :inbox_tray: Vortex: Download & Installation - Step #4
+# :inbox_tray: Vortex: Download & Installation - Step #4
 
 1. Click the orange **_Add collection_** button at the top of this page to begin the collection download. If you have [Nexus Premium](https://next.nexusmods.com/premium) it will begin downloading all of the mods, if not you will have to click through the download prompts for each mod.\
    \
@@ -358,16 +249,7 @@ https://www.youtube.com/watch?v=xh91YywWaEo
    .
 9. Proceed to the next drop down menu: :floppy_disk: **_Manual Installation: Configuration Files - Step #5_**.
 
-</details>
-
-<details>
-<summary>
-
 :floppy_disk: Manual Installation: Configuration Files - Step #5
-
-</summary>
-
-\\# :floppy_disk: Manual Installation: Configuration Files - Step #5
 
 While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they will not have any of the custom settings which are **critical** for the functionality of DIQ.
 
@@ -384,16 +266,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
    .
 6. Proceed to the next drop down menu: :clipboard:**_BG3MM: Load Order Management - Step #6_**.
 
-</details>
-
-<details>
-<summary>
-
 :clipboard: BG3MM: Load Order Management - Step #6
-
-</summary>
-
-\\# :clipboard: BG3MM: Load Order Management - Step #6
 
 **Note:** Before doing the following, have the collection(s) installed, including optional mods which you want to use from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv), [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm).\
 \
@@ -441,11 +314,7 @@ If you decide to add more optional mods afterwards, or install [DIQ Extras](http
     ![](https://i.postimg.cc/FHHgWXtv/Screenshot-2025-10-01-220052.png)![](https://i.postimg.cc/vBBJbN6V/Screenshot-2025-10-01-215227.png)![](https://i.postimg.cc/FRzH8GrS/image-2025-10-01-221220889.png)
 11. Proceed to the next drop down menu: :face_holding_back_tears:**_IMPORTANT: Creating a New Game! - Step #7_**.
 
-</details>
-
-<details>
-<summary>:face_holding_back_tears:IMPORTANT: Creating a New Game! - Step #7</summary>
-\\# :face_holding_back_tears:IMPORTANT: Creating a New Game! - Step #7
+:face_holding_back_tears:IMPORTANT: Creating a New Game! - Step #7
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
@@ -467,6 +336,3 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
 # ![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp)THANKS AND HAVE FUN!
-
-</details>
-
