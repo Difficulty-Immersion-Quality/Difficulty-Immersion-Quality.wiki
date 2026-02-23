@@ -3,17 +3,30 @@ title: "\U0001F7E0 Vortex & BG3MM"
 ---
 ![Wiki Banner 2.png](uploads/f74fb5b9ba4e60a2065031ed00547409/Wiki_Banner_2.png){width=1000 height=65}
 
+# :bookmark_tabs: Wiki Pages
+
+[[:homes: Home|01-Home]]
+
+Installation and updating:
+
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:purple_circle: Wabbajack|03-Wabbajack]]
+
+Further information:
+
+- [[:book: Changelogs|04-Changelogs]]
+
+# :books: Table of Contents
+
+[[_TOC_]]
+
+---
+
 # :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
 
 > [!important]
 >
 > If you're looking to install DIQ via Wabbajack, please see the other page.
-
----
-
-## :books: Table of Contents
-
-[[_TOC_]]
 
 ---
 
