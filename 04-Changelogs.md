@@ -47,7 +47,7 @@ Further information:
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑**
+### **Moved to DIQ Archive: 🗑️**
 
 * Read archive changelog!
 
@@ -342,7 +342,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * Read archive changelog!
 
@@ -412,7 +412,7 @@ It's recommended to respec characters making use of the following mods into leve
 2. 3/12 added mods are mine
 3. I'm tired boss
 
-**WARNING: VIEW THE PINNED POST IN COMMENTS, OR LOOK AT THE POST DIRECTLY IN DISCORD'S #** :mega: **diq-announcements!**
+**WARNING: VIEW THE PINNED POST IN COMMENTS, OR LOOK AT THE POST DIRECTLY IN DISCORD'S #** 📣 **diq-announcements!**
 
 ---
 
@@ -421,7 +421,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * Read archive changelog!
 
@@ -511,7 +511,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * Read archive changelog!
 
@@ -583,7 +583,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * View the archive for further information on removals and replacements.
 
@@ -656,7 +656,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * Nothing of consequence.
 
@@ -721,7 +721,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * Please read archive changelog for important removals.
 * [Ajax's Degreaser](https://www.nexusmods.com/baldursgate3/mods/14194) Gotta hit this with [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) prior to updating.
@@ -792,7 +792,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * Please read archive changelog for important removals.
 
@@ -895,7 +895,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * Please read archive changelog for important removals.
 
@@ -977,7 +977,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * Please read archive changelog for important removals.
 
@@ -1058,7 +1058,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * View archive.
 
@@ -1155,7 +1155,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Tadpole Dialogue Without Resting](https://www.nexusmods.com/baldursgate3/mods/2162)
 * [Long Rest Bugfix](https://www.nexusmods.com/baldursgate3/mods/1706)
@@ -1244,7 +1244,7 @@ Refer to Revision 124.
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * View the archive changelog.\
   **Added from:**
@@ -1399,7 +1399,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Celestial Warlock](https://www.nexusmods.com/baldursgate3/mods/1567)
 * [Infestation - 5e cantrip](https://www.nexusmods.com/baldursgate3/mods/6631)
@@ -1461,7 +1461,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Swapped out to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Swapped out to DIQ Archive: 🗑️**
 
 * [Initiative Variants](https://www.nexusmods.com/baldursgate3/mods/1247) _D6_ for _MCM - A_.
 * [Halsin's Salon](https://www.nexusmods.com/baldursgate3/mods/2481)
@@ -1538,7 +1538,7 @@ Cooked update, accidental duplicate file. Refer to 119.
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) _- - X100 Increase - -_.
 
@@ -1671,7 +1671,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 The following are redundant and not harmful to remove.
 
@@ -1743,7 +1743,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200) I'll add it back when SE v21 is the public release, y'all don't need it.
 * [Wyll Greeting Fix](https://www.nexusmods.com/baldursgate3/mods/12845) Removed in favour of [Wyll's Good Manners](https://www.nexusmods.com/baldursgate3/mods/12984).
@@ -1787,7 +1787,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * View the archive.
 
@@ -1892,7 +1892,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 * View the archive.
 
@@ -1998,7 +1998,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 The following mods are not safe to remove mid-playthrough:
 
@@ -2071,7 +2071,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)**: 🗑️**
+### **Moved to DIQ Archive: 🗑️**
 
 Follow the link for the full changelog.\
 The following mods are not safe to remove mid-playthrough:
@@ -3578,7 +3578,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * View the moved mods on the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) changelog.
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [P4 Custom Eye Colours](https://www.nexusmods.com/baldursgate3/mods/423)
 * [P4 Custom Hair Colours Highlights and Greying](https://www.nexusmods.com/baldursgate3/mods/339)
@@ -3649,7 +3649,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [Oath of Conquest Paladin Subclass](https://www.nexusmods.com/baldursgate3/mods/477)
 * [Warlock - The Undead subclass](https://www.nexusmods.com/baldursgate3/mods/3045)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Shin's Hair for Short Races](https://www.nexusmods.com/baldursgate3/mods/6102)
 
@@ -3910,7 +3910,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 * [The Raven Queen Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/1895)
 * [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * **21** custom head preset files have been removed, due to not having UTAV compatible versions.
 * [Send Wares To Trader](https://www.nexusmods.com/baldursgate3/mods/6540) Redundant.
@@ -3988,7 +3988,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 * [Swarmkeeper Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/494)
 * [5e Rune Knight - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/6831)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Oath of the Bleak Walkers Paladin Subclass](https://www.nexusmods.com/baldursgate3/mods/6598) I love both of these class mods in every way but the Script Extender console spam is just mad. They'll be added back as soon as it's resolved. (NATURALLY THIS MEANS YOU NEED TO SPEC OUT OF THEM IF THEY'RE IN USE!)
 * [Oath of Redemption Paladin Subclass](https://www.nexusmods.com/baldursgate3/mods/7635)
@@ -4029,7 +4029,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 * [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 * [Rogues Extra](https://www.nexusmods.com/baldursgate3/mods/189)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Addys Head Presets](https://www.nexusmods.com/baldursgate3/mods/2710)
 * [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) _Half Tief Modded Races Tail Patch_.
@@ -4106,7 +4106,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 * [5e Path of the Zealot - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/5587)
 * [Mystic Class](https://www.nexusmods.com/baldursgate3/mods/2786)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Tooltip Fixes](https://www.nexusmods.com/baldursgate3/mods/1742) Redundant/misleading tooltips.
 * [CC Cleaner](https://www.nexusmods.com/baldursgate3/mods/6064) Causing some CC options to not show up.
@@ -4175,7 +4175,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
   **Likely no Respec needed:**
 * [Valdacil's Spell Adjustments (Vanilla and 5E Spells)](https://www.nexusmods.com/baldursgate3/mods/4426) _Vanilla_. "Bugfix for Wizard level 3 Ritual Spells".
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [The Formless Mother - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/2856) This subclass needs some work, some spells don't scale properly and there's no 5E spells support. **YOU HAVE TO RESPEC OUT OF THIS CLASS PRIOR TO UPDATING!**
 * [HD Githyanki (and Lae'zel) Body Spot Textures](https://www.nexusmods.com/baldursgate3/mods/5506) Overwrites the tattoo .DDS, we've still got [Githyanki Ridged Spots (Body and Face) Textures](https://www.nexusmods.com/baldursgate3/mods/5663) though.
@@ -4219,7 +4219,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 * [5e Horizon Walker - Ranger Subclasss](https://www.nexusmods.com/baldursgate3/mods/5442) with _DrKGF_.
 * [Graviturgy Magic Wizard Subclass (Full Release Ready)](https://www.nexusmods.com/baldursgate3/mods/484)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Camp Pants](https://www.nexusmods.com/baldursgate3/mods/4437) _Camp Pants Stock_. Redundant.
 
@@ -4266,7 +4266,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 * [5e Arcane Archer - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/4769)
 * [5e Banneret (Purple Dragon Knight) - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/5210)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Vivid Landscapes](https://www.nexusmods.com/baldursgate3/mods/7421) _Rough Sea - Best Performance_. Merged with main file.
 * [Plus UI - High Resolution Icons](https://www.nexusmods.com/baldursgate3/mods/5631) allegedly non-functional.
@@ -4326,7 +4326,7 @@ This update should fix reproducible crashes, which quite a number of users have 
 * [5e Path of the Battlerager - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/5085)
 * [5e Path of the Beast - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/6404)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 Respec out of the following 3 classes prior to updating.
 
@@ -4450,7 +4450,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 * [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) and _More Upcasting_.
 * [Valdacil's Spell Adjustments (Vanilla and 5E Spells)](https://www.nexusmods.com/baldursgate3/mods/4426) _Vanilla_ and _VFX_.
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Repelling Blast Fix (Deprecated)](https://www.nexusmods.com/baldursgate3/mods/6034) Redundant.
 
@@ -4509,7 +4509,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 * [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) _Standalone - Pickup and Send Heavy Objects_.
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [5e Arcane Archer - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/4769) Plus UI Patch. Redundant.
 * [Vessnelle's Hair Collection](https://www.nexusmods.com/baldursgate3/mods/1420) _Pack 1 Optional_. Redundant.
@@ -4578,7 +4578,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 * [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) brought back, still needs to be updated for Patch #6 Honour changes.
 
-### **Moved to DIQ Archive:**
+### **Moved to DIQ Archive: 🗑️**
 
 * With the removal of [Fizbans Treasury of Dragons - Dragonborn](https://www.nexusmods.com/baldursgate3/mods/1793) current playthrough Dragonborn saves will likely not function. Please continue using the mod if needed.
 * [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) multiple files.
@@ -4673,7 +4673,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 * [Illithid Powers Overhaul 2](https://www.nexusmods.com/baldursgate3/mods/5105) There have been some issues associated with this mod, further testing required. Not recommended for new players.
 
-### **Moved to DIQ Archive:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Circle of the Shepherd - Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/4793) Multiple issues with this mod.\
   You will have to respec out of it and also delete these items (place them in the summoned tutorial chest) if you ever got them out of the tutorial chest.\
@@ -4831,7 +4831,7 @@ If destroying the items isn't enough respec all characters.
 
 * [More Reactive Companions](https://www.nexusmods.com/baldursgate3/mods/5447) Updated too. Now one file is useable for Tav, Durge and Origin characters. **Config file in Discord, it's really easy to edit too.**
 
-### **Moved to the **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Lethal AI](https://www.nexusmods.com/baldursgate3/mods/1465)
 * [Tadpole Dialogue Without Resting](https://www.nexusmods.com/baldursgate3/mods/2162)
@@ -4885,7 +4885,7 @@ If destroying the items isn't enough respec all characters.
 
 * [Unique Appearance for Unique NPCs](https://www.nexusmods.com/baldursgate3/mods/6252)
 
-### **Moved to the **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) did not play nice with mods adjusting some of the same spells, I'll look at patching it in properly later.
 
@@ -4991,7 +4991,7 @@ If destroying the items isn't enough respec all characters.
 
 * [Extra Attack Compatibility FIXED](https://www.nexusmods.com/baldursgate3/mods/5439) for [Extra Attack Fix SE](https://www.nexusmods.com/baldursgate3/mods/5475).
 
-### **Moved to the **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Remove VFX from Shadowcurse Protection Buffs](https://www.nexusmods.com/baldursgate3/mods/5435) Redundant.
 * [Longstrider AoE](https://www.nexusmods.com/baldursgate3/mods/624) Redundant.
@@ -5053,7 +5053,7 @@ If destroying the items isn't enough respec all characters.
 * [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) _"Your Favourite Knife - Sebille's Needle Version"_ for [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) _"Your Favourite Knife - Stillmaker Version"_.
 * [Better Raphael Outfits](https://www.nexusmods.com/baldursgate3/mods/5483) _"Duke's (More Gold)"_ for [Better Raphael Outfits](https://www.nexusmods.com/baldursgate3/mods/5483) _"Decadent Ensemble"_.
 
-### **Moved to the **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Maratini's Compendium of Countenances](https://www.nexusmods.com/baldursgate3/mods/5635) Has a texture conflict with some NPCs, causing the ugly.
 
@@ -5173,7 +5173,7 @@ If destroying the items isn't enough respec all characters.
 * [Drow Weaponry - Rapiers](https://www.nexusmods.com/baldursgate3/mods/5937) New addition for the Elven Weaponry series.
 * [Indoct's Subtler Piercing Edits](https://www.nexusmods.com/baldursgate3/mods/5907) More!
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366) _"Waypoint Fix"_. Redundant, fixed by Larian.
 * [Compatibility Framework Legacy Support Patches](https://www.nexusmods.com/baldursgate3/mods/4131) _"Fighter PsiWarrior (6fingeredmage) CF Legacy Patch"_ & _"Sorcerer Shadow (Baaleos) CF Legacy Patch"_. Redundant, base mods updated for CF functionality.
@@ -5242,7 +5242,7 @@ If destroying the items isn't enough respec all characters.
 
 * [Magus Class](https://www.nexusmods.com/baldursgate3/mods/422) _"Blade Cantrip usable with Spell Strike"_.
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Purchasable Camp Clothes and Underwear](https://www.nexusmods.com/baldursgate3/mods/1426) _"All-in-One"_. Reducing vendor clutter.
 * [Weeviljester's Draa'zvir Heads](https://www.nexusmods.com/baldursgate3/mods/3397) Eyeball issue.
@@ -5284,7 +5284,7 @@ If destroying the items isn't enough respec all characters.
 * [Illrigger Class - MCDM's revised knight of the Nine Hells](https://www.nexusmods.com/baldursgate3/mods/5876) _"Compatible with IUI Assets"_. It won't have icons until it's included in an Improved UI - Assets update.
 * [Bhaal Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/5894) Tag will show as \[Not Found\] in the related dialogue options, apart from that it looks awesome. Something the author is looking to fix.
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Custom Subclass Icon and Compatibility Framework Fixes](https://www.nexusmods.com/baldursgate3/mods/4117) _"Arcane Archer - Fighter"_. Invalidated by this superior Arcane Archer mod which was recently added to the collection [5e Arcane Archer - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/4769).
 
@@ -5332,7 +5332,7 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 * [Druid Quality of Life - Hotbar Restore](https://www.nexusmods.com/baldursgate3/mods/5877)
 * [Druid Wildshape Items - Weapons Armor and more gear](https://www.nexusmods.com/baldursgate3/mods/4535) Quite a few of these items changes will be overwritten by what's already in the collection. However, all the new items added will be just fine.
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) _"Damage Plus - E"_. Level to Damage Roll.
 * [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782) _"Tactician Plus Scaling - Changed Version"_.
@@ -5381,7 +5381,7 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 * [Automatically Hide Summons](https://www.nexusmods.com/baldursgate3/mods/5788)
 * [Triss' wardrobe](https://www.nexusmods.com/baldursgate3/mods/5747)
 
-### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Extra Game Hairs](https://www.nexusmods.com/baldursgate3/mods/4494) One of the NPC hairs is a pretty big spoiler as the name is included. Others in the collection don't bother me near as much, very small selection of hairs that won't be missed.
 * [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939) _"War Caster Support - Lenient"_. Replaced by the new standalone mod.
@@ -5461,7 +5461,7 @@ And while I've got the opportunity lemme just say that having character limits o
 * [JWL Soul Smithing](https://www.nexusmods.com/baldursgate3/mods/1626)
 * [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) _"JWL Soul Smithing Compat"_.
 
-### **Moved to DIQ Archive:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Druid Wild Shape Overhaul](https://www.nexusmods.com/baldursgate3/mods/1148) & _"RitualOnly"_.
 * [Enemies Enhanced (Honour)](https://www.nexusmods.com/baldursgate3/mods/5553) replaced by [Enemies Enhanced](https://www.nexusmods.com/baldursgate3/mods/2166) _"Honour Mode"_.
@@ -5631,7 +5631,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 * [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) It was briefly removed, but is now fully compatible. Restoring the option to have [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376)'s armor type movement speed reductions.
 
-### **Moved to DIQ Archive:**
+### **Moved to DIQ Archive: 🗑️**
 
 * [Plus UI](https://www.nexusmods.com/baldursgate3/mods/4273) _"High Resolution Icons Lite"_. Redundant.
 * [Landscaping Options](https://www.nexusmods.com/baldursgate3/mods/3847) Caused seam/texture issues.
@@ -5778,7 +5778,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 # Revision 51 - **Patch #5/Hotfix #15 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
 
-* [All Beards for Drow Elves and HalfOrc](https://www.nexusmods.com/baldursgate3/mods/1460) moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), I missed this one. Any _"Randomise Appearance"_ crashes should be resolved now. (Using the beard slot on Elves causes problems.)
+* [All Beards for Drow Elves and HalfOrc](https://www.nexusmods.com/baldursgate3/mods/1460) moved to the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), I missed this one. Any _"Randomise Appearance"_ crashes should be resolved now. (Using the beard slot on Elves causes problems.)
 * Hopefully the above change doesn't make it so y'all have to select _"Randomise Appearance"_ to confirm changes in the CC mirror. If it does, I'm sorry. It should be the last time.
 * [Extra Attack Compatibility FIXED](https://www.nexusmods.com/baldursgate3/mods/5439) is now included as the replacement for [Extra Attack Compatibility (EAC)](https://www.nexusmods.com/baldursgate3/mods/1981). No longer an optional mod, BUGS BEGONE!
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
@@ -6201,7 +6201,7 @@ If you for some reason do not know if any of those mods are baked into your save
 
 Basically all of you will have [Bags Bags Bags](https://www.nexusmods.com/baldursgate3/mods/880) baked into your save, as it's gone straight from the main list to the archive. This is because [Bags of Sorting - Bean's Preset with auto-sort function](https://www.nexusmods.com/baldursgate3/mods/2797) is replacing is going forward.
 
-**Moved to** [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**\
+### **Moved to DIQ Archive: 🗑️**
 [Bag of Camper's Inventories](https://www.nexusmods.com/baldursgate3/mods/3032) Archived on Nexus.\
 [Bard Subclass - College of Glamour](https://www.nexusmods.com/baldursgate3/mods/741) \
 [Bags Bags Bags](https://www.nexusmods.com/baldursgate3/mods/880) \
