@@ -84,7 +84,7 @@ It's recommended to respec characters making use of the following mods into leve
 2. 3/12 added mods are mine
 3. I'm tired boss
 
-### **WARNING: VIEW THE PINNED POST IN COMMENTS, OR LOOK AT THE POST DIRECTLY IN DISCORD'S #:mega:diq-announcements!**
+**WARNING: VIEW THE PINNED POST IN COMMENTS, OR LOOK AT THE POST DIRECTLY IN DISCORD'S #** :mega: **diq-announcements!**
 
 ---
 
@@ -382,7 +382,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 129 - :fire:Patch #7/Hotfix #28 - New Year Maintenance! :fire:**
+# **Revision 129 -** :fire: **Patch #7/Hotfix #28 - New Year Maintenance! :fire:**
 
 ### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
 
@@ -421,7 +421,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Updated Class/Spell Mods::sparkles:**
+### **Updated Class/Spell Mods:** :sparkles:
 
 It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
@@ -536,7 +536,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 127 - :fire:Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended P.2.:fire:**
+# **Revision 127 -** :fire: **Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended P.2.:fire:**
 
 ### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
 
