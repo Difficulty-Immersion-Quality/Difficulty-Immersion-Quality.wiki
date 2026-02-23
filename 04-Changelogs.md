@@ -9,7 +9,7 @@ title: "\U0001F4D6 Changelogs"
 
 ---
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
 [[🏘️ Home|01-Home]]
 
@@ -2944,7 +2944,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ![](https://i.imgur.com/ZWL1YkP.gif)
 
-**THERE'S NEW CONFIG FILES!** Get them from the Discord under #:bookmark_tabs:configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
+**THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 
 ---
 
@@ -3034,7 +3034,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ### **:exclamation: Please follow updating instructions. :exclamation:**
 
-* **THERE'S NEW CONFIG FILES!** Get them from the Discord under #:bookmark_tabs:configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
+* **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 * I've been experimenting with the [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) config more, it really has unlimited potential. I'll be sure to nerd out on it further in the future, I recommend everyone to use Visual Studio Code and play around with customising my config to your liking! Please read the mod page and view the Github links prior to asking me questions.
 * Please report any and all bugs in **_#_:beetle:_bug-reports_** over in the [Discord](https://discord.gg/zjvbJshXuZ)! Bugs are made for squishing.
 * I get asked lots of questions every day when the answers are already provided on the collection page. **Please read!**
@@ -3082,7 +3082,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ### **:exclamation: Please follow updating instructions. :exclamation:**
 
-* **THERE'S NEW CONFIG FILES!** Get them from the Discord under #:bookmark_tabs:configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
+* **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 
 ---
 
@@ -3169,7 +3169,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 ### **:exclamation: WARNING: PLEASE read the entire changelog. :exclamation:**
 
 * [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646) was causing some issues in combat, please report any further issues to me if they arise.
-* **THERE'S NEW CONFIG FILES!** Get them from the Discord under #:bookmark_tabs:configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784). (Same configs as revision 95.)
+* **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784). (Same configs as revision 95.)
 
 ---
 
@@ -3227,7 +3227,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) is still an optional mod for now, but it's 100% just for cheating and you do not need it for any reason outside of that. Wither's sells all of the vanity items, and [Trashcan](https://www.nexusmods.com/baldursgate3/mods/2974) can be used to delete items as needed.\
   There is a download on the mod page for uninstalling the mod if you desire.
 * [Custom Subclass Icon and Compatibility Framework Fixes](https://www.nexusmods.com/baldursgate3/mods/4117) _Stone Sorcery_. **You must respec out of this subclass prior to updating!**
-* **THERE'S NEW CONFIG FILES!** Get them from the Discord under #:bookmark_tabs:configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
+* **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 
 ---
 

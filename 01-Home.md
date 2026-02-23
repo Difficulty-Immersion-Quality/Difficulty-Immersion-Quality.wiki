@@ -3,7 +3,7 @@ title: "\U0001F3D8️ Home"
 ---
 ![Wiki Banner 4.png](uploads/9035496b9f8bf01000e4e957382ae8e8/Wiki_Banner_4.png){width=1000 height=65}
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
 [[🏘️ Home|01-Home]]
 
@@ -16,7 +16,7 @@ Further information:
 
 - [[📖 Changelogs|04-Changelogs]]
 
-# :books: Table of Contents
+# 📚 Table of Contents
 
 [[_TOC_]]
 

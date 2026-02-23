@@ -3,7 +3,7 @@ title: "\U0001F7E3 Wabbajack"
 ---
 ![yjj rtyumertm.png](uploads/180ec1a97cdfde186b114c45e5fcab5f/yjj_rtyumertm.png)
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
 [[🏘️ Home|01-Home]]
 
@@ -16,13 +16,13 @@ Further information:
 
 - [[📖 Changelogs|04-Changelogs]]
 
-# :books: Table of Contents
+# 📚 Table of Contents
 
 [[_TOC_]]
 
 ---
 
-# :bookmark_tabs: 1: Installation Guide - Wabbajack
+# 📑 1: Installation Guide - Wabbajack
 
 > [!tip]
 >
@@ -123,7 +123,7 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 
 ---
 
-# :bookmark_tabs: 2: Updating Guide - Wabbajack
+# 📑 2: Updating Guide - Wabbajack
 
 To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), follow the primary or secondary method again. Any mods that have not been changed, whether that be removal, addition, or modification, will not be redownloaded. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [**Wabbajack**](https://www.wabbajack.org/) again. After you update, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder.
 
