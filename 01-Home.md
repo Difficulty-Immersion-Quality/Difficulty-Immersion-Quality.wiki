@@ -7,8 +7,34 @@ Difficulty, Immersion, Quality (DIQ) is _probably_ the most polished publicly av
 \
 My hope with DIQ is to try and move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid RPG bones underneath.
 
-| [Discord](https://discord.gg/baldursgoonsacks) | Wabbajack: [Load Order](https://loadorderlibrary.com/lists/difficulty-immersion-quality)  |
-|------------------------------------------------|-------------------------------------------------------------------------------------------|
+<table>
+<tr>
+<td>
+
+[DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
+</td>
+<th>
+
+[Discord](https://discord.gg/baldursgoonsacks)
+</th>
+<th>
+
+[Support development via Ko-fi](https://ko-fi.com/baldursgoonsack)
+</th>
+<th>
+
+[Wabbajack: Load Order ](https://loadorderlibrary.com/lists/difficulty-immersion-quality)
+</th>
+</tr>
+</table>
+
+> [!important]
+>
+> I'm consistently patching and working on my own mods, learning and implementing all of this is incredibly time consuming. A lot goes into this pet project, all contributions to my [Ko-fi](https://ko-fi.com/baldursgoonsack) are greatly appreciated!
+>
+> You can view the [DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1) for a better idea of what's in development!
+>
+> [Discord](https://discord.gg/baldursgoonsacks) is the best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
 
 # :bookmark_tabs: Wiki Pages
 
@@ -29,6 +55,14 @@ Further information:
 
 ---
 
+> [!important]
+>
+> * :warning: If you want to mod a game you must be willing to **read**, **learn** and **commit** some time to it. Even when using a collection in its default state you should be attempting to understand the **what**, **why** and **how**.
+> * :question: If you have any immediate questions they're likely already answered on this wiki.
+> * :trophy: You can earn achievements with this collection installed thanks to [Script Extender](https://github.com/Norbyte/bg3se)!
+> * :bulb: A decent portion of the collection's size is found in the optional mods.
+> * :writing_hand: Most mods are not translated to languages other than English, some comprehension of English is basically required.
+
 # Difficulty
 
 - DIQ is a list focused on bringing a greater challenge for players with a background in CRPGs, tabletop, or even those unfamiliar who just like a punch in the nuts every now and then.
@@ -47,14 +81,6 @@ Further information:
 - Players report issues and they're continually addressed to offer the best experience possible, all players with feedback and reports are responded to, addressed and helped as is reasonable.
 - Basically every mod within the collection is unpacked and screened for compatibility and other issues before being added, files and entries are constantly compared ensuring DIQ does not suffer from near as many compatibility issues other mod lists may have.
 
-> [!important]
->
-> * :warning: If you want to mod a game you must be willing to **read**, **learn** and **commit** some time to it. Even when using a collection in its default state you should be attempting to understand the **what**, **why** and **how**.
-> * :question: If you have any immediate questions they're likely already answered on this wiki.
-> * :trophy: You can earn achievements with this collection installed thanks to [Script Extender](https://github.com/Norbyte/bg3se)!
-> * :bulb: A decent portion of the collection's size is found in the optional mods.
-> * :writing_hand: Most mods are not translated to languages other than English, some comprehension of English is basically required.
-
 > [!warning]
 >
 > * :x: Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or collection page, do not report bugs to authors when using the collection unless you're explicitly told it's okay. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time, instead:\
@@ -64,22 +90,7 @@ Further information:
 > * :exclamation: I do not recommend playing **_Honour Mode_**, it's bad enough in vanilla where bugs still exist, pile hundreds of mods on top and you're really gambling. BG3 is a long game, previous saves are a useful commodity; **instead** play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine.
 > * :exclamation: New games only, don't install this collection for an existing playthrough, especially an existing modded playthrough.
 
-# [Discord](https://discord.gg/baldursgoonsacks), [Ko-fi](https://ko-fi.com/baldursgoonsack) and the [Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
-
-> I'm consistently patching and working on my own mods, learning and implementing all of this is incredibly time consuming. A lot goes into this pet project, all contributions to my [Ko-fi](https://ko-fi.com/baldursgoonsack) are greatly appreciated!
-
-> You can view the [DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1) for a better idea of what's in development!
-
-> [Discord](https://discord.gg/baldursgoonsacks) is the best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
-
-<details>
-<summary>
-
 # All Of My Collections
-
----
-
-</summary>
 
 ---
 
@@ -128,6 +139,3 @@ A vanilla+ experience focused on making the game more accessible without tarnish
 A small QoL list that you can still earn achievements with.
 
 ---
-
-</details>
-
