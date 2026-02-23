@@ -456,6 +456,10 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
     ![](https://i.postimg.cc/0jHzLyRC/image-2025-09-15-114606159.png)
 
+    > [!tip]
+    >
+    > Don't use [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in fullscreen, the performance is a lot better when it's windowed.
+
     ---
  2. **_Under Settings_** \> **_Preferences_** \> **_General_** check that your **_Game Data Path_** and **_Game Executable Path_** are correct, and match where you installed the game.\
     \
