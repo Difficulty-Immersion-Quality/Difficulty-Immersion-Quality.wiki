@@ -34,7 +34,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 > * :warning: If you want to mod a game you must be willing to **read**, **learn** and **commit** some time to it. Even when using a mod list in its default state you benefit from attempting to understand the **what**, **why** and **how**.
 > * :question: If you have any immediate questions they're likely already answered on this wiki.
 > * :trophy: You can earn achievements with this collection installed thanks to [Script Extender](https://github.com/Norbyte/bg3se)!
-> * :writing_hand: Most mods are not translated to languages other than English, some comprehension of English is basically required.
+> * :writing_hand: Many mods are not translated for languages other than English, and most mods do not come with translations natively. Some decent comprehension of English is required.
 
 > [!caution]
 >
