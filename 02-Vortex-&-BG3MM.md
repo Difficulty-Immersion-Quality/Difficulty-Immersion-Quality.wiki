@@ -1,6 +1,8 @@
 ---
 title: "\U0001F7E0 Vortex & BG3MM"
 ---
+![Wiki Banner 2.png](uploads/d2113326f0af9d3857f7a2d46c25b9a8/Wiki_Banner_2.png){width=954 height=62}
+
 # :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
 
 > [!important]
