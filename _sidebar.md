@@ -1,6 +1,6 @@
 [[Home]]
 
-[[Vortex-&amp;-BG3MM]]
+[[Vortex &amp; BG3MM]]
 
 [[Wabbajack]]
 
