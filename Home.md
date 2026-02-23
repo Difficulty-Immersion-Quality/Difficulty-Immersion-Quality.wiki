@@ -4,14 +4,14 @@ Difficulty, Immersion, Quality (DIQ) is _probably_ the most polished publicly av
 \
 My hope with DIQ is to try and move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid RPG bones underneath.
 
-[[_TOC_]]
-
 | [Wiki](https://gitlab.com/Difficulty-Immersion-Quality/DIQ-Meta-Files/Difficulty-Immersion-Quality/-/wikis/Home) | [Changelog](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/changelog) | [Discord](https://discord.gg/baldursgoonsacks) | Wabbajack: [Load Order](https://loadorderlibrary.com/lists/difficulty-immersion-quality)  |
 |------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------------------------|
 
-> [!note]
->
-> This page has been ported from the original [collection page on Nexus](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) and will be updated further.
+---
+
+[[_TOC_]]
+
+---
 
 # Difficulty:
 
