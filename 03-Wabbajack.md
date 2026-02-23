@@ -1,7 +1,7 @@
 ---
 title: "\U0001F7E3 Wabbajack"
 ---
-# ![yjj rtyumertm.png](uploads/180ec1a97cdfde186b114c45e5fcab5f/yjj_rtyumertm.png)
+![yjj rtyumertm.png](uploads/180ec1a97cdfde186b114c45e5fcab5f/yjj_rtyumertm.png)
 
 # :bookmark_tabs: Wiki Pages
 
@@ -22,11 +22,13 @@ Further information:
 
 ---
 
+# :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
+
 > [!tip]
 >
 > Thoroughly read this guide.
 
-# :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
+---
 
 ## Section 1: Requirements
 
@@ -40,6 +42,8 @@ Further information:
 * Install [**.NET Runtime 8.X.X Desktop x64**](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.13-windows-x64-installer).
 * Install [**.NET 6.0 Runtime Desktop x64**](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.30-windows-x64-installer).
 
+---
+
 ## Section 2: Ensuring a clean BG3 Root
 
 It is imperative that your BG3 root is fully clean. Before installing the [**Wabbajack**](https://www.wabbajack.org/), nuke BG3 by performing the following steps:
@@ -50,9 +54,13 @@ It is imperative that your BG3 root is fully clean. Before installing the [**Wa
 * Reinstall BG3 from [**Steam**](https://store.steampowered.com/about)﻿﻿ or [**GOG**](https://www.gog.com/en) onto a root folder if possible. Examples are not limited to but include `D:\Steam\steamapps\common\BaldursGate3` or `C:\SteamLibrary\steamapps\common\BaldursGate3`. Installing to a root folder and outside of _ProgramFiles_ ensures maximum compatibility with [**Wabbajack**](https://www.wabbajack.org/).
 * Launch the game once to ensure everything is working purely vanilla.
 
+---
+
 ## Section 3: Creating a Difficulty, Immersion, Quality folder
 
 Create a folder on your machine, preferentially as close to a root as possible. I use `D:\Modding\DIQ`, but you are free to use whatever you want. Just make it as close to the root of the drive as you possibly can. For those less versed in technology, the "root" of a drive is as close to the letter as you can be. An example of as close to the root as you can be would be `C:\DIQ`. You cannot possibly get closer to the root of the C drive than that, and the same goes for any other drive letter.
+
+---
 
 ## Section 4: Downloading and installing Difficulty, Immersion, Quality via Wabbajack
 
@@ -66,6 +74,8 @@ Install the list from the [**Wabbajack**](https://www.wabbajack.org/) launcher
 
 Install the list from the _.wabbajack_ file hosted on the [**Discord**](https://discord.gg/baldursgoonsacks). Whenever the [**Wabbajack**](https://www.wabbajack.org/) is updated, Vexorant will upload the `.wabbajack` file you can install via the Browse Lists \> Install from Disk button in [**Wabbajack**](https://www.wabbajack.org/), and this file will be found in the modlist announcements channel. This option is secondary to the primary method and should only be used if you for some reason cannot find [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) on the list browser.
 
+---
+
 ## Section 5: Disabling auto-updates for Baldur's Gate 3 on Steam
 
 * Open your [**Steam**](https://store.steampowered.com/about)﻿﻿ and navigate to your Games Library
@@ -77,6 +87,8 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 > [!important]
 >
 > This is to ensure that any future hotfixes that Larian pushes that often introduce new bugs or issues to the game are not automatically downloaded. Never launch the game via [**Steam**](https://store.steampowered.com/about), always launch the game via the [**Mod Organizer 2**](https://www.modorganizer.org/)﻿ program located in your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install. 
+
+---
 
 ## Section 6: Launching the game via Mod Organizer 2 and selecting optional mods
 
@@ -98,6 +110,8 @@ Select any optional mod you want by clicking the empty checkmark box to the left
 >
 > Be sure to read any notes for the mods directly to the right of the mod name. Red note lines are inserted by me to offer additional steps for certain optional or extras mods.
 
+---
+
 ## Section 7: In-Game Settings and Starting a Playthrough
 
 [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) has a few in game settings that need adjusting. To start with, to ensure maximum compatibility with modded cosmetics, you absolutely MUST have "Animation Level of Detail" set to "High". Failure to do this will cause issues with modded heads and other cosmetics, such as hairs.\
@@ -106,6 +120,8 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 
 \
 ![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)﻿
+
+---
 
 ## Section 8: Updating
 
