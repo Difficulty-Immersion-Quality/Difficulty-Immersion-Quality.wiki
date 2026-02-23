@@ -4,3 +4,5 @@
 - [[Wabbajack]]
 ### Further information:
 - [[Changelogs]]
+
+- [Sidebar](_sidebar)
