@@ -453,7 +453,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 138 - :fire: Patch #7/Hotfix #28 - Merry Christmas! :fire:**
+# **Revision 128 - :fire: Patch #7/Hotfix #28 - Merry Christmas! :fire:**
 
 ### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
 
@@ -555,7 +555,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 136 - :fire: Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended. :fire:**
+# **Revision 126 - :fire: Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended. :fire:**
 
 ### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
 
@@ -580,7 +580,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Master's Cloaks](https://www.nexusmods.com/baldursgate3/mods/3537)
 * [Ancient Armoury](https://www.nexusmods.com/baldursgate3/mods/7771)
 
-### **Added:** :100: 
+### **Added:** :100:
 
 * [Song and Steel - Bard Equipment](https://www.nexusmods.com/baldursgate3/mods/14078)
 * [Frostbite Blade](https://www.nexusmods.com/baldursgate3/mods/1188)
@@ -600,7 +600,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Updated Class/Spell Mods:** :sparkles: 
+### **Updated Class/Spell Mods:** :sparkles:
 
 It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
@@ -618,7 +618,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Shadow Magic - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/9420)
 * [Hexblade Warlock Subclass - Patch 7 Plus](https://www.nexusmods.com/baldursgate3/mods/12575)
 
-### **Updated:** :white_check_mark: 
+### **Updated:** :white_check_mark:
 
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937)
 * [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639)
@@ -631,7 +631,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Galactic Styles](https://www.nexusmods.com/baldursgate3/mods/12333)
 * [hijimare hairs](https://www.nexusmods.com/baldursgate3/mods/13881)
 
-### **Updated Optional Mods:** :white_check_mark: 
+### **Updated Optional Mods:** :white_check_mark:
 
 * [BG3 Texture Upscale Project](https://www.nexusmods.com/baldursgate3/mods/12402)
 
