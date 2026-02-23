@@ -1,5 +1,5 @@
 ---
-title: Changelogs
+title: "\U0001F4D6 Changelogs"
 ---
 # **Revision 134 - :fire: Patch #7/Hotfix #28 - Preparations for Patch #8. :fire:**
 
