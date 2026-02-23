@@ -9,17 +9,23 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 <table>
 <tr>
-<td>
-
-[DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
-</td>
 <th>
 
-[Discord](https://discord.gg/baldursgoonsacks)
+[DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
+
+> You can view the board for a better idea of what's in development!
 </th>
 <th>
 
-[Support development via Ko-fi](https://ko-fi.com/baldursgoonsack)
+[Discord](https://discord.gg/baldursgoonsacks)
+
+> The best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
+</th>
+<th>
+
+[Ko-fi](https://ko-fi.com/baldursgoonsack)
+
+> I'm consistently patching and working on my own mods, learning and implementing all of this is incredibly time consuming. A lot goes into this pet project, all contributions are greatly appreciated!
 </th>
 <th>
 
@@ -27,14 +33,6 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 </th>
 </tr>
 </table>
-
-> [!important]
->
-> I'm consistently patching and working on my own mods, learning and implementing all of this is incredibly time consuming. A lot goes into this pet project, all contributions to my [Ko-fi](https://ko-fi.com/baldursgoonsack) are greatly appreciated!
->
-> You can view the [DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1) for a better idea of what's in development!
->
-> [Discord](https://discord.gg/baldursgoonsacks) is the best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
 
 # :bookmark_tabs: Wiki Pages
 
