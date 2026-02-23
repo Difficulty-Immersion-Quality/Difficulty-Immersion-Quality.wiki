@@ -5,16 +5,16 @@ title: "\U0001F3D8️ Home"
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|01-Home]]
+[[🏘️ Home|01-Home]]
 
 Installation and updating:
 
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
+- [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
 
 Further information:
 
-- [[:book: Changelogs|04-Changelogs]]
+- [[📖 Changelogs|04-Changelogs]]
 
 # :books: Table of Contents
 
