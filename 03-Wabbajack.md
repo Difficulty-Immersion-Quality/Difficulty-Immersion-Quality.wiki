@@ -22,7 +22,7 @@ Further information:
 
 ---
 
-# :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
+# :bookmark_tabs: 1: Installation Guide - Wabbajack
 
 > [!tip]
 >
@@ -123,7 +123,7 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 
 ---
 
-## Section 8: Updating
+# :bookmark_tabs: 2: Updating Guide - Wabbajack
 
 To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), follow the primary or secondary method again. Any mods that have not been changed, whether that be removal, addition, or modification, will not be redownloaded. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [**Wabbajack**](https://www.wabbajack.org/) again. After you update, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder.
 
