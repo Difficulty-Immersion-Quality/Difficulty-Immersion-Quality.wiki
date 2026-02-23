@@ -1,3 +1,6 @@
+---
+title: Vortex & BG3MM
+---
 # :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
 
 > [!important]
