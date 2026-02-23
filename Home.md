@@ -12,7 +12,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ---
 
-Wiki Pages
+# :bookmark_tabs: Wiki Pages
 
 [[Home]]
 
@@ -24,6 +24,8 @@ Installation and updating:
 Further information:
 
 - [[Changelogs]]
+
+# :books: Table of Contents
 
 [[_TOC_]]
 
