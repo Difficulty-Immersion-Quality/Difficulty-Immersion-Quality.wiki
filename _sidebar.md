@@ -1,8 +1,8 @@
 [[Home]]
 
-Installation and updating:
-[[Vortex &amp; BG3MM]]
-[[Wabbajack]]
+Installation and updating: [[Vortex &amp; BG3MM]]
+Installation and updating: [[Wabbajack]]
 
-Further information:
+### Further information:
+
 [[Changelogs]]
