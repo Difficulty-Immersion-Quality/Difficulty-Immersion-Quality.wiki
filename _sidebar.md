@@ -1,4 +1,4 @@
-[wiki_page:Home]
+[[Home]]
 
 [wiki_page:Vortex-&amp;-BG3MM]
 
