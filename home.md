@@ -1,3 +1,6 @@
+---
+title: Home
+---
 ![](https://i.postimg.cc/Y0yWt3PJ/Overview.png)
 
 Difficulty, Immersion, Quality (DIQ) is _probably_ the most polished publicly available large scale mod list for Baldur's Gate 3 (BG3), it has been consistently curated over the course of 2+ years in an attempt to capture a specific vision that's still being worked towards.\
