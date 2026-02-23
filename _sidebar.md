@@ -5,4 +5,4 @@
 ### Further information:
 - [[Changelogs]]
 
-- [Sidebar](_sidebar)
+[[TOC]]
