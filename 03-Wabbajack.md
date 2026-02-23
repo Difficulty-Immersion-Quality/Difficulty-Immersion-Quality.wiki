@@ -1,3 +1,6 @@
+---
+title: Wabbajack
+---
 # ![yjj rtyumertm.png](uploads/180ec1a97cdfde186b114c45e5fcab5f/yjj_rtyumertm.png)
 
 > [!tip]
