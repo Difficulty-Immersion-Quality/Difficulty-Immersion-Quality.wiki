@@ -13,13 +13,10 @@ title: "\U0001F4D6 Changelogs"
 
 ---
 
-* **WARNING:** [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) has been downgraded from 3.3.0 to 3.2.0 in light of suspected issues with Act III saves. A patch is now included, the _MMM 3.2.0 bug fixer_, it's just a few touch ups. THIS FILE MUST BE REMOVED IF TRYING TO USE THE NEW RELEASE, 3.3.1! You must disable both the patch and main mod, and enable the newer version in Vortex, then redo load order steps.
-* Script Extender will not auto update to Patch #8 versions with this revision.
-
----
-
 * Read! :scroll:
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
+* **WARNING:** [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) has been downgraded from 3.3.0 to 3.2.0 in light of suspected issues with Act III saves. A patch is now included, the _MMM 3.2.0 bug fixer_, it's just a few touch ups. THIS FILE MUST BE REMOVED IF TRYING TO USE THE NEW RELEASE, 3.3.1! You must disable both the patch and main mod, and enable the newer version in Vortex, then redo load order steps.
+* Script Extender will not auto update to Patch #8 versions with this revision.
 
 ---
 
