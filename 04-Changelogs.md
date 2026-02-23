@@ -4558,7 +4558,7 @@ If destroying the items isn't enough respec all characters.
 
 # **Revision 69 - Patch #5/Hotfix #17 - Oops, I broke Rangers.**
 
-* ![](https://cdn.discordapp.com/attachments/1177424298827329638/1201000918968193045/8du007.jpg?ex=65c83a44&is=65b5c544&hm=75cd31b5c1bd21c3dd5d3bceac6239886978594af96f1a669a76c2f524e1025c&)**SORRY!** Ranger was busted, I've got to remove [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) until it can be patched in properly. 
+* ![](https://cdn.discordapp.com/attachments/1177424298827329638/1201000918968193045/8du007.jpg?ex=65c83a44&is=65b5c544&hm=75cd31b5c1bd21c3dd5d3bceac6239886978594af96f1a669a76c2f524e1025c&)**SORRY!** Ranger was busted, I've got to remove [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) until it can be patched in properly.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -4566,20 +4566,20 @@ If destroying the items isn't enough respec all characters.
 ### **Updated Class/Spell Mods:**
 
 * Respec Rangers again, and probably Oath of Vengeance Paladins if you were playing on Revision 68.
-* [Bloodletter - a rogue sublcass](https://www.nexusmods.com/baldursgate3/mods/5018) 
-* [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) 
+* [Bloodletter - a rogue sublcass](https://www.nexusmods.com/baldursgate3/mods/5018)
+* [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763)
 
 ### **Added:**
 
-* [EA Character Creation Voiceover Restored](https://www.nexusmods.com/baldursgate3/mods/6269) 
-* [Lolth-Sworn Drow Any Deity](https://www.nexusmods.com/baldursgate3/mods/6202) 
-* [Triss DLC Gown for Mystra](https://www.nexusmods.com/baldursgate3/mods/6228) 
-* [Worm wife (Gerringothe) head and assorted normal(ish) ones](https://www.nexusmods.com/baldursgate3/mods/5443) 
-* [Nightmare Nurse Head](https://www.nexusmods.com/baldursgate3/mods/6230) 
+* [EA Character Creation Voiceover Restored](https://www.nexusmods.com/baldursgate3/mods/6269)
+* [Lolth-Sworn Drow Any Deity](https://www.nexusmods.com/baldursgate3/mods/6202)
+* [Triss DLC Gown for Mystra](https://www.nexusmods.com/baldursgate3/mods/6228)
+* [Worm wife (Gerringothe) head and assorted normal(ish) ones](https://www.nexusmods.com/baldursgate3/mods/5443)
+* [Nightmare Nurse Head](https://www.nexusmods.com/baldursgate3/mods/6230)
 
 ### **Added to Optional Mods:**
 
-* [Unique Appearance for Unique NPCs](https://www.nexusmods.com/baldursgate3/mods/6252) 
+* [Unique Appearance for Unique NPCs](https://www.nexusmods.com/baldursgate3/mods/6252)
 
 ### **Moved to the **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
 
@@ -4587,19 +4587,19 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated:**
 
-* [Shirts Dresses Corsets](https://www.nexusmods.com/baldursgate3/mods/5981) 
-* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825) 
-* [Hairstyles of Faerun](https://www.nexusmods.com/baldursgate3/mods/6068) 
+* [Shirts Dresses Corsets](https://www.nexusmods.com/baldursgate3/mods/5981)
+* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825)
+* [Hairstyles of Faerun](https://www.nexusmods.com/baldursgate3/mods/6068)
 * [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549)
-* [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989) 
-* [Shar Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/6198) 
-* [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706) 
+* [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989)
+* [Shar Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/6198)
+* [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706)
 
 ---
 
 # **Revision 68 - Patch #5/Hotfix #17 - More Tiefling Faces Brought Back From the Void.**
 
-* **SORRY!:** Ranger is busted, I've got to remove [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) until it can be patched in properly. 
+* **SORRY!:** Ranger is busted, I've got to remove [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) until it can be patched in properly.
 * Load order has been update to **"Revision 68.5"**. I made a small oopsie.
 * Sharpshooter feat now working as intended. Simple load order adjustments.
 * Another custom head preset mod was causing texture conflicts with some NPCs, fixed that up.
@@ -4610,13 +4610,13 @@ If destroying the items isn't enough respec all characters.
 ### **Updated Class/Spell Mods:**
 
 * Should respec Rangers for the new progressions.
-* [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) 
+* [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763)
 
 ### **Added:**
 
-* [Valdacil's Idol Auras Enhanced (Silvanus-Selune-Shar)](https://www.nexusmods.com/baldursgate3/mods/6247) 
-* [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) 
-* [Ranger Hunter Multiattack Earlier](https://www.nexusmods.com/baldursgate3/mods/4994) 
+* [Valdacil's Idol Auras Enhanced (Silvanus-Selune-Shar)](https://www.nexusmods.com/baldursgate3/mods/6247)
+* [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666)
+* [Ranger Hunter Multiattack Earlier](https://www.nexusmods.com/baldursgate3/mods/4994)
 
 ### **Added to Optional Mods:**
 
@@ -4629,13 +4629,13 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated:**
 
-* [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552) 
-* [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/3432) 
-* [Shar Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/6198) 
-* [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086) 
-* [Baldur's Gate 3 Community Library](https://www.nexusmods.com/baldursgate3/mods/1333) 
-* [Parrying Weapons](https://www.nexusmods.com/baldursgate3/mods/496) 
-* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) 
+* [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552)
+* [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/3432)
+* [Shar Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/6198)
+* [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
+* [Baldur's Gate 3 Community Library](https://www.nexusmods.com/baldursgate3/mods/1333)
+* [Parrying Weapons](https://www.nexusmods.com/baldursgate3/mods/496)
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
 
 ---
 
@@ -4649,39 +4649,39 @@ If destroying the items isn't enough respec all characters.
 ### **Updated Class/Spell Mods:**
 
 * Should respec Spore Druids, Horizon Walkers, and Bannerets primarily.
-* [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125) 
-* [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) 
-* [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167) 
-* [5e Horizon Walker - Ranger Subclasss](https://www.nexusmods.com/baldursgate3/mods/5442) 
-* [5e Banneret (Purple Dragon Knight) - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/5210) 
+* [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
+* [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822)
+* [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167)
+* [5e Horizon Walker - Ranger Subclasss](https://www.nexusmods.com/baldursgate3/mods/5442)
+* [5e Banneret (Purple Dragon Knight) - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/5210)
 
 ### **Added:**
 
 * [Cleric Subclasses - Release](https://www.nexusmods.com/baldursgate3/mods/432) _"Blessed Strikes Addon"_.
-* [Spore Druid Extra Attack](https://www.nexusmods.com/baldursgate3/mods/4018) 
+* [Spore Druid Extra Attack](https://www.nexusmods.com/baldursgate3/mods/4018)
 * [The Raven Queen Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/1895) Archfey tag
-* [OneDnD UA7 Warlock Magical Cunning](https://www.nexusmods.com/baldursgate3/mods/5525) 
-* [OneDnD UA8 Cantrip Starry Wisp](https://www.nexusmods.com/baldursgate3/mods/5355) 
-* [OneDnD UA8 Barbarian Short Rest Rage Recovery](https://www.nexusmods.com/baldursgate3/mods/6197) 
+* [OneDnD UA7 Warlock Magical Cunning](https://www.nexusmods.com/baldursgate3/mods/5525)
+* [OneDnD UA8 Cantrip Starry Wisp](https://www.nexusmods.com/baldursgate3/mods/5355)
+* [OneDnD UA8 Barbarian Short Rest Rage Recovery](https://www.nexusmods.com/baldursgate3/mods/6197)
 * [Valdacil's Spell Adjustments (Vanilla and 5E Spells)](https://www.nexusmods.com/baldursgate3/mods/4426) _"Vanilla"_, _"5E Spells"_, _"VSA (Patch) - Alternate Monk"_, _"VSA (Patch) - Clerics Subclasses"_ & _"VSA (Vanilla) - Remove VFX"_.
-* [Shadowheart Cantrip - Night Piercer](https://www.nexusmods.com/baldursgate3/mods/1560) 
+* [Shadowheart Cantrip - Night Piercer](https://www.nexusmods.com/baldursgate3/mods/1560)
 * [Little Spell List Patches](https://www.nexusmods.com/baldursgate3/mods/6137) _"Shadowheart Cantrip - Night Piercer Compatibility"_.
-* [Mirror Blade](https://www.nexusmods.com/baldursgate3/mods/480) 
+* [Mirror Blade](https://www.nexusmods.com/baldursgate3/mods/480)
 * [Familiar Casting and Fixes](https://www.nexusmods.com/baldursgate3/mods/6149) with _"Help via Familiar"_ & _"Wildfire Druid Support"_.
 * [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) _"More Upcasting"_.
 * [Compatibility Framework Mods - Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) _"Tasha's Mind Whip for Warlocks"_.
-* [Auto Lockpicking](https://www.nexusmods.com/baldursgate3/mods/6188) 
-* [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086) 
-* [Shar Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/6198) 
-* [New CC Head Presets](https://www.nexusmods.com/baldursgate3/mods/6152) 
-* [Coralie - A Head Preset](https://www.nexusmods.com/baldursgate3/mods/6156) 
-* [Kylin's Heads](https://www.nexusmods.com/baldursgate3/mods/6148) 
+* [Auto Lockpicking](https://www.nexusmods.com/baldursgate3/mods/6188)
+* [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
+* [Shar Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/6198)
+* [New CC Head Presets](https://www.nexusmods.com/baldursgate3/mods/6152)
+* [Coralie - A Head Preset](https://www.nexusmods.com/baldursgate3/mods/6156)
+* [Kylin's Heads](https://www.nexusmods.com/baldursgate3/mods/6148)
 * [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) _"Half Tief Modded Races Tail Patch"_.
 * [Dragon Dice Set](https://www.nexusmods.com/baldursgate3/mods/1408) _"Fairy Bronze"_.
 
 ### **Added to Optional Mods:**
 
-* [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183) 
+* [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183)
 
 ### **Swapped Out:**
 
@@ -4694,18 +4694,18 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated:**
 
-* [Always Show Approvals](https://www.nexusmods.com/baldursgate3/mods/4675) 
+* [Always Show Approvals](https://www.nexusmods.com/baldursgate3/mods/4675)
 * [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/3432) formerly _"Krayn Head"_.
-* [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895) 
-* [Elven Weaponry - Spears](https://www.nexusmods.com/baldursgate3/mods/4944) 
-* [Elven Weaponry - Katana](https://www.nexusmods.com/baldursgate3/mods/4145) 
-* [Compatibility Framework](https://www.nexusmods.com/baldursgate3/mods/1933) 
-* [Slightly Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673) 
-* [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549) 
+* [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895)
+* [Elven Weaponry - Spears](https://www.nexusmods.com/baldursgate3/mods/4944)
+* [Elven Weaponry - Katana](https://www.nexusmods.com/baldursgate3/mods/4145)
+* [Compatibility Framework](https://www.nexusmods.com/baldursgate3/mods/1933)
+* [Slightly Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673)
+* [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549)
 * [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) _"Patches_for_VFX_Heads"_ & _"Patches for CC Races.lsx"_.
-* [VFX Library by Shivero](https://www.nexusmods.com/baldursgate3/mods/3888) 
-* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) 
-* [Astromancer robes](https://www.nexusmods.com/baldursgate3/mods/5468) 
+* [VFX Library by Shivero](https://www.nexusmods.com/baldursgate3/mods/3888)
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
+* [Astromancer robes](https://www.nexusmods.com/baldursgate3/mods/5468)
 
 ---
 
@@ -4723,22 +4723,22 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated Class/Spell Mods:**
 
-* [College of Spirits Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/4309) 
-* [Circle of Stormchasers Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/3584) 
-* [5e Monster Slayer - Ranger Subclasss (Plus New Spells)](https://www.nexusmods.com/baldursgate3/mods/5842) 
-* [Circle of Stars Druid Subclass (Full Release Ready)](https://www.nexusmods.com/baldursgate3/mods/505) 
-* [Swarmkeeper Ranger Subclass (Full Release Ready)](https://www.nexusmods.com/baldursgate3/mods/494) 
+* [College of Spirits Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/4309)
+* [Circle of Stormchasers Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/3584)
+* [5e Monster Slayer - Ranger Subclasss (Plus New Spells)](https://www.nexusmods.com/baldursgate3/mods/5842)
+* [Circle of Stars Druid Subclass (Full Release Ready)](https://www.nexusmods.com/baldursgate3/mods/505)
+* [Swarmkeeper Ranger Subclass (Full Release Ready)](https://www.nexusmods.com/baldursgate3/mods/494)
 * [Rebalance - Level 5 Spells](https://www.nexusmods.com/baldursgate3/mods/5474) No respec needed.
 
 ### **Added:**
 
-* [Elven Weaponry - Needle of the Outlaw Rogue](https://www.nexusmods.com/baldursgate3/mods/6117) 
+* [Elven Weaponry - Needle of the Outlaw Rogue](https://www.nexusmods.com/baldursgate3/mods/6117)
 * [Rebalance - Common Effects](https://www.nexusmods.com/baldursgate3/mods/5755) Reverberation and Wrath gear changes are overwritten by other inclusions.
-* [Leather Armor Model Improvements](https://www.nexusmods.com/baldursgate3/mods/6096) 
-* [Dwarven Stone Dice](https://www.nexusmods.com/baldursgate3/mods/1216) 
-* [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416) 
+* [Leather Armor Model Improvements](https://www.nexusmods.com/baldursgate3/mods/6096)
+* [Dwarven Stone Dice](https://www.nexusmods.com/baldursgate3/mods/1216)
+* [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416)
 * [Balance Tweaks for Several Feats](https://www.nexusmods.com/baldursgate3/mods/3708) _"GWM and SS"_. Making these feats more consistent.
-* [Shin's Hair for Short Races](https://www.nexusmods.com/baldursgate3/mods/6102) 
+* [Shin's Hair for Short Races](https://www.nexusmods.com/baldursgate3/mods/6102)
 
 ### **Added to Optional Mods:**
 
@@ -4755,21 +4755,21 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated:**
 
-* [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429) 
-* [Triss' wardrobe](https://www.nexusmods.com/baldursgate3/mods/5747) 
-* [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549) 
-* [Slightly Better Dyeing (with all dye mods support)](https://www.nexusmods.com/baldursgate3/mods/5673) 
-* [Drow Weaponry - Rapiers](https://www.nexusmods.com/baldursgate3/mods/5937) 
-* [Indoct's Subtler Piercing Edits](https://www.nexusmods.com/baldursgate3/mods/5907) 
-* [Druid Quality of Life - Hotbar Restore](https://www.nexusmods.com/baldursgate3/mods/5877) 
-* [lokelani's lovely lads](https://www.nexusmods.com/baldursgate3/mods/5764) 
-* [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) 
-* [Parrying Weapons](https://www.nexusmods.com/baldursgate3/mods/496) 
-* [Ciri's Clothes](https://www.nexusmods.com/baldursgate3/mods/519) 
-* [Scratch and Shovel](https://www.nexusmods.com/baldursgate3/mods/3423) 
-* [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895) 
-* [Dagur - T2 and T4 Human Half-Elf Elf and Drow Head](https://www.nexusmods.com/baldursgate3/mods/6029) 
-* [Brithmaur's Visage](https://www.nexusmods.com/baldursgate3/mods/5976) 
+* [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429)
+* [Triss' wardrobe](https://www.nexusmods.com/baldursgate3/mods/5747)
+* [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549)
+* [Slightly Better Dyeing (with all dye mods support)](https://www.nexusmods.com/baldursgate3/mods/5673)
+* [Drow Weaponry - Rapiers](https://www.nexusmods.com/baldursgate3/mods/5937)
+* [Indoct's Subtler Piercing Edits](https://www.nexusmods.com/baldursgate3/mods/5907)
+* [Druid Quality of Life - Hotbar Restore](https://www.nexusmods.com/baldursgate3/mods/5877)
+* [lokelani's lovely lads](https://www.nexusmods.com/baldursgate3/mods/5764)
+* [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457)
+* [Parrying Weapons](https://www.nexusmods.com/baldursgate3/mods/496)
+* [Ciri's Clothes](https://www.nexusmods.com/baldursgate3/mods/519)
+* [Scratch and Shovel](https://www.nexusmods.com/baldursgate3/mods/3423)
+* [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895)
+* [Dagur - T2 and T4 Human Half-Elf Elf and Drow Head](https://www.nexusmods.com/baldursgate3/mods/6029)
+* [Brithmaur's Visage](https://www.nexusmods.com/baldursgate3/mods/5976)
 
 ---
 
@@ -4783,34 +4783,34 @@ If destroying the items isn't enough respec all characters.
 ### **Updated Class/Spell Mods:**
 
 * [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) with _"Your Favourite Knife - Sebille's Needle Version"_.
-* [Artificer class](https://www.nexusmods.com/baldursgate3/mods/1779) 
-* [5e Horizon Walker](https://www.nexusmods.com/baldursgate3/mods/5442) 
-* [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939) 
-* [Druid Wildshape Viability](https://www.nexusmods.com/baldursgate3/mods/4366) 
-* [Druid Quality of Life](https://www.nexusmods.com/baldursgate3/mods/3214) 
-* [UA6 Cunning Strike](https://www.nexusmods.com/baldursgate3/mods/507) 
-* [UA6 Invoke Duplicity](https://www.nexusmods.com/baldursgate3/mods/5311) 
-* [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) 
-* [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623) 
-* [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167) 
-* [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125) 
-* [Rebalance - Level 3 Spells](https://www.nexusmods.com/baldursgate3/mods/5325) 
-* [Rebalance - Level 6 Spells](https://www.nexusmods.com/baldursgate3/mods/5518) 
+* [Artificer class](https://www.nexusmods.com/baldursgate3/mods/1779)
+* [5e Horizon Walker](https://www.nexusmods.com/baldursgate3/mods/5442)
+* [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939)
+* [Druid Wildshape Viability](https://www.nexusmods.com/baldursgate3/mods/4366)
+* [Druid Quality of Life](https://www.nexusmods.com/baldursgate3/mods/3214)
+* [UA6 Cunning Strike](https://www.nexusmods.com/baldursgate3/mods/507)
+* [UA6 Invoke Duplicity](https://www.nexusmods.com/baldursgate3/mods/5311)
+* [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822)
+* [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623)
+* [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167)
+* [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
+* [Rebalance - Level 3 Spells](https://www.nexusmods.com/baldursgate3/mods/5325)
+* [Rebalance - Level 6 Spells](https://www.nexusmods.com/baldursgate3/mods/5518)
 
 ### **Added:**
 
-* [Repelling Blast Fix](https://www.nexusmods.com/baldursgate3/mods/6034) 
-* [Rebalance - Feats](https://www.nexusmods.com/baldursgate3/mods/5614) 
-* [Rebalance - Class Spells](https://www.nexusmods.com/baldursgate3/mods/5846) 
-* [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712) 
-* [Elven Weaponry - Daggers](https://www.nexusmods.com/baldursgate3/mods/6017) 
-* [Hairstyles of Faerun](https://www.nexusmods.com/baldursgate3/mods/6068) 
-* [VIVIDS - Makeup Lip and Tattoo Color Collection](https://www.nexusmods.com/baldursgate3/mods/5946) 
+* [Repelling Blast Fix](https://www.nexusmods.com/baldursgate3/mods/6034)
+* [Rebalance - Feats](https://www.nexusmods.com/baldursgate3/mods/5614)
+* [Rebalance - Class Spells](https://www.nexusmods.com/baldursgate3/mods/5846)
+* [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712)
+* [Elven Weaponry - Daggers](https://www.nexusmods.com/baldursgate3/mods/6017)
+* [Hairstyles of Faerun](https://www.nexusmods.com/baldursgate3/mods/6068)
+* [VIVIDS - Makeup Lip and Tattoo Color Collection](https://www.nexusmods.com/baldursgate3/mods/5946)
 * [P4 Bangs Bangs Everywhere](https://www.nexusmods.com/baldursgate3/mods/4681) Benign Script Extender errors.
-* [The Real Protecty Sparkswall](https://www.nexusmods.com/baldursgate3/mods/4116) 
-* [Maratini's Compendium of Countenances](https://www.nexusmods.com/baldursgate3/mods/5635) 
-* [Dagur](https://www.nexusmods.com/baldursgate3/mods/6029) 
-* [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989) 
+* [The Real Protecty Sparkswall](https://www.nexusmods.com/baldursgate3/mods/4116)
+* [Maratini's Compendium of Countenances](https://www.nexusmods.com/baldursgate3/mods/5635)
+* [Dagur](https://www.nexusmods.com/baldursgate3/mods/6029)
+* [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989)
 
 ### **Swapped Out:**
 
@@ -4820,30 +4820,30 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated:**
 
-* [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706) 
-* [Better Maps All-In-One](https://www.nexusmods.com/baldursgate3/mods/2256) 
-* [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429) 
-* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825) 
+* [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706)
+* [Better Maps All-In-One](https://www.nexusmods.com/baldursgate3/mods/2256)
+* [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429)
+* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825)
 * [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485) & _"Unarmored Patch"_.
-* [Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/443) 
+* [Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/443)
 * [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366) _"Assets"_.
 * [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) _"CC Races"_.
-* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) 
-* [Universal Armour Fixer](https://www.nexusmods.com/baldursgate3/mods/2092) 
-* [Draconic Dyes](https://www.nexusmods.com/baldursgate3/mods/5061) 
-* [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) 
-* [Long Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5705) 
-* [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552) 
-* [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742) 
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
+* [Universal Armour Fixer](https://www.nexusmods.com/baldursgate3/mods/2092)
+* [Draconic Dyes](https://www.nexusmods.com/baldursgate3/mods/5061)
+* [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597)
+* [Long Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5705)
+* [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552)
+* [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742)
 * [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922) Transmog doesn't count as stealing anymore.
-* [Wifi potions v2 tm](https://www.nexusmods.com/baldursgate3/mods/5080) 
-* [Silver's Hair Pack](https://www.nexusmods.com/baldursgate3/mods/5743) 
+* [Wifi potions v2 tm](https://www.nexusmods.com/baldursgate3/mods/5080)
+* [Silver's Hair Pack](https://www.nexusmods.com/baldursgate3/mods/5743)
 
 ---
 
 # **Revision 63 - Patch #5/Hotfix #17 - Mostly Just Updates**
 
-* Drop difficulty to Balanced and put it back up to Tactician when updating Stronger Bosses. 
+* Drop difficulty to Balanced and put it back up to Tactician when updating Stronger Bosses.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -4852,13 +4852,13 @@ If destroying the items isn't enough respec all characters.
 
 * [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) & _"Elemental Damage addon"_.
 * [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) Conflict found between this and [Rebalance - Cantrips](https://www.nexusmods.com/baldursgate3/mods/5217), should not be destructive. Just can't use Poison Spray with the feat.
-* [5e Path of the Zealot - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/5587) 
-* [Druid Perfection](https://www.nexusmods.com/baldursgate3/mods/4939) 
-* [5e Path of the Battlerager - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/5085) 
-* [5e Arcane Archer - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/4769) 
-* [Druid Quality of Life](https://www.nexusmods.com/baldursgate3/mods/3214) 
-* [Vanguard Class - Arcane martial half-caster (NOW WITH BLINK DOG)](https://www.nexusmods.com/baldursgate3/mods/3686) 
-* [Illrigger Class - MCDM's revised knight of the Nine Hells](https://www.nexusmods.com/baldursgate3/mods/5876) 
+* [5e Path of the Zealot - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/5587)
+* [Druid Perfection](https://www.nexusmods.com/baldursgate3/mods/4939)
+* [5e Path of the Battlerager - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/5085)
+* [5e Arcane Archer - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/4769)
+* [Druid Quality of Life](https://www.nexusmods.com/baldursgate3/mods/3214)
+* [Vanguard Class - Arcane martial half-caster (NOW WITH BLINK DOG)](https://www.nexusmods.com/baldursgate3/mods/3686)
+* [Illrigger Class - MCDM's revised knight of the Nine Hells](https://www.nexusmods.com/baldursgate3/mods/5876)
 
 ### **Added:**
 
@@ -4877,16 +4877,16 @@ If destroying the items isn't enough respec all characters.
 ### **Updated:**
 
 * [Shirts Dresses Corsets](https://www.nexusmods.com/baldursgate3/mods/5981) previously included in [Citizen Outfits as Camp Clothes](https://www.nexusmods.com/baldursgate3/mods/4189).
-* [lokelani's lovely lads](https://www.nexusmods.com/baldursgate3/mods/5764) 
+* [lokelani's lovely lads](https://www.nexusmods.com/baldursgate3/mods/5764)
 * [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194) _"Labo's Misc Faces"_.
-* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) 
-* [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648) 
-* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825) 
-* [more dreadlocs and curly hairstyles](https://www.nexusmods.com/baldursgate3/mods/4618) 
-* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) 
-* [VFX Library by Shivero](https://www.nexusmods.com/baldursgate3/mods/3888) 
-* [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782) 
-* [Citizen Outfits as Camp Clothes](https://www.nexusmods.com/baldursgate3/mods/4189) 
+* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312)
+* [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648)
+* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825)
+* [more dreadlocs and curly hairstyles](https://www.nexusmods.com/baldursgate3/mods/4618)
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
+* [VFX Library by Shivero](https://www.nexusmods.com/baldursgate3/mods/3888)
+* [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782)
+* [Citizen Outfits as Camp Clothes](https://www.nexusmods.com/baldursgate3/mods/4189)
 * [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366) _"Assets"_. Fixed controller radial menu crashing.
 
 ---
@@ -4904,35 +4904,35 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated Class/Spell Mods:**
 
-* [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) 
+* [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686)
 * [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125) Rogues/Bards take note of changelog.
 * [Expansion (Bladesinger Only)](https://www.nexusmods.com/baldursgate3/mods/279)
-* [Druid Perfection](https://www.nexusmods.com/baldursgate3/mods/4939)  
+* [Druid Perfection](https://www.nexusmods.com/baldursgate3/mods/4939)
 * Likely no respec needed:
-* [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) 
-* [Feats Extra FullGameReady](https://www.nexusmods.com/baldursgate3/mods/167) 
-* [Rebalance - Level 6 Spells](https://www.nexusmods.com/baldursgate3/mods/5518) 
-* [Rebalance - Level 3 Spells](https://www.nexusmods.com/baldursgate3/mods/5325) 
+* [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822)
+* [Feats Extra FullGameReady](https://www.nexusmods.com/baldursgate3/mods/167)
+* [Rebalance - Level 6 Spells](https://www.nexusmods.com/baldursgate3/mods/5518)
+* [Rebalance - Level 3 Spells](https://www.nexusmods.com/baldursgate3/mods/5325)
 * [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) & _"Elemental Damage addon"_.
 
 ### **Added:**
 
-* [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) 
-* [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623) 
+* [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763)
+* [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623)
 * [Myrkul Deity](https://www.nexusmods.com/baldursgate3/mods/5906)
 * [Bane Deity](https://www.nexusmods.com/baldursgate3/mods/5904)
-* [Leyline Leila's Loops And Swirls Piercing Mod](https://www.nexusmods.com/baldursgate3/mods/5934) 
-* [Short Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5926) 
+* [Leyline Leila's Loops And Swirls Piercing Mod](https://www.nexusmods.com/baldursgate3/mods/5934)
+* [Short Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5926)
 * [Purchasable Camp Clothes and Underwear](https://www.nexusmods.com/baldursgate3/mods/1426) _"Tutorial Chest Camp Clothes"_.
-* [Cleric Camp Outfit- Plain Ilmater Kelemvor Helm](https://www.nexusmods.com/baldursgate3/mods/4505) 
+* [Cleric Camp Outfit- Plain Ilmater Kelemvor Helm](https://www.nexusmods.com/baldursgate3/mods/4505)
 
 ### **Moved to Optional Mods:**
 
 * **Note:** Mods being made optional does not imply they are safe to remove mid-playthrough.
 * [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782) also updated!
-* [Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97) 
+* [Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97)
 * [Basket Equipment to Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/744) Added back in from the archive.
-* [Basket Underwear to Underwear Slot](https://www.nexusmods.com/baldursgate3/mods/1186) 
+* [Basket Underwear to Underwear Slot](https://www.nexusmods.com/baldursgate3/mods/1186)
 
 ### **Moved from Optional Mods to the main list:**
 
@@ -4946,22 +4946,22 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated:**
 
-* [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706) 
-* [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895) 
-* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825) 
-* [Bhaal Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/5894) 
-* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) 
-* [Slightly Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673) 
+* [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706)
+* [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895)
+* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825)
+* [Bhaal Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/5894)
+* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312)
+* [Slightly Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673)
 * [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366) _"Assets"_.
-* [Horns of Faerun](https://www.nexusmods.com/baldursgate3/mods/466) 
-* [Hair With Long Bang Cover Eyes](https://www.nexusmods.com/baldursgate3/mods/2614) 
-* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) 
+* [Horns of Faerun](https://www.nexusmods.com/baldursgate3/mods/466)
+* [Hair With Long Bang Cover Eyes](https://www.nexusmods.com/baldursgate3/mods/2614)
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
 
 ---
 
 # **Revision 61 - Patch #5/Hotfix #16 - Mini Revision**
 
-* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
+* :warning: **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. :warning:
 * Fixed those couple of mods not being set as a BG3 Replacer Mod Type in Revision #60.
 * As always, read previous changelogs when updating. Every changelog from the Revision you're on, up to the most recent.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -4970,7 +4970,7 @@ If destroying the items isn't enough respec all characters.
 
 ### **Updated Class/Spell Mods:**
 
-* [5e Path of the Battlerager - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/5085) 
+* [5e Path of the Battlerager - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/5085)
 * If you're using the old Arcane Archer Fighter Subclass you MUST respec out of it. (The one with the robed dude icon, and not the one with the purple arrow.)
 
 ### **![](https://staticdelivery.nexusmods.com/mods/3474/images/1747/1747-1693546125-1285007515.png)**
@@ -4987,16 +4987,16 @@ If destroying the items isn't enough respec all characters.
 ### **Updated:**
 
 * [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429) Will show as missing when you go to load, no cause for alarm.
-* [Druid Wildshape Items - Weapons Armor and more gear](https://www.nexusmods.com/baldursgate3/mods/4535) 
-* [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742) 
+* [Druid Wildshape Items - Weapons Armor and more gear](https://www.nexusmods.com/baldursgate3/mods/4535)
+* [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742)
 
 ---
 
 # **Revision 60 - Patch #5/Hotfix #16 - Difficulty Tweaking**
 
-* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
-* ❗️ Oopsie, I didn't set _"Githyanki Ridged Spots Body"_ & _"Githyanki Ridged Spots Face VANILLA"_ to _"BG3 Replacer"_ in Vortex.\
-  - You can set them to _"BG3 Replacer"_ manually by double clicking them and going to the "Mod Type" drop down menu.\
+* :warning: **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. :warning:
+* :exclamation: Oopsie, I didn't set _"Githyanki Ridged Spots Body"_ & _"Githyanki Ridged Spots Face VANILLA"_ to _"BG3 Replacer"_ in Vortex.\\
+  - You can set them to _"BG3 Replacer"_ manually by double clicking them and going to the "Mod Type" drop down menu.\\
   - When deploying you may be shown 'files changed', just select "Use Staging Folder" and/or "Revert Change". This isn't a big deal, so I'll just fix it next revision.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
@@ -5013,10 +5013,10 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 ### **Updated Class/Spell Mods:**
 
 * These likely don't require respeccing, but if you want to be extra safe...
-* [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) 
-* [Vanguard Class - Arcane martial half-caster (NOW WITH BLINK DOG)](https://www.nexusmods.com/baldursgate3/mods/3686) 
+* [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822)
+* [Vanguard Class - Arcane martial half-caster (NOW WITH BLINK DOG)](https://www.nexusmods.com/baldursgate3/mods/3686)
 * [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) Main file & _"Elemental Damage addon"_.
-* [Druid Quality of Life](https://www.nexusmods.com/baldursgate3/mods/3214) 
+* [Druid Quality of Life](https://www.nexusmods.com/baldursgate3/mods/3214)
 
 ### **Added:**
 
@@ -5024,8 +5024,8 @@ I recommend using some of the optional difficulty mods, the balance changes to t
   _"Attack Plus - B"_. +1 Attack roll for every 4 levels till 12, so max +4.\
   _"Spell Save DC Plus - B"_. +1 SpellSaveDC for every 4 levels till 12, so max +4.\
   _"Damage Plus - F"_. 1dLevel damage. (Doesn't apply to everything, namely Steel Watchers.)
-* [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359) 
-* [Druid Quality of Life - Hotbar Restore](https://www.nexusmods.com/baldursgate3/mods/5877) 
+* [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359)
+* [Druid Quality of Life - Hotbar Restore](https://www.nexusmods.com/baldursgate3/mods/5877)
 * [Druid Wildshape Items - Weapons Armor and more gear](https://www.nexusmods.com/baldursgate3/mods/4535) Quite a few of these items changes will be overwritten by what's already in the collection. However, all the new items added will be just fine.
 
 ### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
@@ -5039,18 +5039,18 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 
 ### **Updated:**
 
-* [Mark books as read](https://www.nexusmods.com/baldursgate3/mods/3682) 
-* [Database Cleaner](https://www.nexusmods.com/baldursgate3/mods/5612) 
-* [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552) 
-* [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549) 
-* [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) 
+* [Mark books as read](https://www.nexusmods.com/baldursgate3/mods/3682)
+* [Database Cleaner](https://www.nexusmods.com/baldursgate3/mods/5612)
+* [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552)
+* [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549)
+* [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964)
 
 ---
 
 # **Revision 59 - Patch #5/Hotfix #16 - Warlock Tune-up**
 
-* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
-* ✅ I was doing testing earlier and did not encounter any bugged quest items with Hotfix #16 on a new game. I hope this is the case for new collection users too, but I cannot guarantee it. Follow the troubleshooting guide under the installation instructions if you encounter issues, it has a chance of fixing it; and just about every other issue you could run into.
+* :warning: **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. :warning:
+* :white_check_mark: I was doing testing earlier and did not encounter any bugged quest items with Hotfix #16 on a new game. I hope this is the case for new collection users too, but I cannot guarantee it. Follow the troubleshooting guide under the installation instructions if you encounter issues, it has a chance of fixing it; and just about every other issue you could run into.
 * [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552) had an update just after this revision upload, I recommend updating it. (If you use it, optional mod.)
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
@@ -5059,23 +5059,23 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 ### **Updated Class/Spell Mods:**
 
 * You must respec Warlocks for this update.
-* [Rebalance - Cantrips](https://www.nexusmods.com/baldursgate3/mods/5217) 
-* [Druid Perfection](https://www.nexusmods.com/baldursgate3/mods/4939) 
+* [Rebalance - Cantrips](https://www.nexusmods.com/baldursgate3/mods/5217)
+* [Druid Perfection](https://www.nexusmods.com/baldursgate3/mods/4939)
 * [5e Path of the Zealot - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/5587) Respec recommended.
-* [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939) 
-* You will have to respec characters to access the new deity options for classes which didn't have the option prior. 
+* [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939)
+* You will have to respec characters to access the new deity options for classes which didn't have the option prior.
 
 ### **Added:**
 
 * [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) & _"Lenient Rules"_. Leave "_UAWarCasterLenient"_ out of the load order.
-* [Deity Tag Activator](https://www.nexusmods.com/baldursgate3/mods/1870) 
-* [Faithful and Faithless - No Mandatory Choice of God](https://www.nexusmods.com/baldursgate3/mods/1512) 
-* [5e Monster Slayer - Ranger Subclasss (Plus New Spells)](https://www.nexusmods.com/baldursgate3/mods/5842) 
+* [Deity Tag Activator](https://www.nexusmods.com/baldursgate3/mods/1870)
+* [Faithful and Faithless - No Mandatory Choice of God](https://www.nexusmods.com/baldursgate3/mods/1512)
+* [5e Monster Slayer - Ranger Subclasss (Plus New Spells)](https://www.nexusmods.com/baldursgate3/mods/5842)
 * [Hexblade Subclass and New Invocations (Separate Mods)](https://www.nexusmods.com/baldursgate3/mods/1100) _"Hexblade - Great Old One Tag"_ & _"Hexblade Invocations"_.
-* [Warlock - The Undead subclass](https://www.nexusmods.com/baldursgate3/mods/3045) 
-* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825) 
-* [Automatically Hide Summons](https://www.nexusmods.com/baldursgate3/mods/5788) 
-* [Triss' wardrobe](https://www.nexusmods.com/baldursgate3/mods/5747) 
+* [Warlock - The Undead subclass](https://www.nexusmods.com/baldursgate3/mods/3045)
+* [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825)
+* [Automatically Hide Summons](https://www.nexusmods.com/baldursgate3/mods/5788)
+* [Triss' wardrobe](https://www.nexusmods.com/baldursgate3/mods/5747)
 
 ### **Moved to **[**DIQ Archive**](https://next.nexusmods.com/baldursgate3/collections/yif5lj)**:**
 
@@ -5085,25 +5085,25 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 
 ### **Updated:**
 
-* [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648) 
+* [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648)
 * [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) Main file & _"JWL Soul Smithing Compat"_.
-* [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) 
-* [Zip's Heads](https://www.nexusmods.com/baldursgate3/mods/5357) 
+* [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964)
+* [Zip's Heads](https://www.nexusmods.com/baldursgate3/mods/5357)
 * [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) Pack 1-3.
-* [Vanguard Class - Arcane martial half-caster (NOW WITH BLINK DOG)](https://www.nexusmods.com/baldursgate3/mods/3686) 
+* [Vanguard Class - Arcane martial half-caster (NOW WITH BLINK DOG)](https://www.nexusmods.com/baldursgate3/mods/3686)
 
 ---
 
 # **Revision 58 - Patch #5/Hotfix #16 Join the **[**Discord**](https://discord.com/invite/zjvbJshXuZ)** for troubleshooting assistance and bug reporting.**
 
-* **Please read previous changelogs**, from the revision you are currently on, up until the most recent. Follow all instructions and recommendations. 
+* **Please read previous changelogs**, from the revision you are currently on, up until the most recent. Follow all instructions and recommendations.
 * I pushed out this hotfix because Gale was black from the neck down, shaders were messed up lol.
-* ⚠️ **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. ⚠️ [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
+* :warning: **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. :warning: [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
 * **Note:** UI mods are updated for HF#16 e.g. Pavelk's mods.\
   If you want to play this revision on Hotfix #15 you'll want to skip the updates for basically all of the UI mods from Revision #57. Or roll them back if you've already downloaded them. Should be easy to just select the older versions from the version dropdown on each mod.
 * Blurry ass screenshot of mods you should roll back on Patch #15. (and Better Hotbar, pretty sure)
 
-### **⚠️ Hotfix #16 bugs I'm aware of: ⚠️**
+### **:warning: Hotfix #16 bugs I'm aware of: :warning:**
 
 * Quest item turn ins being completely broken, gating progression.
 * Transmogging items counts as stealing. Heard it can happen from equipping items too, wasn't able to reproduce that.
@@ -5111,8 +5111,8 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 
 ### **Updated:**
 
-* [Druid Wildshape Viability - new spells - icons - rebalance and more](https://www.nexusmods.com/baldursgate3/mods/4366) 
-* [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742) 
+* [Druid Wildshape Viability - new spells - icons - rebalance and more](https://www.nexusmods.com/baldursgate3/mods/4366)
+* [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742)
 * [Companions - Old Shaders](https://www.nexusmods.com/baldursgate3/mods/4774) both files.
 * [Player and NPC - Old Shaders](https://www.nexusmods.com/baldursgate3/mods/4821) just textures.
 
@@ -5120,367 +5120,437 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-gggggggg
+# **Revision 57 - Patch #5/Hotfix #16 - Warning! Please read!**
+
+* ⚠️ **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. ⚠️
+* **Note:** UI mods are updated for HF#16 e.g. Pavelk's mods.
+* I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!
+
+### **Updated Class/Spell Mods:**
+
+* Respec all druids! I recommend making a "clean" save without [Druid Wild Shape Overhaul](https://www.nexusmods.com/baldursgate3/mods/1148) prior to updating!
+* War Domain Clerics
+* [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) 
+* [Echo Knight Fighter](https://www.nexusmods.com/baldursgate3/mods/3939)
+* [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167) 
+* [UA6 Invoke Duplicity](https://www.nexusmods.com/baldursgate3/mods/5311) Trickery Clerics
+* [5e Horizon Walker - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/5442)
+
+### **Added:**
+
+* The entire [Elven Weaponry series of mods](https://www.nexusmods.com/baldursgate3/users/783163?tab=user+files) 
+* The entire [Rebalance Spells](https://www.nexusmods.com/baldursgate3/users/24609329?tab=user+files) series of mods
+* [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549) 
+* [Elixir Rebalance](https://www.nexusmods.com/baldursgate3/mods/5838)
+* [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706) 
+* [Druid Wildshape Viability](https://www.nexusmods.com/baldursgate3/mods/4366) 
+* [Druid Perfection](https://www.nexusmods.com/baldursgate3/mods/4939) 
+* [Druid Quality of Life](https://www.nexusmods.com/baldursgate3/mods/3214) 
+* [lokelani's lovely lads](https://www.nexusmods.com/baldursgate3/mods/5764) 
+* [Fancy noble gear](https://www.nexusmods.com/baldursgate3/mods/5397) 
+* [Bloodletter](https://www.nexusmods.com/baldursgate3/mods/5018)
+* [War Domain Improved](https://www.nexusmods.com/baldursgate3/mods/5736) 
+
+### **Added to Optional Mods:**
+
+* [JWL Crafting Framework](https://www.nexusmods.com/baldursgate3/mods/1624) & _"Tutorial Chest Injector"_.
+* [JWL Soul Smithing](https://www.nexusmods.com/baldursgate3/mods/1626)
+* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) _"JWL Soul Smithing Compat"_.
+
+### **Moved to DIQ Archive:**
+
+* [Druid Wild Shape Overhaul](https://www.nexusmods.com/baldursgate3/mods/1148) & _"RitualOnly"_.
+* [Enemies Enhanced (Honour)](https://www.nexusmods.com/baldursgate3/mods/5553) replaced by [Enemies Enhanced](https://www.nexusmods.com/baldursgate3/mods/2166) _"Honour Mode"_.
+
+### **Updated:**
+
+* [Boring Dyes](https://www.nexusmods.com/baldursgate3/mods/3444) 
+* [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) 
+* [Krayn's Head](https://www.nexusmods.com/baldursgate3/mods/3432) 
+* [Em's Custom Hair Pack 2](https://www.nexusmods.com/baldursgate3/mods/5611) 
+* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) 
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) 
+* [Aether's Better Loading Screens](https://www.nexusmods.com/baldursgate3/mods/757) 
+* [Zip's Heads](https://www.nexusmods.com/baldursgate3/mods/5357) 
+* [Baldur's Gate 3 Community Library](https://www.nexusmods.com/baldursgate3/mods/1333) 
+* [Compatibility Framework](https://www.nexusmods.com/baldursgate3/mods/1933) 
+* [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366)
+* [Silver's Hair Pack](https://www.nexusmods.com/baldursgate3/mods/5743) 
+* [Object Character Support](https://www.nexusmods.com/baldursgate3/mods/3940) 
+* [Scarlet Warlock](https://www.nexusmods.com/baldursgate3/mods/1462) 
+* [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) 
+* [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) 
+* [No Press Any Key Menu](https://www.nexusmods.com/baldursgate3/mods/745) 
+* [Better Containers](https://www.nexusmods.com/baldursgate3/mods/1416) 
+* [Better Target Info](https://www.nexusmods.com/baldursgate3/mods/3269) 
+* [Better Context Menu](https://www.nexusmods.com/baldursgate3/mods/3617) 
+* [Better Various Widgets](https://www.nexusmods.com/baldursgate3/mods/5291) 
+* [Slightly Better Dyeing](https://www.nexusmods.com/baldursgate3/mods/5673) 
+* [Better Maps All-In-One](https://www.nexusmods.com/baldursgate3/mods/2256) 
+* [Mizora and Neres Hairstyle](https://www.nexusmods.com/baldursgate3/mods/4057) 
+* [Companions - Old Shaders](https://www.nexusmods.com/baldursgate3/mods/4774) 
+* [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) 
+* [Tara](https://www.nexusmods.com/baldursgate3/mods/5742) 
+* [Straight Pigtails](https://www.nexusmods.com/baldursgate3/mods/5492) 
+* [Better Companion Cantrips](https://www.nexusmods.com/baldursgate3/mods/5644)
+
+---
+
+# **Revision 56 - Patch #5/Hotfix #15 Join the **[**Discord**](https://discord.com/invite/zjvbJshXuZ)** for troubleshooting assistance and bug reporting.**
+
+* **HOTFIX #16 IS OUT, PROCEED WITH CAUTION!** From limited testing things seem to be working fine, but I recommend sticking with Hotfix #15 until I release an update.
+* Hotfix #16 issue: [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
+* **REMINDER:** Patch #6 could be just around the corner, please disable auto-updates per the instructions. Do not update the game prior to a collection update being released to match the game version.
+* Fixed some buggy formatting in the instructions for Vortex. Information on optional mods can be read without causing a headache now.
+* Some mods were not set so to automatically be a replacer upon collection download, fixed that.
+
+### **Added:**
+
+* [Tara - Gale's Beloved Tressym](https://www.nexusmods.com/baldursgate3/mods/5742) 
+
+### **Added to Optional Mods:**
+
+* [Lethal AI Enemies](https://www.nexusmods.com/baldursgate3/mods/1465) Before installing: Drop difficulty down from Tactician to Balanced and save. Exit the game and install the mod, put the difficulty back up to Tactician.
+
+### **Note:**
+
+* Please refer to all changelogs past the one you are currently on when preparing to update.\
+  On Revision 51? Read changelogs for Revision 52 onward, not just the most recent.
+* Mods being made optional, which were previously in the main list does not imply that they are safe to remove mid playthrough.
+
+---
+
+# **Revision 55 - Patch #5/Hotfix #15 Join the **[**Discord**](https://discord.com/invite/zjvbJshXuZ)** for troubleshooting assistance and bug reporting.**
+
+* Optional mod info added to Vortex collection page.
+* I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
+  If you do not, at worst you may crash on loading your save. At best other issues may arise, or you simply won't have access to new features.
+
+### **Updated Class/Spell Mods:**
+
+* [Rogue Fencer Subclass](https://www.nexusmods.com/baldursgate3/mods/5170) 
+* [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) 
+* [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125) 
+* [Feats Extra FullGameReady](https://www.nexusmods.com/baldursgate3/mods/167) 
+* [5e Path of the Zealot - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/5587) 
+* [Echo Knight Fighter (and War Caster)](https://www.nexusmods.com/baldursgate3/mods/3939) 
+* [UA6 Invoke Duplicity](https://www.nexusmods.com/baldursgate3/mods/5311) 
+
+### **Added:**
+
+* [Slightly Better Dyeing (with all dye mods support)](https://www.nexusmods.com/baldursgate3/mods/5673) 
+* [Silver's Hair Pack](https://www.nexusmods.com/baldursgate3/mods/5743) 
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) _"Longer skirt for Authority Robe type B"_.
+* [Long Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5705) 
+* [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) _"Waypointfix"_.
+* [Kay's Hair Extensions](https://www.nexusmods.com/baldursgate3/mods/5006) 
+* [LVNDR's makeup and tattoo colours](https://www.nexusmods.com/baldursgate3/mods/5292) 
+* [Echo Knight Fighter (and War Caster)](https://www.nexusmods.com/baldursgate3/mods/3939) _"War Caster Support - Lenient"_.
+* [Githyanki Ridged Spots (Body and Face) Textures](https://www.nexusmods.com/baldursgate3/mods/5663) Multiple files.
+* [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194) all files. 2 of which were moved from [Lab's Boratory (Misc Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/329).
+* [Yield to Temptation - Tutorial Chest Anti-Cheat](https://www.nexusmods.com/baldursgate3/mods/4913) 
+* [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974) 
+* [Better Companion Cantrips](https://www.nexusmods.com/baldursgate3/mods/5644) 
+* [Plus UI - Books](https://www.nexusmods.com/baldursgate3/mods/5693) 
+
+### **Added to Optional Mods:**
+
+* [Wifi potions](https://www.nexusmods.com/baldursgate3/mods/5080) 
+* [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899) with _"Origins"_.
 
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
-
-gggggggg
-
----
+### **Moved to main list:**
 
-gggggggg
+* [NPC Eye Skin and Hair Colours for Tav](https://www.nexusmods.com/baldursgate3/mods/362) 
+* [P4 Custom Eye Colours](https://www.nexusmods.com/baldursgate3/mods/423) 
 
----
+### **Moved to Optional Mods:**
 
-gggggggg
+* [Teleport Party To You Spell](https://www.nexusmods.com/baldursgate3/mods/2149) and updated.
+* [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) 
+* [Customizable Auto Loot Aura](https://www.nexusmods.com/baldursgate3/mods/2342) 
+* [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922) with "Hide Appearance Ring".
 
----
+### **Updated:**
 
-gggggggg
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) 
+* [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) _"Default (PAK)"_.
+* [Mizora and Neres Hairstyle (plus Accessoires)](https://www.nexusmods.com/baldursgate3/mods/4057) 
+* [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366) _"Assets"_.
+* [Better Inventory UI (with Mark Books as Read support)](https://www.nexusmods.com/baldursgate3/mods/4597) both files.
+* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) 
+* [Ninja-to and Katana sets](https://www.nexusmods.com/baldursgate3/mods/2405) 
+* [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) _"CC Races.lsx"_.
+* [Better Various Widgets](https://www.nexusmods.com/baldursgate3/mods/5291) 
+* [VFX Library by Shivero](https://www.nexusmods.com/baldursgate3/mods/3888) 
+* [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648) 
+* [Database Cleaner](https://www.nexusmods.com/baldursgate3/mods/5612) 
+* [Citizen Outfits as Camp Clothes](https://www.nexusmods.com/baldursgate3/mods/4189) _"Dresses and Shirts Pack"_.
+* [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895) 
+* [Raphael's Outfit as Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/5326) 
+* [Icon and Race Patches for Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/3346) 
+* [HD Githyanki (and Lae'zel) Body Spot Textures](https://www.nexusmods.com/baldursgate3/mods/5506) 
 
 ---
 
-gggggggg
+# Revision 54 - **Patch #5/Hotfix #15 Join the **[**Discord**](https://discord.com/invite/zjvbJshXuZ)** for troubleshooting assistance and bug reporting.**
 
----
+* **If you're on Revision 52 or older please read all changelogs before attempting to update**, per the updating instructions.
+* Many mods from the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) are no longer included in the load order. Please refer to older load orders for correct placements, if you are using these mods for any reason. Only **Bag of Camper's Inventories** is unable to be removed mid-game, and is still present in the LO along with [Bags Bags Bags](https://www.nexusmods.com/baldursgate3/mods/880).
+* [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429) May show as missing upon loading, don't worry about it!
+* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) Is now 2 files, and compatible with [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398). Please continue using [Vanilla Weapon overhaul](https://www.nexusmods.com/baldursgate3/mods/3114) as needed instead, refer to Revision 53 changelog for information on that.
+* I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
+  If you do not, at worst you may crash on loading your save. At best other issues may arise, or you simply won't have access to new features.
 
-gggggggg
-
----
+### **Respec:**
 
-gggggggg
+* Champion Fighters due to [Champion Revised](https://www.nexusmods.com/baldursgate3/mods/3244) being added.
+* Maybe Blood Hunters too because of [Blood Hunter Expanded (Profane Soul)](https://www.nexusmods.com/baldursgate3/mods/5527) being added.
 
----
+### **Added:**
 
-gggggggg
+* [Plus UI - High Resolution Icons](https://www.nexusmods.com/baldursgate3/mods/5631) **Leave out of the load order!**
+* [5e Horizon Walker - Ranger Subclasss](https://www.nexusmods.com/baldursgate3/mods/5442) with _"HorizonWalker5e_DrKGF.zip"_ patch.
+* [5e Path of the Zealot - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/5587) 
+* [5e Arcane Archer - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/4769) This one builds upon the already included Arcane Archer, for now I decided to keep both. **Let me know which you prefer if you play this subclass!**
+* [Blood Hunter Expanded (Profane Soul)](https://www.nexusmods.com/baldursgate3/mods/5527) 
+* [Tal'Dorei Blood Magic - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/5328) 
+* [Champion Revised](https://www.nexusmods.com/baldursgate3/mods/3244) rebalance for Champion Fighter.
+* [Wyll's True Bloodstone Eye](https://www.nexusmods.com/baldursgate3/mods/5636) 
+* [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485) _"Unarmored Patch"_.
+* [Em's Custom Hair Pack 2](https://www.nexusmods.com/baldursgate3/mods/5611) 
+* [Hairstyles from the continent](https://www.nexusmods.com/baldursgate3/mods/5579) 
+* [P4 Hair Emporium (Autosnapping Hairs)](https://www.nexusmods.com/baldursgate3/mods/354) 
+* [Database Cleaner](https://www.nexusmods.com/baldursgate3/mods/5612) Cleans up garbage data leftover from destroyed summons to decrease load times. First load(s) with this mod may be slow.
+* [Companions - Old Shaders](https://www.nexusmods.com/baldursgate3/mods/4774) both main files.
 
----
+### **Added to Optional Mods:**
 
-gggggggg
+* [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) It was briefly removed, but is now fully compatible. Restoring the option to have [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376)'s armor type movement speed reductions.
 
----
+### **Moved to DIQ Archive:**
 
-gggggggg
+* [Plus UI](https://www.nexusmods.com/baldursgate3/mods/4273) _"High Resolution Icons Lite"_. Redundant. 
+* [Landscaping Options](https://www.nexusmods.com/baldursgate3/mods/3847) Caused seam/texture issues.
+* [Basket Equipment to Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/744) Couldn't transmog cloaks.
 
----
+### **Updated:**
 
-gggggggg
+* [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429) 
+* [Krayn's Head](https://www.nexusmods.com/baldursgate3/mods/3432) 
+* [Zip's Heads](https://www.nexusmods.com/baldursgate3/mods/5357) 
+* [Ranger's Leather Armor](https://www.nexusmods.com/baldursgate3/mods/5590) 
+* [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485) 
+* [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) 
+* [Plus UI](https://www.nexusmods.com/baldursgate3/mods/4273) 
+* [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) 
+* [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) 
+* [Scruffy Wyll](https://www.nexusmods.com/baldursgate3/mods/4292) 
+* [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213) 
+* [Icon and Race Patches for Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/3346) 
 
 ---
 
-gggggggg
+# Revision 53 -
 
 ---
 
-gggggggg
+# Revision 52 -
 
 ---
 
-gggggggg
+# Revision 51 -
 
 ---
 
-gggggggg
+# Revision 50 -
 
 ---
 
-gggggggg
+# Revision 49 -
 
 ---
 
-gggggggg
+# Revision 48 -
 
 ---
 
-gggggggg
+# Revision 47 -
 
 ---
 
-gggggggg
+# Revision 46 -
 
 ---
 
-gggggggg
+# Revision 45 -
 
 ---
 
-gggggggg
+# Revision 44 -
 
 ---
 
-gggggggg
+# Revision 43 -
 
 ---
 
-gggggggg
+# Revision 42 -
 
 ---
 
-gggggggg
+# Revision 41 -
 
 ---
 
-gggggggg
+# Revision 40 -
 
 ---
 
-gggggggg
+# Revision 39 -
 
 ---
 
-gggggggg
+# Revision 38 -
 
 ---
 
-gggggggg
+# Revision 37 -
 
 ---
 
-gggggggg
+# Revision 36 -
 
 ---
 
-gggggggg
+# Revision 35 -
 
 ---
 
-gggggggg
+# Revision 34 -
 
 ---
 
-gggggggg
+# Revision 33 -
 
 ---
 
-gggggggg
+# Revision 32 -
 
 ---
 
-gggggggg
+# Revision 31 -
 
 ---
 
-gggggggg
+# Revision 30 -
 
 ---
 
-gggggggg
+# Revision 29 -
 
 ---
 
-gggggggg
+# Revision 28 -
 
 ---
 
-gggggggg
+# Revision 27 -
 
 ---
 
-gggggggg
+# Revision 26 -
 
 ---
 
-gggggggg
+# Revision 25 -
 
 ---
 
-gggggggg
+# Revision 24 -
 
 ---
 
-gggggggg
+# Revision 23 -
 
 ---
 
-gggggggg
+# Revision 22 -
 
 ---
 
-gggggggg
+# Revision 21 -
 
 ---
 
-gggggggg
+# Revision 20 -
 
 ---
 
-gggggggg
+# Revision 19 -
 
 ---
 
-gggggggg
+# Revision 18 -
 
 ---
 
-gggggggg
+# Revision 17 -
 
 ---
 
-gggggggg
+# Revision 16 -
 
 ---
 
-gggggggg
+# Revision 15 -
 
 ---
 
-gggggggg
+# Revision 14 -
 
 ---
 
-gggggggg
+# Revision 13 -
 
 ---
 
-gggggggg
+# Revision 12 -
 
 ---
 
-gggggggg
+# Revision 11 -
 
 ---
 
-gggggggg
+# Revision 10 -
 
 ---
 
-gggggggg
+# Revision 9 -
 
 ---
 
-gggggggg
+# Revision 8 -
 
 ---
 
-gggggggg
+# Revision 7 -
 
 ---
 
-gggggggg
+# Revision 6 -
 
 ---
 
-gggggggg
+# Revision 5 -
 
 ---
 
-gggggggg
+# Revision 4 -
 
 ---
 
-gggggggg
+# Revision 3 -
 
 ---
 
