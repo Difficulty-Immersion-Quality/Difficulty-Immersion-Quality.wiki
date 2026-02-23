@@ -23,7 +23,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 </th>
 <th>
 
-[Wabbajack: Load Order ](https://loadorderlibrary.com/lists/difficulty-immersion-quality)
+[Wabbajack: Load Order](https://loadorderlibrary.com/lists/difficulty-immersion-quality)
 </th>
 </tr>
 </table>
