@@ -1,5 +1,5 @@
 ---
-title: Home
+title: "\U0001F3D8️ Home"
 ---
 ![](https://i.postimg.cc/Y0yWt3PJ/Overview.png)
 
