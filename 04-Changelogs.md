@@ -26,7 +26,7 @@ Further information:
 
 # Revision 135 - **🔥Patch #7/Hotfix #28 - Final Patch #7 Update.🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -329,9 +329,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 134 - :fire: Patch #7/Hotfix #28 - Preparations for Patch #8. :fire:**
+# **Revision 134 - 🔥 Patch #7/Hotfix #28 - Preparations for Patch #8. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -346,7 +346,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * Read archive changelog!
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [HD Hair and Beards v2.0.0 (Patch 7 Update)](https://www.nexusmods.com/baldursgate3/mods/3496)
 * [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496) _VSCrew XP Enabled_.
@@ -402,9 +402,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 133 - :fire: Patch #7/Hotfix #28 - I have dreams about VS Code now. :fire:**
+# **Revision 133 - 🔥 Patch #7/Hotfix #28 - I have dreams about VS Code now. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -425,7 +425,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * Read archive changelog!
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Ultimate NPC Stat Overhaul](https://www.nexusmods.com/baldursgate3/mods/15535) Now officially released on its own page!
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481)
@@ -440,7 +440,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Markoheshkir Expanded](https://www.nexusmods.com/baldursgate3/mods/15396)
 * [Ziphop - Teleport My Characters](https://www.nexusmods.com/baldursgate3/mods/15407)
 
-### **Added to Optional: :100:**
+### **Added to Optional: 💯**
 
 * [Skull and Bones Body Tattoos](https://www.nexusmods.com/baldursgate3/mods/15533)
 
@@ -491,9 +491,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 132 - :fire: Patch #7/Hotfix #28 - LOTS OF IN HOUSE GOODNESS! HOME MADE TASTES THE BEST! :fire:**
+# **Revision 132 - 🔥 Patch #7/Hotfix #28 - LOTS OF IN HOUSE GOODNESS! HOME MADE TASTES THE BEST!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -515,7 +515,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 * Read archive changelog!
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _Ultimate NPC Stat Overhaul test drive pre-release_.
 * [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) Added _Injuries - JWL Discordant Instruments Patch_.
@@ -570,9 +570,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 131 - :fire: Patch #7/Hotfix #28 - New Game Required + A Big Mod Release! :fire:**
+# **Revision 131 - 🔥 Patch #7/Hotfix #28 - New Game Required + A Big Mod Release!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 * Had to use screenshots this time because there's no way it all fits.
@@ -587,7 +587,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * View the archive for further information on removals and replacements.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) \< ENDORSE! VOTE!
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717)
@@ -617,7 +617,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Raphael Bed Story](https://www.nexusmods.com/baldursgate3/mods/14695)
 * [Comfortable Sleep by Doya Solutions](https://www.nexusmods.com/baldursgate3/mods/14726)
 
-### **Added to optional mods: :100:**
+### **Added to optional mods: 💯**
 
 * [Countdown to Ceremorphosis](https://www.nexusmods.com/baldursgate3/mods/14672) Not the sort of mod you want to play with accidentally, challenge mode mod, read about optionals before installing.
 * [Mari's tattoo](https://www.nexusmods.com/baldursgate3/mods/3744)
@@ -643,9 +643,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 130 - :fire: Patch #7/Hotfix #28 - A Good Layer of Polish! :fire:**
+# **Revision 130 - 🔥 Patch #7/Hotfix #28 - A Good Layer of Polish!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -660,11 +660,11 @@ It's recommended to respec characters making use of the following mods into leve
 
 * Nothing of consequence.
 
-### **Moved to optional mods: :100:**
+### **Moved to optional mods: 💯**
 
 * [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) _Standalone AI_. Less crash reports for me, yay!
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Attunement (And Rarity Limits)](https://www.nexusmods.com/baldursgate3/mods/14576)
 * [Veil and Venom - Rogue Equipment](https://www.nexusmods.com/baldursgate3/mods/14586)
@@ -710,9 +710,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 129 -** :fire: **Patch #7/Hotfix #28 - New Year Maintenance! :fire:**
+# **Revision 129 -** 🔥**Patch #7/Hotfix #28 - New Year Maintenance!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -726,11 +726,11 @@ It's recommended to respec characters making use of the following mods into leve
 * Please read archive changelog for important removals.
 * [Ajax's Degreaser](https://www.nexusmods.com/baldursgate3/mods/14194) Gotta hit this with [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) prior to updating.
 
-### **Moved to optional mods: :100:**
+### **Moved to optional mods: 💯**
 
 * [All Players In Dialogue](https://www.nexusmods.com/baldursgate3/mods/14330) Also updated it, no longer need to wait for other players to be out of the trade window.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Darts](https://www.nexusmods.com/baldursgate3/mods/10866)
 * [The Berserker Set - On the Edge of Death](https://www.nexusmods.com/baldursgate3/mods/14428)
@@ -743,7 +743,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Gale and His Netherese Orb - A Magical Appetite](https://www.nexusmods.com/baldursgate3/mods/14442)
 * [Origin Class Selection Unlocker](https://www.nexusmods.com/baldursgate3/mods/14454)
 
-### **Added to optional mods: :100:**
+### **Added to optional mods: 💯**
 
 * [Less Crowd Characters](https://www.nexusmods.com/baldursgate3/mods/9746) _None_. Can help performance.
 
@@ -781,9 +781,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 128 - :fire: Patch #7/Hotfix #28 - Merry Christmas! :fire:**
+# **Revision 128 - 🔥 Patch #7/Hotfix #28 - Merry Christmas!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -796,7 +796,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * Please read archive changelog for important removals.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Christmas Dice Set](https://www.nexusmods.com/baldursgate3/mods/14335)
 * [Goon's Companion Protection](https://www.nexusmods.com/baldursgate3/mods/14396)
@@ -824,7 +824,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Immersive Infernal Robe](https://www.nexusmods.com/baldursgate3/mods/14235)
 * [Barrel Tweaks](https://www.nexusmods.com/baldursgate3/mods/14394)
 
-### **Added optional mods: :100:**
+### **Added optional mods: 💯**
 
 * [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) _UW_.
 * [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) _UW_.\
@@ -864,9 +864,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 127 -** :fire: **Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended P.2.:fire:**
+# **Revision 127 -** 🔥**Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended P.2. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -883,9 +883,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 126 - :fire: Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended. :fire:**
+# **Revision 126 - 🔥 Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -908,7 +908,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Master's Cloaks](https://www.nexusmods.com/baldursgate3/mods/3537)
 * [Ancient Armoury](https://www.nexusmods.com/baldursgate3/mods/7771)
 
-### **Added:** :100:
+### **Added:** 💯
 
 * [Song and Steel - Bard Equipment](https://www.nexusmods.com/baldursgate3/mods/14078)
 * [Frostbite Blade](https://www.nexusmods.com/baldursgate3/mods/1188)
@@ -965,9 +965,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 126 - :fire: Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended. :fire:**
+# **Revision 126 - 🔥 Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -990,7 +990,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Master's Cloaks](https://www.nexusmods.com/baldursgate3/mods/3537)
 * [Ancient Armoury](https://www.nexusmods.com/baldursgate3/mods/7771)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Song and Steel - Bard Equipment](https://www.nexusmods.com/baldursgate3/mods/14078)
 * [Frostbite Blade](https://www.nexusmods.com/baldursgate3/mods/1188)
@@ -1047,9 +1047,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 125 - :fire: Patch #7/Hotfix #28 - Maintenance again. :fire:**
+# **Revision 125 - 🔥 Patch #7/Hotfix #28 - Maintenance again. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1074,7 +1074,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Minthara's Haircut](https://www.nexusmods.com/baldursgate3/mods/7544)
 * [Alt Lae'zelhawk - Hair Replacer](https://www.nexusmods.com/baldursgate3/mods/6409)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [5e Fey Wanderer - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/13959)
 * [The Guardian - A Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/13998)
@@ -1143,9 +1143,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 124 - :fire: Patch #7/Hotfix #28 - Maintenance. :fire:**
+# **Revision 124 - 🔥 Patch #7/Hotfix #28 - Maintenance. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1164,7 +1164,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * [Siggi's Tav Voice 8 Dark Urge Point-and-Click Dialogue Fixer](https://www.nexusmods.com/baldursgate3/mods/9499)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Features from DnD 5E Spelljammer](https://www.nexusmods.com/baldursgate3/mods/13195)
 * [Fade's Equipment Distribution (FED)](https://www.nexusmods.com/baldursgate3/mods/13824)
@@ -1232,9 +1232,9 @@ Refer to Revision 124.
 
 ---
 
-# **Revision 122 - :fire: Patch #7/Hotfix #28 - Collection gets gooderer. :fire:**
+# **Revision 122 - 🔥 Patch #7/Hotfix #28 - Collection gets gooderer. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1257,7 +1257,7 @@ Refer to Revision 124.
 * [Homebrew Spells](https://www.nexusmods.com/baldursgate3/mods/473)
 * [Homebrew Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/8003)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Bonk Enhanced - Knocked Out Failsafe - Non-Lethal Attacks and Damage Overhaul](https://www.nexusmods.com/baldursgate3/mods/13727) I spent way too long making this, enjoy.
 * [Amonkhet - Ambition Domain - Cleric Subclass](https://www.nexusmods.com/baldursgate3/mods/8734)
@@ -1319,9 +1319,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 121 - :fire: Patch #7/Hotfix #28 - Actually tested and fixed patches this time.:fire:**
+# **Revision 121 - 🔥 Patch #7/Hotfix #28 - Actually tested and fixed patches this time. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1354,7 +1354,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Illithid Powers Overhaul 2](https://www.nexusmods.com/baldursgate3/mods/5105)
 * [Witch Knight - Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/7984)
@@ -1384,9 +1384,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 120 - :fire: Patch #7/Hotfix #28 - Many fixes, and a small break for me.:fire:**
+# **Revision 120 - 🔥 Patch #7/Hotfix #28 - Many fixes, and a small break for me. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1404,7 +1404,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Celestial Warlock](https://www.nexusmods.com/baldursgate3/mods/1567)
 * [Infestation - 5e cantrip](https://www.nexusmods.com/baldursgate3/mods/6631)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [AOE Status Fixer](https://www.nexusmods.com/baldursgate3/mods/8461)
 * [True Darkness - 5e RAW](https://www.nexusmods.com/baldursgate3/mods/13542)
@@ -1419,7 +1419,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Manifest Domination - Bypass the 25 DC Ending Check](https://www.nexusmods.com/baldursgate3/mods/13454)
 * [Clean and Furnished Camp - Rivington (Farm) - Act III](https://www.nexusmods.com/baldursgate3/mods/13588)
 
-### **Added to optional mods: :100:**
+### **Added to optional mods: 💯**
 
 * [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) x900
 * [OIO - Overexplained Interaction Options - DCs Approvals and Flags in Dialogues](https://www.nexusmods.com/baldursgate3/mods/2631)
@@ -1447,9 +1447,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 119 - :fire: Patch #7/Hotfix #28 - I have no free time because of you nerds.:fire:**
+# **Revision 119 - 🔥 Patch #7/Hotfix #28 - I have no free time because of you nerds. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1469,7 +1469,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Unique Tav Gith Spots](https://www.nexusmods.com/baldursgate3/mods/5333)
 * [Normal Movement for Smalls](https://www.nexusmods.com/baldursgate3/mods/6275) for [Full Movement for Short Races](https://www.nexusmods.com/baldursgate3/mods/1365)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Reaction Points on Hotbar](https://www.nexusmods.com/baldursgate3/mods/13455)
 * [Lich Feats](https://www.nexusmods.com/baldursgate3/mods/13540)
@@ -1525,9 +1525,9 @@ Cooked update, accidental duplicate file. Refer to 119.
 
 ---
 
-# **Revision 117 - :fire: Patch #7/Hotfix #28 - RIP Bugs We Out Here Patch Maxxing, Gyatt!:fire:**
+# **Revision 117 - 🔥 Patch #7/Hotfix #28 - RIP Bugs We Out Here Patch Maxxing, Gyatt! 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1542,7 +1542,7 @@ Cooked update, accidental duplicate file. Refer to 119.
 
 * [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) _- - X100 Increase - -_.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Extra Attack for Rogue](https://www.nexusmods.com/baldursgate3/mods/4036)
 * [College of Cantors - Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/11330)
@@ -1585,9 +1585,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 116 - :fire: Patch #7/Hotfix #28 - Looks like class icons are back on the menu boys! :fire:**
+# **Revision 116 - 🔥 Patch #7/Hotfix #28 - Looks like class icons are back on the menu boys!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1603,7 +1603,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * [Kay's Hair Mod](https://www.nexusmods.com/baldursgate3/mods/4023)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Long Rest Bugfix](https://www.nexusmods.com/baldursgate3/mods/1706)
 * [Owlbear Cub Permanent Aggression Fix on Honor Ruleset](https://www.nexusmods.com/baldursgate3/mods/13220)
@@ -1659,9 +1659,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 115 - :fire: Patch #7/Hotfix #28 - Slaying bugs no cap on the stack. :fire:**
+# **Revision 115 - 🔥 Patch #7/Hotfix #28 - Slaying bugs no cap on the stack. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1679,7 +1679,7 @@ The following are redundant and not harmful to remove.
 * [Shadowheart Idol of Shar Kiss Bug Fix](https://www.nexusmods.com/baldursgate3/mods/7396)
 * [Wyll's Good Manners](https://www.nexusmods.com/baldursgate3/mods/12984)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Swap Places Common Action](https://www.nexusmods.com/baldursgate3/mods/13120)
 * [Slightly Deadlier Slayer](https://www.nexusmods.com/baldursgate3/mods/4990)
@@ -1727,9 +1727,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 114 - :fire: Patch #7/Hotfix #27 - One Year of DIQ Fixer Upper! :fire:**
+# **Revision 114 - 🔥 Patch #7/Hotfix #27 - One Year of DIQ Fixer Upper!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1748,7 +1748,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200) I'll add it back when SE v21 is the public release, y'all don't need it.
 * [Wyll Greeting Fix](https://www.nexusmods.com/baldursgate3/mods/12845) Removed in favour of [Wyll's Good Manners](https://www.nexusmods.com/baldursgate3/mods/12984).
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) This mod is a bit of a subjective choice, I like a lot of what it does but I will look at patching out the Selunite romance restrictions. Please just disable the mod in Vortex if this would interrupt a playthrough's flags or if you are into polyamory and shiz. It also makes [Shadowheart Idol of Shar Kiss Bug Fix](https://www.nexusmods.com/baldursgate3/mods/7396) redundant, which is still included whoopsy.
 * [Wyll's Good Manners](https://www.nexusmods.com/baldursgate3/mods/12984)
@@ -1771,9 +1771,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 113 - :fire: Patch #7/Hotfix #27 - Celebrating 1 Year of DIQ! :fire:**
+# **Revision 113 - 🔥 Patch #7/Hotfix #27 - Celebrating 1 Year of DIQ!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1791,7 +1791,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * View the archive.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [5e Way of the Drunken Master - Monk Subclass](https://www.nexusmods.com/baldursgate3/mods/12752)
 * [5e Brute - Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/12910)
@@ -1812,7 +1812,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)
 * [The Great Goon Library](https://www.nexusmods.com/baldursgate3/mods/12932)
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [Injuries](https://www.nexusmods.com/baldursgate3/mods/12911)
 * [Lemons Makeup \_DragonBorn UTAV Edition](https://www.nexusmods.com/baldursgate3/mods/12980)
@@ -1876,9 +1876,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 112 - :fire: Patch #7/Hotfix #26 - THIS IS A TEST BUILD - Part 5! :fire:**
+# **Revision 112 - 🔥 Patch #7/Hotfix #26 - THIS IS A TEST BUILD - Part 5!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -1896,7 +1896,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * View the archive.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Dark Urge Banter Dialogue Fixes](https://www.nexusmods.com/baldursgate3/mods/12683)
 * [Siggi's Tav Voice 8 Dark Urge Point-and-Click Dialogue Fixer](https://www.nexusmods.com/baldursgate3/mods/9499)
@@ -1918,7 +1918,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Alt Lae'zelhawk - Hair Replacer](https://www.nexusmods.com/baldursgate3/mods/6409)
 * [P4 Horn Makeup Lip and Tattoo Colours (Custom and Vanilla)](https://www.nexusmods.com/baldursgate3/mods/340) _Vanilla CC Colours for All Sections_.
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [BG3 Texture Upscale Project (BG3TUP)](https://www.nexusmods.com/baldursgate3/mods/12402)
 * [HD Hair and Beards for Patch 7](https://www.nexusmods.com/baldursgate3/mods/12620)
@@ -1982,9 +1982,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **111 - :fire: Patch #7/Hotfix #26 - THIS IS A TEST BUILD - Part 4! :fire:**
+# **111 - 🔥 Patch #7/Hotfix #26 - THIS IS A TEST BUILD - Part 4!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2005,7 +2005,7 @@ The following mods are not safe to remove mid-playthrough:
 * [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743)\
   Honour rules are now selectable in the custom difficulty options.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Preemptively Label Containers](https://www.nexusmods.com/baldursgate3/mods/6313)
 * [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200)
@@ -2057,9 +2057,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **110 - :fire: Patch #7 - THIS IS A TEST BUILD - Part 3! :fire:**
+# **110 - 🔥 Patch #7 - THIS IS A TEST BUILD - Part 3!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2085,7 +2085,7 @@ The following mods are not safe to remove mid-playthrough:
 * [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763) _Your Favourite Knife - Kressa's Keepsake_ & _Your Favourite Knife_.\
   **NOTE:** You could use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for _Your Favourite Knife_ however until this revision (1.4.0 of MU) [Circle of the Shepherd Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/8515) stopped it from working.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) + _MMM Zero Exp_.
 * [Darker Underdark](https://www.nexusmods.com/baldursgate3/mods/12237) \
@@ -2132,9 +2132,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 109 - :fire: Patch #7 - THIS IS A TEST BUILD - Part 2! :fire:**
+# **Revision 109 - 🔥 Patch #7 - THIS IS A TEST BUILD - Part 2!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2193,7 +2193,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * Many files, view the archive changelog.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Features from DnD 5E Planescape](https://www.nexusmods.com/baldursgate3/mods/12096)
 * [Beast and Bow - Ranger Equipment](https://www.nexusmods.com/baldursgate3/mods/12016)
@@ -2220,9 +2220,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 108 - :fire: Patch #7 - THIS IS A TEST BUILD! :fire:**
+# **Revision 108 - 🔥 Patch #7 - THIS IS A TEST BUILD!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2318,9 +2318,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 107 - :fire: Patch #6/Hotfix #25 - Last Stable Hotfix #25 Collection Update! :fire:**
+# **Revision 107 - 🔥 Patch #6/Hotfix #25 - Last Stable Hotfix #25 Collection Update!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2361,7 +2361,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * [Solar - Body 2 Male Head Preset](https://www.nexusmods.com/baldursgate3/mods/4442)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Magical Musical Instruments (for Bards etc.) (Dye Support)](https://www.nexusmods.com/baldursgate3/mods/9238) _BS-InstrumentDyeSupport (Standalone)_.
 
@@ -2383,9 +2383,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 106 - :fire: Patch #6/Hotfix #25 - Hunting Bugs to Bugstinction! :fire:**
+# **Revision 106 - 🔥 Patch #6/Hotfix #25 - Hunting Bugs to Bugstinction!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2419,7 +2419,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [New CC Head Presets](https://www.nexusmods.com/baldursgate3/mods/6152)
 * [Loiru - Custom Heads for Males](https://www.nexusmods.com/baldursgate3/mods/4161)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Orin's True Bossfight](https://www.nexusmods.com/baldursgate3/mods/4107)
 * [Savage Attacker Variants - Unarmed Spell Ranged and Thrown Attacks](https://www.nexusmods.com/baldursgate3/mods/11834)
@@ -2437,7 +2437,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Companions - Old Shaders](https://www.nexusmods.com/baldursgate3/mods/4774) + _Textures_. Back from Archive.
 * [Action Resource Passives](https://www.nexusmods.com/baldursgate3/mods/8913)
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [NPC Scanner for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/11726)
 * [Automatic Inventory Manager](https://www.nexusmods.com/baldursgate3/mods/6163) Not properly tested, don't download without intent to test and configure.
@@ -2462,9 +2462,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 105 - :fire: Patch #6/Hotfix #25 - Wee Fixer Upper.:fire:**
+# **Revision 105 - 🔥 Patch #6/Hotfix #25 - Wee Fixer Upper. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2487,12 +2487,12 @@ It's recommended to respec characters making use of the following mods into leve
 
 * [Do Not Attack the Ground - Prevent accidental attacks on the ground](https://www.nexusmods.com/baldursgate3/mods/10445) Removed because sometimes you might actually want to target the ground.
 
-### **Moved to Optional Mods: :100:**
+### **Moved to Optional Mods: 💯**
 
 * [E-Cores Excluder](https://www.nexusmods.com/baldursgate3/mods/11060) This very niche mod should have been optional but has been in the main list for 3 weeks, sorry lol.\
   Please remove it if you aren't the edge case where it may actually be desirable.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Animate Dead Plus Plus](https://www.nexusmods.com/baldursgate3/mods/642) _Undead Automation SE_.
 
@@ -2502,9 +2502,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 104 - :fire: Patch #6/Hotfix #25 - Wee Restructuring & Fixes.:fire:**
+# **Revision 104 - 🔥 Patch #6/Hotfix #25 - Wee Restructuring & Fixes. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2526,18 +2526,18 @@ It's recommended to respec characters making use of the following mods into leve
 
 * [Trashcan](https://www.nexusmods.com/baldursgate3/mods/2974) Use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove it from your save.
 
-### **Moved to **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)**::man_mage_light_skin_tone:**
+### **Moved to **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)**: :man_mage_light_skin_tone:**
 
 * Basically all of [Kharneth](https://next.nexusmods.com/profile/kharneth/mods?gameId=3474)'s mods (Elven Weaponry etc.) are being moved. You will need this addon collection for existing saves, otherwise use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove them all. (Transmogged items will not be uninstalled properly.)
 
-### **Moved to Optional Mods: :100:**
+### **Moved to Optional Mods: 💯**
 
 * [Valkrana's Spellbook - 12 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) _Revert Glow-in-the-Dark VFX_.
 * [Myky's Makeup and Tattoos](https://www.nexusmods.com/baldursgate3/mods/11280) \\
   - _Myky's Makeup and Tattoos - Unique Tav_\\
   - _Myky's Makeup (Stubble) - Unique Tav_.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Invisibiilty Counters Counterspell](https://www.nexusmods.com/baldursgate3/mods/11613) Noice.
 * [Randomized Equipment Loot v3](https://www.nexusmods.com/baldursgate3/mods/6326) _ANCIENT_. We've got a little bit of random loot action now too, with [Paramonov95](https://www.nexusmods.com/baldursgate3/users/38114410)'s [REL](https://www.nexusmods.com/baldursgate3/mods/6326) powered gear mods.
@@ -2548,7 +2548,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Minthara's Haircut](https://www.nexusmods.com/baldursgate3/mods/7544) Edit her in the mirror if you don't like it, I think she looks based and Lolth-Sworn pilled.
 * [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) Yeah I forgot the main file lol, the files for Cazador and Aylin will now work.
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [Champions of Faerun](https://www.nexusmods.com/baldursgate3/mods/11485) We needed more difficulty mods right?
 
@@ -2569,9 +2569,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 103 - :fire: Patch #6/Hotfix #25 - Maintenance.:fire:**
+# **Revision 103 - 🔥 Patch #6/Hotfix #25 - Maintenance. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2603,7 +2603,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * Stuff, read archive changelog.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [5e Psi Warrior - Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/11413)
 * [Sneak Attack Reactions with Greater Invisibility](https://www.nexusmods.com/baldursgate3/mods/11343)
@@ -2621,7 +2621,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Veenab Spells](https://www.nexusmods.com/baldursgate3/mods/11461)
 * [Gortash's Matching Boots - Fix His Clown-Red Faux Pas](https://www.nexusmods.com/baldursgate3/mods/11563)
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [Valkrana's Spellbook - 12 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) _Revert Glow-in-the-Dark VFX_.
 * [Harder Bosses on Tactician Difficulty](https://www.nexusmods.com/baldursgate3/mods/10370) \\
@@ -2667,9 +2667,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 102 - :fire: Patch #6/Hotfix #25 - Love is in the air.:fire:**
+# **Revision 102 - 🔥 Patch #6/Hotfix #25 - Love is in the air. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2693,7 +2693,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [5e Banneret (Purple Dragon Knight) - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/5210)
 * [5e Arcane Archer - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/4769)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Gale's High Hall Kiss Fix](https://www.nexusmods.com/baldursgate3/mods/9823)
 * [Epilogue Kisses For Wyll](https://www.nexusmods.com/baldursgate3/mods/9550)
@@ -2715,7 +2715,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [Shadowheart Idol of Shar Kiss Bug Fix](https://www.nexusmods.com/baldursgate3/mods/7396)
 * [Minthara Romance Scene - Fixes and Changes](https://www.nexusmods.com/baldursgate3/mods/8411)
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [E-Cores Excluder](https://www.nexusmods.com/baldursgate3/mods/11060) For lower end/older CPUs and laptops.
 
@@ -2738,9 +2738,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 101 - :fire: Patch #6/Hotfix #25 - Where'd My Weekend Go?:fire:**
+# **Revision 101 - 🔥 Patch #6/Hotfix #25 - Where'd My Weekend Go? 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2771,7 +2771,7 @@ It's recommended to respec characters making use of the following mods into leve
 * 5e Path of the Zealot - Barbarian
 * 5e Path of the Giant - Barbarian
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Expansion](https://www.nexusmods.com/baldursgate3/mods/279) + _Expansion XP_.
 * [Warlock Spell List Fixer](https://www.nexusmods.com/baldursgate3/mods/11239)
@@ -2837,9 +2837,9 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 100 - :fire: Patch #6/Hotfix #25 - Overdue Maintenance.:fire:**
+# **Revision 100 - 🔥 Patch #6/Hotfix #25 - Overdue Maintenance. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -2868,7 +2868,7 @@ It's recommended to respec characters making use of the following mods into leve
 * [5e Path of the Beast - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/6404)
 * [5e Horizon Walker - Ranger Subclasss](https://www.nexusmods.com/baldursgate3/mods/5442)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922)
 * [Fix Stragglers](https://www.nexusmods.com/baldursgate3/mods/10795)
@@ -2934,7 +2934,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# **Revision 99 - :fire: Patch #6/Hotfix #25 - Holy Moly. :fire:**
+# **Revision 99 - 🔥 Patch #6/Hotfix #25 - Holy Moly. 🔥**
 
 ---
 
@@ -2966,7 +2966,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * Stuff, read archive changelog.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Additional Enemies Extended](https://www.nexusmods.com/baldursgate3/mods/7740) (just the no XP file)
 * [Power Hunger - Story Buffs Enhanced](https://www.nexusmods.com/baldursgate3/mods/3989) + _Hag Hair Choice_.
@@ -2987,7 +2987,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [Astralities' Sublime Skintones](https://www.nexusmods.com/baldursgate3/mods/8534)
 * [AahzLib](https://www.nexusmods.com/baldursgate3/mods/9832)
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [Additional Enemies Extended](https://www.nexusmods.com/baldursgate3/mods/7740) More encounters if you dare! Cannot be removed mid playthrough, unwise to add mid playthrough too.
 * [More buffs on Tactician Difficulty](https://www.nexusmods.com/baldursgate3/mods/10370) _No AC_.
@@ -3026,9 +3026,9 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# **Revision 98 -:fire: Patch #6/Hotfix #25 - RIP Mimics, hopefully just temporarily. :fire:**
+# **Revision 98 -🔥 Patch #6/Hotfix #25 - RIP Mimics, hopefully just temporarily. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3059,7 +3059,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [More Mimics](https://www.nexusmods.com/baldursgate3/mods/10025) Unfortunately performance and stability issues seem to lead back to this mod, hopefully resolvable so it can be brought back!\
   **EDIT:** The latest update should have resolved these issues, feel free to take it for a test drive and let me know how it goes. I recommend setting the spawn chance to 5% at a maximum.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340) A Goon original, please don't fail to let me know how much you hate it.
 * [Hexcraft - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/10196)
@@ -3074,9 +3074,9 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# **Revision 97 - :fire: Patch #6/Hotfix #25 - Many bug fixes and stuff. :fire:**
+# **Revision 97 - 🔥 Patch #6/Hotfix #25 - Many bug fixes and stuff. 🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3107,7 +3107,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * [Sorcerer Subclass - The Bladeweaver](https://www.nexusmods.com/baldursgate3/mods/4198)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [More Mimics](https://www.nexusmods.com/baldursgate3/mods/10025)
 * [Multiclass Preferred Casting Ability Fix](https://www.nexusmods.com/baldursgate3/mods/10209)
@@ -3124,7 +3124,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [Githyanki Ridged Spots (Body and Face) OVERHAUL](https://www.nexusmods.com/baldursgate3/mods/9058) _Unique Tav_.
 * [Critical Miss Has Consequences](https://www.nexusmods.com/baldursgate3/mods/1883)
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [Unique Tav Gith Spots](https://www.nexusmods.com/baldursgate3/mods/5333) Makeup for Gith players.
 * [Magic Mirror Menu (MMM)](https://www.nexusmods.com/baldursgate3/mods/7258) _Default Body Tattoo Atlas_. Also useful for Gith players.
@@ -3160,9 +3160,9 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# **Revision 96 - :fire: Patch #6/Hotfix #25 - Riposte Probably Works Again! :fire:**
+# **Revision 96 - 🔥 Patch #6/Hotfix #25 - Riposte Probably Works Again!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3190,7 +3190,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * Old versions of [Githyanki Ridged Spots (Body and Face) OVERHAUL](https://www.nexusmods.com/baldursgate3/mods/9058).
 * [Armour of Persistence model fix (Redundant)](https://www.nexusmods.com/baldursgate3/mods/1947)
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Koralina's Aesthetics - Head Collection](https://www.nexusmods.com/baldursgate3/mods/9479)
 * [Even More Heads by Koralina](https://www.nexusmods.com/baldursgate3/mods/9826)
@@ -3216,9 +3216,9 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# **Revision 95 - :fire: Patch #6/Hotfix #25 - Bone Man Sells Nerfed Cosmetics at Low Low Prices! :fire:**
+# **Revision 95 - 🔥 Patch #6/Hotfix #25 - Bone Man Sells Nerfed Cosmetics at Low Low Prices!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3255,7 +3255,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * [Tal'Dorei Blood Magic - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/5328) OP.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Trashcan](https://www.nexusmods.com/baldursgate3/mods/2974) Use this to delete items as needed for future updates. If prompted to delete stuff upon loading select "No".
 * [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646) IMMERSION!
@@ -3271,7 +3271,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [Debug Book Fix](https://www.nexusmods.com/baldursgate3/mods/5078)
 * [Withers Bodypillow](https://www.nexusmods.com/baldursgate3/mods/7012) Use this needlessly.
 
-### **Added to Optional Mods: :100:**
+### **Added to Optional Mods: 💯**
 
 * [Configurable movement speed - MCM compatible](https://www.nexusmods.com/baldursgate3/mods/2861)
 
@@ -3297,7 +3297,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # **Revision 94 - Patch #6/Hotfix #25 - Truly Bussin' Update!**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3343,7 +3343,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [Mystic Class](https://www.nexusmods.com/baldursgate3/mods/2786) This must be kept for existing playthroughs due to the mod containing items.
 * [Valdacil's Spell Adjustments](https://www.nexusmods.com/baldursgate3/mods/4426) _VSA (Patch) - Mystic_.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _DIQ Misc Item Patches_.
 * [5e Dodge Action](https://www.nexusmods.com/baldursgate3/mods/1513)
@@ -3384,7 +3384,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # **Revision 93 - Patch #6/Hotfix #25 - Small Fixer Upper.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3404,12 +3404,12 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * [Valkrana's Skeleton Crew - Random Undead and Feat](https://www.nexusmods.com/baldursgate3/mods/4496) _Valkrana's Skeleton Crew Feat_.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Body Switcher Tattoo's](https://www.nexusmods.com/baldursgate3/mods/7323) _Body Switcher Tattoos Pack 3_.\
   This file will overwrite [Lawful or Chaotic - Sleeve Back and Chest Body Tattoos](https://www.nexusmods.com/baldursgate3/mods/5425) if they are both installed. These body tattoo atlases are mutually exclusive.
 
-### **Moved to Optional Mods::bulb:**
+### **Moved to Optional Mods: :bulb:**
 
 * [Magic Mirror Menu (MMM)](https://www.nexusmods.com/baldursgate3/mods/7258) Formerly _Body Tattoo Switcher_. Avoid using this GUI for anything more than body tattoos.
 
@@ -3424,7 +3424,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # **Revision 91 - Patch #6/Hotfix #25 - Some BIG Changes!**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3454,7 +3454,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * Please read the archive changelog.
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Trade with Withers Addon - Containers](https://www.nexusmods.com/baldursgate3/mods/9397) A Goonsack original.
 * [DIQ Patches - Clothing Treasure Tables](https://www.nexusmods.com/baldursgate3/mods/9095) _Nerfs_.
@@ -3494,9 +3494,9 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# **Revision 90 - Patch #6/Hotfix #25 - :fire: I'm still cooking! So much more to come! :fire:**
+# **Revision 90 - Patch #6/Hotfix #25 - 🔥 I'm still cooking! So much more to come!  🔥**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3534,7 +3534,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * [Triss DLC Gown for Mystra](https://www.nexusmods.com/baldursgate3/mods/6228) I've got something slightly more dope in the oven that would conflict with this, also the outfit for this mod was moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg).
 
-### **Added: :100:**
+### **Added: 💯**
 
 * [Dark Urge (Durge) Dice - Path of Nightmares - Commission (Blood Warning)](https://www.nexusmods.com/baldursgate3/mods/9080)
 * [Shadowheart Hair Tweak](https://www.nexusmods.com/baldursgate3/mods/5885) All my homies hate Shadowheart's bangs hair sprayed to her cheeks.
@@ -3556,7 +3556,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # **Revision 89 - Patch #6/Hotfix #25 - Structural Changes & Maintenance.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ---
 
@@ -3625,7 +3625,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # **Revision 88 - Patch #6/Hotfix #25 - Introducing the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection!**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * I will be adding many customisation mods to, and moving quite a few from this collection to the new [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) collection. For now nothing has been moved, but be prepared to download this additional collection with following revisions; as existing playthroughs will likely require some of the files.
 
@@ -3696,7 +3696,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # **Revision 87 - Patch #6/Hotfix #25 - Big Ole' Maintenance.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/zjvbJshXuZ)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -3787,7 +3787,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 # **Revision 86 - Patch #6/Hotfix #23 - Basically All of Sailor Cats' Mods.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * Minor load order changes included.
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/zjvbJshXuZ)**! (Manual install)**
@@ -3852,7 +3852,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 85 - Patch #6/Hotfix #23 - Maintenance.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * Many load order adjustments. All heads should be functioning with Unique Tav tattoos and makeup now. Progression blocking bug fixed.
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/zjvbJshXuZ)**! (Manual install)**
@@ -3892,7 +3892,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 84 - Patch #6/Hotfix #22 - Unique Tav Custom Appearance.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * **PLEASE swap to a vanilla head preset on ALL characters using a custom head PRIOR to updating!**
 * On existing playthroughs the Unique Tav face tattoos and makeup will not show up on your character until you Randomise Appearance.
@@ -3967,7 +3967,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 83 - Patch #6/Hotfix #22 - Further Maintenance.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)
 
@@ -4015,7 +4015,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 82 - Patch #6/Hotfix #21 - Maintenance.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
@@ -4095,7 +4095,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 81 - Patch #6/Hotfix #21 - Missing Drip Restored.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * ![](https://media.discordapp.net/attachments/1177424298827329638/1217052098869465120/drip_restored.png?ex=66029f18&is=65f02a18&hm=9c9e12aa4ac701ea81f81d1d31db8646ad29710a14c27cadbb45e7974283a3ff&=&format=webp&quality=lossless&width=350&height=350)**Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/zjvbJshXuZ)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -4162,7 +4162,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 80 - Patch #6/Hotfix #21 - Cool stuff!**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * ![](https://media.discordapp.net/attachments/1177424298827329638/1215861796947361802/For_Shadowhearts_drip.png?ex=65fe4a8a&is=65ebd58a&hm=61c67901b2ca5106854fe9dfed56bab421ef121104a412648e6b43b149e03ea4&=&format=webp&quality=lossless&width=549&height=671)[CC Cleaner](https://www.nexusmods.com/baldursgate3/mods/6064) will be removed next revision due to it allegedly disabling access to some customisation options, and it not currently being needed in the collection.
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/zjvbJshXuZ)**! (Manual install)**
@@ -4206,7 +4206,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 79 - Patch #6/Hotfix #21 - Small update for the small update.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/zjvbJshXuZ)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -4250,7 +4250,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 77 - Patch #6/Hotfix #20 - Introducing DIQ propaganda! Straight into your loading screens!**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 * ![](https://media.discordapp.net/attachments/1177424298827329638/1215107374357024818/Read_instructions.gif?ex=65fb8bed&is=65e916ed&hm=a6aecf9294e9e16c5dc47bdde854b84601b6d3303d1310bb54c590a69f7ae105&=&width=487&height=350)**Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/zjvbJshXuZ)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -4308,7 +4308,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 # **Revision 77 - Patch #6/Hotfix #20 - Big Trouble in Little Mod.**
 
-### **Don't forget to endorse the collection if you enjoy it! :kissing_heart:**
+**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
 ![](https://media.discordapp.net/attachments/1177424298827329638/1214102352437579806/Crashes.gif?ex=65f7e3ed&is=65e56eed&hm=38b8d4ab1dcfb9034270c47978a58b5249aa53554be2f4e314a941862966b5eb&=)**Update** [Vlad's Grimoire - Spell VFX Library](https://www.nexusmods.com/baldursgate3/mods/1820) **to fix a progression blocking bug.**
 
