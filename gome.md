@@ -12,6 +12,19 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ---
 
+Wiki Pages
+
+[[Home]]
+
+Installation and updating:
+
+- [[Vortex & BG3MM|Vortex%20&%20BG3MM]]
+- [[Wabbajack]]
+
+Further information:
+
+- [[Changelogs]]
+
 [[_TOC_]]
 
 ---
