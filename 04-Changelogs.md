@@ -1,6 +1,8 @@
 ---
 title: "\U0001F4D6 Changelogs"
 ---
+![Wiki Banner 1.png](uploads/1b2d69ed9c80088b236122cf62b6bff1/Wiki_Banner_1.png){width=1000 height=65}
+
 > [!warning]
 >
 > Under construction. [Continue viewing changelogs on the collection page for now.](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/changelog)
