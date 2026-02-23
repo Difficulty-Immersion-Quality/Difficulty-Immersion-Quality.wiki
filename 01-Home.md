@@ -10,8 +10,6 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 | [Discord](https://discord.gg/baldursgoonsacks) | Wabbajack: [Load Order](https://loadorderlibrary.com/lists/difficulty-immersion-quality)  |
 |------------------------------------------------|-------------------------------------------------------------------------------------------|
 
----
-
 # :bookmark_tabs: Wiki Pages
 
 [[:homes: Home|01-Home]]
@@ -49,22 +47,22 @@ Further information:
 - Players report issues and they're continually addressed to offer the best experience possible, all players with feedback and reports are responded to, addressed and helped as is reasonable.
 - Basically every mod within the collection is unpacked and screened for compatibility and other issues before being added, files and entries are constantly compared ensuring DIQ does not suffer from near as many compatibility issues other mod lists may have.
 
-# Stuff
+> [!important]
+>
+> * :warning: If you want to mod a game you must be willing to **read**, **learn** and **commit** some time to it. Even when using a collection in its default state you should be attempting to understand the **what**, **why** and **how**.
+> * :question: If you have any immediate questions they're likely already answered on this wiki.
+> * :trophy: You can earn achievements with this collection installed thanks to [Script Extender](https://github.com/Norbyte/bg3se)!
+> * :bulb: A decent portion of the collection's size is found in the optional mods.
+> * :writing_hand: Most mods are not translated to languages other than English, some comprehension of English is basically required.
 
-- :warning: If you want to mod a game you must be willing to **read**, **learn** and **commit** some time to it. Even when using a collection in its default state you should be attempting to understand the **what**, **why** and **how**.
-- :question: If you have a general question it's likely already answered on this page.
-- :trophy: You can earn achievements with this collection installed thanks to [Script Extender](https://github.com/Norbyte/bg3se)!
-- :bulb: A decent portion of the collection's size is found in the optional mods.
-- :writing_hand: Most mods are not translated to languages other than English, some comprehension of English is basically required.
-
-# THE DO NOTS
-
-* :x: Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or this collection page, do not report bugs to authors when using the collection. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time, instead:\
-  :white_check_mark: Report issues to me, I will diagnose things and filter more accurate information to relevant authors.
-* :boom: You cannot use other curator's collections alongside this one, stuff will break!
-* :brain: Only big brained, longtime mod users, or very patient folk should attempt to customise this list!
-* :exclamation: I do not recommend playing **_Honour Mode_**, it's bad enough in vanilla where bugs still exist, pile hundreds of mods on top and you're really gambling. BG3 is a long game, previous saves are a useful commodity; **instead** play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine.
-* :exclamation: New games only, don't install this collection for an existing playthrough, especially an existing modded playthrough.
+> [!warning]
+>
+> * :x: Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or collection page, do not report bugs to authors when using the collection unless you're explicitly told it's okay. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time, instead:\
+>   :white_check_mark: Report issues to me, I will diagnose things and filter more accurate information to relevant authors.
+> * :boom: You cannot use other curator's modlists alongside this one, stuff will break!
+> * :brain: Only big brained, longtime mod users, or very patient folk should attempt to customise this list!
+> * :exclamation: I do not recommend playing **_Honour Mode_**, it's bad enough in vanilla where bugs still exist, pile hundreds of mods on top and you're really gambling. BG3 is a long game, previous saves are a useful commodity; **instead** play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine.
+> * :exclamation: New games only, don't install this collection for an existing playthrough, especially an existing modded playthrough.
 
 # [Discord](https://discord.gg/baldursgoonsacks), [Ko-fi](https://ko-fi.com/baldursgoonsack) and the [Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
 
