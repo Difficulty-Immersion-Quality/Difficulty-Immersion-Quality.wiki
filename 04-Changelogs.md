@@ -2574,7 +2574,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **:exclamation:Just respec all your characters to level 1 Barbarians and disable all toggles to have a trouble free update.:exclamation:**
+**❗ Just respec all your characters to level 1 Barbarians and disable all toggles to have a trouble free update. ❗**
 
 ---
 
@@ -2672,7 +2672,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **:exclamation:These last two revisions have killed numerous bugs, we eatin' good.:exclamation:**
+**❗ These last two revisions have killed numerous bugs, we eatin' good. ❗**
 
 * No new configs this time around, use revision 101's configs.
 * [5e Path of the Giant - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/8037) can return to the load order, as [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) has removed the conflicting entry.
@@ -2743,7 +2743,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **:exclamation:Please follow updating instructions.:exclamation:**
+**❗ Please follow updating instructions. ❗**
 
 * RESPEC ALL CHARACTERS TO LEVEL 1 BARBARIANS PRIOR!
 * GET THE NEW CONFIGS!
@@ -2842,7 +2842,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-### **:exclamation:Please follow updating instructions.:exclamation:**
+**❗ Please follow updating instructions. ❗**
 
 * No new configs this time around, use revision 99's configs.
 
@@ -2937,7 +2937,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-**:exclamation: Please follow updating instructions. :exclamation:**
+**❗ Please follow updating instructions. ❗**
 
 You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416)' main file and make a save prior to updating mid-playthrough.
 
@@ -3031,7 +3031,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **:exclamation: Please follow updating instructions. :exclamation:**
+**❗ Please follow updating instructions. ❗**
 
 * **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 * I've been experimenting with the [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) config more, it really has unlimited potential. I'll be sure to nerd out on it further in the future, I recommend everyone to use Visual Studio Code and play around with customising my config to your liking! Please read the mod page and view the Github links prior to asking me questions.
@@ -3079,7 +3079,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **:exclamation: Please follow updating instructions. :exclamation:**
+**❗ Please follow updating instructions. ❗**
 
 * **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 
@@ -3165,7 +3165,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **:exclamation: WARNING: PLEASE read the entire changelog. :exclamation:**
+**❗ WARNING: PLEASE read the entire changelog. ❗**
 
 * [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646) was causing some issues in combat, please report any further issues to me if they arise.
 * **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784). (Same configs as revision 95.)
@@ -3221,7 +3221,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **:exclamation: WARNING: PLEASE read the entire changelog. :exclamation:**
+**❗ WARNING: PLEASE read the entire changelog. ❗**
 
 * [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) is still an optional mod for now, but it's 100% just for cheating and you do not need it for any reason outside of that. Wither's sells all of the vanity items, and [Trashcan](https://www.nexusmods.com/baldursgate3/mods/2974) can be used to delete items as needed.\
   There is a download on the mod page for uninstalling the mod if you desire.
@@ -3300,7 +3300,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **:exclamation:WARNING: PLEASE read the entire changelog.:exclamation:**
+**❗ WARNING: PLEASE read the entire changelog. ❗**
 
 * You must remove the [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167) feats through respec if they are in use.
 * [Shadow Sorcerer - Subclass](https://www.nexusmods.com/baldursgate3/mods/923) Respec out of this class.
@@ -3387,7 +3387,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **:exclamation: WARNING: :exclamation:**
+**❗ WARNING: ❗**
 
 ### **Read previous changelogs prior to updating, from the version you are currently on, up to the most recent.**
 
@@ -3427,7 +3427,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **:exclamation: WARNING: PLEASE read the entire changelog. :exclamation:**
+**❗ WARNING: PLEASE read the entire changelog. ❗**
 
 * If you have an existing playthrough, you will likely need to download the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). You only need to download the 5 Required files. Don't download Optional ("_Recommended_") files. They are still present in the load order.
 * [Path of the Giant - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/1806) has also been removed, respec out of this custom subclass prior to updating.
@@ -3499,7 +3499,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **:exclamation: WARNING: :exclamation:**
+**❗ WARNING: ❗**
 
 ### **For existing playthroughs downloading the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection will be required.**
 
@@ -5299,7 +5299,7 @@ If destroying the items isn't enough respec all characters.
 # **Revision 60 - Patch #5/Hotfix #16 - Difficulty Tweaking**
 
 * :warning: **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. :warning:
-* :exclamation: Oopsie, I didn't set _"Githyanki Ridged Spots Body"_ & _"Githyanki Ridged Spots Face VANILLA"_ to _"BG3 Replacer"_ in Vortex.\\
+* ❗ Oopsie, I didn't set _"Githyanki Ridged Spots Body"_ & _"Githyanki Ridged Spots Face VANILLA"_ to _"BG3 Replacer"_ in Vortex.\\
   - You can set them to _"BG3 Replacer"_ manually by double clicking them and going to the "Mod Type" drop down menu.\\
   - When deploying you may be shown 'files changed', just select "Use Staging Folder" and/or "Revert Change". This isn't a big deal, so I'll just fix it next revision.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
