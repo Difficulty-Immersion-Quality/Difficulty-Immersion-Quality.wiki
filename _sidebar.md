@@ -1,7 +1,7 @@
 [[Home]]
 
-[wiki_page:Vortex-&amp;-BG3MM]
+[[Vortex-&amp;-BG3MM]]
 
-[wiki_page:Wabbajack]
+[[Wabbajack]]
 
-[wiki_page:Changelogs]
+[[Changelogs]]
