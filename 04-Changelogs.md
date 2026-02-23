@@ -1,3 +1,6 @@
+---
+title: Changelogs
+---
 # **Revision 134 - :fire: Patch #7/Hotfix #28 - Preparations for Patch #8. :fire:**
 
 ### **Don't forget to endorse the collection if you enjoy it! :kissing_heart: Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** :sparkling_heart:**
