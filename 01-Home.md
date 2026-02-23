@@ -20,33 +20,6 @@ Further information:
 
 [[_TOC_]]
 
-<table>
-<tr>
-<th>
-
-[DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
-
-> You can view the board for a better idea of what's in development!
-</th>
-<th>
-
-[Discord](https://discord.gg/baldursgoonsacks)
-
-> The best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
-</th>
-<th>
-
-[Ko-fi](https://ko-fi.com/baldursgoonsack)
-
-> I'm consistently patching and working on my own mods, learning and implementing all of this is incredibly time consuming. A lot goes into this pet project, all contributions are greatly appreciated!
-</th>
-<th>
-
-[Wabbajack: Load Order](https://loadorderlibrary.com/lists/difficulty-immersion-quality)
-</th>
-</tr>
-</table>
-
 ---
 
 # Welcome to Difficulty, Immersion, Quality!
@@ -74,6 +47,33 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 > * :brain: Only big brained, longtime mod users, or very patient folk should attempt to customise this list!
 > * :exclamation: I do not recommend playing **_Honour Mode_**, it's bad enough in vanilla where bugs still exist, pile hundreds of mods on top and you're really gambling. BG3 is a long game, previous saves are a useful commodity; **instead** play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine.
 > * :rotating_light: New games only, don't install this collection for an existing playthrough, especially an existing modded playthrough.
+
+<table>
+<tr>
+<th>
+
+[DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
+
+> You can view the board for a better idea of what's in development!
+</th>
+<th>
+
+[Discord](https://discord.gg/baldursgoonsacks)
+
+> The best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
+</th>
+<th>
+
+[Ko-fi](https://ko-fi.com/baldursgoonsack)
+
+> I'm consistently patching and working on my own mods, learning and implementing all of this is incredibly time consuming. A lot goes into this pet project, all contributions are greatly appreciated!
+</th>
+<th>
+
+[Wabbajack: Load Order](https://loadorderlibrary.com/lists/difficulty-immersion-quality)
+</th>
+</tr>
+</table>
 
 ## Difficulty
 
