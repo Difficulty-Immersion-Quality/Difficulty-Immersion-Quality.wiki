@@ -1062,7 +1062,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * View archive.
 
-### **Moved to **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)**: 🧙🏻‍♂️**
+### **Moved to DIQ Expanded: 🧙🏻‍♂️**
 
 * [Asgorath Chaos Sorcerer - Subclass](https://www.nexusmods.com/baldursgate3/mods/5979)
 * [Elemental Spells - Chromatic Spells](https://www.nexusmods.com/baldursgate3/mods/4751) Has items, use Mod Uninstaller if not using DIQ Expanded.
@@ -1250,7 +1250,7 @@ Refer to Revision 124.
   **Added from:**
 * [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200)
 
-### **Moved to **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)**: 🧙🏻‍♂️**
+### **Moved to DIQ Expanded: 🧙🏻‍♂️**
 
 * [Lich Feats](https://www.nexusmods.com/baldursgate3/mods/13540) \
   **Added from:**
@@ -1394,7 +1394,7 @@ It's recommended to respec characters making use of the following mods into leve
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/zjvbJshXuZ). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!
 * If your MCM window doesn't show up properly save and reload, the draggable corner tag should show.
 * Please view the big red exclamation mark spell, Utility Spells, for things you think are missing.
-* **WARNING:** There's an issue with crashes on levelling up Wizard unless you are using DIQ Expanded too. I broke it, either update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Misc Patches_ or add [Tal'Dorei Blood Magic - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/5328) and [Luma's Mod Index](https://www.nexusmods.com/baldursgate3/mods/6314) _DIQ Wizard Patch Expanded 1.0.0_ to resolve the issue if you aren't an Expanded player.
+* **WARNING:** There's an issue with crashes on levelling up Wizard unless you are using [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) too. I broke it, either update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Misc Patches_ or add [Tal'Dorei Blood Magic - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/5328) and [Luma's Mod Index](https://www.nexusmods.com/baldursgate3/mods/6314) _DIQ Wizard Patch Expanded 1.0.0_ to resolve the issue if you aren't an Expanded player.
 * Also if Paladin subclasses don't show up just try purging/deploying, I have no idea with this one but it happened to two people.
 
 ---
@@ -2525,7 +2525,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 * [Trashcan](https://www.nexusmods.com/baldursgate3/mods/2974) Use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove it from your save.
 
-### **Moved to **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)**: 🧙🏻‍♂️**
+### **Moved to DIQ Expanded: 🧙🏻‍♂️**
 
 * Basically all of [Kharneth](https://next.nexusmods.com/profile/kharneth/mods?gameId=3474)'s mods (Elven Weaponry etc.) are being moved. You will need this addon collection for existing saves, otherwise use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove them all. (Transmogged items will not be uninstalled properly.)
 
@@ -3389,7 +3389,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 **❗ WARNING: ❗**
 
-### **Read previous changelogs prior to updating, from the version you are currently on, up to the most recent.**
+**Read previous changelogs prior to updating, from the version you are currently on, up to the most recent.**
 
 ![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)- Pushed this small update out to remove the [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) **_Main_** _BG3 Loose_ makeup file, which was broken with [Vortex](https://www.nexusmods.com/about/vortex/) version 1.11.3. I'll look at fixing it later, it's a super lowkey mod, we'll live without it for now. File for removing the blood which is permanently on her face in vanilla is still present though.
 
@@ -3501,7 +3501,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 **❗ WARNING: ❗**
 
-### **For existing playthroughs downloading the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection will be required.**
+**For existing playthroughs downloading the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection will be required.**
 
 * Many mods moved to the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) collection, please view the changelog over there. This is done in the interest of simply providing better curation, much of the cosmetic bloat will be relegated to this additional collection.
 
@@ -3559,7 +3559,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-### **WARNING: For existing playthroughs downloading the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection will be required.**
+**WARNING: For existing playthroughs downloading the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection will be required.**
 
 * Many mods moved to the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) collection, please view the changelog over there. This is done in the interest of simply providing better curation, much of the cosmetic bloat will be relegated to this additional collection.
 
@@ -3574,7 +3574,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 
-### **Moved to **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)**:**
+### **Moved to DIQ Extras: 👔**
 
 * View the moved mods on the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) changelog.
 
@@ -3622,7 +3622,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# **Revision 88 - Patch #6/Hotfix #25 - Introducing the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection!**
+# **Revision 88 - Patch #6/Hotfix #25 - Introducing the DIQ Extras collection!**
 
 **Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
 
