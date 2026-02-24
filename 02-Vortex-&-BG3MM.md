@@ -1,28 +1,28 @@
 ---
 title: "\U0001F7E0 Vortex & BG3MM"
 ---
-![Wiki Banner 2.png](uploads/f74fb5b9ba4e60a2065031ed00547409/Wiki_Banner_2.png){width=1000 height=65}
+![Wiki Banner 2.png](uploads/f74fb5b9ba4e60a2065031ed00547409/Wiki_Banner_2.png){width="1000" height="65"}
 
-# 📑 Wiki Pages
+# :bookmark_tabs: Wiki Pages
 
-[[🏘️ Home|01-Home]]
+[[:homes: Home|01-Home]]
 
 Installation and updating:
 
-- [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
-- [[🟣 Wabbajack|03-Wabbajack]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:purple_circle: Wabbajack|03-Wabbajack]]
 
 Further information:
 
-- [[📖 Changelogs|04-Changelogs]]
+- [[:book: Changelogs|04-Changelogs]]
 
-# 📚 Table of Contents
+# :books: Table of Contents
 
 [[_TOC_]]
 
 ---
 
-# 📑 1: Installation Guide - Vortex, BG3MM & Configs
+# :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
 
 > [!important]
 >
@@ -30,7 +30,7 @@ Further information:
 
 ---
 
-## 💻 Video Guide (Deprecated)
+## :computer: Video Guide (Deprecated)
 
 Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
@@ -232,7 +232,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!important]
    >
-   > For more information please read [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
+   > For more information please read [**:bookmark_tabs: 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
 
    ---
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
@@ -245,7 +245,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!caution]
    >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [**:bookmark_tabs: 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
 
    ---
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
@@ -441,7 +441,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%AppData%\Local\Larian Studios\Baldur's Gate 3`
 
    ---
-2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_**📑**_bg3-configs_**.
+2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_**:bookmark_tabs:**_bg3-configs_**.
 
    ---
 3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%AppData%\Local\Larian Studios\Baldur's Gate 3`
@@ -484,7 +484,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
     ![](https://i.postimg.cc/FHVWQPSf/Screenshot-2024-03-22-041956.png)
 
     ---
- 3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_**📑**_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
+ 3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_**:bookmark_tabs:**_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
     \
     (You may need to create the `Orders` folder yourself, or select **_Save As_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to create a load order file and generate the folder.)\
     \
@@ -567,17 +567,17 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 - The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
 - Don't sleep on further information provided on this page if you have questions, such as **_4: Everything Else You Need to Know!_** :pushpin: and **_3: Troubleshooting Guides_**:zap:if something goes wrong.
-- Don't update mid-playthrough without reading [**📑 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
+- Don't update mid-playthrough without reading [**:bookmark_tabs: 2: Updating Guide - Collection & Game Updates**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
 ![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp)
 
-THANKS AND HAVE FUN!
+**THANKS AND HAVE FUN!**
 
 ---
 
-# 📑 2: Updating Guide - Collection Updates
+# :bookmark_tabs: 2: Updating Guide - Collection Updates
 
 ---
 
@@ -807,7 +807,7 @@ Ghetto Rollback
 
 ---
 
-# 📑 3: Troubleshooting Guides
+# :bookmark_tabs: 3: Troubleshooting Guides
 
 > [!important]
 >
@@ -851,8 +851,12 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
    ![](https://i.postimg.cc/7h49BfCB/Screenshot-2024-08-03-215953.png)
 
    ---
-4. You will be greeted with a popup window with two boxes, tick the box for **_Remove Mods_** and leave it empty for **_Delete Archives_**.\
-   **Note:** Deleting archives means you will have to redownload the mods, and we don't want that.\
+4. You will be greeted with a popup window with two boxes, tick the box for **_Remove Mods_** and leave it empty for **_Delete Archives_**.
+
+   > [!important]
+   >
+   > Deleting archives means you will have to redownload the mods, and we don't want that.
+
    ![](https://i.postimg.cc/zByYJ20m/Screenshot-2024-08-03-215800.png)
 
    ---
@@ -890,34 +894,34 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     ![](https://i.postimg.cc/MK0QYYSQ/BG3-Script-Extender.png)
 
     ---
- 3. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3` and delete the:\\
+ 3. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3` and delete the:
     - Everything except the `PlayerProfiles` folder.\
       \
       ![](https://i.postimg.cc/Pf6dmpLZ/Larian-appdata.png)
 
     ---
- 4. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles` and delete the:\\
+ 4. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles` and delete the:
     - Everything except the `Public` folder and `playerprofiles8.lsf` file.\
       \
       ![](https://i.postimg.cc/9QqznFdd/playerprofiles.png)
 
     ---
- 5. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` and delete the:\\
-    - `modsettings.lsx`\\
+ 5. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` and delete the:
+    - `modsettings.lsx`
     - `modsettings.lsx.backup`.\
       \
       ![](https://i.postimg.cc/mZzDDgn8/image-2025-10-10-123600121.png)
 
     ---
- 6. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Bin` and delete the:\\
-    - `NativeMods` folder\\
-    - `SDL2.dll`\\
-    - `Dwrite.dll`\\
-    - `bind2w64.dll`\\
-    - `bink2w64_original.dll` \\
-    - `ScriptExtenderSettings.json` \\
-    - `ScriptExtenderUpdaterConfig.json` \\
-    - You might as well delete **_every_** `log` file too, and make sure there's no remnants from previously using **_Achievement Enabler_** if you ever had it installed\\
+ 6. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Bin` and delete the:
+    - `NativeMods` folder
+    - `SDL2.dll`
+    - `Dwrite.dll`
+    - `bind2w64.dll`
+    - `bink2w64_original.dll`
+    - `ScriptExtenderSettings.json`
+    - `ScriptExtenderUpdaterConfig.json`
+    - You might as well delete **_every_** `log` file too, and make sure there's no remnants from previously using **_Achievement Enabler_** if you ever had it installed
     - Any other non-vanilla files and folders not in the images below.\
       \
       ![](https://i.postimg.cc/DwSMXRrk/bin.png)
@@ -1034,5 +1038,114 @@ Below are the multiple potential causes of this issue and their respective fixes
 > [!tip]
 >
 > In some rare cases [BG3MM](https://github.com/LaughingLeader/BG3ModManager) doesn't appear able to properly overwrite the file, deleting it and then **_Exporting_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) should fix it.
+
+---
+
+### Missing or Broken [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) and/or [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945)
+
+> [!tip]
+>
+> First make sure your issue is not simply with one of the below [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:
+>
+> * Auto-run, by default with **_Shift_**+**_W_**
+> * Toggle between jogging and walking, by default with **_Insert_**
+> * Toggle the mod on and off with **_Caps Lock_**.
+
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+2. Go to your game install's `Bin` folder, e.g. `Steam\steamapps\common\Baldurs Gate 3\Bin` and **delete** the `NativeMods` folder.
+3. In Vortex find [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
+   \
+   ![](https://i.postimg.cc/L8bNW1LV/image-2025-09-25-210714941.png)
+4. Right click on them and select **_Reinstall_**.
+5. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+
+---
+
+### Missing Dialogue Audio
+
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+2. In Vortex find all the [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) files, _DVQR - Voice1_, _DVQR - Voice2_ & _DVQR - VoiceMeta_.\
+   \
+   ![](https://i.postimg.cc/t4kHn204/erberbvqwevwqev.png)
+3. Right click on them and select **_Reinstall_**.
+4. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+
+> [!note]
+>
+> AI voice replacer mods and such conflict with [DVQR](https://www.nexusmods.com/baldursgate3/mods/8224), if you're customising your install with such mods you'll have to pick one or the other unless there's a functionality compatibility patch.
+
+---
+
+### Script Extender Won't Update + Missing Console Window and/or Achievements
+
+The [Script Extender](https://github.com/Norbyte/bg3se) ([BG3SE](https://github.com/Norbyte/bg3se)) configuration files from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) that come packaged with the collection enable the [BG3SE](https://github.com/Norbyte/bg3se) console, as well as achievements while using mods.\
+\
+Not only can they be overwritten, the staging folders for them in [Vortex](https://www.nexusmods.com/about/vortex/) can become infected, for lack of a better term. This means no [BG3SE](https://github.com/Norbyte/bg3se) console unless you've otherwise enabled them in via [BG3MM](https://github.com/LaughingLeader/BG3ModManager) or manually via [Norbyte's documentation](https://github.com/Norbyte/bg3se). In addition [BG3MM](https://github.com/LaughingLeader/BG3ModManager) seems to want to mess stuff up and not let settings reset, so we have to get nuclear with that.
+
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+2. Completely nuke your [BG3MM](https://github.com/LaughingLeader/BG3ModManager) installation.
+3. Go to your `%LocalAppData%` find the `BG3ScriptExtender` folder and delete it.
+4. Go to your game install's `Bin` folder, e.g. `Steam\steamapps\common\Baldurs Gate 3\Bin` and **delete** the `ScriptExtenderSettings.json` and `ScriptExtenderUpdaterConfig.json` files.
+5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _Norbyte's BG3SE Configs_.
+6. Right click and it and select **_Reinstall_**.
+7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+8. Reinstall [BG3MM](https://github.com/LaughingLeader/BG3ModManager), redoing **_1: Installation Guide - Vortex, BG3MM & Configs_**💡-\> 📋**_BG3MM: Load Order Management - Step #6_**.
+
+---
+
+### Texture Issues: Flickering & Pop-in
+
+1. Run **_Basic Troubleshooting_**.
+2. Per the instructions below, force appropriate settings for the game through your GPU's software.
+
+> In the Nvidia control panel, or equivalent apps for Intel and AMD, force **_Anisotropic Filtering_** to "**_x16_**", **_Negative LOD Bias_** to "**_Allow_**", and **_Texture Filtering Quality_** to **_Quality_** (NOT **_HIGH QUALITY_**).
+
+1. Update display drivers/clean reinstall display drivers
+2. Disable both files for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827)
+3. Disable other 4k texture mods (optional mods, view section 5)
+4. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high resolution textures
+
+> Ultimately this issue will observed sporadically among users, it may be observed happening randomly in between play sessions. Ultimately the issue is a vanilla bug, view the attached GIF, but the game also has a tendancy to dislike higher resolution textures from mods.
+
+![](https://i.postimg.cc/MGrbQP6Z/baldur-s-gate-baldur-s-gate-3.gif){width="inherit" height="inherit"}
+
+---
+
+### Texture Issues: Black or Missing
+
+[Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827) _TEXTURES_ & _VTEX to TEX_ are the relevant mod files here, this is an optional mod.
+
+![](https://i.postimg.cc/cJs6kQ1N/upscale.png){width="inherit" height="inherit"}
+
+1. Make sure that both files are installed for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827).
+2. If they are and you're experiencing the issue regardless, **_right click_** and select **_reinstall_** on the **_Textures_** file, then **_deploy_** mods.
+
+### Black textures on the environment:
+
+* You're probably playing the game with Vulkan instead of DX11.
+* Your install might be dirty.
+* Maybe your graphics drivers are out of date or have issues.
+* It's exceedingly rare.
+
+---
+
+# :bookmark_tabs: 4: Additional Information
+
+---
+
+## 📖Mod Types - Recommended Reading
+
+* All mods with a specific **_Mod Type_** are listed as such in their instructions on Vortex and below.
+* All mods should be set as their correct type automatically upon finishing the installation process.
+
+> [!tip]
+>
+> Selecting the **_Mod Type_** drop down box after double clicking on a mod allows you to change it, if needed. (**_Purge_** mods prior to making changes.)
+
+* **_BG3 BG3SE_** - Only used by [Script Extender](https://www.nexusmods.com/baldursgate3/mods/2172). (deploys to the **_bin_** folder.)
+* **_Engine Injector_** - Used by mods such as [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945), and [Baldur's Priority - CPU Performance FPS Optimizer](https://www.nexusmods.com/baldursgate3/mods/1326). (deploys to the **_bin_** folder. Mods require a **_bin_** folder in their file structure for correct deployment.)
+* **_BG3 Loose_** - Used by many mods, mostly just texture/mesh replacers. (deploys to the **_data_** folder.)
+* **_BG3 Replacer_** - Not currently used in the collection, would be used for setting up override mods for a Vortex only install. (deploys to the **_data_** folder.)
+* **_BG3 LSLib_** - Only used by the [LSLib/Divine Tool](https://github.com/Norbyte/lslib), which is not being used in this collection. (doesn't deploy to anywhere.)
 
 ---
