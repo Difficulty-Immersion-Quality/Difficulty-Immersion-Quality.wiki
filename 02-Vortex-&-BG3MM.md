@@ -3,7 +3,7 @@ title: "\U0001F7E0 Vortex & BG3MM"
 ---
 ![Wiki Banner 2.png](uploads/f74fb5b9ba4e60a2065031ed00547409/Wiki_Banner_2.png){width="1000" height="65"}
 
-# 📑 Wiki Pages
+# :bookmark_tabs: Wiki Pages
 
 [[:homes: Home|01-Home]]
 
@@ -14,15 +14,15 @@ Installation and updating:
 
 Further information:
 
-- [[📖 Changelogs|04-Changelogs]]
+- [[:book: Changelogs|04-Changelogs]]
 
-# 📚 Table of Contents
+# :books: Table of Contents
 
 [[_TOC_]]
 
 ---
 
-# 📑 1: Installation Guide - Vortex, BG3MM & Configs
+# :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
 
 > [!important]
 >
@@ -30,7 +30,7 @@ Further information:
 
 ---
 
-## 💻 Video Guide (Deprecated)
+## :computer: Video Guide (Deprecated)
 
 Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
@@ -41,7 +41,7 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ---
 
-## ⚡ Pre-Install: System Prerequisites - Step #0
+## :zap: Pre-Install: System Prerequisites - Step #0
 
 > [!warning]
 >
@@ -198,7 +198,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    >
    > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
 
-   If in doubt, follow my guide ⚡ **_Cleaning Out Your BG3 Game Install, Appdata and Caches_** under **_3: Troubleshooting Guides_** ⚡ prior to continuing with the installation.\
+   If in doubt, follow my guide :zap: **_Cleaning Out Your BG3 Game Install, Appdata and Caches_** under **_3: Troubleshooting Guides_** :zap: prior to continuing with the installation.\
    \
    ![](https://i.postimg.cc/4ykzRZXx/image-2024-06-02-221319767.png)
 
@@ -232,7 +232,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!important]
    >
-   > For more information please read [\*\* 📑 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
+   > For more information please read [\*\* :bookmark_tabs: 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
 
    ---
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
@@ -245,7 +245,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!caution]
    >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [\*\* 📑 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [\*\* :bookmark_tabs: 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
 
    ---
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
@@ -441,7 +441,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%AppData%\Local\Larian Studios\Baldur's Gate 3`
 
    ---
-2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** 📑 **_bg3-configs_**.
+2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-configs_**.
 
    ---
 3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%AppData%\Local\Larian Studios\Baldur's Gate 3`
@@ -484,7 +484,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
     ![](https://i.postimg.cc/FHVWQPSf/Screenshot-2024-03-22-041956.png)
 
     ---
- 3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** 📑 **_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
+ 3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
     \
     (You may need to create the `Orders` folder yourself, or select **_Save As_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to create a load order file and generate the folder.)\
     \
@@ -566,8 +566,8 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you really enjoy and want to support the continued DIQ growth I have a [Ko-fi](https://ko-fi.com/baldursgoonsack) you can donate to!
 
 - The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
-- Don't sleep on further information provided on this page if you have questions, such as **_4: Everything Else You Need to Know!_** :pushpin: and **_3: Troubleshooting Guides_**⚡if something goes wrong.
-- Don't update mid-playthrough without reading [\*\* 📑 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
+- Don't sleep on further information provided on this page if you have questions, such as **_4: Everything Else You Need to Know!_** :pushpin: and **_3: Troubleshooting Guides_**:zap:if something goes wrong.
+- Don't update mid-playthrough without reading [\*\* :bookmark_tabs: 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
@@ -577,11 +577,11 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ---
 
-# 📑 2: Updating Guide - Collection Updates
+# :bookmark_tabs: 2: Updating Guide - Collection Updates
 
 ---
 
-## ⚡ Pre-Update: Mid-Playthrough Updating - Step #0
+## :zap: Pre-Update: Mid-Playthrough Updating - Step #0
 
 > [!note]
 >
@@ -807,7 +807,7 @@ Ghetto Rollback
 
 ---
 
-# 📑 3: Troubleshooting Guides
+# :bookmark_tabs: 3: Troubleshooting Guides
 
 > [!important]
 >
@@ -815,7 +815,7 @@ Ghetto Rollback
 
 ---
 
-## ⚡ The Basics
+## :zap: The Basics
 
 ---
 
@@ -989,14 +989,14 @@ Some general information for successfully playing modded multiplayer:
 
 No u
 
-* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex/) installs, but it's very rarely the case and likely just diagnosis something that the⚡\*\*_Soft Rebooting Your Vortex Collection Install_\*\* guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
+* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex/) installs, but it's very rarely the case and likely just diagnosis something that the:zap:\*\*_Soft Rebooting Your Vortex Collection Install_\*\* guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
 * If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:.
 * Basically everyone who fixes it does so by following my existing troubleshooting guides.
 * When in doubt go full nuclear, wipe it all and start from scratch.
 
 ---
 
-## ⚡ Stuff Is Missing or Broken
+## :zap: Stuff Is Missing or Broken
 
 > [!tip]
 >
@@ -1095,19 +1095,28 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ### Texture Issues: Flickering & Pop-in
 
-1. Run **_Basic Troubleshooting_**.
-2. Per the instructions below, force appropriate settings for the game through your GPU's software.
+1. Run **_Basic Troubleshooting_**
+2. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
+   * Anisotropic Filtering to "x16"
+   * Negative LOD Bias to "Allow"
+   * Texture Filtering Quality to Quality (NOT HIGH QUALITY).
 
-> In the Nvidia control panel, or equivalent apps for Intel and AMD, force **_Anisotropic Filtering_** to "**_x16_**", **_Negative LOD Bias_** to "**_Allow_**", and **_Texture Filtering Quality_** to **_Quality_** (NOT **_HIGH QUALITY_**).
+> [!tip]
+>
+> [Nvidia Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector) is a cooler alternative to Nvidia Control Panel.
+
+**Additional things to try:**
 
 1. Update display drivers/clean reinstall display drivers
 2. Disable both files for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827)
 3. Disable other 4k texture mods (optional mods, view section 5)
-4. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high resolution textures
+4. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high resolution textures.
 
-> Ultimately this issue will observed sporadically among users, it may be observed happening randomly in between play sessions. Ultimately the issue is a vanilla bug, view the attached GIF, but the game also has a tendancy to dislike higher resolution textures from mods.
-
-![](https://i.postimg.cc/MGrbQP6Z/baldur-s-gate-baldur-s-gate-3.gif)
+> [!note]
+>
+> The issue has been observed sporadically among users, it may even be observed happening randomly in between play sessions. Ultimately the issue is a vanilla bug as you can see in this popular GIF below, but the game also has a tendancy to dislike higher resolution textures from mods.
+>
+> ![](https://i.postimg.cc/MGrbQP6Z/baldur-s-gate-baldur-s-gate-3.gif)
 
 ---
 
@@ -1129,11 +1138,11 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-# 📑 4: Additional Information
+# :bookmark_tabs: 4: Additional Information
 
 ---
 
-## 📖 Mod Types - Recommended Reading
+## :book: Mod Types - Recommended Reading
 
 * All mods with a specific **_Mod Type_** are listed as such in their instructions on Vortex and below.
 * All mods should be set as their correct type automatically upon finishing the installation process.
@@ -1150,7 +1159,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-## 📖 Folder Locations - Recommended Reading
+## :book: Folder Locations - Recommended Reading
 
 > [!note]
 >
