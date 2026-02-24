@@ -899,92 +899,10 @@ It's recommended to respec characters making use of the following mods into leve
 
 * Please read archive changelog for important removals.
 
-### **Moved to **[**DIQ Armoury**](https://next.nexusmods.com/baldursgate3/collections/y7cdjf?tab=changelog)**: ⚔️**
+### **Moved to DIQ Armoury: ⚔️**
 
 * [Randomized Equipment Loot](https://www.nexusmods.com/baldursgate3/mods/6326) \
-  If you're not using DIQ Armoury you have to use Mod Uninstaller on the following mods when updating mid-playthrough.
-* [Ancient Jewelry](https://www.nexusmods.com/baldursgate3/mods/1425)
-* [Ancient Weaponry](https://www.nexusmods.com/baldursgate3/mods/4584)
-* [Master's Cloaks](https://www.nexusmods.com/baldursgate3/mods/3537)
-* [Ancient Armoury](https://www.nexusmods.com/baldursgate3/mods/7771)
-
-### **Added:** 💯
-
-* [Song and Steel - Bard Equipment](https://www.nexusmods.com/baldursgate3/mods/14078)
-* [Frostbite Blade](https://www.nexusmods.com/baldursgate3/mods/1188)
-* [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345)
-* [5e Sharpshooter - Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/14161)
-* [Justicar - Rogue Subclass](https://www.nexusmods.com/baldursgate3/mods/8318)
-* [Arcane Trickster Enhanced](https://www.nexusmods.com/baldursgate3/mods/6543)
-* [Chauntea Deity](https://www.nexusmods.com/baldursgate3/mods/12840)
-* [Minthara Moves - Halsin and Minthara tents separated](https://www.nexusmods.com/baldursgate3/mods/14148)
-* [Tav's tent in Act II Camp - Last Light (Haven Beach)](https://www.nexusmods.com/baldursgate3/mods/12846)
-* [Ravengard Restyled](https://www.nexusmods.com/baldursgate3/mods/13725)
-* [NPC Appearance Redesign by AzazeL (WIP) - Patch 7](https://www.nexusmods.com/baldursgate3/mods/14054) _Emerald Grove Druids_ & _Tieflings and Adventurers_.
-* [Myky's CC Color Collection](https://www.nexusmods.com/baldursgate3/mods/14167)
-* [Femme Githyanki Heads](https://www.nexusmods.com/baldursgate3/mods/14031)
-* [Blood for Bloodbanks](https://www.nexusmods.com/baldursgate3/mods/14117)
-* [Sussur Flower Dialogue Bug Fixes](https://www.nexusmods.com/baldursgate3/mods/14179)
-
----
-
-### **Updated Class/Spell Mods:** ✨
-
-It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
-
-* [Features from DnD 5E Spelljammer](https://www.nexusmods.com/baldursgate3/mods/13195)
-* [Features from DnD 5E Planescape](https://www.nexusmods.com/baldursgate3/mods/12096)
-* [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922)
-* [Animate Dead Plus Plus](https://www.nexusmods.com/baldursgate3/mods/642)
-* [Valkrana's Spellbook](https://www.nexusmods.com/baldursgate3/mods/1258)
-* [Improved Dimension Door](https://www.nexusmods.com/baldursgate3/mods/2493)
-* [Control Undead Complete](https://www.nexusmods.com/baldursgate3/mods/7532)
-* [5e Rune Knight - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/6831)
-* [5e Samurai - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/7236)
-* [5e Psi Warrior - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/11413)
-* [5e Way of the Astral Self - Monk Subclass](https://www.nexusmods.com/baldursgate3/mods/10078)
-* [Shadow Magic - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/9420)
-* [Hexblade Warlock Subclass - Patch 7 Plus](https://www.nexusmods.com/baldursgate3/mods/12575)
-
-### **Updated:** ✅
-
-* [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937)
-* [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639)
-* [Power Hunger](https://www.nexusmods.com/baldursgate3/mods/3989)
-* [Custom Common Action Patch](https://www.nexusmods.com/baldursgate3/mods/5403)
-* [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)
-* [Scroll Casting Revised](https://www.nexusmods.com/baldursgate3/mods/10027)
-* [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524)
-* [New dialogues notifications (topical greetings)](https://www.nexusmods.com/baldursgate3/mods/13401)
-* [Galactic Styles](https://www.nexusmods.com/baldursgate3/mods/12333)
-* [hijimare hairs](https://www.nexusmods.com/baldursgate3/mods/13881)
-
-### **Updated Optional Mods:** ✅
-
-* [BG3 Texture Upscale Project](https://www.nexusmods.com/baldursgate3/mods/12402)
-
----
-
-# **Revision 126 - 🔥 Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended. 🔥**
-
-**Don't forget to endorse the collection if you enjoy it! 😘 Maybe buy me a Pepsi too? **[**Kofi**](https://ko-fi.com/baldursgoonsack)** 💖**
-
----
-
-* Read! 📜
-* Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
-* Definitely view the archive's changelog regarding camp edits.
-
----
-
-### **Moved to DIQ Archive: 🗑️**
-
-* Please read archive changelog for important removals.
-
-### **Moved to **[**DIQ Armoury**](https://next.nexusmods.com/baldursgate3/collections/y7cdjf?tab=changelog)**: ⚔️**
-
-* [Randomized Equipment Loot](https://www.nexusmods.com/baldursgate3/mods/6326) \
-  If you're not using DIQ Armoury you have to use Mod Uninstaller on the following mods when updating mid-playthrough.
+  If you're not using [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf?tab=changelog) you have to use Mod Uninstaller on the following mods when updating mid-playthrough.
 * [Ancient Jewelry](https://www.nexusmods.com/baldursgate3/mods/1425)
 * [Ancient Weaponry](https://www.nexusmods.com/baldursgate3/mods/4584)
 * [Master's Cloaks](https://www.nexusmods.com/baldursgate3/mods/3537)
