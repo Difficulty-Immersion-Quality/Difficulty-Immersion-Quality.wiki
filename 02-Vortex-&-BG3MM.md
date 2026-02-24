@@ -1089,7 +1089,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _Norbyte's BG3SE Configs_.
 6. Right click and it and select **_Reinstall_**.
 7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
-8. Reinstall [BG3MM](https://github.com/LaughingLeader/BG3ModManager), redoing **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:-\> :clipboard:**_BG3MM: Load Order Management - Step #6_**.
+8. Reinstall [BG3MM](https://github.com/LaughingLeader/BG3ModManager), redoing **_1: Installation Guide - Vortex, BG3MM & Configs_**💡-\> 📋**_BG3MM: Load Order Management - Step #6_**.
 
 ---
 
@@ -1120,7 +1120,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 1. Make sure that both files are installed for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827).
 2. If they are and you're experiencing the issue regardless, **_right click_** and select **_reinstall_** on the **_Textures_** file, then **_deploy_** mods.
 
-**Black textures on the environment:**
+### Black textures on the environment:
 
 * You're probably playing the game with Vulkan instead of DX11.
 * Your install might be dirty.
@@ -1133,7 +1133,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-## :book:Mod Types - Recommended Reading
+## 📖 Mod Types - Recommended Reading
 
 * All mods with a specific **_Mod Type_** are listed as such in their instructions on Vortex and below.
 * All mods should be set as their correct type automatically upon finishing the installation process.
