@@ -5398,7 +5398,9 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 
 ---
 
-# **Revision 58 - Patch #5/Hotfix #16 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# **Revision 58 - Patch #5/Hotfix #16 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * **Please read previous changelogs**, from the revision you are currently on, up until the most recent. Follow all instructions and recommendations.
 * I pushed out this hotfix because Gale was black from the neck down, shaders were messed up lol.
@@ -5500,7 +5502,9 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# **Revision 56 - Patch #5/Hotfix #15 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# **Revision 56 - Patch #5/Hotfix #15 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * **HOTFIX #16 IS OUT, PROCEED WITH CAUTION!** From limited testing things seem to be working fine, but I recommend sticking with Hotfix #15 until I release an update.
 * Hotfix #16 issue: [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
@@ -5524,7 +5528,9 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# **Revision 55 - Patch #5/Hotfix #15 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# **Revision 55 - Patch #5/Hotfix #15 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * Optional mod info added to Vortex collection page.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -5596,7 +5602,9 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 54 - **Patch #5/Hotfix #15 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 54 - **Patch #5/Hotfix #15 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * **If you're on Revision 52 or older please read all changelogs before attempting to update**, per the updating instructions.
 * Many mods from the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) are no longer included in the load order. Please refer to older load orders for correct placements, if you are using these mods for any reason. Only **Bag of Camper's Inventories** is unable to be removed mid-game, and is still present in the LO along with [Bags Bags Bags](https://www.nexusmods.com/baldursgate3/mods/880).
@@ -5721,9 +5729,11 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 52 - **Patch #5/Hotfix #15 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 52 - **Patch #5/Hotfix #15 Join the Discord for troubleshooting assistance and bug reporting.**
 
-### **Preview for next revision:**
+[Discord](https://discord.com/invite/baldursgoonsacks)
+
+**Preview for next revision:**
 
 * 😃**BIG UPDATE SHORTLY!** If you're not using [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) you can safely swap out [Vanilla Weapon OverHaul](https://www.nexusmods.com/baldursgate3/mods/3114) for [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) (Arsenal Compatible version, same load order position.)
 * [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) is a _soft_ requirement for [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376).
@@ -5733,7 +5743,7 @@ And while I've got the opportunity lemme just say that having character limits o
 * A compatibility patch will be available at some point, and at such time [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) will return, as I intend to remove it until then.
 * I'll finalise this coming update later, it's been a lot of testing. The reason I'm promoting making manual changes is because [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) adjusts gear which NPCs use, and will only apply to acts you have not been to yet. So if you're in act 3 it's no rush because it won't change your current playthrough, but players in nearing the end of Acts 1 and 2 may want to swap over immediately.
 
-### **Regular changelog:**
+**Regular changelog:**
 
 * Success Ratings have been getting bombed a bit, but there's not much of any feedback about issues. If the collection is working for you please give it the thumbs up when prompted, or on the collections page in Vortex. Thanks!
 * No load order is included at all with the Vortex download anymore. I cannot stand how slow Vortex is with the LSLib/Divine tool installed, but y'all should be using BG3MM for the load order anyway.
@@ -5776,7 +5786,9 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 51 - **Patch #5/Hotfix #15 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 51 - **Patch #5/Hotfix #15 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * [All Beards for Drow Elves and HalfOrc](https://www.nexusmods.com/baldursgate3/mods/1460) moved to the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), I missed this one. Any _"Randomise Appearance"_ crashes should be resolved now. (Using the beard slot on Elves causes problems.)
 * Hopefully the above change doesn't make it so y'all have to select _"Randomise Appearance"_ to confirm changes in the CC mirror. If it does, I'm sorry. It should be the last time.
@@ -5819,7 +5831,9 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 50 - **Patch #5/Hotfix #15 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 50 - **Patch #5/Hotfix #15 Join the Discord* for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog), view the archive changelog.
 * Loot highlighting is now a toggle.
@@ -5880,7 +5894,9 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 49 - **Patch #5/Hotfix #15 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 49 - **Patch #5/Hotfix #15 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), view the archive changelog.
 * Hotfix #15 has fixed the issue preventing us from loading saves with missing mods! Workarounds are no longer needed!
@@ -5943,7 +5959,9 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 48 - **Patch #5/Hotfix #14 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 48 - **Patch #5/Hotfix #14 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * You will probably have to hit "Randomise Appearance" to change your character's appearance through the mirror. Adding beards to elves caused the crash.
 * If you're having problems with extra attacks not triggering correctly you can remove [Extra Attack Compatibility (EAC)](https://www.nexusmods.com/baldursgate3/mods/1981) or toggle Lethal Attacks off and on again constantly.
@@ -6005,7 +6023,9 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 47 - **Patch #5/Hotfix #13 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 47 - **Patch #5/Hotfix #13 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * Custom & Honour difficulty modes not yet supported.
 * Known issue: If extra attacks are not triggering toggle lethal attacks off and on again. (Not an issue I was having, even when testing it today. Expect a permanent fix soon.)
@@ -6046,7 +6066,9 @@ I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO
 
 ---
 
-# Revision 46 - **Patch #5/Hotfix #12 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 46 - **Patch #5/Hotfix #12 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 I still have to go through and do a proper test for Custom & Honour difficulty modes, the collection is at present built for Tactician difficulty.\
 I'm in maintenance mode with the collection currently as I haven't been playing much outside of testing for updates, this will soon change.\
@@ -6094,7 +6116,9 @@ I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO
 
 ---
 
-# Revision 45 - **Patch #5/Hotfix #12 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 45 - **Patch #5/Hotfix #12 Join the Discord for troubleshooting assistance and bug reporting.**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 * If you're on an older revision than 43 _(and on game version Hotfix #11 as you should be)_ please only update the collection to revision 43, load in and save the game. Jumping from a prior revision to Revision 44+ on Patch #5 will probably not let you load your game! (For now at least, I imagine this is something Larian will resolve.)
 * There will be 2 "mods" shown in BG3MM which are not in the load order, **_"DiceSet_06"_** & "**_Honour"_**. These are base game files, and you should leave them in "Inactive Mods".
@@ -6139,7 +6163,7 @@ I HIGHLY RECOMMEND RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEV
 
 # Revision 44 - **WARNING: THIS IS A TEST REVISION FOR PATCH #5! EXPERIENCED MOD USERS ONLY! STAY ON HOTFIX #11 WITH REVISION #43 FOR A STABLE EXPERIENCE!**
 
-### **Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+**Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
 
 **EDIT:** I Forgot to mention there will be 2 "mods" shown in BG3MM which are not in the load order, "DiceSet_06" & "Honour". These are base game files, and you should leave them in "Inactive Mods".
 
@@ -6189,9 +6213,11 @@ I HIGHLY RECOMMEND RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEV
 
 ---
 
-# Revision 43 - **Patch #4/Hotfix #11 Join the **[Discord](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
+# Revision 43 - **Patch #4/Hotfix #11 Join the Discord for troubleshooting assistance and bug reporting.**
 
 **ERROR:** [Sorcerer Subclass - The Bladeweaver](https://www.nexusmods.com/baldursgate3/mods/4198) **update was causing crashes, get the new load order!**
+
+[Discord](https://discord.com/invite/baldursgoonsacks)
 
 For the sake of sorting the optional mods and make it very clear which mods are staying in the collection long term I've created an additional collection, [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). This is where you'll get mods you require for existing playthroughs, while making it easy to recognise what you do not want for fresh playthroughs.
 
