@@ -3,20 +3,20 @@ title: "\U0001F3D8️ Home"
 ---
 ![Wiki Banner 4.png](uploads/9035496b9f8bf01000e4e957382ae8e8/Wiki_Banner_4.png){width="1000" height="65"}
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[:homes: Home|01-Home]]
+[[🏘️ Home|01-Home]]
 
 Installation and updating:
 
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
+- [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
 
 Further information:
 
-- [[:book: Changelogs|04-Changelogs]]
+- [[📖 Changelogs|04-Changelogs]]
 
-# :books: Table of Contents
+# 📚 Table of Contents
 
 [[_TOC_]]
 
@@ -37,7 +37,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 > [!caution]
 >
-> * :x: Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or collection page, do not report bugs to authors when using the collection unless you're explicitly told it's okay. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time.
+> * ❌ Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or collection page, do not report bugs to authors when using the collection unless you're explicitly told it's okay. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time.
 > * :white_check_mark: Report issues to me, I will diagnose things and filter more accurate information to relevant authors.
 
 > [!warning]
@@ -98,52 +98,52 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ---
 
-# :bookmark_tabs: All Of My Collections
+# 📑 All Of My Collections
 
 ---
 
-## :game_die: Baldur's Gate 3 :game_die:
+## 🎲 Baldur's Gate 3 🎲
 
-:fire: [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: \
+🔥 [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)🔥 \
 My primary collection, a full overhaul of Baldur's Gate 3. \
 :white_check_mark: [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
 A basic collection comprised of the building blocks for most mod lists. \
 :notebook:[BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv). :notebook:
 
-### :fire: :100: Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons :100: :fire:
+### 🔥 💯 Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons 💯 🔥
 
 :sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles: \
 A supplemental collection focused on adding more customisation options. \
 :hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
 A supplemental collection focused on adding _adult activities_.
 
-### :x: Unsupported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
+### ❌ Unsupported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 ❌
 
-:rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) :rocket: \
+🚀 [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) 🚀 \
 A supplemental collection focused on adding further build options.
 
-:shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) :shield: \
+🛡️ [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) 🛡️ \
 A supplemental collection focused on adding more equipment.
 
 ---
 
-## :mage: Oblivion Remastered :mage:
+## 🧙 Oblivion Remastered 🧙
 
-:hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: \
+🛖 [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) 🛖 \
 A currently abandoned WIP I made after release.
 
 ---
 
-## :fencer: Battle Brothers :fencer:
+## 🤺 Battle Brothers 🤺
 
 :crossed_swords: [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) :crossed_swords: \
 A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
 
-## :magic_wand: Hogwarts Legacy :magic_wand:
+## 🪄 Hogwarts Legacy 🪄
 
-:zap: [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) :zap: \
+⚡ [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) ⚡ \
 A small QoL list that you can still earn achievements with.
 
 ---
