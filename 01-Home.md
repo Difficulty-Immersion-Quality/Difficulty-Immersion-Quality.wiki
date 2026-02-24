@@ -1,22 +1,22 @@
 ---
 title: "\U0001F3D8️ Home"
 ---
-![Wiki Banner 4.png](uploads/9035496b9f8bf01000e4e957382ae8e8/Wiki_Banner_4.png){width=1000 height=65}
+![Wiki Banner 4.png](uploads/9035496b9f8bf01000e4e957382ae8e8/Wiki_Banner_4.png){width="1000" height="65"}
 
-# 📑 Wiki Pages
+# :bookmark_tabs: Wiki Pages
 
-[[🏘️ Home|01-Home]]
+[[:homes: Home|01-Home]]
 
 Installation and updating:
 
-- [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
-- [[🟣 Wabbajack|03-Wabbajack]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:purple_circle: Wabbajack|03-Wabbajack]]
 
 Further information:
 
-- [[📖 Changelogs|04-Changelogs]]
+- [[:book: Changelogs|04-Changelogs]]
 
-# 📚 Table of Contents
+# :books: Table of Contents
 
 [[_TOC_]]
 
@@ -98,7 +98,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ---
 
-# All Of My Collections
+# :bookmark_tabs: All Of My Collections
 
 ---
 
