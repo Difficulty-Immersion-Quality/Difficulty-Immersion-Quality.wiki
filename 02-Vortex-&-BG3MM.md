@@ -1095,7 +1095,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ### Texture Issues: Flickering & Pop-in
 
-1. Run [Basic Troubleshooting](02-Vortex-&-BG3MM#basic-troubleshooting).
+1. Run [Basic Troubleshooting](#basic-troubleshooting).
 2. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
    * Anisotropic Filtering to "x16"
    * Negative LOD Bias to "Allow"
