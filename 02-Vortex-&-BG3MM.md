@@ -146,7 +146,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ![Wiki Banner 22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
 
-## Software Requirments
+### Software Requirments
 
 > [!warning]
 >
@@ -156,7 +156,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 <details>
 <summary>
 
-### Linux stuff provided by DIQ users in thigh highs
+#### Linux stuff provided by DIQ users in thigh highs
 
 </summary>
 
@@ -221,7 +221,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-### 3rd Party Applications
+#### 3rd Party Applications
 
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
 
