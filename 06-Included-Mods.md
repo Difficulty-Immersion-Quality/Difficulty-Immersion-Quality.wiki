@@ -23,3 +23,9 @@ title: "\U0001F5C2 Included Mods"
 [[_TOC_]]
 
 ---
+
+![Wiki_Banner_38.png](uploads/Banners/Wiki_Banner_38.png){width="1000" height="65"}
+
+# Something
+
+---

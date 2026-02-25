@@ -1140,7 +1140,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 ---
 
-### Script Extender Won't Update + Missing Console Window and/or Achievements
+### Script Extender Won't Update, Missing Console Window or Performance Message Spam
 
 The [Script Extender](https://github.com/Norbyte/bg3se) ([BG3SE](https://github.com/Norbyte/bg3se)) configuration files from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) that come packaged with the collection enable the [BG3SE](https://github.com/Norbyte/bg3se) console, as well as achievements while using mods.\
 \
