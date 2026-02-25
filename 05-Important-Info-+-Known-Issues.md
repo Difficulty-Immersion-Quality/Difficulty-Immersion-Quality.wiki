@@ -24,9 +24,17 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 ---
 
-# ![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}:bookmark_tabs: Custom Items and Where to Find Them
+![Wiki_Banner_49.png](uploads/Banners/Wiki_Banner_49.png){width="1000" height="65"}
 
-You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items are primarily server gameplay functionality, and cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
+# Gameplay
+
+---
+
+![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
+
+# :bookmark_tabs: Custom Items and Where to Find Them
+
+You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items primarily serve some gameplay functionality, and cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
 
 * All items included for cosmetic purposes have stats that reflect that, and are not accessible outside in the game world as it would be clutter.
 * All other items are distributed through the game world for immersive and balanced acquisition. This is largely done by the mods that the items come from and not something heavily patched on my end.
@@ -45,10 +53,6 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 > Wither's doesn't have a dialogue option for trading, you have to use the button shown below.
 >
 > ![](https://i.postimg.cc/BvnHJ0BD/Screenshot-2024-05-19-062307.png)
-
----
-
-ggg
 
 ---
 
