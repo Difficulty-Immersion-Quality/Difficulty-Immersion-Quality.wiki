@@ -1,7 +1,7 @@
 ---
 title: "\U0001F7E0 Vortex & BG3MM"
 ---
-![Wiki Banner 17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
+![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
 
 # 📑 Wiki Pages
 
@@ -45,7 +45,7 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ---
 
-![Wiki Banner 19.png](uploads/Banners/Wiki_Banner_19.png){width="1000" height="65"}
+![Wiki_Banner_19.png](uploads/Banners/Wiki_Banner_19.png){width="1000" height="65"}
 
 ## ⚡ Pre-Install: System Prerequisites - Step #0
 
@@ -129,7 +129,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ---
 
-![Wiki Banner 22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
+![Wiki_Banner_22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
 
 ### Software Requirments
 
@@ -232,7 +232,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-![Wiki Banner 16.png](uploads/Banners/Wiki_Banner_16.png){width="1000" height="65"}
+![Wiki_Banner_16.png](uploads/Banners/Wiki_Banner_16.png){width="1000" height="65"}
 
 ## :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
 
@@ -264,7 +264,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-![Wiki Banner 2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
+![Wiki_Banner_2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
 
 ## :bulb: Game: Setup - Step #2
 
@@ -337,7 +337,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-![Wiki Banner 9.png](uploads/Banners/Wiki_Banner_9.png){width="1000" height="65"}
+![Wiki_Banner_9.png](uploads/Banners/Wiki_Banner_9.png){width="1000" height="65"}
 
 ## :bulb: Vortex: Setup - Step #3
 
@@ -411,7 +411,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-![Wiki Banner 13.png](uploads/Banners/Wiki_Banner_13.png){width="1000" height="65"}
+![Wiki_Banner_13.png](uploads/Banners/Wiki_Banner_13.png){width="1000" height="65"}
 
 ## :inbox_tray: Vortex: Download & Installation - Step #4
 
@@ -484,7 +484,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-![Wiki Banner 20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
+![Wiki_Banner_20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
 
 ## :floppy_disk: Manual Installation: Configuration Files - Step #5
 
@@ -507,7 +507,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
 ---
 
-![Wiki Banner 5.png](uploads/Banners/Wiki_Banner_5.png){width="1000" height="65"}
+![Wiki_Banner_5.png](uploads/Banners/Wiki_Banner_5.png){width="1000" height="65"}
 
 ## :clipboard: BG3MM: Load Order Management - Step #6
 
@@ -593,7 +593,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
 ---
 
-![Wiki Banner 21.png](uploads/Banners/Wiki_Banner_21.png){width="1000" height="65"}
+![Wiki_Banner_21.png](uploads/Banners/Wiki_Banner_21.png){width="1000" height="65"}
 
 ## :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #7
 
@@ -632,13 +632,13 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ---
 
-![Wiki Banner 18.png](uploads/Banners/Wiki_Banner_18.png){width="1000" height="65"}
+![Wiki_Banner_18.png](uploads/Banners/Wiki_Banner_18.png){width="1000" height="65"}
 
 # 📑 2: Updating Guide - Collection & Game Updates
 
 ---
 
-![Wiki Banner 7.png](uploads/Banners/Wiki_Banner_7.png){width="1000" height="65"}
+![Wiki_Banner_7.png](uploads/Banners/Wiki_Banner_7.png){width="1000" height="65"}
 
 ## ⚡ Pre-Update: Mid-Playthrough Updating
 
@@ -675,7 +675,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ---
 
-![Wiki Banner 10.png](uploads/Banners/Wiki_Banner_10.png){width="1000" height="65"}
+![Wiki_Banner_10.png](uploads/Banners/Wiki_Banner_10.png){width="1000" height="65"}
 
 ## :bulb: Updating: Vortex, BG3MM & Configs
 
@@ -771,7 +771,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ---
 
-![Wiki Banner 15.png](uploads/Banners/Wiki_Banner_15.png){width="1000" height="65"}
+![Wiki_Banner_15.png](uploads/Banners/Wiki_Banner_15.png){width="1000" height="65"}
 
 ## :warning: Game & Script Extender Updates
 
@@ -862,7 +862,7 @@ Ghetto Rollback
 
 ---
 
-![Wiki Banner 8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
+![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
 
 # 📑 3: Troubleshooting Guides
 
@@ -872,7 +872,7 @@ Ghetto Rollback
 
 ---
 
-![Wiki Banner 23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
+![Wiki_Banner_23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
 
 ## ⚡ The Basics
 
@@ -1057,7 +1057,7 @@ No u
 
 ---
 
-![Wiki Banner 24.png](uploads/Banners/Wiki_Banner_24.png){width="1000" height="65"}
+![Wiki_Banner_24.png](uploads/Banners/Wiki_Banner_24.png){width="1000" height="65"}
 
 ## ⚡ Stuff Is Missing or Broken
 
@@ -1201,13 +1201,13 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png)
+![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png){width="1000" height="65"}
 
 # 📑 4: Additional Information
 
 ---
 
-![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png)
+![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png){width="1000" height="65"}
 
 ## 📖 Mod Types
 
@@ -1226,7 +1226,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png)
+![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png){width="1000" height="65"}
 
 ## 📖 Folder Locations
 

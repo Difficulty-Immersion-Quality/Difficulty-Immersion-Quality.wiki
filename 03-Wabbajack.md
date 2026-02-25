@@ -1,7 +1,7 @@
 ---
 title: "\U0001F7E3 Wabbajack"
 ---
-![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png)
+![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png){width="1000" height="65"}
 
 # 📑 Wiki Pages
 
@@ -32,7 +32,7 @@ title: "\U0001F7E3 Wabbajack"
 
 ---
 
-![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png)
+![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png){width="1000" height="65"}
 
 ## Section 1: Requirements
 
@@ -48,7 +48,7 @@ title: "\U0001F7E3 Wabbajack"
 
 ---
 
-![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png)
+![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png){width="1000" height="65"}
 
 ## Section 2: Ensuring a clean BG3 Root
 
@@ -118,7 +118,7 @@ Select any optional mod you want by clicking the empty checkmark box to the left
 
 ---
 
-![Wiki_Banner_29.png](uploads/Banners/Wiki_Banner_29.png)
+![Wiki_Banner_29.png](uploads/Banners/Wiki_Banner_29.png){width="1000" height="65"}
 
 ## Section 7: In-Game Settings and Starting a Playthrough
 

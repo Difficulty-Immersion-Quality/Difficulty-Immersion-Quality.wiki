@@ -23,7 +23,7 @@ title: "\U0001F3D8️ Home"
 
 ---
 
-![Wiki Banner 11.png](uploads/Banners/Wiki_Banner_11.png){width="1000" height="65"}
+![Wiki_Banner_11.png](uploads/Banners/Wiki_Banner_11.png){width="1000" height="65"}
 
 # Welcome to Difficulty, Immersion, Quality!
 
@@ -101,7 +101,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ---
 
-![Wiki Banner 12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
+![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
 
 # 📑 All Of My Collections
 

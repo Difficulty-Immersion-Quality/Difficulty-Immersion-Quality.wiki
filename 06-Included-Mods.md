@@ -1,7 +1,7 @@
 ---
 title: "\U0001F5C2 Included Mods"
 ---
-![Wiki_Banner_30.png](uploads/Banners/Wiki_Banner_30.png)
+![Wiki_Banner_30.png](uploads/Banners/Wiki_Banner_30.png){width="1000" height="65"}
 
 # 📑 Wiki Pages
 
