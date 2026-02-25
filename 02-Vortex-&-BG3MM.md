@@ -234,7 +234,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!important]
    >
-   > For more information please read [\*\* 📑 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
+   > For more information please read [📑 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection-updates).
 
    ---
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
@@ -579,7 +579,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ---
 
-# 📑 2: Updating Guide - Collection Updates
+# 📑 2: Updating Guide - Collection & Game Updates
 
 ---
 
