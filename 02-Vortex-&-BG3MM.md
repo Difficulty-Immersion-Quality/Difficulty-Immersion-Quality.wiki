@@ -33,7 +33,7 @@ title: "\U0001F7E0 Vortex & BG3MM"
 
 ---
 
-### 💻 Video Guide (Deprecated)
+## 💻 Video Guide (Deprecated)
 
 Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
@@ -148,6 +148,8 @@ As a general guideline for appropriate hardware you should consider Larian's **r
      ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
 
 ---
+
+![Wiki Banner 22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
 
 ### 3rd Party Applications
 
