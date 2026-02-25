@@ -908,33 +908,33 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
     ---
  5. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` and delete the:
-    - `modsettings.lsx`
-    - `modsettings.lsx.backup`.
+    - `modsettings.lsx` 
+    - `modsettings.lsx.backup`. 
 
       ![](https://i.postimg.cc/mZzDDgn8/image-2025-10-10-123600121.png)
 
     ---
  6. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Bin` and delete the:
-    - `NativeMods` folder
-    - `SDL2.dll`
-    - `Dwrite.dll`
-    - `bind2w64.dll`
-    - `bink2w64_original.dll`
-    - `ScriptExtenderSettings.json`
-    - `ScriptExtenderUpdaterConfig.json`
-    - You might as well delete **_every_** `log` file too, and make sure there's no remnants from previously using **_Achievement Enabler_** if you ever had it installed
-    - Any other non-vanilla files and folders not in the images below.
+    - `NativeMods` folder 
+    - `SDL2.dll` 
+    - `Dwrite.dll` 
+    - `bind2w64.dll` 
+    - `bink2w64_original.dll` 
+    - `ScriptExtenderSettings.json` 
+    - `ScriptExtenderUpdaterConfig.json` 
+    - You might as well delete **_every_** `log` file too, and make sure there's no remnants from previously using **_Achievement Enabler_** if you ever had it installed 
+    - Any other non-vanilla files and folders not in the images below. 
 
       ![](https://i.postimg.cc/DwSMXRrk/bin.png)
 
     ---
  7. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data` and delete the:
-    - `Cursors` folder
-    - `Generated` folder
-    - `Mods` folder
-    - `Public` folder
-    - Any other non-vanilla files and folders not in the images below.
-    - :exclamation: If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them.
+    - `Cursors` folder 
+    - `Generated` folder 
+    - `Mods` folder 
+    - `Public` folder 
+    - Any other non-vanilla files and folders not in the images below. 
+    - :exclamation: If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them. 
 
       ![](https://i.postimg.cc/vZyvQj0g/data-1.png)
       ![](https://i.postimg.cc/258FWWRL/data-2.png)
