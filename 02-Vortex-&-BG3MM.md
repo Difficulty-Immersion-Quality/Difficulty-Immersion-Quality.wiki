@@ -161,6 +161,8 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ---
 
+![Wiki Banner 11.png](uploads/Banners/Wiki_Banner_11.png){width="1000" height="65"}
+
 <details>
 <summary>
 
@@ -228,6 +230,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 </details>
 
 ---
+
+![Wiki Banner 16.png](uploads/Banners/Wiki_Banner_16.png){width="1000" height="65"}
 
 ## :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
 
