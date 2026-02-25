@@ -126,7 +126,9 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) is not included with [Script Extender](https://github.com/Norbyte/bg3se), though [Script Extender](https://github.com/Norbyte/bg3se) does patch it, making sure save data doesn't get bugged out from game updates. (E.g.: new kissing scenes from a recent patch not working on a pre-existing save.)\
 Attempting to start a new game with [Script Extender](https://github.com/Norbyte/bg3se), a **_.PAK_** file which needs compiling, and no [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) to "recompile the story" results in the infamous image just below.
 
-![](https://i.postimg.cc/x1G33N3f/Screenshot-2024-06-19-220426.png)Below is the entirety of [Mod Fixer's](https://www.nexusmods.com/baldursgate3/mods/141) code, it has no need for updates and is included inside hundreds of mods on Nexus.
+![Mod_Fixer_Bad.png](uploads/Other/Mod_Fixer_Bad.png){width="1920" height="1080"}
+
+Below is the entirety of [Mod Fixer's](https://www.nexusmods.com/baldursgate3/mods/141) code, it has no need for updates and is included inside hundreds of mods on Nexus.
 
 ```
 Version 1
