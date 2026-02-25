@@ -3,6 +3,10 @@ title: "\U0001F4CC Important Info + Known Issues"
 ---
 ![Wiki_Banner_14.png](uploads/Banners/Wiki_Banner_14.png){width="1000" height="65"}
 
+> [!note]
+>
+> Under constructions, not everything brought over from the collection page just yet.
+
 # :bookmark_tabs: Wiki Pages
 
 [[:homes: Home|01-Home]]
