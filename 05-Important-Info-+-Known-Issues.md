@@ -1,3 +1,3 @@
 ---
-title: "\U0001F4CCImportant Info + Known Issues"
+title: "\U0001F4CC Important Info + Known Issues"
 ---
