@@ -15,6 +15,8 @@ Installation and updating:
 Further information:
 
 - [[📖 Changelogs|04-Changelogs]]
+- [[📌 Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[🗂 Included Mods|06-Included-Mods]]
 
 # 📚 Table of Contents
 
