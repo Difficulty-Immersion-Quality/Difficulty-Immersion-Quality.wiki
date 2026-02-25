@@ -1,7 +1,8 @@
 ---
 title: "\U0001F7E0 Vortex & BG3MM"
 ---
-![Wiki Banner 2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
+![Wiki Banner 17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
+
 # 📑 Wiki Pages
 
 [[🏘️ Home|01-Home]]
@@ -263,6 +264,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
+![Wiki Banner 2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
+
 ## :bulb: Game: Setup - Step #2
 
 1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
@@ -333,6 +336,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
 
 ---
+
+![Wiki Banner 9.png](uploads/Banners/Wiki_Banner_9.png){width="1000" height="65"}
 
 ## :bulb: Vortex: Setup - Step #3
 
@@ -406,6 +411,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
+![Wiki Banner 13.png](uploads/Banners/Wiki_Banner_13.png){width="1000" height="65"}
+
 ## :inbox_tray: Vortex: Download & Installation - Step #4
 
 1. Click the orange **_Add collection_** button at the top of this page to begin the collection download.
@@ -477,6 +484,8 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
+![Wiki Banner 20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
+
 ## :floppy_disk: Manual Installation: Configuration Files - Step #5
 
 While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they will not have any of the custom settings which are **critical** for the functionality of DIQ.
@@ -497,6 +506,8 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
    `Local Disk C:\Users\(Your account)\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
 
 ---
+
+![Wiki Banner 5.png](uploads/Banners/Wiki_Banner_5.png){width="1000" height="65"}
 
 ## :clipboard: BG3MM: Load Order Management - Step #6
 
@@ -582,6 +593,8 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
 ---
 
+![Wiki Banner 21.png](uploads/Banners/Wiki_Banner_21.png){width="1000" height="65"}
+
 ## :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #7
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
@@ -619,15 +632,19 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ---
 
+![Wiki Banner 18.png](uploads/Banners/Wiki_Banner_18.png){width="1000" height="65"}
+
 # 📑 2: Updating Guide - Collection & Game Updates
 
 ---
 
-## ⚡ Pre-Update: Mid-Playthrough Updating - Step #0
+![Wiki Banner 7.png](uploads/Banners/Wiki_Banner_7.png){width="1000" height="65"}
+
+## ⚡ Pre-Update: Mid-Playthrough Updating
 
 > [!note]
 >
-> If you are starting a new game skip to [💡 Vortex: Download & Installation - Updating - Step #1](#bulb-vortex-download--installation---updating---step-1).
+> If you are starting a new game skip to [💡 Updating: Vortex, BG3MM & Configs](#bulb-vortex-download--installation---updating---step-1). TODO
 
 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
    * [ ] Deactivate ALL toggle passives on your hotbars.
@@ -658,7 +675,9 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ---
 
-## :bulb: Vortex: Download & Installation - Updating - Step #1
+![Wiki Banner 10.png](uploads/Banners/Wiki_Banner_10.png){width="1000" height="65"}
+
+## :bulb: Updating: Vortex, BG3MM & Configs
 
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collections_** tab.
 
@@ -738,27 +757,21 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
    ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67)
 
----
-
-## :floppy_disk: Manual Installation: Configuration Files - Updating - Step #2
-
-1. Extract new configuration files if they've been updated.
+10. Extract new configuration files if they've been updated.
 
    > [!tip]
    >
    > If you need a refresher on the configuration files please view [💾 Manual Installation: Configuration Files - Step #5](#floppy_disk-manual-installation-configuration-files---step-5).
 
-   ---
-
-## :clipboard: BG3MM: Load Order Management - Updating - Step #3
-
-1. Download and export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
+11. Download and export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
    > [!tip]
    >
    > If you need a refresher on the load order please view [📋 BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6).
 
 ---
+
+![Wiki Banner 15.png](uploads/Banners/Wiki_Banner_15.png){width="1000" height="65"}
 
 ## :warning: Game & Script Extender Updates
 
@@ -848,6 +861,8 @@ Ghetto Rollback
 - If another version comes out you will have to do this again, just overwrite the latest folder with the desired version of [Script Extender](https://github.com/Norbyte/bg3se).
 
 ---
+
+![Wiki Banner 8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
 
 # 📑 3: Troubleshooting Guides
 
