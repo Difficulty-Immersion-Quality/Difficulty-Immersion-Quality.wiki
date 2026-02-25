@@ -28,18 +28,18 @@ title: '99 Character Creation : Stats'
 
 [**_Criminal_**](https://bg3.wiki/wiki/Criminal)**:**
 
-* Proficiency & Expertise in [**_Sleight of Hand\
-  _**](https://bg3.wiki/wiki/Sleight_of_Hand)- You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_﻿ Rolls_
+* Proficiency & Expertise in [**Sleight of Hand\
+  **](https://bg3.wiki/wiki/Sleight_of_Hand)- You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_﻿ Rolls_
 
 [**_Entertainer_**](https://bg3.wiki/wiki/Entertainer)**:**
 
-* Proficiency & Expertise in [**_Performance\
-  _**](https://bg3.wiki/wiki/Performance)- [**_Musical Instrument Proficiency_**](https://bg3.wiki/wiki/Proficiency#Instrument_proficiency), and Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\))﻿
+* Proficiency & Expertise in [**Performance\
+  **](https://bg3.wiki/wiki/Performance)[**_Musical Instrument Proficiency_**](https://bg3.wiki/wiki/Proficiency#Instrument_proficiency), and Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\))﻿
 
 [**_Folk Hero_**](https://bg3.wiki/wiki/Folk_Hero)**:**
 
-* Proficiency & Expertise in [**_Perception\
-  _**](https://bg3.wiki/wiki/Perception)- Your hit point maximum increases by 1, and increases by 1 again every time you gain a level
+* Proficiency & Expertise in [**Perception\
+  **](https://bg3.wiki/wiki/Perception)Your hit point maximum increases by 1, and increases by 1 again every time you gain a level
 
 [**_Guild Artisan_**](https://bg3.wiki/wiki/Guild_Artisan)**:**
 
@@ -53,32 +53,61 @@ title: '99 Character Creation : Stats'
 
 [**_Outlander_**](https://bg3.wiki/wiki/Outlander)**:**
 
-* Proficiency & Expertise in [**_Survival\
-  _**](https://bg3.wiki/wiki/Survival)- You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\))﻿ cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_﻿ spell once per Long Rest_
+* Proficiency & Expertise in [**Survival\
+  **](https://bg3.wiki/wiki/Survival)You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\))﻿ cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_﻿ spell once per Long Rest_
 
 [**_Sage_**](https://bg3.wiki/wiki/Sage)**:**
 
-* Proficiency & Expertise in [**_Arcana\
-  _**](https://bg3.wiki/wiki/Arcana)- You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand)﻿ cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_﻿ spell once per Long Rest_
+* Proficiency & Expertise in [**Arcana\
+  **](https://bg3.wiki/wiki/Arcana)You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand)﻿ cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_﻿ spell once per Long Rest_
 
 [**_Soldier_**](https://bg3.wiki/wiki/Soldier)**:**
 
-* Proficiency & Expertise in [**_Athletics\
-  _**](https://bg3.wiki/wiki/Athletics)- The number you need to roll a [**_Critical Hit_**](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1
+* Proficiency & Expertise in [**Athletics\
+  **](https://bg3.wiki/wiki/Athletics)The number you need to roll a [**_Critical Hit_**](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1
 
 [**_Urchin_**](https://bg3.wiki/wiki/Urchin)**:** 
 
-* Proficiency & Expertise in [**_Stealth\
-  _**](https://bg3.wiki/wiki/Stealth)- 1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\))﻿ 
+* Proficiency & Expertise in [**Stealth\
+  **](https://bg3.wiki/wiki/Stealth)1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\))﻿ 
 
 [**_Haunted One_**](https://bg3.wiki/wiki/Haunted_One)**:**
 
 * Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)_﻿\
-  -_ **Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
+  _**Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
 
 ---
 
-# Feats:
+# Races
+
+### Dragonborn
+
+These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonborn fantasy by infusing your breath weapon with the might of dragons without becoming overpowered and add some quality of life changes as Dragonborn racials. Most changes are inspired by Fizban's Treasury of Dragons DnD book but there are also additional adjustments by me (a bit inspired by Divinity Original Sin 2) to further bring fun to the race and make it a worthwhile pick versus other races' racial features in Baldur's Gate 3's game balance.
+
+**List of Features**
+
+* All Dragonborn now have **Superior Darkvision.**
+* All Dragonborn now are **proficient at Intimidation**.
+* **Base damage of Breath Weapon now is 2d6+Proficiency Bonus.**
+* **At level 5, the damage of Dragonborn Breath Weapon it increases to 3d6, at level 8 it increases to 4d6, at level 11 it increases to 5d6, at level 14 it increases to 6d6 and at level 17 it increase to 7d6.**
+* Save of the base Breath Weapons are all CON now.
+* **Dragonborn Breath Weapon now consumes a Breath Weapon Charge**. This new action resource (with its own custom icon) is restored on Long Rest. You get 2 Breath Weapon Charges at level 1.
+* At level 5 you gain another Breath Weapon Charge for a total of 3 per Long Rest. At level 9 you gain anoher charge, for a total of 4 per Long Rest. At level 13 you gain another charge, for a total 5 per Long Rest. At level 17 you gain another charge, for a total of 6 per Long Rest.
+* Now every **Elemental Dragonborn Breath Weapon's range can be a Long Line or a Short Wide Cone**.
+* Now every **Elemental Dragonborn Breath Weapon creates an ELEMENTAL SURFACE along its path and applies a status depending on the the type of Dragonborn** (ex. Red Dragonborn \> Fire Breath \> creates fire surface and applies Burning if targets fail a CON save). Only exception is Lightning, that doesn't create a Surface and only inflicts status).
+* At level 5, **all Dragonborn gain a new ability: Draconic Flight**. This ability temporarily grants you the ability to fly.
+* At level 5, **Chromatic Dragonborn (Black, Blue, Green, Red, White) gain a new ability: Chromatic Warding**. This ability gives you temporary immunity to the element of your draconic ancestry. This ability cost an action and can only be used once per long rest.
+* At level 5, **Metallic Dragonborn (Brass, Bronze, Copper, Gold, Silver) gain two new abilities: Enervating Breath and Repulsion Breath**. Enervating Breath allows you to incapcitate enemies in a short cone and does Force damage. Repulsion Breath allows you to push your enemies away while knocking them prone and does Thunder damage. Both abilities cost an action and can only be used once per long rest. You can only use one of the two per long rest.
+* **All the new abilities and the new action resource (breath weapon charges) have custom-made icons!**
+* **Extra Attack Compatibility: You can use your Dragonborn Breath Weapon in the place of an Attack when using the Extra Attack feature**.
+
+### Dwarves, Gnomes, Halflings
+
+* Now move 9m / 30f instead of 7.5 m / 25 ft.
+
+---
+
+# Feats
 
 <table>
 <tr>
