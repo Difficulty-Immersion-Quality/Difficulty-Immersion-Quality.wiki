@@ -26,13 +26,25 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 ![Wiki_Banner_49.png](uploads/Banners/Wiki_Banner_49.png){width="1000" height="65"}
 
-# Gameplay
+# 🎮Gameplay
+
+* [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:\
+  - Auto-run, by default with **_Shift_**+**_W_**.\
+  - Toggle between jogging and walking, by default with **_Insert_**. \
+  - Toggle the mod on and off with **_Caps Lock_**.\
+  ![](https://i.postimg.cc/k5sgjq1b/781-1691761313-2064208011.webp){width="inherit" height="inherit"}
+* [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) By default the party limit is still 4, edit the limit through the [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) in-game.\
+  **Note:** Increasing the party limit beyond 4 has its own set of bugs, educate yourself on the subject by reading the mod's page.
+* [Animate Dead Plus Plus - Necromancy Patch](https://www.nexusmods.com/baldursgate3/mods/642) and [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) will add some toggleable passives to your main character whenever you first Short Rest or toggle Non-Lethal Attacks.\
+  This GIF shows the two automation toggles for summons and the button to remove all these passives from your character, which is only really useful for updating or removing the mods.\
+  There is another which is not shown here which toggles the corpse requirement for Necromancy summons off.\
+  ![](https://i.postimg.cc/FsnDMTJf/Untitled-1000-x-250-px.gif){width="inherit" height="inherit"}
 
 ---
 
 ![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
 
-# :bookmark_tabs: Custom Items and Where to Find Them
+# 📦 Custom Items and Where to Find Them
 
 You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items primarily serve some gameplay functionality, and cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
 
