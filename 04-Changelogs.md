@@ -1,7 +1,7 @@
 ---
 title: "\U0001F4D6 Changelogs"
 ---
-![Wiki Banner 1.png](uploads/Banners/Wiki_Banner_1.png){width="1000" height="65"}
+![Wiki_Banner_1.png](uploads/Banners/Wiki_Banner_1.png){width="1000" height="65"}
 
 > [!note]
 >

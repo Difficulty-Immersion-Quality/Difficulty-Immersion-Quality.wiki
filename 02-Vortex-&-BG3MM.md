@@ -2,7 +2,6 @@
 title: "\U0001F7E0 Vortex & BG3MM"
 ---
 ![Wiki Banner 2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
-
 # 📑 Wiki Pages
 
 [[🏘️ Home|01-Home]]
@@ -23,6 +22,8 @@ title: "\U0001F7E0 Vortex & BG3MM"
 [[_TOC_]]
 
 ---
+
+![Wiki_Banner_4.png](uploads/Banners/Wiki_Banner_4.png){width="1000" height="65"}
 
 # 📑 1: Installation Guide - Vortex, BG3MM & Configs
 

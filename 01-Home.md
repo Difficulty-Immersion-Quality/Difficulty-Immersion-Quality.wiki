@@ -1,8 +1,7 @@
 ---
 title: "\U0001F3D8️ Home"
 ---
-![Wiki Banner 4.png](uploads/Banners/Wiki_Banner_4.png){width="1000" height="65"}
-
+![Wiki_Banner_0.png](uploads/Banners/Wiki_Banner_0.png){width="1000" height="65"}
 # 📑 Wiki Pages
 
 [[🏘️ Home|01-Home]]
