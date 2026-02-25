@@ -78,6 +78,7 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 <th>
 
 **MINIMUM:**
+
 - Requires a 64-bit processor and operating system
 - OS: Windows 10 64-bit
 - PROCESSOR: Intel I5 4690 / AMD FX 8350 / Snapdragon X Elite
@@ -90,6 +91,7 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 <th>
 
 **RECOMMENDED:**
+
 - Requires a 64-bit processor and operating system
 - OS: Windows 10 64-bit
 - PROCESSOR: Intel i7 8700K / AMD r5 3600
