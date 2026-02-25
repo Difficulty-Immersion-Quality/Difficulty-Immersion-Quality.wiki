@@ -13,7 +13,6 @@ title: '9901   Character Creation : Stats'
 > * The Haunted One background is unlocked for anyone to choose
 
 ## \
-\
 **Individual changes**:
 
 > [**_Acolyte_**](https://bg3.wiki/wiki/Acolyte)**:**
@@ -109,4 +108,4 @@ title: '9901   Character Creation : Stats'
 > - Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)_﻿\
 >   -_ **Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
 
-</figure># Feats
+</figure>## Feats
