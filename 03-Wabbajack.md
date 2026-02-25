@@ -118,6 +118,8 @@ Select any optional mod you want by clicking the empty checkmark box to the left
 
 ---
 
+![Wiki_Banner_29.png](uploads/Banners/Wiki_Banner_29.png)
+
 ## Section 7: In-Game Settings and Starting a Playthrough
 
 [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) has a few in game settings that need adjusting. To start with, to ensure maximum compatibility with modded cosmetics, you absolutely MUST have "Animation Level of Detail" set to "High". Failure to do this will cause issues with modded heads and other cosmetics, such as hairs.\
