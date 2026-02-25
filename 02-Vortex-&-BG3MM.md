@@ -52,26 +52,9 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ---
 
-### Storage Requirements
+### Hardware Requirements
 
-- Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.\
-  This is primarily so [Vortex](https://www.nexusmods.com/about/vortex/) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
-
-> [!tip]
->
-> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
-
-- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.
-
-> [!caution]
->
-> The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
-
-> [!tip]
->
-> [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
-
-- As a general guideline for appropriate hardware you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
+As a general guideline for appropriate hardware you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
 
 <table>
 <tr>
@@ -106,7 +89,27 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ---
 
-### Memory Requirements
+#### Storage Requirements
+
+- Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install. This is primarily so [Vortex](https://www.nexusmods.com/about/vortex/) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
+
+> [!tip]
+>
+> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
+
+- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.
+
+> [!caution]
+>
+> The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
+
+> [!tip]
+>
+> [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
+
+---
+
+#### Memory Requirements
 
 > [!note]
 >
