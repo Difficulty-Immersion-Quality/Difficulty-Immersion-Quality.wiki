@@ -76,7 +76,7 @@ title: '99 Character Creation : Stats'
 * Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)\_﻿\
   \_**Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
 
-## Non-vanilla Backgrounds
+## // PENDING // Non-vanilla Backgrounds 
 
 **Alchemist**
 
@@ -105,8 +105,7 @@ title: '99 Character Creation : Stats'
 **Archivist**
 
 * _You've spent countless days in the preferred seclusion of libraries and archives, poring over the tomes within. While you may be considered smart by your peers, they don't invite you to parties._\
-  **Gain:** Intelligence **+1**; Charisma **-1**\
-  **↪No ASI Patch:** All scrolls half price to learn; Charisma checks **-2**
+  **Gain:** Intelligence **+1**; Charisma **-1**
 
 \
 **Astral Drifter**
@@ -124,8 +123,7 @@ title: '99 Character Creation : Stats'
 **Cartographer**
 
 * _You were trained and employed in the exacting art of cartography. With a keen eye and a sense for scale, your reputation is built upon the products of your labour._\
-  **Gain:** Wisdom **+1**; Dexterity **-1**\
-  **↪No ASI Patch:** History proficiency; passive Perception **+2**
+  **Gain:** Wisdom **+1**; Dexterity **-1**
 
 \
 **City Watch**
@@ -137,8 +135,7 @@ title: '99 Character Creation : Stats'
 **Courier**
 
 * _Working for your local postal service has made you as reliable and diligent as the institution itself. Many of your skills were borne by traversing long, sometimes dangerous environments._\
-  **Gain:** Dexterity **+1**; Strength **-1**\
-  **↪No ASI Patch:** [**Running Jump**](https://bg3.wiki/wiki/Running_Jump); death saving rolls **+1**
+  **Gain:** Dexterity **+1**; Strength **-1**
 
 \
 **Detective**
@@ -150,8 +147,7 @@ title: '99 Character Creation : Stats'
 **Devil’s Bargain**
 
 * _You made a deal with a fiend from one of the Nine Hells. You've been granted superior ability in all skills, but a piece of your soul has been lost forever._\
-  **Gain:** Proficiency in all skills; all Abilities **-1**\
-  **↪No ASI Patch:** Proficiency in all skills; maximum HP permanently halved
+  **Gain:** Proficiency in all skills; all Abilities **-1**
 
 \
 **Gambler**
@@ -164,14 +160,13 @@ title: '99 Character Creation : Stats'
 
 * _You had to kill to survive as a combatant in the Black Pits. Your time in the arena left you with many scars, some of which still linger._\
   **Gain:** Constitution **+1**; Wisdom **-1**\
-  **↪No ASI Patch:** [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)
+  **:arrow_right_hook:No ASI Patch:** [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)
 
 \
 **God-Touched**
 
 * _You had some form of direct interaction with a powerful deity in your past. The experience has gifted your mind with incredible fortitude but enfeebled your physical form._\
-  **Gain:** Intelligence **+1**, Wisdom **+1**, Charisma **+1**; vulnerability to all Physical and Force damage\
-  **↪No ASI Patch:** [**Spell Slot Restoration**](https://bg3.wiki/wiki/Spell_Slot_Restoration) (once per short rest); vulnerability to all Physical and Force damage
+  **Gain:** Intelligence **+1**, Wisdom **+1**, Charisma **+1**; vulnerability to all Physical and Force damage
 
 \
 **Highwayman**
@@ -189,8 +184,7 @@ title: '99 Character Creation : Stats'
 **Merchant**
 
 * _You made your coin by selling goods to the fair folk who frequented your stall. While the experience has awarded you with a relatively comfortable lifestyle, the content life of a merchant has left you slightly squeamish around violence._\
-  **Gain:** Charisma **+1**; Constitution **-1**\
-  **↪No ASI Patch:** Persuasion proficiency; doubled carry capacity; Constitution saving throws **-2**
+  **Gain:** Charisma **+1**; Constitution **-1**
 
 \
 **Ninja**
@@ -208,8 +202,7 @@ title: '99 Character Creation : Stats'
 **Pugilist**
 
 * _Fighting is not just your life but your career, and always done professionally and legally. While your physical form may be hard to rival, a few too many blows to the head has left your mind a little scrambled._\
-  **Gain:** Strength **+1**; Intelligence **-1**\
-  **↪No ASI Patch:** [**Improved Critical**](https://bg3.wiki/wiki/Improved_Critical); extra damage die for unarmed melee crits; Disadvantage on Intelligence saving throws
+  **Gain:** Strength **+1**; Intelligence **-1**
 
 \
 **Rancher**
