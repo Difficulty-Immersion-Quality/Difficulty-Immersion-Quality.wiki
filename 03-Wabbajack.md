@@ -24,6 +24,8 @@ title: "\U0001F7E3 Wabbajack"
 
 ---
 
+![Wiki_Banner_32.png](uploads/Banners/Wiki_Banner_32.png){width="1000" height="65"}
+
 # 📑 1: Installation Guide - Wabbajack
 
 > [!tip]
@@ -62,11 +64,15 @@ It is imperative that your BG3 root is fully clean. Before installing the [**Wa
 
 ---
 
+![Wiki_Banner_37.png](uploads/Banners/Wiki_Banner_37.png){width="1000" height="65"}
+
 ## Section 3: Creating a Difficulty, Immersion, Quality folder
 
 Create a folder on your machine, preferentially as close to a root as possible. I use `D:\Modding\DIQ`, but you are free to use whatever you want. Just make it as close to the root of the drive as you possibly can. For those less versed in technology, the "root" of a drive is as close to the letter as you can be. An example of as close to the root as you can be would be `C:\DIQ`. You cannot possibly get closer to the root of the C drive than that, and the same goes for any other drive letter.
 
 ---
+
+![Wiki_Banner_40.png](uploads/Banners/Wiki_Banner_40.png){width="1000" height="65"}
 
 ## Section 4: Downloading and installing Difficulty, Immersion, Quality via Wabbajack
 
@@ -82,6 +88,8 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 
 ---
 
+![Wiki_Banner_42.png](uploads/Banners/Wiki_Banner_42.png){width="1000" height="65"}
+
 ## Section 5: Disabling auto-updates for Baldur's Gate 3 on Steam
 
 * Open your [**Steam**](https://store.steampowered.com/about) and navigate to your Games Library
@@ -95,6 +103,8 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 > This is to ensure that any future hotfixes that Larian pushes that often introduce new bugs or issues to the game are not automatically downloaded. Never launch the game via [**Steam**](https://store.steampowered.com/about), always launch the game via the [**Mod Organizer 2**](https://www.modorganizer.org/) program located in your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install. 
 
 ---
+
+![Wiki_Banner_35.png](uploads/Banners/Wiki_Banner_35.png){width="1000" height="65"}
 
 ## Section 6: Launching the game via Mod Organizer 2 and selecting optional mods
 
@@ -130,6 +140,8 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 ![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)
 
 ---
+
+![Wiki_Banner_34.png](uploads/Banners/Wiki_Banner_34.png){width="1000" height="65"}
 
 # 📑 2: Updating Guide - Wabbajack
 
