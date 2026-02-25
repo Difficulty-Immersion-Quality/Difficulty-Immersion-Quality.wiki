@@ -24,7 +24,7 @@ title: "\U0001F7E0 Vortex & BG3MM"
 
 ---
 
-![Wiki_Banner_4.png](uploads/Banners/Wiki_Banner_4.png){width="1000" height="65"}
+![Wiki_Banner_43.png](uploads/Banners/Wiki_Banner_43.png){width="1000" height="65"}
 
 # 📑 1: Installation Guide - Vortex, BG3MM & Configs
 
@@ -937,7 +937,31 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
 ---
 
-### Cleaning Out Your BG3 Game Install, Appdata and Caches
+### Multiplayer Issues & Troubleshooting
+
+Patch #7 was a bad time for multiplayer, and it seems that with Patch #8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's 100% not an inherent issue with the collection, or the mods included in the collection.
+
+Some general information for successfully playing modded multiplayer:
+
+* Direct connect is the best means of connecting, no Steam, no Larian account, no BS; it just works™.
+* All mods in your active load order must match, only loose files can be different. E.g. Some of the optional texture mods.
+* All players should have the same configs provided for the collection, even though most only matter for the host there are exceptions. E.g. configuring [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) to increase the number of feats you gain.
+* Sometimes the game is just circumstantially bad about letting people connect. E.g. you may need to finish up camp events before it lets people join.
+
+"We've tried everything, so it must be the collection's fault!"
+
+No u
+
+* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex/) installs, but it's very rarely the case and likely just diagnosis something that the⚡\*\*_Soft Rebooting Your Vortex Collection Install_\*\* guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
+* If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:.
+* Basically everyone who fixes it does so by following my existing troubleshooting guides.
+* When in doubt go full nuclear, wipe it all and start from scratch.
+
+---
+
+![Wiki_Banner_41.png](uploads/Banners/Wiki_Banner_41.png){width="1000" height="65"}
+
+## ⚡ Cleaning Out Your BG3 Game Install, Appdata and Caches
 
 * You can also view [How to Remove All Mods from BG3](https://wiki.bg3.community/en/Tutorials/Mod-Use/How-to-remove-mods) and [Cleaning Cache](https://steamcommunity.com/sharedfiles/filedetails/?id=3018203217), but my guide is preferable in the context of the collection.
 * File paths shown below are based on a default [Steam](https://store.steampowered.com/about/) install.
@@ -1032,28 +1056,6 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 13. Make sure your configuration files and load order are handled properly, refer to:
     - [💾 Manual Installation: Configuration Files - Step #5](#floppy_disk-manual-installation-configuration-files---step-5)
     - [📋 BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6)
-
----
-
-### Multiplayer Issues & Troubleshooting
-
-Patch #7 was a bad time for multiplayer, and it seems that with Patch #8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's 100% not an inherent issue with the collection, or the mods included in the collection.
-
-Some general information for successfully playing modded multiplayer:
-
-* Direct connect is the best means of connecting, no Steam, no Larian account, no BS; it just works™.
-* All mods in your active load order must match, only loose files can be different. E.g. Some of the optional texture mods.
-* All players should have the same configs provided for the collection, even though most only matter for the host there are exceptions. E.g. configuring [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) to increase the number of feats you gain.
-* Sometimes the game is just circumstantially bad about letting people connect. E.g. you may need to finish up camp events before it lets people join.
-
-"We've tried everything, so it must be the collection's fault!"
-
-No u
-
-* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex/) installs, but it's very rarely the case and likely just diagnosis something that the⚡\*\*_Soft Rebooting Your Vortex Collection Install_\*\* guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
-* If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:.
-* Basically everyone who fixes it does so by following my existing troubleshooting guides.
-* When in doubt go full nuclear, wipe it all and start from scratch.
 
 ---
 
@@ -1156,7 +1158,13 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-### Texture Issues: Flickering & Pop-in
+![Wiki_Banner_4.png](uploads/Banners/Wiki_Banner_4.png){width="1000" height="65"}
+
+## ⚡ Texture Issues
+
+---
+
+### Flickering & Pop-in
 
 1. Run [Basic Troubleshooting](#basic-troubleshooting).
 2. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
@@ -1183,7 +1191,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-### Texture Issues: Black or Missing
+### Black or Missing 
 
 [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827) _TEXTURES_ & _VTEX to TEX_ are the relevant mod files here, this is an optional mod.
 
