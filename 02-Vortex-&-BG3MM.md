@@ -200,9 +200,9 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    >
    > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
 
-   If in doubt, follow my guide ⚡ **_Cleaning Out Your BG3 Game Install, Appdata and Caches_** under **_3: Troubleshooting Guides_** ⚡ prior to continuing with the installation.\
-   \
-   ![](https://i.postimg.cc/4ykzRZXx/image-2024-06-02-221319767.png)
+   > [!warning]
+   >
+   > If in doubt, follow [Cleaning Out Your BG3 Game Install, Appdata and Caches](#cleaning-out-your-bg3-game-install-appdata-and-caches) prior to continuing with the installation.
 
    ---
 2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
@@ -929,12 +929,12 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
     ---
  7. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data` and delete the:
-    * `Cursors` folder 
-    * `Generated` folder 
-    * `Mods` folder 
-    * `Public` folder 
-    * Any other non-vanilla files and folders not in the images below. 
-    * :exclamation: If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them. 
+    - `Cursors` folder 
+    - `Generated` folder 
+    - `Mods` folder 
+    - `Public` folder 
+    - Any other non-vanilla files and folders not in the images below. 
+    - :exclamation: If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them. 
 
       ![](https://i.postimg.cc/vZyvQj0g/data-1.png)
       ![](https://i.postimg.cc/258FWWRL/data-2.png)
