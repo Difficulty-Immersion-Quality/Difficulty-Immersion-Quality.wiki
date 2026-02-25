@@ -1209,7 +1209,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png)
 
-## 📖 Mod Types - Recommended Reading
+## 📖 Mod Types
 
 * All mods with a specific **_Mod Type_** are listed as such in their instructions on Vortex and below.
 * All mods should be set as their correct type automatically upon finishing the installation process.
@@ -1228,7 +1228,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png)
 
-## 📖 Folder Locations - Recommended Reading
+## 📖 Folder Locations
 
 > [!note]
 >
