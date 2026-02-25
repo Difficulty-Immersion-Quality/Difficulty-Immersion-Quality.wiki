@@ -234,7 +234,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!important]
    >
-   > For more information please read [📑 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection-updates).
+   > For more information please read [📑 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates).
 
    ---
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
@@ -247,7 +247,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!caution]
    >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [\*\* 📑 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs).
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [📑 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates).
 
    ---
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
@@ -567,9 +567,8 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you really enjoy and want to support the continued DIQ growth I have a [Ko-fi](https://ko-fi.com/baldursgoonsack) you can donate to!
 
-- The :beetle:**_Known Issues + Workarounds_** [pinned comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments?commentId=172148) is a super important reference, and gives a list of mods you should update prior to the next revision being available.
-- Don't sleep on further information provided on this page if you have questions, such as **_4: Everything Else You Need to Know!_** :pushpin: and **_3: Troubleshooting Guides_**⚡if something goes wrong.
-- Don't update mid-playthrough without reading [\*\* 📑 2: Updating Guide - Collection & Game Updates\*\*](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bookmark_tabs-1-installation-guide---vortex-bg3mm--configs) and [changelogs](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=changelog)!
+- Don't sleep on further information provided on this wiki, such as [[📌 Important Info + Known Issues|05-Important-Info-+-Known-Issues]] and [📑 3: Troubleshooting Guides](#-3-troubleshooting-guides) if something goes wrong or you end up with questions.
+- Don't update mid-playthrough without reading [📑 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates) and [[📖 Changelogs|04-Changelogs]]!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
@@ -587,7 +586,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 > [!note]
 >
-> If you are starting a new game skip to [**:bulb: Vortex: Updating - Step #1**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#bulb-vortex-updating---step-1)**.**
+> If you are starting a new game skip to [💡 Vortex: Download & Installation - Updating - Step #1](#bulb-vortex-download--installation---updating---step-1).
 
 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
    * [ ] Deactivate ALL toggle passives on your hotbars.
@@ -656,7 +655,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
    > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
 
    ---
-5. Go through the process of downloading updates, much the same as [**:inbox_tray: Vortex: Download & Installation - Step #4**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#inbox_tray-vortex-download--installation---step-4)**.**
+5. Go through the process of downloading updates, much the same as [📥 Vortex: Download & Installation - Step #4](#inbox_tray-vortex-download--installation---step-4).
 
    ---
 6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
@@ -670,7 +669,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
    > [!note]
    >
-   > You'll have mods grouped by **_Collection_** per the 6th step in [**:inbox_tray: Vortex: Download & Installation - Step #4**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#inbox_tray-vortex-download--installation---step-4)**.**
+   > You'll have mods grouped by **_Collection_** per the 6th step in [📥 Vortex: Download & Installation - Step #4](#inbox_tray-vortex-download--installation---step-4).
 
    > [!warning]
    >
@@ -706,7 +705,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
    > [!tip]
    >
-   > If you need a refresher on the configuration files please view [**:floppy_disk: Manual Installation: Configuration Files - Step #5**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#floppy_disk-manual-installation-configuration-files---step-5)**.**
+   > If you need a refresher on the configuration files please view [💾 Manual Installation: Configuration Files - Step #5](#floppy_disk-manual-installation-configuration-files---step-5).
 
    ---
 
@@ -716,7 +715,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
    > [!tip]
    >
-   > If you need a refresher on the load order please view [**:clipboard: BG3MM: Load Order Management - Step #6**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#clipboard-bg3mm-load-order-management---step-6)**.**
+   > If you need a refresher on the load order please view [📋 BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6).
 
 ---
 
@@ -746,7 +745,7 @@ At this stage most game updates from Larian aren't going to be more than a hotfi
 > 3. In the **_Properties_** window underneath **_Attributes_** tick the box for **_Read-only_**.
 > 4. Select **_Apply_** before exiting to save the changes.
 >
-> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer; but that's already the best practice provided in [**:clipboard: BG3MM: Load Order Management - Step #6**](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/Vortex-&-BG3MM#clipboard-bg3mm-load-order-management---step-6)**.**
+> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer; but that's already the best practice provided in [📋 BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6).
 
 > [!caution]
 >
