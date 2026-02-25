@@ -909,8 +909,8 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     ---
  5. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` and delete the:
     - `modsettings.lsx`
-    - `modsettings.lsx.backup`.\
-      \
+    - `modsettings.lsx.backup`.
+
       ![](https://i.postimg.cc/mZzDDgn8/image-2025-10-10-123600121.png)
 
     ---
@@ -923,7 +923,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     - `ScriptExtenderSettings.json`
     - `ScriptExtenderUpdaterConfig.json`
     - You might as well delete **_every_** `log` file too, and make sure there's no remnants from previously using **_Achievement Enabler_** if you ever had it installed
-    - Any other non-vanilla files and folders not in the images below.\
+    - Any other non-vanilla files and folders not in the images below.
 
       ![](https://i.postimg.cc/DwSMXRrk/bin.png)
 
@@ -934,9 +934,10 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     - `Mods` folder
     - `Public` folder
     - Any other non-vanilla files and folders not in the images below.
-    - :exclamation:If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them.
+    - :exclamation: If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them.
 
-      ![](https://i.postimg.cc/vZyvQj0g/data-1.png)![](https://i.postimg.cc/258FWWRL/data-2.png)
+      ![](https://i.postimg.cc/vZyvQj0g/data-1.png)
+      ![](https://i.postimg.cc/258FWWRL/data-2.png)
 
     ---
  8. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data\Localization` and delete the:
