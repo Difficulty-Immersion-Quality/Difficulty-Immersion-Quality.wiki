@@ -7,12 +7,12 @@ title: "\U0001F3D8️ Home"
 
 [[🏘️ Home|01-Home]]
 
-Installation and updating:
+**Installation and updating:**
 
 - [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
 - [[🟣 Wabbajack|03-Wabbajack]]
 
-Further information:
+**Further information:**
 
 - [[📖 Changelogs|04-Changelogs]]
 - [[📌 Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
