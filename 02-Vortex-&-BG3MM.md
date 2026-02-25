@@ -644,7 +644,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 > [!note]
 >
-> If you are starting a new game skip to [💡 Updating: Vortex, BG3MM & Configs](#bulb-vortex-download--installation---updating---step-1). TODO
+> If you are starting a new game skip to [💡 Updating: Vortex, BG3MM & Configs](#bulb-updating-vortex-bg3mm--configs).
 
 1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
    * [ ] Deactivate ALL toggle passives on your hotbars.
