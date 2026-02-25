@@ -73,7 +73,34 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 - As a general rule of them you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
 
-  ![](https://i.postimg.cc/FsFXx35D/Screenshot-2024-08-27-011852.png)
+<table>
+<tr>
+<th>
+
+**MINIMUM:**
+Requires a 64-bit processor and operating system
+OS: Windows 10 64-bit
+PROCESSOR: Intel I5 4690 / AMD FX 8350 / Snapdragon X Elite
+MEMORY: 8 GB RAM
+GRAPHICS: Nvidia GTX 970 / RX 480 / Intel Arc A380 / Qualcomm Adreno X1 (4GB+ of VRAM)
+DIRECTX: Version 11
+STORAGE: 150 GB available space
+ADDITIONAL NOTES: SSD required
+</th>
+<th>
+
+**RECOMMENDED:**
+Requires a 64-bit processor and operating system
+OS: Windows 10 64-bit
+PROCESSOR: Intel i7 8700K / AMD r5 3600
+MEMORY: 16 GB RAM
+GRAPHICS: Nvidia 2060 Super / RX 5700 XT / Intel Arc A580 (8GB+ of VRAM)
+DIRECTX: Version 11
+STORAGE: 150 GB available space
+ADDITIONAL NOTES: SSD required
+</th>
+</tr>
+</table>
 
 ---
 
