@@ -1,7 +1,7 @@
 ---
 title: "\U0001F7E3 Wabbajack"
 ---
-![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png)
+![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png)
 
 # 📑 Wiki Pages
 
@@ -31,6 +31,8 @@ title: "\U0001F7E3 Wabbajack"
 > Thoroughly read this guide.
 
 ---
+
+![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png)
 
 ## Section 1: Requirements
 

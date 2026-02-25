@@ -872,6 +872,8 @@ Ghetto Rollback
 
 ---
 
+![Wiki Banner 23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
+
 ## ⚡ The Basics
 
 ---
@@ -934,8 +936,6 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
    ![](https://i.postimg.cc/HxHhyqC9/image.png)
 
 ---
-
-![Wiki Banner 23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
 
 ### Cleaning Out Your BG3 Game Install, Appdata and Caches
 
