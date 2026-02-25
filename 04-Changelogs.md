@@ -3014,7 +3014,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 129 -** Patch #7/Hotfix #28 - New Year Maintenance! 
+# Revision 129 - Patch #7/Hotfix #28 - New Year Maintenance! 
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -3160,7 +3160,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 127 -** Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended P.2. 
+# Revision 127 - Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended P.2. 
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -8344,7 +8344,7 @@ I HIGHLY RECOMMEND RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEV
 
 ---
 
-# Revision 43 - **Patch #4/Hotfix #11
+# Revision 43 - Patch #4/Hotfix #11
 
 **ERROR:** [Sorcerer Subclass - The Bladeweaver](https://www.nexusmods.com/baldursgate3/mods/4198) **update was causing crashes, get the new load order!**
 
