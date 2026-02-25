@@ -48,6 +48,8 @@ title: "\U0001F7E3 Wabbajack"
 
 ---
 
+![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png)
+
 ## Section 2: Ensuring a clean BG3 Root
 
 It is imperative that your BG3 root is fully clean. Before installing the [**Wabbajack**](https://www.wabbajack.org/), nuke BG3 by performing the following steps:

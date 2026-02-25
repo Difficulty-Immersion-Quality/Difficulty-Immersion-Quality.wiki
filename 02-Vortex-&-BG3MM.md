@@ -1201,9 +1201,13 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
+![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png)
+
 # 📑 4: Additional Information
 
 ---
+
+![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png)
 
 ## 📖 Mod Types - Recommended Reading
 
