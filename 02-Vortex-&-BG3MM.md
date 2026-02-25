@@ -128,22 +128,6 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ---
 
-### Navigating file explorer
-
-- You'll need to be able to view hidden files to easily access appdata folders etc.
-  1. Search "hidden files" and select the following.\
-     \
-     ![](https://i.postimg.cc/xdXmv642/Screenshot-2024-07-17-130344.png){width="415" height="272"}
-  2. **Enable "Show hidden and system files".**
-
-     > [!tip]
-     >
-     > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
-
-     ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
-
----
-
 ![Wiki Banner 22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
 
 ### Software Requirments
@@ -228,6 +212,22 @@ on the main setup popup that appears when first running the app, Set `Game Data 
   > [!caution]
   >
   > The above mods are not foolproof and can also damage saves depending on how they're used.
+
+---
+
+#### Navigating file explorer
+
+- You'll need to be able to view hidden files to easily access appdata folders etc.
+  1. Search "hidden files" and select the following.\
+     \
+     ![](https://i.postimg.cc/xdXmv642/Screenshot-2024-07-17-130344.png){width="415" height="272"}
+  2. **Enable "Show hidden and system files".**
+
+     > [!tip]
+     >
+     > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
+
+     ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
 
 ---
 
