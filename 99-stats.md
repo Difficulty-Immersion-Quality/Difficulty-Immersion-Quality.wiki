@@ -28,18 +28,18 @@ title: '99 Character Creation : Stats'
 
 [**_Criminal_**](https://bg3.wiki/wiki/Criminal)**:**
 
-* Proficiency & Expertise in [**Sleight of Hand\
-  **](https://bg3.wiki/wiki/Sleight_of_Hand)- You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_﻿ Rolls_
+* Proficiency & Expertise in [\*\*Sleight of Hand\
+  \*\*](https://bg3.wiki/wiki/Sleight_of_Hand)- You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_﻿ Rolls_
 
 [**_Entertainer_**](https://bg3.wiki/wiki/Entertainer)**:**
 
-* Proficiency & Expertise in [**Performance\
-  **](https://bg3.wiki/wiki/Performance)[**_Musical Instrument Proficiency_**](https://bg3.wiki/wiki/Proficiency#Instrument_proficiency), and Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\))﻿
+* Proficiency & Expertise in [\*\*Performance\
+  \*\*](https://bg3.wiki/wiki/Performance)[**_Musical Instrument Proficiency_**](https://bg3.wiki/wiki/Proficiency#Instrument_proficiency), and Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\))﻿
 
 [**_Folk Hero_**](https://bg3.wiki/wiki/Folk_Hero)**:**
 
-* Proficiency & Expertise in [**Perception\
-  **](https://bg3.wiki/wiki/Perception)Your hit point maximum increases by 1, and increases by 1 again every time you gain a level
+* Proficiency & Expertise in [\*\*Perception\
+  \*\*](https://bg3.wiki/wiki/Perception)Your hit point maximum increases by 1, and increases by 1 again every time you gain a level
 
 [**_Guild Artisan_**](https://bg3.wiki/wiki/Guild_Artisan)**:**
 
@@ -53,28 +53,28 @@ title: '99 Character Creation : Stats'
 
 [**_Outlander_**](https://bg3.wiki/wiki/Outlander)**:**
 
-* Proficiency & Expertise in [**Survival\
-  **](https://bg3.wiki/wiki/Survival)You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\))﻿ cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_﻿ spell once per Long Rest_
+* Proficiency & Expertise in [\*\*Survival\
+  \*\*](https://bg3.wiki/wiki/Survival)You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\))﻿ cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_﻿ spell once per Long Rest_
 
 [**_Sage_**](https://bg3.wiki/wiki/Sage)**:**
 
-* Proficiency & Expertise in [**Arcana\
-  **](https://bg3.wiki/wiki/Arcana)You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand)﻿ cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_﻿ spell once per Long Rest_
+* Proficiency & Expertise in [\*\*Arcana\
+  \*\*](https://bg3.wiki/wiki/Arcana)You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand)﻿ cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_﻿ spell once per Long Rest_
 
 [**_Soldier_**](https://bg3.wiki/wiki/Soldier)**:**
 
-* Proficiency & Expertise in [**Athletics\
-  **](https://bg3.wiki/wiki/Athletics)The number you need to roll a [**_Critical Hit_**](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1
+* Proficiency & Expertise in [\*\*Athletics\
+  \*\*](https://bg3.wiki/wiki/Athletics)The number you need to roll a [**_Critical Hit_**](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1
 
 [**_Urchin_**](https://bg3.wiki/wiki/Urchin)**:** 
 
-* Proficiency & Expertise in [**Stealth\
-  **](https://bg3.wiki/wiki/Stealth)1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\))﻿ 
+* Proficiency & Expertise in [\*\*Stealth\
+  \*\*](https://bg3.wiki/wiki/Stealth)1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\))﻿ 
 
 [**_Haunted One_**](https://bg3.wiki/wiki/Haunted_One)**:**
 
-* Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)_﻿\
-  _**Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
+* Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)\_﻿\
+  \_**Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
 
 ---
 
@@ -101,9 +101,17 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 * **All the new abilities and the new action resource (breath weapon charges) have custom-made icons!**
 * **Extra Attack Compatibility: You can use your Dragonborn Breath Weapon in the place of an Attack when using the Extra Attack feature**.
 
+### Drow
+
+* Lolth-Sworn Drow can choose any deity/god
+
 ### Dwarves, Gnomes, Halflings
 
 * Now move 9m / 30f instead of 7.5 m / 25 ft.
+
+### High-Elves, High Half-Elves
+
+* Makes the selectable cantrips for High Elves and High Half-Elves use the **Spellcasting Ability Modifier** of your **current class** rather than always using Intelligence.
 
 ---
 
