@@ -135,12 +135,12 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 >
 > Sorry Linux users, I gotta refactor this lol.
 
-Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911) \\\\ \\\\ \\\*\\\*Note:\\\*\\\* Because there's a Linux version of Baldur's Gate 3 now, you \\\*\\\*must\\\*\\\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex/) functionality.\\\\ \\\\ !\\\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
+Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911)   \*\*Note:\*\* Because there's a Linux version of Baldur's Gate 3 now, you \*\*must\*\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex/) functionality.  !\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
 
 :question: Kyozel's Endeavours to Play DIQ on EndeavourOS
 
-\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*Distro:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\* EndeavourOS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*Setup:\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\*
-
+**Distro:** EndeavourOS 
+**Setup:**
 - Steam through AUR
 - Nvidia GPU, using NVidia-open-dkms
 - DX11
@@ -182,7 +182,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 :question: Guide for Linux From Lina
 
-1\. to all of the insane people trying to run this shit on linux here's a tip for you: when you're pointing vortex to the game on steam it has no idea that the actual mods folder is in the corresponding proton wineprefix for baldur's gate 3 and you have to symlink it manually in the vortex wineprefix 2. this is presuming that you're running vortex off its own wineprefix which you should be doing through say lutris 3. so the command would be \`ln -s $HOME/.local/share/Steam/steamapps/compatdata/1086940/pfx/drive_c/users/steamuser/AppData/Local/Larian\\ Studios/Baldur\\'s\\ Gate\\ 3/ $WINEPREFIX/drive_c/users/user/AppData/Local/Larian\\ Studios/Baldur\\'s\\ Gate\\ 3\` or something to this extent change the wineprefix and username paths to what corresponds to your system 4. this step has to happen before Vortex starts managing baldurs gate 3 5. and you have to do the same thing with [BG3MM](https://github.com/LaughingLeader/BG3ModManager) but it's easier with [BG3MM](https://github.com/LaughingLeader/BG3ModManager) you add this string \` "DocumentsFolderPathOverride": "Z:\\\\home\\\\\\\\.steam\\\\steam\\\\steamapps\\\\compatdata\\\\1086940\\\\pfx\\\\drive_c\\\\users\\\\steamuser\\\\AppData\\\\Local\\\\Larian Studios\\\\Baldur's Gate 3\\\\",\` to \`Data\\settings.json\`
+1\. to all of the insane people trying to run this shit on linux here's a tip for you: when you're pointing vortex to the game on steam it has no idea that the actual mods folder is in the corresponding proton wineprefix for baldur's gate 3 and you have to symlink it manually in the vortex wineprefix 2. this is presuming that you're running vortex off its own wineprefix which you should be doing through say lutris 3. so the command would be \`ln -s $HOME/.local/share/Steam/steamapps/compatdata/1086940/pfx/drive_c/users/steamuser/AppData/Local/Larian Studios/Baldur's Gate 3/ $WINEPREFIX/drive_c/users/user/AppData/Local/Larian Studios/Baldur's Gate 3\` or something to this extent change the wineprefix and username paths to what corresponds to your system 4. this step has to happen before Vortex starts managing baldurs gate 3 5. and you have to do the same thing with [BG3MM](https://github.com/LaughingLeader/BG3ModManager) but it's easier with [BG3MM](https://github.com/LaughingLeader/BG3ModManager) you add this string \` "DocumentsFolderPathOverride": "Z:home.steamsteamsteamappscompatdata1086940pfxdrive_cuserssteamuserAppDataLocalLarian StudiosBaldur's Gate 3",\` to \`Datasettings.json\`
 
 > [!tip]
 >
@@ -924,34 +924,34 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     - `ScriptExtenderUpdaterConfig.json`
     - You might as well delete **_every_** `log` file too, and make sure there's no remnants from previously using **_Achievement Enabler_** if you ever had it installed
     - Any other non-vanilla files and folders not in the images below.\
-      \
+
       ![](https://i.postimg.cc/DwSMXRrk/bin.png)
 
     ---
- 7. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data` and delete the:\\
-    - `Cursors` folder\\
-    - `Generated` folder\\
-    - `Mods` folder\\
-    - `Public` folder\\
-    - Any other non-vanilla files and folders not in the images below.\\
-    - :exclamation:If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them.\
-      \
+ 7. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data` and delete the:
+    - `Cursors` folder
+    - `Generated` folder
+    - `Mods` folder
+    - `Public` folder
+    - Any other non-vanilla files and folders not in the images below.
+    - :exclamation:If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them.
+
       ![](https://i.postimg.cc/vZyvQj0g/data-1.png)![](https://i.postimg.cc/258FWWRL/data-2.png)
 
     ---
- 8. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data\Localization` and delete the:\\
-    - Any non-vanilla files and folders not in the images below, assuming your install is in English.\
-      \
+ 8. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data\Localization` and delete the:
+    - Any non-vanilla files and folders not in the images below, assuming your install is in English.
+
       ![](https://i.postimg.cc/YqfhKqjY/localisation.png)
 
     ---
- 9. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** and select **_Verify integrity of game files_**. You'll need to wait for this process to complete, and download any files it needs.\
-    \
+ 9. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -> **_Installed Files_** and select **_Verify integrity of game files_**. You'll need to wait for this process to complete, and download any files it needs.
+
     ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
 
     ---
-10. Run the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) executable file.\
-    \
+10. Run the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) executable file.
+
     ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
 
     ---
@@ -1027,9 +1027,9 @@ Below are the multiple potential causes of this issue and their respective fixes
 3. You need to delete any **_Debug_** profiles found in `%AppData%\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles`:\
    \
    I don't believe these simply existing is harmful anymore, but the information is here anyway. \
-   They can be created from a few things, such as: \\
-   - Having ANY [Achievement Enabler](https://www.nexusmods.com/baldursgate3/mods/668) files installed (including any log files), as it conflicts with [Script Extender](https://github.com/Norbyte/bg3se)'s achievement enabling functionality\\
-   - Having multiple instances of the game running (can include hidden background processes), check task manager and force close them or just restart your PC\\
+   They can be created from a few things, such as: 
+   - Having ANY [Achievement Enabler](https://www.nexusmods.com/baldursgate3/mods/668) files installed (including any log files), as it conflicts with [Script Extender](https://github.com/Norbyte/bg3se)'s achievement enabling functionality
+   - Having multiple instances of the game running (can include hidden background processes), check task manager and force close them or just restart your PC
    - Refresh [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and check the **_Profile_** drop down menu, it should just show **_Public_**.\
      \
      ![](https://i.postimg.cc/fbrJBhLg/image-2025-09-25-172633134.png)
