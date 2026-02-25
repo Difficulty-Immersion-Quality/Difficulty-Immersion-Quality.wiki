@@ -26,11 +26,11 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 ![Wiki_Banner_49.png](uploads/Banners/Wiki_Banner_49.png){width="1000" height="65"}
 
-# :video_game:Gameplay
+# :video_game: Gameplay
 
-* [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:\\
-  - Auto-run, by default with **_Shift_**+**_W_**.\\
-  - Toggle between jogging and walking, by default with **_Insert_**. \\
+* [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:
+  - Auto-run, by default with **_Shift_**+**_W_**.
+  - Toggle between jogging and walking, by default with **_Insert_**. 
   - Toggle the mod on and off with **_Caps Lock_**.\
     ![](https://i.postimg.cc/k5sgjq1b/781-1691761313-2064208011.webp)
 * [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) By default the party limit is still 4, edit the limit through the [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) in-game.\
