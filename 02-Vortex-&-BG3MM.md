@@ -955,8 +955,8 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
 
     ---
-11. If you're getting errors about no deployment method being available: \\
-    - Restart [Vortex](https://www.nexusmods.com/about/vortex/), then, under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
+11. If you're getting errors about no deployment method being available: \
+    - Restart [Vortex](https://www.nexusmods.com/about/vortex/), then, under **_Settings_** -> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
     > [!tip]
     >
@@ -969,9 +969,9 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
     ---
-13. Make sure your configuration files and load order are handled properly, refer to:\\
-    - **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:-\>:floppy_disk:**_Manual Installation: Configuration Files - Step #5_**\\
-    - **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:-\>:clipboard:**_BG3MM: Load Order Management - Step #6_**
+13. Make sure your configuration files and load order are handled properly, refer to:
+    - [💾 Manual Installation: Configuration Files - Step #5](#floppy_disk-manual-installation-configuration-files---step-5)
+    - [📋 BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6)
 
 ---
 
