@@ -48,11 +48,6 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ## ⚡ Pre-Install: System Prerequisites - Step #0
 
-> [!warning]
->
-> - Mac operating systems (OS) are not supported **PERIOD** due to lack of support from [Script Extender (SE)](https://github.com/Norbyte/bg3se) and game updates. Windows 10/11 work without much messing around, Linux systems have extra hoops to jump through, see the below drop down if you're a Linux user.
-> - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) requires [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer), the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) and [the latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed. You may already have them but it's best to check.
-
 ---
 
 ### Hardware Requirements
@@ -151,17 +146,12 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ![Wiki Banner 22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
 
-### 3rd Party Applications
+## Software Requirments
 
-- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
-
-  > [!caution]
-  >
-  > The above mods are not foolproof and can also damage saves depending on how they're used.
-
----
-
-![Wiki Banner 11.png](uploads/Banners/Wiki_Banner_11.png){width="1000" height="65"}
+> [!warning]
+>
+> - Mac operating systems (OS) are not supported **PERIOD** due to lack of support from [Script Extender (SE)](https://github.com/Norbyte/bg3se) and game updates. Windows 10/11 work without much messing around, Linux systems have extra hoops to jump through, see the below drop down if you're a Linux user.
+> - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) requires [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer), the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) and [the latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed. You may already have them but it's best to check.
 
 <details>
 <summary>
@@ -228,6 +218,16 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 > Video: [How to be a Linux User](https://www.youtube.com/watch?v=cC1CqyCN9Q0)
 
 </details>
+
+---
+
+### 3rd Party Applications
+
+- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
+
+  > [!caution]
+  >
+  > The above mods are not foolproof and can also damage saves depending on how they're used.
 
 ---
 

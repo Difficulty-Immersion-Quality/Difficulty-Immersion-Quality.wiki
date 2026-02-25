@@ -23,6 +23,8 @@ title: "\U0001F3D8️ Home"
 
 ---
 
+![Wiki Banner 11.png](uploads/Banners/Wiki_Banner_11.png){width="1000" height="65"}
+
 # Welcome to Difficulty, Immersion, Quality!
 
 Difficulty, Immersion, Quality (DIQ) is _probably_ the most polished publicly available large scale mod list for Baldur's Gate 3 (BG3). It has been consistently curated over the course of 2+ years in an attempt to capture a specific vision that's still being diligently worked towards.
