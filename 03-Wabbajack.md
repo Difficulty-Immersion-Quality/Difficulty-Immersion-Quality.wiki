@@ -34,10 +34,10 @@ title: "\U0001F7E3 Wabbajack"
 
 ## Section 1: Requirements
 
-* Windows operating system, as MacOS is not supported. Linux is supported using [**Proton or Wine**](https://www.reddit.com/r/linux4noobs/comments/1gmsxkx/how_to_download_steam_and_protonwine)﻿, but I am not able to help with troubleshooting as I am not a Linux user. Consider Linux voiding warranty.
+* Windows operating system, as MacOS is not supported. Linux is supported using [**Proton or Wine**](https://www.reddit.com/r/linux4noobs/comments/1gmsxkx/how_to_download_steam_and_protonwine), but I am not able to help with troubleshooting as I am not a Linux user. Consider Linux voiding warranty.
 * \~195GB of space for install. You can save \~88GB of space by deleting the downloaded archives after installation. 
 * 32GB minimum of RAM is recommended. Playing with 16GB of RAM is not recommended, but is possible if all other applications are closed. Expect slowdowns and performance issues, primarily in Act III.
-* A legal copy of Baldur's Gate 3 obtained through [**Steam**](https://store.steampowered.com/about)﻿﻿ or [**GOG**](https://www.gog.com/en), installed and ran one time before [**Wabbajack**](https://www.wabbajack.org/) installation.
+* A legal copy of Baldur's Gate 3 obtained through [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), installed and ran one time before [**Wabbajack**](https://www.wabbajack.org/) installation.
 * A Nexus premium account is VERY HEAVILY recommended.
 * The [**Wabbajack**](https://www.wabbajack.org/) program.
 * Install [**Visual C++ x64**](https://aka.ms/vs/17/release/vc_redist.x64.exe).
@@ -50,10 +50,10 @@ title: "\U0001F7E3 Wabbajack"
 
 It is imperative that your BG3 root is fully clean. Before installing the [**Wabbajack**](https://www.wabbajack.org/), nuke BG3 by performing the following steps:
 
-* ﻿Uninstall the game via [**Steam**](https://store.steampowered.com/about)﻿﻿ or [**GOG**](https://www.gog.com/en)﻿, whichever you have.
-* Delete your installation folder for BG3 from [**Steam**](https://store.steampowered.com/about)﻿﻿ or [**GOG**](https://www.gog.com/en).
+* Uninstall the game via [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), whichever you have.
+* Delete your installation folder for BG3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en).
 * Delete the `LarianStudios` `%localappdata%` folder.
-* Reinstall BG3 from [**Steam**](https://store.steampowered.com/about)﻿﻿ or [**GOG**](https://www.gog.com/en) onto a root folder if possible. Examples are not limited to but include `D:\Steam\steamapps\common\BaldursGate3` or `C:\SteamLibrary\steamapps\common\BaldursGate3`. Installing to a root folder and outside of _ProgramFiles_ ensures maximum compatibility with [**Wabbajack**](https://www.wabbajack.org/).
+* Reinstall BG3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en) onto a root folder if possible. Examples are not limited to but include `D:\Steam\steamapps\common\BaldursGate3` or `C:\SteamLibrary\steamapps\common\BaldursGate3`. Installing to a root folder and outside of _ProgramFiles_ ensures maximum compatibility with [**Wabbajack**](https://www.wabbajack.org/).
 * Launch the game once to ensure everything is working purely vanilla.
 
 ---
@@ -70,7 +70,7 @@ Now is time to download and install the list. There are two options for this.
 
 #### _Option 1 (primary method):_ 
 
-Install the list from the [**Wabbajack**](https://www.wabbajack.org/) launcher. Do this by opening [**Wabbajack**](https://www.wabbajack.org/), proceeding to "Browse Lists," selecting "Baldur's Gate 3" under the "Game" dropdown, and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing. You will then select the folder we created in section 2 to install the [**MO2**](https://www.modorganizer.org/)﻿ instance to via Wabbajack.
+Install the list from the [**Wabbajack**](https://www.wabbajack.org/) launcher. Do this by opening [**Wabbajack**](https://www.wabbajack.org/), proceeding to "Browse Lists," selecting "Baldur's Gate 3" under the "Game" dropdown, and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing. You will then select the folder we created in section 2 to install the [**MO2**](https://www.modorganizer.org/) instance to via Wabbajack.
 
 #### Option 2 (secondary method): 
 
@@ -80,7 +80,7 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 
 ## Section 5: Disabling auto-updates for Baldur's Gate 3 on Steam
 
-* Open your [**Steam**](https://store.steampowered.com/about)﻿﻿ and navigate to your Games Library
+* Open your [**Steam**](https://store.steampowered.com/about) and navigate to your Games Library
 * Right click the Baldur's Gate 3 listing
 * Select Properties
 * Select the Updates tab
@@ -88,7 +88,7 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 
 > [!important]
 >
-> This is to ensure that any future hotfixes that Larian pushes that often introduce new bugs or issues to the game are not automatically downloaded. Never launch the game via [**Steam**](https://store.steampowered.com/about), always launch the game via the [**Mod Organizer 2**](https://www.modorganizer.org/)﻿ program located in your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install. 
+> This is to ensure that any future hotfixes that Larian pushes that often introduce new bugs or issues to the game are not automatically downloaded. Never launch the game via [**Steam**](https://store.steampowered.com/about), always launch the game via the [**Mod Organizer 2**](https://www.modorganizer.org/) program located in your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install. 
 
 ---
 
@@ -96,7 +96,7 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 
 Congratulations! If you've reached this point, your installation is finished. The only thing left to do is select any optional mods you want and launch the game. Look for the ModOrganizer.exe inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it. If your install was successful, as of revision 137, your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) profile will list that there are 871 active mods. At the top right, you can use DX-11 or Vulkan, but DX-11 is recommended by [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s creator [Goonsack](https://www.nexusmods.com/profile/BaldursGoonsack). \
 \
-Select any optional mod you want by clicking the empty checkmark box to the left of the mod name. The [**Wabbajack**](https://www.wabbajack.org/) for Difficulty, Immersion, Quality contains EVERY [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addon collection prepackaged. Sort through them by typing in the following tags in the left pane of [**MO2**](https://www.modorganizer.org/)﻿ at the bottom that says "Filter."
+Select any optional mod you want by clicking the empty checkmark box to the left of the mod name. The [**Wabbajack**](https://www.wabbajack.org/) for Difficulty, Immersion, Quality contains EVERY [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addon collection prepackaged. Sort through them by typing in the following tags in the left pane of [**MO2**](https://www.modorganizer.org/) at the bottom that says "Filter."
 
 > [!note]
 >
@@ -121,7 +121,7 @@ Select any optional mod you want by clicking the empty checkmark box to the left
 When starting a new playthrough, select the custom difficulty option. Hit the "_Restore Default_" button, and select the "_Honour Ruleset_" at the top to play [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s intended experience. If you don't do this now, you will not be able to do it later, and the Honour Ruleset is very important to play the intended experience!
 
 \
-![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)﻿
+![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)
 
 ---
 
@@ -131,7 +131,7 @@ To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldu
 
 > [!important]
 >
-> Be sure to read any changelogs provided on the [**Discord**](https://discord.gg/baldursgoonsacks) by [**BaldursGoonsack**](https://www.nexusmods.com/profile/BaldursGoonsack)﻿ or [**Vexorant**](https://www.nexusmods.com/profile/vexorant)﻿ to ensure you follow all updating instructions needed for current playthroughs.
+> Be sure to read any changelogs provided on the [**Discord**](https://discord.gg/baldursgoonsacks) by [**BaldursGoonsack**](https://www.nexusmods.com/profile/BaldursGoonsack) or [**Vexorant**](https://www.nexusmods.com/profile/vexorant) to ensure you follow all updating instructions needed for current playthroughs.
 
 > [!warning]
 >
