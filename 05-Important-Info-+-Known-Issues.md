@@ -3,42 +3,58 @@ title: "\U0001F4CC Important Info + Known Issues"
 ---
 ![Wiki_Banner_14.png](uploads/Banners/Wiki_Banner_14.png){width="1000" height="65"}
 
-# 📑 Wiki Pages
+# :bookmark_tabs: Wiki Pages
 
-[[🏘️ Home|01-Home]]
+[[:homes: Home|01-Home]]
 
 **Installation and updating:**
 
-- [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
-- [[🟣 Wabbajack|03-Wabbajack]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:purple_circle: Wabbajack|03-Wabbajack]]
 
 **Further information:**
 
-- [[📖 Changelogs|04-Changelogs]]
-- [[📌 Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[🗂 Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|04-Changelogs]]
+- [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[:dividers: Included Mods|06-Included-Mods]]
 
-# 📚 Table of Contents
+# :books: Table of Contents
 
 [[_TOC_]]
 
 ---
 
-![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
+# ![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}:bookmark_tabs:Custom Items and Where to Find Them
 
-# something
+You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items are primarily server gameplay functionality, and cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
+
+> [!note]
+>
+> You don't really need to access cosmetics this way because you can just use [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) For all your transmogging needs, view the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
+>
+> Additionally, trading with Withers will take substantially longer and seemingly freeze the game temporarily if the patch is removed.
+
+* All items included for cosmetic purposes have stats that reflect that, and are not accessible outside in the game world as it would be clutter.
+* All other items are distributed through the game world for immersive and balanced acquisition.
+* [Yield to Temptation - Tutorial Chest Anti-Cheat](https://www.nexusmods.com/baldursgate3/mods/4913) makes sure the beginning of your journey isn't worse Dragon Age: Origins giving you a bunch of random DLC items, but even more overpowered and numerous.
+
+> [!tip]
+>
+> Wither's doesn't have a dialogue option for trading, you have to use the button shown below.
+>
+> ![](https://i.postimg.cc/BvnHJ0BD/Screenshot-2024-05-19-062307.png){width="inherit" height="inherit"}
 
 ---
 
 ![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png){width="1000" height="65"}
 
-# 📑 4: Additional Information
+# :bookmark_tabs: 4: Additional Information
 
 ---
 
 ![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png){width="1000" height="65"}
 
-## 📖 Mod Types
+## :book: Mod Types
 
 * All mods with a specific **_Mod Type_** are listed as such in their instructions on Vortex and below.
 * All mods should be set as their correct type automatically upon finishing the installation process.
@@ -57,7 +73,7 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 ![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png){width="1000" height="65"}
 
-## 📖 Folder Locations
+## :book: Folder Locations
 
 > [!note]
 >
