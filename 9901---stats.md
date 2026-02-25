@@ -1,4 +1,9 @@
-**Overall changes**:
+---
+title: '9901   Character Creation : Stats'
+---
+# Backgrounds
+
+## **Overall changes**:
 
 <figure>
 
@@ -7,7 +12,7 @@
 > * Each background now has a unique extra ability
 > * The Haunted One background is unlocked for anyone to choose
 
-\
+## \
 \
 **Individual changes**:
 
@@ -104,4 +109,4 @@
 > - Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)_﻿\
 >   -_ **Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
 
-</figure>
+</figure># Feats
