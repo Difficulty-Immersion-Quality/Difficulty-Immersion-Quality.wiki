@@ -23,3 +23,9 @@ title: "\U0001F4CC Important Info + Known Issues"
 [[_TOC_]]
 
 ---
+
+![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
+
+# something
+
+---

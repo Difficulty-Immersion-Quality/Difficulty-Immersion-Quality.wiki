@@ -244,8 +244,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!warning]
    >
-   > If in doubt, follow [Cleaning Out Your BG3 Game Install, Appdata and Caches](#cleaning-out-your-bg3-game-install-appdata-and-caches) prior to continuing with the installation.
-
+   > If in doubt, follow [Cleaning Out Your BG3 Game Install, Appdata and Caches](#-cleaning-out-your-bg3-game-install-appdata-and-caches) prior to continuing with the installation.
    ---
 2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
 
@@ -862,7 +861,7 @@ Ghetto Rollback
 
 ---
 
-![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
+![Wiki_Banner_23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
 
 # 📑 3: Troubleshooting Guides
 
@@ -872,7 +871,7 @@ Ghetto Rollback
 
 ---
 
-![Wiki_Banner_23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
+![Wiki_Banner_39.png](uploads/Banners/Wiki_Banner_39.png){width="1000" height="65"}
 
 ## ⚡ The Basics
 
