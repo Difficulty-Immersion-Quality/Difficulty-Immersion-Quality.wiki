@@ -955,7 +955,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
 
     ---
-11. If you're getting errors about no deployment method being available: \
+11. If you're getting errors about no deployment method being available:
     - Restart [Vortex](https://www.nexusmods.com/about/vortex/), then, under **_Settings_** -> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
     > [!tip]
@@ -965,7 +965,8 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     > ![](https://i.postimg.cc/jqJbBsZH/failed-to-migrate.png)
 
     ---
-12. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).\
+12. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
     ---
