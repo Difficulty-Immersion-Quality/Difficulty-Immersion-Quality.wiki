@@ -26,25 +26,25 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 ![Wiki_Banner_49.png](uploads/Banners/Wiki_Banner_49.png){width="1000" height="65"}
 
-# 🎮Gameplay
+# :video_game:Gameplay
 
-* [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:\
-  - Auto-run, by default with **_Shift_**+**_W_**.\
-  - Toggle between jogging and walking, by default with **_Insert_**. \
+* [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:\\
+  - Auto-run, by default with **_Shift_**+**_W_**.\\
+  - Toggle between jogging and walking, by default with **_Insert_**. \\
   - Toggle the mod on and off with **_Caps Lock_**.\
-  ![](https://i.postimg.cc/k5sgjq1b/781-1691761313-2064208011.webp){width="inherit" height="inherit"}
+    ![](https://i.postimg.cc/k5sgjq1b/781-1691761313-2064208011.webp)
 * [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) By default the party limit is still 4, edit the limit through the [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) in-game.\
   **Note:** Increasing the party limit beyond 4 has its own set of bugs, educate yourself on the subject by reading the mod's page.
 * [Animate Dead Plus Plus - Necromancy Patch](https://www.nexusmods.com/baldursgate3/mods/642) and [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) will add some toggleable passives to your main character whenever you first Short Rest or toggle Non-Lethal Attacks.\
   This GIF shows the two automation toggles for summons and the button to remove all these passives from your character, which is only really useful for updating or removing the mods.\
   There is another which is not shown here which toggles the corpse requirement for Necromancy summons off.\
-  ![](https://i.postimg.cc/FsnDMTJf/Untitled-1000-x-250-px.gif){width="inherit" height="inherit"}
+  ![](https://i.postimg.cc/FsnDMTJf/Untitled-1000-x-250-px.gif)
 
 ---
 
 ![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
 
-# 📦 Custom Items and Where to Find Them
+# :package: Custom Items and Where to Find Them
 
 You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items primarily serve some gameplay functionality, and cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
 
@@ -70,7 +70,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png){width="1000" height="65"}
 
-# :bookmark_tabs: 4: Additional Information
+# :bookmark_tabs: Additional Information
 
 ---
 
@@ -109,3 +109,40 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 **Crash logs and stuff:**
 
 `Steam\steamapps\common\Baldurs Gate 3\bin`
+
+---
+
+## :zap:Mod Fixer Bad?!
+
+**Post-Patch #7:**
+
+* If a [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) bundled in a mod overwrites **_Gustav_** it won't show in the in game mod manager's load order and may cause other issues.
+* The game blocks [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts housed in **_ForceRecompile.txt_** specifically, any other **_.txt_** files will cause problems such as not being able to start a new game.
+
+**Pre-Patch #7:**
+
+> "Doesn't Mod Fixer cause problems? It hasn't been updated and I read on Reddit..."
+
+[Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) is not included with [Script Extender](https://github.com/Norbyte/bg3se), though [Script Extender](https://github.com/Norbyte/bg3se) does patch it, making sure save data doesn't get bugged out from game updates. (E.g.: new kissing scenes from a recent patch not working on a pre-existing save.)\
+Attempting to start a new game with [Script Extender](https://github.com/Norbyte/bg3se), a **_.PAK_** file which needs compiling, and no [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) to "recompile the story" results in the infamous image just below.
+
+![](https://i.postimg.cc/x1G33N3f/Screenshot-2024-06-19-220426.png)Below is the entirety of [Mod Fixer's](https://www.nexusmods.com/baldursgate3/mods/141) code, it has no need for updates and is included inside hundreds of mods on Nexus.
+
+```
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+KBSECTION
+IF
+NRD_KillStory(_)
+THEN
+NRD_BadCall(_NONEXISTENT, _REF);
+EXITSECTION
+ENDEXITSECTION
+```
+
+There was talk about [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) being included in SE but it was never implemented. \
+**Norbyte himself:** [Do we still need ModFixer, or does v12 or 13 of SE handle that for us?#237](https://github.com/Norbyte/bg3se/issues/237)
+
+The [Baldur's Gate 3 Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) is 100% identical to every other mod fixer you will find packaged with other mods, the code has not changed since early access.\
+![](https://i.postimg.cc/50wFvkZP/Screenshot-2024-06-20-145415.png)
