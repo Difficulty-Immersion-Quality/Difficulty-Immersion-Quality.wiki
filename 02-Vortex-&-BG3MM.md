@@ -935,6 +935,8 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
 ---
 
+![Wiki Banner 23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
+
 ### Cleaning Out Your BG3 Game Install, Appdata and Caches
 
 * You can also view [How to Remove All Mods from BG3](https://wiki.bg3.community/en/Tutorials/Mod-Use/How-to-remove-mods) and [Cleaning Cache](https://steamcommunity.com/sharedfiles/filedetails/?id=3018203217), but my guide is preferable in the context of the collection.
@@ -1054,6 +1056,8 @@ No u
 * When in doubt go full nuclear, wipe it all and start from scratch.
 
 ---
+
+![Wiki Banner 24.png](uploads/Banners/Wiki_Banner_24.png){width="1000" height="65"}
 
 ## ⚡ Stuff Is Missing or Broken
 
