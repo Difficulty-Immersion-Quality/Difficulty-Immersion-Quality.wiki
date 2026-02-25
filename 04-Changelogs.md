@@ -5478,7 +5478,8 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 **Read previous changelogs prior to updating, from the version you are currently on, up to the most recent.**
 
-![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)- Pushed this small update out to remove the [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) **_Main_** _BG3 Loose_ makeup file, which was broken with [Vortex](https://www.nexusmods.com/about/vortex/) version 1.11.3. I'll look at fixing it later, it's a super lowkey mod, we'll live without it for now. File for removing the blood which is permanently on her face in vanilla is still present though.
+![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)
+- Pushed this small update out to remove the [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) **_Main_** _BG3 Loose_ makeup file, which was broken with [Vortex](https://www.nexusmods.com/about/vortex/) version 1.11.3. I'll look at fixing it later, it's a super lowkey mod, we'll live without it for now. File for removing the blood which is permanently on her face in vanilla is still present though.
 
 \- Information on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv/revisions/93?tab=about) page is yet to include changes from Revisions 92 and 93.
 
@@ -5508,7 +5509,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# **Revision 91 - Patch #6/Hotfix #25 - Some BIG Changes!**
+# **Revision 92 - Patch #6/Hotfix #25 - Some BIG Changes!**
 
 **❗ WARNING: PLEASE read the entire changelog. ❗**
 
@@ -5573,6 +5574,82 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213)
 * [Icon and Race Patches for Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/3346)
 * [Mizora and Neres Hairstyle](https://www.nexusmods.com/baldursgate3/mods/4057)
+
+---
+
+# Revision 91 - Patch #6/Hotfix #25 - Read or Get Rekt.
+
+**❗️WARNING: PLEASE read the entire changelog.❗**
+
+> If you have an existing playthrough, and had previously installed mods moved to the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) collection you will need to keep them, or, install this addon collection.
+
+---
+
+**Updated Class/Spell Mods: ✨**
+
+> It's recommended to respec characters making use of the following mods into level 1 Barbarians, prior to updates. This is not always necessary.
+
+- [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)&#x20;
+- [Valkrana's Spellbook - 11 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258)&#x20;
+- [Animate Dead Plus Plus](https://www.nexusmods.com/baldursgate3/mods/642)&#x20;
+- [Improved Dimension Door](https://www.nexusmods.com/baldursgate3/mods/2493)&#x20;
+
+**Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔**
+
+- [❗️Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97)&#x20;
+- [Basket Equipment to Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/744)&#x20;
+- [Basket Underwear to Underwear Slot](https://www.nexusmods.com/baldursgate3/mods/1186)&#x20;
+
+**Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj): 🗑**
+
+- [JWL Crafting Framework](https://www.nexusmods.com/baldursgate3/mods/1624) *Tutorial Chest Injector*.
+- [❗️Illithid Powers Overhaul 2](https://www.nexusmods.com/baldursgate3/mods/5105) View ***4: Troubleshooting*** for removal if you were previously using it.
+- [Lae'zel Hair Replacer](https://www.nexusmods.com/baldursgate3/mods/5222)&#x20;
+- [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485) *Unarmored Patch*.
+
+**Moved From Optional to Main List:**
+
+- [❗️Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376) Please respec Monks and Rogue Thieves if you weren't previously using.
+- [JWL Crafting Framework](https://www.nexusmods.com/baldursgate3/mods/1624)&#x20;
+- [JWL Soul Smithing - Upgrade Your Gear](https://www.nexusmods.com/baldursgate3/mods/1626)&#x20;
+- [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) *Vanilla Overhaul Arsenal Compat*.
+- [Camp Event Notifications](https://www.nexusmods.com/baldursgate3/mods/1879)&#x20;
+- [FocusBG3 Repository - Miraculous Dyes and Lodestones](https://www.nexusmods.com/baldursgate3/mods/7417) *FocusCore* & *Lodestones*.
+- [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) *Lodestones Icons Addon*.
+- [Unique Appearance for Unique NPCs](https://www.nexusmods.com/baldursgate3/mods/6252)&#x20;
+- [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) *Main* & *Audio*.
+
+**Added: 💯**
+
+- [DIQ Patches - Clothing Treasure Tables](https://www.nexusmods.com/baldursgate3/mods/9095) *DIQ Clothing Patches* & *DIQ Companion Starting Equipment*.
+- [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167) *Addon\_Valdacil* & *ORDERFEATS*.
+- [JWL Discordant Instruments - New Equipment Slot](https://www.nexusmods.com/baldursgate3/mods/9119)&#x20;
+- [Elven Weaponry - Sword Dancer](https://www.nexusmods.com/baldursgate3/mods/9243)&#x20;
+- [Midnight Lover Set (Body 1 and 2)](https://www.nexusmods.com/baldursgate3/mods/8665)&#x20;
+- [Mystra Midnight Lover](https://www.nexusmods.com/baldursgate3/mods/8694)&#x20;
+- [Valkrana's Undead Encounters](https://www.nexusmods.com/baldursgate3/mods/9024)&#x20;
+- [Bububull's hair pack 01](https://www.nexusmods.com/baldursgate3/mods/9098)&#x20;
+- [Feywild Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/9097)&#x20;
+- [Lae'zel Face Tweak](https://www.nexusmods.com/baldursgate3/mods/9084)&#x20;
+- [Feywild Dice - Commission](https://www.nexusmods.com/baldursgate3/mods/9013)&#x20;
+
+**Updated Optional Mods: ✅**
+
+- [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552)&#x20;
+- [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922)&#x20;
+
+**Updated: ✅**
+
+- [Unofficial Bug Fixer](https://www.nexusmods.com/baldursgate3/mods/5595)&#x20;
+- [Automatically Hide Summons](https://www.nexusmods.com/baldursgate3/mods/5788)&#x20;
+- [Oath Framework](https://www.nexusmods.com/baldursgate3/mods/6493)&#x20;
+- [Patches for CC Mods (Races Hairs Heads Cosmetic and such)](https://www.nexusmods.com/baldursgate3/mods/353) *CC Races* & *VFX Heads*.
+- [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597)&#x20;
+- [Better Tooltips](https://www.nexusmods.com/baldursgate3/mods/6324)&#x20;
+- [Customized Subclass Icons](https://www.nexusmods.com/baldursgate3/mods/8807)&#x20;
+- [Vanilla Missing Icons](https://www.nexusmods.com/baldursgate3/mods/7640)&#x20;
+- [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213)&#x20;
+- [TC Dyes](https://www.nexusmods.com/baldursgate3/mods/3925) Swapped version, no changes.
 
 ---
 
@@ -6304,7 +6381,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# **Revision 77 - Patch #6/Hotfix #20 - Introducing DIQ propaganda! Straight into your loading screens!**
+# **Revision 78 - Patch #6/Hotfix #20 - Introducing DIQ propaganda! Straight into your loading screens!**
 
 * ![](https://media.discordapp.net/attachments/1177424298827329638/1215107374357024818/Read_instructions.gif?ex=65fb8bed&is=65e916ed&hm=a6aecf9294e9e16c5dc47bdde854b84601b6d3303d1310bb54c590a69f7ae105&=&width=487&height=350)**Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
