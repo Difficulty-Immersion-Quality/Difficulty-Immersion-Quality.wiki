@@ -112,7 +112,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ---
 
-## :zap:Mod Fixer Bad?!
+## :zap: Mod Fixer Bad?!
 
 **Post-Patch #7:**
 
