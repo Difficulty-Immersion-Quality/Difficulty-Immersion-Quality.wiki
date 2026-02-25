@@ -152,3 +152,11 @@ A vanilla+ experience focused on making the game more accessible without tarnish
 A small QoL list that you can still earn achievements with.
 
 ---
+
+![Wiki_Banner_31.png](uploads/Banners/Wiki_Banner_31.png){width="1000" height="65"}
+
+# Attributions, Credits and Thanks
+
+- [BaldursGoonsack](https://www.nexusmods.com/profile/BaldursGoonsack)
+- [Vexorant](https://www.nexusmods.com/profile/vexorant)
+- All the folk I'm yet to list!

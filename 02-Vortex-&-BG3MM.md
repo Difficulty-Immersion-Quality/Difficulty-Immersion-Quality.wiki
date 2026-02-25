@@ -141,7 +141,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 <details>
 <summary>
 
-#### Linux stuff provided by DIQ users in thigh highs
+#### Linux Stuff Provided by DIQ Users in Thigh Highs
 
 </summary>
 
@@ -216,7 +216,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ---
 
-#### Navigating file explorer
+#### Navigating File Explorer
 
 - You'll need to be able to view hidden files to easily access appdata folders etc.
   1. Search "hidden files" and select the following.\
@@ -655,11 +655,11 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
      > Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.
 
      ---
-2. Read the [changelog](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog), not just the most recent, but all changelogs from the revision you are currently on, up to the most recent.
+2. Read the [[📖 Changelogs|04-Changelogs]], not just the most recent, but all [[📖 Changelogs|04-Changelogs]] from the revision you are currently on, up to the most recent.
 
    > [!important]
    >
-   > For mid-playthrough updating you must follow any specific instructions found on the [changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog). This may consist of things such as: Respeccing character classes, unequipping or deleting items and uninstalling a mod through [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701).
+   > For mid-playthrough updating you must follow any specific instructions found on the [[📖 Changelogs|04-Changelogs]]. This may consist of things such as: Respeccing character classes, unequipping or deleting items and uninstalling a mod through [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701).
 
    [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) allows you to remove mods via the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) interface, making it easier to cleanly uninstall mods that add items, passives, statuses etc. by removing them from the game world, for that saved game specifically.\
    \
