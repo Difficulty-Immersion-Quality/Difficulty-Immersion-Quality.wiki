@@ -1222,6 +1222,8 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
+![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png)
+
 ## 📖 Folder Locations - Recommended Reading
 
 > [!note]
