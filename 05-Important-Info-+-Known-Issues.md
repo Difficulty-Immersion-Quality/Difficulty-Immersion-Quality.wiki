@@ -30,7 +30,7 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 * [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:
   - Auto-run, by default with **_Shift_**+**_W_**.
-  - Toggle between jogging and walking, by default with **_Insert_**. 
+  - Toggle between jogging and walking, by default with **_Insert_**.
   - Toggle the mod on and off with **_Caps Lock_**.\
     ![](https://i.postimg.cc/k5sgjq1b/781-1691761313-2064208011.webp)
 * [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) By default the party limit is still 4, edit the limit through the [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) in-game.\
@@ -53,7 +53,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 > [!note]
 >
-> You don't really need to access cosmetics from Withers or elsewhere because you can just use [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) For all your transmogging needs, view the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
+> You don't really need to access cosmetics from Withers or elsewhere because you can just use [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) for all your transmogging needs! View the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
 
 > [!caution]
 >
