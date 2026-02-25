@@ -33,7 +33,7 @@ title: "\U0001F7E0 Vortex & BG3MM"
 
 ---
 
-## 💻 Video Guide (Deprecated)
+### 💻 Video Guide (Deprecated)
 
 Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
@@ -43,6 +43,8 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 > * :warning: Consider this video complimentary, it's not a full replacement for reading.
 
 ---
+
+![Wiki Banner 19.png](uploads/Banners/Wiki_Banner_19.png){width="1000" height="65"}
 
 ## ⚡ Pre-Install: System Prerequisites - Step #0
 
