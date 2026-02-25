@@ -1,7 +1,7 @@
 ---
 title: "\U0001F7E0 Vortex & BG3MM"
 ---
-![Wiki Banner 2.png](uploads/f74fb5b9ba4e60a2065031ed00547409/Wiki_Banner_2.png){width="1000" height="65"}
+![Wiki Banner 2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
 
 # 📑 Wiki Pages
 

@@ -1,7 +1,7 @@
 ---
 title: "\U0001F7E3 Wabbajack"
 ---
-![yjj rtyumertm.png](uploads/180ec1a97cdfde186b114c45e5fcab5f/yjj_rtyumertm.png)
+![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png)
 
 # 📑 Wiki Pages
 
