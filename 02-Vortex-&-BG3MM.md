@@ -90,13 +90,13 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 #### Storage Requirements
 
-- Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install. This is primarily so [Vortex](https://www.nexusmods.com/about/vortex/) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
+- Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install. This is primarily so [Vortex](https://www.nexusmods.com/about/vortex) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
 
 > [!tip]
 >
 > Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
 
-- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex/) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex/) **_Staging_** and **_Download_** folders to a different drive from your game installation.
+- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** and **_Download_** folders to a different drive from your game installation.
 
 > [!caution]
 >
@@ -149,7 +149,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 >
 > Sorry Linux users, I gotta refactor this lol.
 
-Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911)   \*\*Note:\*\* Because there's a Linux version of Baldur's Gate 3 now, you \*\*must\*\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex/) functionality.  !\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
+Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911)   \*\*Note:\*\* Because there's a Linux version of Baldur's Gate 3 now, you \*\*must\*\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex) functionality.  !\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
 
 :question: Kyozel's Endeavours to Play DIQ on EndeavourOS
 
@@ -340,25 +340,25 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
 ## :bulb: Vortex: Setup - Step #3
 
-1. Download and install [Vortex](https://www.nexusmods.com/about/vortex/). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
+1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
    \
    ![](https://i.postimg.cc/nL1GD6zZ/image.png)
 
    ---
-2. **DO NOT** install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex/), **_Uninstall_** it if need be and do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex/) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex/) touching the load order and the application runs much faster without it overall.
+2. **DO NOT** install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex), **_Uninstall_** it if need be and do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex) touching the load order and the application runs much faster without it overall.
 
    ![](https://i.postimg.cc/DyqFLgq5/image.png)
 
    > [!caution]
    >
-   > If you needed to uninstall the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please restart [Vortex](https://www.nexusmods.com/about/vortex/) before continuing with the installation.
+   > If you needed to uninstall the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please restart [Vortex](https://www.nexusmods.com/about/vortex) before continuing with the installation.
 
    > [!important]
    >
-   > You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex/), just don't get tricked into installing it.
+   > You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex), just don't get tricked into installing it.
 
    ---
-3. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Download_** set the **_Downloads_** folder outside of the game files. Default path is fine, below is where I have mine located.
+3. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Download_** set the **_Downloads_** folder outside of the game files. Default path is fine, below is where I have mine located.
 
    ![](https://i.postimg.cc/SxgKYdh3/image.png)
 
@@ -371,12 +371,12 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [Learn more about protected folders.](https://learn.microsoft.com/en-us/defender-endpoint/controlled-folders)
 
    ---
-4. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set the **_Mod Staging Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
+4. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** set the **_Mod Staging Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
    \
    ![](https://i.postimg.cc/4dLnC18p/image.png)
 
    ---
-5. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
+5. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
    > [!important]
    >
@@ -386,20 +386,20 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!warning]
    >
-   > Always **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/) prior to changing **_Deployment Methods_**. Otherwise mods already deployed to the game's folders could fail to be managed by [Vortex](https://www.nexusmods.com/about/vortex/), and you will have to remove them manually just as you may have done towards the beginning of this guide.
+   > Always **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior to changing **_Deployment Methods_**. Otherwise mods already deployed to the game's folders could fail to be managed by [Vortex](https://www.nexusmods.com/about/vortex), and you will have to remove them manually just as you may have done towards the beginning of this guide.
 
    ---
-6. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
+6. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
    \
    ![](https://i.postimg.cc/brhNbFF0/image.png)
 
    ---
-7. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
+7. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
    \
    ![](https://i.postimg.cc/G28n2JLF/image.png)
 
    ---
-8. In [Vortex](https://www.nexusmods.com/about/vortex/) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
+8. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
    \
    ![](https://i.postimg.cc/wTbYYGcW/image.png)
 
@@ -431,20 +431,20 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!tip]
    >
-   > When downloading optional mods you can hold the **_CTRL key_** and left click mods you wish to install, before installing them from the bar at the bottom of your screen. This saves time as [Vortex](https://www.nexusmods.com/about/vortex/) will automatically **_Deploy_** whenever an optional mod is installed.
+   > When downloading optional mods you can hold the **_CTRL key_** and left click mods you wish to install, before installing them from the bar at the bottom of your screen. This saves time as [Vortex](https://www.nexusmods.com/about/vortex) will automatically **_Deploy_** whenever an optional mod is installed.
 
    > [!note]
    >
-   > **_Deploy_** means to send the mods (or symlinks for the mods) to the game files from [Vortex](https://www.nexusmods.com/about/vortex/)'s staging folders.
+   > **_Deploy_** means to send the mods (or symlinks for the mods) to the game files from [Vortex](https://www.nexusmods.com/about/vortex)'s staging folders.
 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
    ---
-3. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex/) (updating etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
+3. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex) (updating etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
 
    > [!note]
    >
-   > **_Purging_** removes mods from the game files, it doesn't delete them permanently or harm your install. It increases the efficiency of [Vortex](https://www.nexusmods.com/about/vortex/), and reduces the potential for issues to occur.
+   > **_Purging_** removes mods from the game files, it doesn't delete them permanently or harm your install. It increases the efficiency of [Vortex](https://www.nexusmods.com/about/vortex), and reduces the potential for issues to occur.
 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
@@ -461,16 +461,16 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!important]
    >
-   > The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex/).
+   > The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex).
 
    ---
-5. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when updating the collection in the future.\
+5. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when updating the collection in the future.\
    Also toggle the column for **_Mod Type_** just for easier access to some of the more important mods, such as [Script Extender](https://github.com/Norbyte/bg3se), [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
    \
    ![](https://i.postimg.cc/rmF30Gqn/Screenshot-2024-02-29-115337.png)
 
    ---
-6. Make sure to **_Deploy_** mods before moving on from [Vortex](https://www.nexusmods.com/about/vortex/).\
+6. Make sure to **_Deploy_** mods before moving on from [Vortex](https://www.nexusmods.com/about/vortex).\
    \
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
@@ -479,7 +479,7 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 
    > [!warning]
    >
-   > Do not attempt to use [Vortex](https://www.nexusmods.com/about/vortex/) for handling the load order.
+   > Do not attempt to use [Vortex](https://www.nexusmods.com/about/vortex) for handling the load order.
 
 ---
 
@@ -512,7 +512,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
 > [!important]
 >
-> Before continuing make sure to have the collection(s) installed in and deployed from [Vortex](https://www.nexusmods.com/about/vortex/), including any optional mods which you want to use from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), and/or the [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) addon collections.
+> Before continuing make sure to have the collection(s) installed in and deployed from [Vortex](https://www.nexusmods.com/about/vortex), including any optional mods which you want to use from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), and/or the [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) addon collections.
 >
 > If you decide to add more optional mods afterwards, or install [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) at a later date, you will want to get a fresh load order `.json` file so the mods are placed correctly.
 
@@ -558,7 +558,7 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
     > [!note]
     >
-    > This will show all of the optional mods, as well as mods from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) that you don't have installed, enabled, and deployed through [Vortex](https://www.nexusmods.com/about/vortex/).
+    > This will show all of the optional mods, as well as mods from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) that you don't have installed, enabled, and deployed through [Vortex](https://www.nexusmods.com/about/vortex).
 
     ![](https://i.postimg.cc/fbsK2Ygw/image.png)
 
@@ -581,12 +581,12 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
 
     > [!note]
     >
-    > [Script Extender](https://github.com/Norbyte/bg3se)'s updater DLL has been installed through [Vortex](https://www.nexusmods.com/about/vortex/), but the updater won't download and install SE properly until the game is launched.
+    > [Script Extender](https://github.com/Norbyte/bg3se)'s updater DLL has been installed through [Vortex](https://www.nexusmods.com/about/vortex), but the updater won't download and install SE properly until the game is launched.
 
     ![](https://i.postimg.cc/N0CTwTjq/image.png)
 
     ---
-10. We want to be particular about how we launch the game, so you should copy my [BG3MM](https://github.com/LaughingLeader/BG3ModManager) settings from below (with the exception of my **_Game Data Path_** and **_Game Executable Path_**), and launch the game from there. While you can launch from [Steam](https://store.steampowered.com/about/) or the .exe files directly (not [Vortex](https://www.nexusmods.com/about/vortex/)), this comes recommended for the average user; and I don't really trust the launcher settings for confirming that you are indeed using the DX11 API.\
+10. We want to be particular about how we launch the game, so you should copy my [BG3MM](https://github.com/LaughingLeader/BG3ModManager) settings from below (with the exception of my **_Game Data Path_** and **_Game Executable Path_**), and launch the game from there. While you can launch from [Steam](https://store.steampowered.com/about/) or the .exe files directly (not [Vortex](https://www.nexusmods.com/about/vortex)), this comes recommended for the average user; and I don't really trust the launcher settings for confirming that you are indeed using the DX11 API.\
     \
     ![](https://i.postimg.cc/FHHgWXtv/Screenshot-2025-10-01-220052.png)![](https://i.postimg.cc/vBBJbN6V/Screenshot-2025-10-01-215227.png)![](https://i.postimg.cc/FRzH8GrS/image-2025-10-01-221220889.png)
 
@@ -678,7 +678,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ## :bulb: Updating: Vortex, BG3MM & Configs
 
-1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collections_** tab.
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab.
 
    ![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png)
 
@@ -703,7 +703,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
    ![](https://i.postimg.cc/Px1YTkYP/image-11.webp)
 
    ---
-4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex/) has just removed many mod files. You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
+4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex) has just removed many mod files. You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
 
    ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png)
 
@@ -717,14 +717,14 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 5. Go through the process of downloading updates, much the same as [📥 Vortex: Download & Installation - Step #4](#inbox_tray-vortex-download--installation---step-4).
 
    ---
-6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
+6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
 
    > [!important]
    >
-   > In many cases when updating the mods it will not grab the new file for an optional mod, it will just delete it. This is due to signature changes with the mod and/or just [Vortex](https://www.nexusmods.com/about/vortex/) not understanding that it's a new iteration of the same mod, for whatever reason.
+   > In many cases when updating the mods it will not grab the new file for an optional mod, it will just delete it. This is due to signature changes with the mod and/or just [Vortex](https://www.nexusmods.com/about/vortex) not understanding that it's a new iteration of the same mod, for whatever reason.
 
    ---
-7. On the [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
+7. On the [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
 
    > [!note]
    >
@@ -752,7 +752,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
    > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)
 
    ---
-9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex/).
+9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex).
 
    ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67)
 
@@ -812,7 +812,7 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
 
 > [!note]
 >
-> The folder location of the download will be shown in the console window, open it in your file explorer. Overwrite the game install with the downloaded packages, **_purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/) prior.
+> The folder location of the download will be shown in the console window, open it in your file explorer. Overwrite the game install with the downloaded packages, **_purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior.
 
 **Patch #7/Hotfix #26 files:** **Game ID:** 1086940
 
@@ -881,10 +881,10 @@ Ghetto Rollback
 
 The first thing you should be doing if there's pretty much any problem, especially regarding performance and stability.
 
-1. If it's installed remove the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) from [Vortex](https://www.nexusmods.com/about/vortex/), **_Uninstall_** it, don't just **_Disable_** it.
-2. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+1. If it's installed remove the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) from [Vortex](https://www.nexusmods.com/about/vortex), **_Uninstall_** it, don't just **_Disable_** it.
+2. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 3. Verify integrity of game files through [Steam](https://store.steampowered.com/about/) or [GOG](https://www.gog.com/galaxy).
-4. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+4. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 5. Restart your system, with the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) installed.
 6. **_Export_** the load order to the game from [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 7. Launch the game from the DX11 .exe, or from [BG3MM](https://github.com/LaughingLeader/BG3ModManager) with DX11 enabled in the preferences.
@@ -897,12 +897,12 @@ The first thing you should be doing if there's pretty much any problem, especial
 
 ### Soft Rebooting Your Vortex Collection Install
 
-This is generally followed for resolving [Vortex](https://www.nexusmods.com/about/vortex/) installation issues. It should also be done if you've previously had the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) installed when you shouldn't have, and are now stuck getting a warning about a "corrupt load order".
+This is generally followed for resolving [Vortex](https://www.nexusmods.com/about/vortex) installation issues. It should also be done if you've previously had the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) installed when you shouldn't have, and are now stuck getting a warning about a "corrupt load order".
 
-1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
    ---
-2. Left click on any mod on the [Vortex](https://www.nexusmods.com/about/vortex/) **_Mods_** page, then press **_CTRL + A_** to select all mods.
+2. Left click on any mod on the [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, then press **_CTRL + A_** to select all mods.
 
    ---
 3. You will see an options bar in the bottom left, select **_Remove_**.\
@@ -918,17 +918,17 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
    ![](https://i.postimg.cc/zByYJ20m/Screenshot-2024-08-03-215800.png)
 
    ---
-5. Remove the collection from the [Vortex](https://www.nexusmods.com/about/vortex/) **_Collections_** tab, do not tick any of the boxes for removing mods with the collection.
+5. Remove the collection from the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab, do not tick any of the boxes for removing mods with the collection.
 
    ---
-6. Close and re-open [Vortex](https://www.nexusmods.com/about/vortex/).
+6. Close and re-open [Vortex](https://www.nexusmods.com/about/vortex).
 
    ---
-7. Add the collection to [Vortex](https://www.nexusmods.com/about/vortex/) again, from [Nexus](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).\
+7. Add the collection to [Vortex](https://www.nexusmods.com/about/vortex) again, from [Nexus](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).\
    ![](https://i.postimg.cc/d06Z0tS9/Screenshot-2025-09-14-095725.png)
 
    ---
-8. Once the install has finished [Vortex](https://www.nexusmods.com/about/vortex/) should automatically **_Deploy_**.
+8. Once the install has finished [Vortex](https://www.nexusmods.com/about/vortex) should automatically **_Deploy_**.
 
    ---
 9. **_Export_** the load order to the game from [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and try again.\
@@ -951,7 +951,7 @@ Some general information for successfully playing modded multiplayer:
 
 No u
 
-* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex/) installs, but it's very rarely the case and likely just diagnosis something that the⚡\*\*_Soft Rebooting Your Vortex Collection Install_\*\* guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
+* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex) installs, but it's very rarely the case and likely just diagnosis something that the [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install) guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
 * If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:.
 * Basically everyone who fixes it does so by following my existing troubleshooting guides.
 * When in doubt go full nuclear, wipe it all and start from scratch.
@@ -966,7 +966,7 @@ No u
 * File paths shown below are based on a default [Steam](https://store.steampowered.com/about/) install.
 * If some of these folders and files don't exist for you it's not a cause for alarm, just follow it through.
 
- 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).\
+ 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).\
     \
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
@@ -1015,7 +1015,10 @@ No u
     - `Mods` folder 
     - `Public` folder 
     - Any other non-vanilla files and folders not in the images below. 
-    - :exclamation: If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them. 
+
+    > [!warning]
+    >
+    > If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them. 
 
       ![](https://i.postimg.cc/vZyvQj0g/data-1.png)
       ![](https://i.postimg.cc/258FWWRL/data-2.png)
@@ -1038,7 +1041,7 @@ No u
 
     ---
 11. If you're getting errors about no deployment method being available:
-    - Restart [Vortex](https://www.nexusmods.com/about/vortex/), then, under **_Settings_** -> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
+    - Restart [Vortex](https://www.nexusmods.com/about/vortex), then, under **_Settings_** -> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
     > [!tip]
     >
@@ -1047,7 +1050,7 @@ No u
     > ![](https://i.postimg.cc/jqJbBsZH/failed-to-migrate.png)
 
     ---
-12. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+12. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
@@ -1115,24 +1118,24 @@ Below are the multiple potential causes of this issue and their respective fixes
 > * Toggle between jogging and walking, by default with **_Insert_**
 > * Toggle the mod on and off with **_Caps Lock_**.
 
-1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 2. Go to your game install's `Bin` folder, e.g. `Steam\steamapps\common\Baldurs Gate 3\Bin` and **delete** the `NativeMods` folder.
 3. In Vortex find [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
    \
    ![](https://i.postimg.cc/L8bNW1LV/image-2025-09-25-210714941.png)
 4. Right click on them and select **_Reinstall_**.
-5. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+5. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
 ---
 
 ### Missing Dialogue Audio
 
-1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 2. In Vortex find all the [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) files, _DVQR - Voice1_, _DVQR - Voice2_ & _DVQR - VoiceMeta_.\
    \
    ![](https://i.postimg.cc/t4kHn204/erberbvqwevwqev.png)
 3. Right click on them and select **_Reinstall_**.
-4. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+4. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
 > [!note]
 >
@@ -1144,15 +1147,15 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 The [Script Extender](https://github.com/Norbyte/bg3se) ([BG3SE](https://github.com/Norbyte/bg3se)) configuration files from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) that come packaged with the collection enable the [BG3SE](https://github.com/Norbyte/bg3se) console, as well as achievements while using mods.\
 \
-Not only can they be overwritten, the staging folders for them in [Vortex](https://www.nexusmods.com/about/vortex/) can become infected, for lack of a better term. This means no [BG3SE](https://github.com/Norbyte/bg3se) console unless you've otherwise enabled them in via [BG3MM](https://github.com/LaughingLeader/BG3ModManager) or manually via [Norbyte's documentation](https://github.com/Norbyte/bg3se). In addition [BG3MM](https://github.com/LaughingLeader/BG3ModManager) seems to want to mess stuff up and not let settings reset, so we have to get nuclear with that.
+Not only can they be overwritten, the staging folders for them in [Vortex](https://www.nexusmods.com/about/vortex) can become infected, for lack of a better term. This means no [BG3SE](https://github.com/Norbyte/bg3se) console unless you've otherwise enabled them in via [BG3MM](https://github.com/LaughingLeader/BG3ModManager) or manually via [Norbyte's documentation](https://github.com/Norbyte/bg3se). In addition [BG3MM](https://github.com/LaughingLeader/BG3ModManager) seems to want to mess stuff up and not let settings reset, so we have to get nuclear with that.
 
-1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 2. Completely nuke your [BG3MM](https://github.com/LaughingLeader/BG3ModManager) installation.
 3. Go to your `%LocalAppData%` find the `BG3ScriptExtender` folder and delete it.
 4. Go to your game install's `Bin` folder, e.g. `Steam\steamapps\common\Baldurs Gate 3\Bin` and **delete** the `ScriptExtenderSettings.json` and `ScriptExtenderUpdaterConfig.json` files.
 5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _Norbyte's BG3SE Configs_.
 6. Right click and it and select **_Reinstall_**.
-7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 8. Reinstall [BG3MM](https://github.com/LaughingLeader/BG3ModManager), redoing **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:-\> :clipboard:**_BG3MM: Load Order Management - Step #6_**.
 
 ---
