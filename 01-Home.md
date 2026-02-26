@@ -119,14 +119,14 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 > [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
 
 * [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: \
-  My primary collection, a full overhaul of Baldur's Gate 3. 
+  My primary collection, a full overhaul of Baldur's Gate 3.
 * [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
-  A basic collection comprised of the building blocks for most mod lists. 
+  A basic collection comprised of the building blocks for most mod lists.
 
 ### Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons :100:
 
 * [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles: \
-  A supplemental collection focused on adding more customisation options. 
+  A supplemental collection focused on adding more customisation options.
 * [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
   A supplemental collection focused on adding _adult activities_.
 
@@ -145,22 +145,22 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ## :mage: Oblivion Remastered
 
-[Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: \
-A currently abandoned WIP I made after release.
+* [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: \
+  A currently abandoned WIP I made after release.
 
 ---
 
 ## :fencer: Battle Brothers
 
-[Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) :crossed_swords: \
-A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
+* [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) :crossed_swords: \
+  A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
 
 ## :magic_wand: Hogwarts Legacy
 
-[You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) :zap: \
-A small QoL list that you can still earn achievements with.
+* [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) :zap: \
+  A small QoL list that you can still earn achievements with.
 
 ---
 
