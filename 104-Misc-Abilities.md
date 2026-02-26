@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-### **Common Actions:**
+### **Common Actions**
 
 * [Custom Common Action Patch](https://www.nexusmods.com/baldursgate3/mods/5403) Makes all of the below not conflict.
 * [Get Ready](https://www.nexusmods.com/baldursgate3/mods/3063?_gl=1*12nfa6p*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTY5ODY0MTI4NC4zMjAuMS4xNjk4NjQzNzcyLjAuMC4w) Trade an action for reaction.
@@ -11,7 +11,7 @@
 * [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340) _Hardcore Help - Lenient_.
 * [Swap Places Common Action](https://www.nexusmods.com/baldursgate3/mods/13120) A Goon original for if someone is stuck in the washing machine mid-combat.
 
-### **Summons:**
+### **Summons**
 
 * [Scratch and Shovel](https://www.nexusmods.com/baldursgate3/mods/3423) \
   Your little summon homies are now cooler to play with.
@@ -19,22 +19,22 @@
 * [Grimoire Familiar](https://www.nexusmods.com/baldursgate3/mods/17704)
 * [Cat Familiars Plus Plus](https://www.nexusmods.com/baldursgate3/mods/19083)
 
-### **Throwing:**
+### **Throwing**
 
 * [Returning Weapon QOL](https://www.nexusmods.com/baldursgate3/mods/14877)
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _Returning Weapon QoL - Goon Patch_.
 
-### **Wild Magic:**
+### **Wild Magic**
 
 * [Wild Magic D100 Table](https://www.nexusmods.com/baldursgate3/mods/2967)
 * [More Wild Magic effects](https://www.nexusmods.com/baldursgate3/mods/2022)
 * [Gale and His Netherese Orb - A Magical Appetite](https://www.nexusmods.com/baldursgate3/mods/14442)
 
-### **Illithid Powers:**
+### **Illithid Powers**
 
 * [Illithid Powers Consolidated (compatible with IPO2)](https://www.nexusmods.com/baldursgate3/mods/16671)
 
-### **Other:**
+### **Other**
 
 * [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416) + _Unlocked_ & _Extended_.
 * [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145) + _5eSpells-Unlocked_ & _Extended_.
