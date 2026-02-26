@@ -188,6 +188,20 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
+image
+
+# 🪲 Known Issues + Workarounds
+
+---
+
+image
+
+## ⚡️Crashes, Freezes & Soft Locks
+
+ggg
+
+---
+
 ![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png){width="1000" height="65"}
 
 # :bookmark_tabs: Additional Information
