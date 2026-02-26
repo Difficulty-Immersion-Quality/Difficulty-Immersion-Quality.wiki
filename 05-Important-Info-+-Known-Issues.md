@@ -98,7 +98,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ---
 
-# :face_with_symbols_on_mouth:Difficulty: To Customise or Overcome?
+# :face_with_symbols_on_mouth: Difficulty: To Customise or Overcome?
 
 > [!note]
 >
@@ -111,7 +111,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 * Use lots of crowd control and preventative strategies, buffing your party and de-buffing hostile NPCs; damaging [spells](https://bg3.wiki/wiki/Spells) aren't always the best spells!
 * Casters using [Concentration](https://bg3.wiki/wiki/Concentration) [spells](https://bg3.wiki/wiki/Spells) should have [Constitution](https://bg3.wiki/wiki/Constitution) [Proficiency](https://bg3.wiki/wiki/Proficiency) to succeed [Saving Throws](https://bg3.wiki/wiki/Saving_throws) more often, you can get this from numerous sources, such as gear.
 * Use your [consumable items](https://bg3.wiki/wiki/Consumables), they won't do much good cluttering your inventory in the epilogue.
-* Think about synergistic builds and how best to set up your party. 
+* Think about synergistic builds and how best to set up your party.
 
 > [!tip]
 >
@@ -130,7 +130,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ## Making It Easier
 
-1. [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is the primary mod controlling the increased difficulty in this collection, for some users my [configuration file](https://www.nexusmods.com/baldursgate3/mods/9784) for [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is too much. 
+1. [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is the primary mod controlling the increased difficulty in this collection, for some users my [configuration file](https://www.nexusmods.com/baldursgate3/mods/9784) for [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is too much.
    * I encourage everyone to customise this config to their liking, I highly recommend you use [Visual Studio Code](https://code.visualstudio.com) as it will let you know if you've made errors, or at least [Notepad ++](https://notepad-plus-plus.org) instead of [Notepad](https://apps.microsoft.com/detail/9msmlrh6lzf3?hl=en-US&gl=US).
    * [Configuration Explained](https://github.com/Zehtukae/combat-extender/blob/main/Source/ConfigurationExplained.json#L281) is an overview of how the config works.
    * If your [Script Extender](https://github.com/Norbyte/bg3se) console is filling up with red texts usually referring to boosts not being applied then you've made errors.
