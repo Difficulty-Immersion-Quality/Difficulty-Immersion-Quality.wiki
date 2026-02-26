@@ -78,6 +78,8 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 </tr>
 </table>
 
+---
+
 ## Difficulty
 
 - DIQ is a list focused on bringing a greater challenge for players with a background in CRPGs, tabletop, or even those unfamiliar who just like a punch in the nuts every now and then.
@@ -114,9 +116,9 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ## :game_die: Baldur's Gate 3
 
-* [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: \
+* :fire: [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) \
   My primary collection, a full overhaul of Baldur's Gate 3.
-* [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
+* :white_check_mark: [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) \
   A basic collection comprised of the building blocks for most mod lists.
 
 > [!note]
@@ -125,9 +127,9 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ### Supported DIQ Addons
 
-* [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles: \
+* :sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg)  \
   A supplemental collection focused on adding more customisation options.
-* [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
+* :hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm)  \
   A supplemental collection focused on adding _adult activities_.
 
 ### Unsupported DIQ Addons
@@ -136,30 +138,30 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 >
 > Support discontinued as of Revision 138.
 
-* [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) :rocket: \
+* :rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z)  \
   A supplemental collection focused on adding further build options.
-* [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) :shield: \
+* :shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf)  \
   A supplemental collection focused on adding more equipment.
 
 ---
 
 ## :mage: Oblivion Remastered
 
-* [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: \
+* :hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc)  \
   A currently abandoned WIP I made after release.
 
 ---
 
 ## :fencer: Battle Brothers
 
-* [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) :crossed_swords: \
+* :crossed_swords: [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu)  \
   A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
 
 ## :magic_wand: Hogwarts Legacy
 
-* [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) :zap: \
+* :zap: [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy)  \
   A small QoL list that you can still earn achievements with.
 
 ---
