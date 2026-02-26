@@ -114,14 +114,14 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ## :game_die: Baldur's Gate 3
 
-> [!note]
->
-> [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
-
 * [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: \
   My primary collection, a full overhaul of Baldur's Gate 3.
 * [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
   A basic collection comprised of the building blocks for most mod lists.
+
+> [!note]
+>
+> [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
 
 ### Supported DIQ Addons
 
