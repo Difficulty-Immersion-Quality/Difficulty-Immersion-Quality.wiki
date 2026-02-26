@@ -1,234 +1,231 @@
 ---
-title: '99 Character Creation : Stats'
+title: 'Character Creation: Stats'
 ---
-# Intro
+![Wiki_Banner_52.png](uploads/Banners/Wiki_Banner_52.png){width="1000" height="65"}
+
+# 📑 Wiki Pages
+
+[[🏘️ Home|01-Home]]
+
+**Installation and updating:**
+
+- [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+
+**Further information:**
+
+- [[📖 Changelogs|04-Changelogs]]
+- [[📌 Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[🗂 Included Mods|06-Included-Mods]]
+
+# 📚 Table of Contents
 
 [[_TOC_]]
 
 ---
 
-# **Backgrounds**
+# **:bookmark_tabs: Backgrounds**
 
 ## **Vanilla background changes:**
 
 * All [**_Backgrounds_**](https://bg3.wiki/wiki/Backgrounds) have visible passives on the character sheet with proper icons and information about what skill they provide
 * The 2 [**_Proficiencies_**](https://bg3.wiki/wiki/Proficiency) have been exchanged for 1 Proficiency & Expertise in the same skill
 * Each background now has a unique extra ability
-* The Haunted One background is unlocked for anyone to choose
+* The Haunted One background is unlocked for anyone to choose.
 
 [**_Acolyte_**](https://bg3.wiki/wiki/Acolyte)**:**
 
 * Proficiency & Expertise in [**_Religion_**](https://bg3.wiki/wiki/Religion)
-* You know the [**_Guidance_**](https://bg3.wiki/wiki/Guidance) cantrip, and can cast the [**_Sanctuary_**](https://bg3.wiki/wiki/Sanctuary)﻿ and [**_Shield of Faith_**](https://bg3.wiki/wiki/Shield_of_Faith)_﻿ spells once each per Long Rest_
+* You know the [**_Guidance_**](https://bg3.wiki/wiki/Guidance) cantrip, and can cast the [**_Sanctuary_**](https://bg3.wiki/wiki/Sanctuary)﻿ and [**_Shield of Faith_**](https://bg3.wiki/wiki/Shield_of_Faith)_﻿ spells once each per Long Rest._
 
 [**_Charlatan_**](https://bg3.wiki/wiki/Charlatan)**:**
 
 * Proficiency & Expertise in [**_Deception_**](https://bg3.wiki/wiki/Deception)
-* You know the [**_Minor Illusion_**](https://bg3.wiki/wiki/Minor_Illusion)﻿ cantrip, [**_Disguise Self_**](https://bg3.wiki/wiki/Disguise_Self)﻿, can cast the [**_Fog Cloud_**](https://bg3.wiki/wiki/Fog_Cloud)_﻿ spell once per Long Rest_
+* You know the [**_Minor Illusion_**](https://bg3.wiki/wiki/Minor_Illusion)﻿ cantrip, [**_Disguise Self_**](https://bg3.wiki/wiki/Disguise_Self)﻿, can cast the [**_Fog Cloud_**](https://bg3.wiki/wiki/Fog_Cloud)_﻿ spell once per Long Rest._
 
 [**_Criminal_**](https://bg3.wiki/wiki/Criminal)**:**
 
-* Proficiency & Expertise in [\*\*Sleight of Hand\
-  \*\*](https://bg3.wiki/wiki/Sleight_of_Hand)- You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_﻿ Rolls_
+* Proficiency & Expertise in [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand)
+* You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_﻿ Rolls._
 
 [**_Entertainer_**](https://bg3.wiki/wiki/Entertainer)**:**
 
-* Proficiency & Expertise in [\*\*Performance\
-  \*\*](https://bg3.wiki/wiki/Performance)[**_Musical Instrument Proficiency_**](https://bg3.wiki/wiki/Proficiency#Instrument_proficiency), and Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\))﻿
+* Proficiency & Expertise in [**_Performance_**](https://bg3.wiki/wiki/Performance)
+* [**_Musical Instrument Proficiency_**](https://bg3.wiki/wiki/Proficiency#Instrument_proficiency)
+* Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\))\*\*_._\*\*﻿
 
 [**_Folk Hero_**](https://bg3.wiki/wiki/Folk_Hero)**:**
 
-* Proficiency & Expertise in [\*\*Perception\
-  \*\*](https://bg3.wiki/wiki/Perception)Your hit point maximum increases by 1, and increases by 1 again every time you gain a level
+* Proficiency & Expertise in [**_Perception_**](https://bg3.wiki/wiki/Perception)
+* Your hit point maximum increases by 1, and increases by 1 again every time you gain a level.
 
 [**_Guild Artisan_**](https://bg3.wiki/wiki/Guild_Artisan)**:**
 
 * Proficiency & Expertise in [**_Medicine_**](https://bg3.wiki/wiki/Medicine)
-* Chance to brew 2 potions at once if you succeed a DC 15 Medicine﻿ Check
+* Chance to brew 2 potions at once if you succeed a DC 15 Medicine﻿ Check.
 
 [**_Noble_**](https://bg3.wiki/wiki/Noble)**:**
 
 * Proficiency & Expertise in [**_Persuasion_**](https://bg3.wiki/wiki/Persuasion)
-* Proficiency in [**_History_**](https://bg3.wiki/wiki/History), [**_Insight_**](https://bg3.wiki/wiki/Insight), & [**_Investigation_**](https://bg3.wiki/wiki/Investigation)﻿
+* Proficiency in [**_History_**](https://bg3.wiki/wiki/History), [**_Insight_**](https://bg3.wiki/wiki/Insight), & [**_Investigation_**](https://bg3.wiki/wiki/Investigation)\*\*_._\*\*﻿
 
 [**_Outlander_**](https://bg3.wiki/wiki/Outlander)**:**
 
-* Proficiency & Expertise in [\*\*Survival\
-  \*\*](https://bg3.wiki/wiki/Survival)You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\))﻿ cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_﻿ spell once per Long Rest_
+* Proficiency & Expertise in [**_Survival_**](https://bg3.wiki/wiki/Survival)
+* You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\))﻿ cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_﻿ spell once per Long Rest._
 
 [**_Sage_**](https://bg3.wiki/wiki/Sage)**:**
 
-* Proficiency & Expertise in [\*\*Arcana\
-  \*\*](https://bg3.wiki/wiki/Arcana)You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand)﻿ cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_﻿ spell once per Long Rest_
+* Proficiency & Expertise in [**_Arcana_**](https://bg3.wiki/wiki/Arcana)
+* You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand)﻿ cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_﻿ spell once per Long Rest._
 
 [**_Soldier_**](https://bg3.wiki/wiki/Soldier)**:**
 
-* Proficiency & Expertise in [\*\*Athletics\
-  \*\*](https://bg3.wiki/wiki/Athletics)The number you need to roll a [**_Critical Hit_**](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1
+* Proficiency & Expertise in [**_Athletics_**](https://bg3.wiki/wiki/Athletics)
+* The number you need to roll a [**_Critical Hit_**](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1.
 
 [**_Urchin_**](https://bg3.wiki/wiki/Urchin)**:** 
 
-* Proficiency & Expertise in [\*\*Stealth\
-  \*\*](https://bg3.wiki/wiki/Stealth)1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\))﻿ 
+* Proficiency & Expertise in [**_Stealth_**](https://bg3.wiki/wiki/Stealth)
+* 1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\))﻿ 
 
 [**_Haunted One_**](https://bg3.wiki/wiki/Haunted_One)**:**
 
-* Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)\_﻿\
-  \_**Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
+* Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)
+* **Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
 
-## // PENDING // Non-vanilla Backgrounds 
+## Custom Backgrounds
+
+> [!warning]
+>
+> Patches need documenting for [**JWL Histories and Occupations for Patch 7**](https://www.nexusmods.com/baldursgate3/mods/14867)**.** Backgrounds listed here aren't all accurate to their mechanics.
 
 **Alchemist**
 
 * _You were schooled in the transmutational art of alchemy and became quite recognized for your talent. Your propensity for experimentation makes you adaptable to any challenge ahead._\
   **Gain:** [**Experimental Alchemy**](https://bg3.wiki/wiki/Experimental_Alchemy)
 
-\
 **Animal Collective**
 
 * _At a very young age, you discovered your natural talent for speaking with animals. You’ve come to respect and appreciate all animal life and are one to strike up a conversation with any you see._\
   **Gain:** Animal Handling proficiency; [**Speak with Animals**](https://bg3.wiki/wiki/Beast_Speech) ritual spell (self only)
 
-\
 **Anthropologist**
 
 * _When you first ventured out from your homeland, you came to live among people different from your kin. They embraced you as one of their own after you learned the nuances of this foreign culture and understood the ways of its people._\
   **Gain:** History proficiency; Religion proficiency
 
-\
 **Archaeologist**
 
 * _As long as you can remember, you've been obsessed with the secrets of the past. Crawling around dusty crypts and ruins has led you to many a relic of questionable value, but also to a honed sense of discovering where greatness may lie._\
   **Gain:** History proficiency; Perception proficiency
 
-\
 **Archivist**
 
 * _You've spent countless days in the preferred seclusion of libraries and archives, poring over the tomes within. While you may be considered smart by your peers, they don't invite you to parties._\
   **Gain:** Intelligence **+1**; Charisma **-1**
 
-\
 **Astral Drifter**
 
 * _No one but you knows just how old you are after spending much of your life in the timeless Astral Sea. You can transcend your corporeal form with ease, but returning to a material plane has left you mentally vulnerable._\
   **Gain:** [**Misty Step**](https://bg3.wiki/wiki/Misty_Step) ritual spell (once per short rest); vulnerability to Psychic damage
 
-\
 **Bounty Hunter**
 
 * _You have a knack for finding people who would rather not be found, tracking wanted criminals and debtors in exchange for coin. Your renown has led to infamy among many criminal circles._\
   **Gain:** Intimidation proficiency; [**Hunter’s Mark**](https://bg3.wiki/wiki/Hunter%27s_Mark) ritual spell (once per long rest)
 
-\
 **Cartographer**
 
 * _You were trained and employed in the exacting art of cartography. With a keen eye and a sense for scale, your reputation is built upon the products of your labour._\
   **Gain:** Wisdom **+1**; Dexterity **-1**
 
-\
 **City Watch**
 
 * _You've served your community and acted as the first line of defense against criminality. Your corrective gaze is directed inward, toward stopping the cruelty your own neighbours inflict upon each other._\
   **Gain:** Athletics proficiency; Insight proficiency
 
-\
 **Courier**
 
 * _Working for your local postal service has made you as reliable and diligent as the institution itself. Many of your skills were borne by traversing long, sometimes dangerous environments._\
   **Gain:** Dexterity **+1**; Strength **-1**
 
-\
 **Detective**
 
 * _You made your living as a private investigator, taking on missing person cases or recovering lost valuables. For your efforts, you've received recognition as someone quite skilled at reading people._\
   **Gain:** Investigation proficiency; Insight proficiency
 
-\
 **Devil’s Bargain**
 
 * _You made a deal with a fiend from one of the Nine Hells. You've been granted superior ability in all skills, but a piece of your soul has been lost forever._\
   **Gain:** Proficiency in all skills; all Abilities **-1**
 
-\
 **Gambler**
 
 * _Your bread and butter are odds and probabilities. You look to take chances at every opportunity and twist them in your favour._\
   **Gain:** [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)
 
-\
 **Gladiator**
 
 * _You had to kill to survive as a combatant in the Black Pits. Your time in the arena left you with many scars, some of which still linger._\
   **Gain:** Constitution **+1**; Wisdom **-1**\
-  **:arrow_right_hook:No ASI Patch:** [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)
+  :arrow_right_hook: **No ASI Patch:** [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)
 
-\
 **God-Touched**
 
 * _You had some form of direct interaction with a powerful deity in your past. The experience has gifted your mind with incredible fortitude but enfeebled your physical form._\
   **Gain:** Intelligence **+1**, Wisdom **+1**, Charisma **+1**; vulnerability to all Physical and Force damage
 
-\
 **Highwayman**
 
 * _Carriage drivers still speak of your name in hushed tone. From robbing young maidens’ baubles to shedding the lifeblood of soldiers, your reputation is one carved in gleeful violence._\
   **Gain:** [**Vicious Mockery**](https://bg3.wiki/wiki/Vicious_Mockery) cantrip
 
-\
 **Mercenary**
 
 * _You were part of a small band of mercenaries, killing in the name of whoever had the most coin. Whether unscrupulous or just practical, you benefit from your ability to quickly make and break allegiances._\
   **Gain:** Athletics proficiency; Persuasion proficiency
 
-\
 **Merchant**
 
 * _You made your coin by selling goods to the fair folk who frequented your stall. While the experience has awarded you with a relatively comfortable lifestyle, the content life of a merchant has left you slightly squeamish around violence._\
   **Gain:** Charisma **+1**; Constitution **-1**
 
-\
 **Ninja**
 
 * _You were trained by an underground circle of thieves as a skilled practitioner of distraction techniques. You are seldom seen and rarely heard, but you make your presence known exactly when you want it to be._\
   **Gain:** Stealth proficiency; [**Fog Cloud**](https://bg3.wiki/wiki/Fog_Cloud) ritual spell (once per long rest)
 
-\
 **Pirate**
 
 * _You've sailed along the Sword Coast, looting small villages and relieving them of their valuables. The reputation of piracy precedes you as one of absolute ruthlessness to both civilian and criminal alike._\
   **Gain:** Acrobatics proficiency; Intimidation proficiency
 
-\
 **Pugilist**
 
 * _Fighting is not just your life but your career, and always done professionally and legally. While your physical form may be hard to rival, a few too many blows to the head has left your mind a little scrambled._\
   **Gain:** Strength **+1**; Intelligence **-1**
 
-\
 **Rancher**
 
 * _You worked day in and day out on a ranch tending to livestock. It may not seem like it to city folk, but yours is a rough-and-tumble lifestyle._\
   **Gain:** Animal Handling proficiency; Nature proficiency
 
-\
 **Sailor**
 
 * _You put your time in at sea working for the captain of a shipping vessel. You may be rough around the edges, but the responsibilities of life on a ship has made you generally reliable._\
   **Gain:** Acrobatics proficiency; Perception proficiency
 
-\
 **School Teacher**
 
 * _You have shaped the minds of the next generation, earning the respect of local children and their families. As a trusted figure, you dispense advice and a comforting word as much as you do education._\
   **Gain:** [**Guidance**](https://bg3.wiki/wiki/Guidance) cantrip
 
-\
 **Secret Identity**
 
 * _You have kept your real identity secret for as long as you can remember: a non-humanoid race blending into normal society. You don’t know any other way of life, but still you remain ever vigilant of hiding your true self from the world._\
   **Gain:** [**Disguise Self**](https://bg3.wiki/wiki/Disguise_Self) ritual spell (self only)
 
-\
 **Spy**
 
 * _A mastery of projection and deception sets you apart from ordinary criminals. By gaining trust, you easily work your way into inner circles to the benefit of someone else._\
