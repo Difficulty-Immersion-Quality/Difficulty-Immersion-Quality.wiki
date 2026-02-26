@@ -135,12 +135,12 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** requirements:**
 
-* [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer) 
-* [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) 
-* [The latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) 
+* [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer)
+* [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer)
+* [The latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
 * [x] Windows 10 and 11 just work.
-* [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se). 
+* [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
 * [ ] Linux isn't really natively supported by Vortex and a bit of a pain, I'm not a Linux user and can't really help much there.
 
 > [!note]
