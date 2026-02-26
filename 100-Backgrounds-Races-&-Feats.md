@@ -237,7 +237,7 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 ![Wiki_Banner_50.png](uploads/Banners/Wiki_Banner_50.png){width="1000" height="65"}
 
-# 🧌 Races
+# :troll: Races
 
 ### Dragonborn
 
@@ -276,7 +276,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 
 ![Wiki_Banner_45.png](uploads/Banners/Wiki_Banner_45.png){width="1000" height="65"}
 
-# Feats
+# 💪 Feats
 
 <table>
 <tr>
