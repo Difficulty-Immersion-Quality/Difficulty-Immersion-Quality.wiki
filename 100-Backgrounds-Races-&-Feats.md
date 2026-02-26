@@ -28,6 +28,8 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 # **:bookmark_tabs: Backgrounds**
 
+---
+
 ## **Vanilla Backgrounds**
 
 * All [**_Backgrounds_**](https://bg3.wiki/wiki/Backgrounds) have visible passives on the character sheet with proper icons and information about what skill they provide
@@ -95,6 +97,8 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 * Proficiency & Expertise in [**_Intimidation_**](https://bg3.wiki/wiki/Intimidation)
 * **Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
+
+---
 
 ## Custom Backgrounds
 
@@ -239,6 +243,8 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 # :troll: Races
 
+---
+
 ### Dragonborn
 
 These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonborn fantasy by infusing your breath weapon with the might of dragons without becoming overpowered and add some quality of life changes as Dragonborn racials. Most changes are inspired by Fizban's Treasury of Dragons DnD book but there are also additional adjustments by me (a bit inspired by Divinity Original Sin 2) to further bring fun to the race and make it a worthwhile pick versus other races' racial features in Baldur's Gate 3's game balance.
@@ -298,6 +304,8 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 ![Wiki_Banner_45.png](uploads/Banners/Wiki_Banner_45.png){width="1000" height="65"}
 
 # :muscle: Feats
+
+---
 
 ## Vanilla Feats
 
@@ -701,6 +709,8 @@ Choose one:
 <td>You gain Prof with all weapons, and you can choose a weapon Fighting Style. You deal 1 additional damage with weapon attacks.</td>
 </tr>
 </table>
+
+---
 
 ## Custom Feats
 
