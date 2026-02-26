@@ -956,7 +956,7 @@ No u
 
 ---
 
-![Wiki_Banner_24.png](uploads/Banners/Wiki_Banner_24.png){width="1000" height="65"}
+![Wiki_Banner_56.png](uploads/Banners/Wiki_Banner_56.png){width="1000" height="65"}
 
 ## :zap: Stuff Is Missing or Broken
 

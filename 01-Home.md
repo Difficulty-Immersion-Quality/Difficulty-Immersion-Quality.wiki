@@ -1,7 +1,7 @@
 ---
 title: "\U0001F3D8️ Home"
 ---
-![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png){width="1000" height="65"}
+![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
 
@@ -24,7 +24,7 @@ title: "\U0001F3D8️ Home"
 
 ---
 
-![Wiki_Banner_48.png](uploads/Banners/Wiki_Banner_48.png){width="1000" height="65"}
+![Wiki_Banner_24.png](uploads/Banners/Wiki_Banner_24.png){width="1000" height="65"}
 
 # Welcome to Difficulty, Immersion, Quality!
 
@@ -104,7 +104,7 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ---
 
-![Wiki_Banner_56.png](uploads/Banners/Wiki_Banner_56.png){width="1000" height="65"}
+![Wiki_Banner_48.png](uploads/Banners/Wiki_Banner_48.png){width="1000" height="65"}
 
 # :bookmark_tabs: All Of Goon's Nexus Collections
 

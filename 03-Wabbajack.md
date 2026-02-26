@@ -1,7 +1,7 @@
 ---
 title: "\U0001F7E3 Wabbajack"
 ---
-![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png){width="1000" height="65"}
+![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png){width="1000" height="65"}
 
 # 📑 Wiki Pages
 
