@@ -232,6 +232,8 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
+![Wiki_Banner_51.png](uploads/Banners/Wiki_Banner_51.png){width="1000" height="65"}
+
 ## :zap: Mod Fixer Bad?!
 
 **Post-Patch #7:**
