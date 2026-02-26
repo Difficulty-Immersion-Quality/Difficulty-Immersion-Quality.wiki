@@ -869,13 +869,15 @@ Ghetto Rollback
 >
 > **Before** seeking assistance in the [Comments](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=comments) or [Discord](https://discord.gg/baldursgoonsacks) you should be viewing and following these guides.
 
+> [!warning]
+>
+> 1.16+ of [Vortex](https://www.nexusmods.com/about/vortex) has been a bit problematic, it should be pretty decent with the release of 1.16.5, but if you experience issues with recursive or hung collection installs consider downgrading to 1.15.2 and [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install).
+
 ---
 
 ![Wiki_Banner_39.png](uploads/Banners/Wiki_Banner_39.png){width="1000" height="65"}
 
 ## :zap: The Basics
-
----
 
 ### Basic Troubleshooting
 
@@ -900,15 +902,9 @@ The first thing you should be doing if there's pretty much any problem, especial
 This is generally followed for resolving [Vortex](https://www.nexusmods.com/about/vortex) installation issues. It should also be done if you've previously had the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) installed when you shouldn't have, and are now stuck getting a warning about a "corrupt load order".
 
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
-
-   ---
 2. Left click on any mod on the [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, then press **_CTRL + A_** to select all mods.
-
-   ---
 3. You will see an options bar in the bottom left, select **_Remove_**.\
    ![](https://i.postimg.cc/7h49BfCB/Screenshot-2024-08-03-215953.png)
-
-   ---
 4. You will be greeted with a popup window with two boxes, tick the box for **_Remove Mods_** and leave it empty for **_Delete Archives_**.
 
    > [!important]
@@ -916,21 +912,11 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
    > Deleting archives means you will have to redownload the mods, and we don't want that.
 
    ![](https://i.postimg.cc/zByYJ20m/Screenshot-2024-08-03-215800.png)
-
-   ---
 5. Remove the collection from the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab, do not tick any of the boxes for removing mods with the collection.
-
-   ---
 6. Close and re-open [Vortex](https://www.nexusmods.com/about/vortex).
-
-   ---
 7. Add the collection to [Vortex](https://www.nexusmods.com/about/vortex) again, from [Nexus](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).\
    ![](https://i.postimg.cc/d06Z0tS9/Screenshot-2025-09-14-095725.png)
-
-   ---
 8. Once the install has finished [Vortex](https://www.nexusmods.com/about/vortex) should automatically **_Deploy_**.
-
-   ---
 9. **_Export_** the load order to the game from [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and try again.\
    ![](https://i.postimg.cc/HxHhyqC9/image.png)
 
@@ -969,13 +955,9 @@ No u
  1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).\
     \
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
-
-    ---
  2. Go to your `%LocalAppData%` find the `BG3ScriptExtender` folder and delete it.\
     \
     ![](https://i.postimg.cc/MK0QYYSQ/BG3-Script-Extender.png)
-
-    ---
  3. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3` and delete the:
     - Everything except the `PlayerProfiles` folder.\
       \
