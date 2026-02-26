@@ -208,6 +208,10 @@ ggg
 
 ggg
 
+---
+
+![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
+
 ## **:zap: Cosmetic Issues**
 
 **ggg**
