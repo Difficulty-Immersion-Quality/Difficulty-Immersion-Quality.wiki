@@ -161,6 +161,8 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 #### 3rd Party Applications
 
+- There have been cases of 3rd party software interfering with DIQ's ability to function. E.g. an outdated [RivaTuner Server Statistics](https://www.rivatuner.org) install. Be aware of what's on your system and running in the background.
+- Overlays are generally bad news, avoid all but the one's you can't live without.
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
 
   > [!caution]
