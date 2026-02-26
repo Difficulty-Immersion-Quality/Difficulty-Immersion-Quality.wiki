@@ -188,13 +188,13 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-image
+![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png){width="1000" height="65"}
 
 # 🪲 Known Issues + Workarounds
 
 ---
 
-image
+![Wiki_Banner_53.png](uploads/Banners/Wiki_Banner_53.png){width="1000" height="65"}
 
 ## :zap: Crashes, Freezes & Soft Locks
 
