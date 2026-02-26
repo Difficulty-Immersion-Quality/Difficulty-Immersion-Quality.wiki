@@ -28,7 +28,7 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 # **:bookmark_tabs: Backgrounds**
 
-## **Vanilla background changes:**
+## **Vanilla Backgrounds**
 
 * All [**_Backgrounds_**](https://bg3.wiki/wiki/Backgrounds) have visible passives on the character sheet with proper icons and information about what skill they provide
 * The 2 [**_Proficiencies_**](https://bg3.wiki/wiki/Proficiency) have been exchanged for 1 Proficiency & Expertise in the same skill
