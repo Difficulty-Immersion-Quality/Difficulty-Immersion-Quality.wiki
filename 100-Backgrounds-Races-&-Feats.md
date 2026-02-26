@@ -330,7 +330,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 
 ---
 
-## **Configuration:**
+## **Configuration**
 
 * [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) \
   Configure how many feats you want like never before!
