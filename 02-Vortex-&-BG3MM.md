@@ -570,8 +570,6 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ![Wiki_Banner_7.png](uploads/Banners/Wiki_Banner_7.png){width="1000" height="65"}
 
-## 
-
 ## :white_check_mark: Pre-Update: Mid-Playthrough Updating
 
 > [!note]
