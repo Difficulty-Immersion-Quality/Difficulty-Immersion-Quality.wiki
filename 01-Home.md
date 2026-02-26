@@ -28,7 +28,7 @@ title: "\U0001F3D8️ Home"
 
 # Welcome to Difficulty, Immersion, Quality!
 
-DIQ is an obsessively curated, patched, and polished mod list both inspired by classic CRPGs and reasonably faithful to 5th Edition D&D. The primary intention is to move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid narrative driven RPG bones of the vanilla game. 
+DIQ is an obsessively curated, patched, and polished mod list both inspired by classic CRPGs and reasonably faithful to 5th Edition D&D. The primary intention is to move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid narrative driven RPG bones of the vanilla game.
 
 DIQ has been built up over more than 2 years with thousands of hours spent on development and a firm intent to capture a specific vision, to make it ever more worthy of its name. Despite the core vision, DIQ also boasts a large amount of customisation options and even optional adult mods; no stone is left unturned in the pursuit of offering the most robust and attractive end user experience, so long as it doesn't conflict with the core vision of DIQ itself.
 
@@ -104,52 +104,62 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
 
-# :bookmark_tabs: All Of My Collections
+# :bookmark_tabs: All Of Goon's Nexus Collections
+
+> [!important]
+>
+> Only DIQ has been forked to [Wabbajack](https://www.wabbajack.org/) by [Vexorant](https://www.nexusmods.com/profile/vexorant), everything else below is for [Vortex](https://www.nexusmods.com/about/vortex).
 
 ---
 
-## :game_die: Baldur's Gate 3 :game_die:
+## :game_die: Baldur's Gate 3
 
-:fire: [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: \
-My primary collection, a full overhaul of Baldur's Gate 3. \
-:white_check_mark: [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
-A basic collection comprised of the building blocks for most mod lists. \
-:notebook:[BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv). :notebook:
+> [!note]
+>
+> [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
 
-### :fire: :100: Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons :100: :fire:
+* [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: \
+  My primary collection, a full overhaul of Baldur's Gate 3. 
+* [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
+  A basic collection comprised of the building blocks for most mod lists. 
 
-:sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles: \
-A supplemental collection focused on adding more customisation options. \
-:hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
-A supplemental collection focused on adding _adult activities_.
+### Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons :100:
 
-### :x: Unsupported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
+* [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles: \
+  A supplemental collection focused on adding more customisation options. 
+* [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
+  A supplemental collection focused on adding _adult activities_.
 
-:rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) :rocket: \
-A supplemental collection focused on adding further build options.
+### Unsupported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons :x:
 
-:shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) :shield: \
-A supplemental collection focused on adding more equipment.
+> [!note]
+>
+> Discontinued as of Revision 138
+
+* [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) :rocket: \
+  A supplemental collection focused on adding further build options.
+* [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) :shield: \
+  A supplemental collection focused on adding more equipment.
 
 ---
 
-## :mage: Oblivion Remastered :mage:
+## :mage: Oblivion Remastered
 
-:hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: \
+[Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: \
 A currently abandoned WIP I made after release.
 
 ---
 
-## :fencer: Battle Brothers :fencer:
+## :fencer: Battle Brothers
 
-:crossed_swords: [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) :crossed_swords: \
+[Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) :crossed_swords: \
 A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
 
-## :magic_wand: Hogwarts Legacy :magic_wand:
+## :magic_wand: Hogwarts Legacy
 
-:zap: [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) :zap: \
+[You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) :zap: \
 A small QoL list that you can still earn achievements with.
 
 ---
