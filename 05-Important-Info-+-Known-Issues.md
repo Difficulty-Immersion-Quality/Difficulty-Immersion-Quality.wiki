@@ -207,13 +207,36 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png){width="1000" height="65"}
 
-## ⚠️ Current Issues
+## :warning: Current Issues
 
 > [!important]
 >
 > Bugs which are actively being hunted, or intend to be resolved can be found on the [DIQ Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1?filterQuery=), alongside everything else in progress.
 >
 > Some other important ones for the current revision I will list here:
+
+<details>
+<summary>
+
+**:question: Instructions for updating mods yourself**
+
+</summary>
+
+> [!caution]
+>
+> You can't just update everything some mod files are kept on older versions, or have had their version control done improperly leading to false positives. Others will need patches, or have dependencies and such. It's important that you only update things below, or bear the risk of going further. Generally however, if it's from me, [Cahooots](https://www.nexusmods.com/baldursgate3/users/50497581), [osirisofinternet](https://www.nexusmods.com/baldursgate3/users/6682532) or [actualsailorcat](https://www.nexusmods.com/baldursgate3/users/78518828) it should be fine to update. To a lesser extent you should also feel comfortable updating mods from [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731) and [sumradagnoth8](https://www.nexusmods.com/baldursgate3/users/186661377). I will flesh out a generalised list more in the future I guess.
+
+1. Hit **_Check for Updates_**, let it do its thing.\
+   ![](https://i.postimg.cc/x1YFJZdH/image-2025-11-04-164633504.png)
+2. Click the yellow/orange cloud icons next to the respective mods, in the **_Version_** column.\
+   ![](https://i.postimg.cc/DZsqc2js/image-2025-11-04-164848893.png)
+3. You can ignore the dependency warning when updating the mods, you won't be breaking anything.
+4. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
+5. Most of the time you don't have to do anything in [BG3MM](https://github.com/LaughingLeader/BG3ModManager), I will specify below if you do.
+
+---
+
+</details>
 
 * Vortex 1.16+ has had issues, people have found success downgrading to 1.15.2 and running my soft reboot troubleshooting guide under section 3.\
   **Edit:** 1.16.5+ should be fine, but if you have trouble just getting Vortex to work right 1.15.2 is still an option.
