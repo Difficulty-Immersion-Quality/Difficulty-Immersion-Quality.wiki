@@ -222,11 +222,10 @@ ggg
   \
   **WARNING:** Wyll is a special case when it comes to Origin character editing, if he undergoes a certain transformation in Act I it will likely remove customisations made to him. He will not be further editable without resetting his appearance to his human form, which can be done via [Script Extender](https://github.com/Norbyte/bg3se). Be aware, that this will break any race/body type changing you have done and remove his devil form permanently: `Osi.RemoveTransforms("S_Player_Wyll_c774d764-4a17-48dc-b470-32ace9ce447d"`![](https://i.postimg.cc/CKGsmgsf/origin-characters-at-home.png)
 * Selecting **_Randomise Appearance_** in character creation will likely lead to some less than desirable outcomes. For example, slots such as the Dragonborn Jaw, or Horns can be used for layering hairstyles if you wish (layering hairstyles etc. may cause physics to negatively interact with each other). There's a great number of options, and you're best to build your character piece by piece. \
-  Unless you're looking for some inspiration, like I have below.\
-  ![](https://i.postimg.cc/WbpYzXPP/Screenshot-2024-05-19-075923.png)
+  Unless you're looking for some inspiration, like I have below.![](https://i.postimg.cc/WbpYzXPP/Screenshot-2024-05-19-075923.png)
 * **Incorrect tooltip information**:
 
-  Tooltips often get stuck showing outdated information, primarily interrupts/reactions. Because of this bug the information displayed may be incorrect if it is trying to display any dynamic information. Save then load the game to refresh the UI if necessary, this is generally only going to be an issue after levelling up.
+  Tooltips can get stuck showing outdated information, primarily interrupts/reactions. Because of this bug the information displayed may be incorrect if it is trying to display any dynamic information. Save then load the game to refresh the UI if necessary, this is generally only going to be an issue after levelling up.
 * Since **_Patch #7_** many custom icons have been rendered non-functional. Lots are patched, but a bunch of action resource icons might still be the purple star.
 * :underage:**In Game Nudity Toggles Not Working Properly:**\
   If a custom/modded item uses the chest/camp clothes slot and does not cover genitalia the game is generally assuming that it does. This circumvents the nudity being disabled. This may also be the case if a modded outfit does not have visuals for your race/gender.
