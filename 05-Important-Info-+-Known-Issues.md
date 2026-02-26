@@ -196,15 +196,15 @@ image
 
 image
 
-## :zap:Crashes, Freezes & Soft Locks
+## :zap: Crashes, Freezes & Soft Locks
 
 ggg
 
-## **⚡️Gameplay Issues**
+## **:zap:Gameplay Issues**
 
 ggg
 
-## **⚡️Cosmetic Issues**
+## **:zap:Cosmetic Issues**
 
 **ggg**
 
