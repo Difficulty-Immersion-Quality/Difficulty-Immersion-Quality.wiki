@@ -131,78 +131,29 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ![Wiki_Banner_22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
 
-### Software Requirments
+### Software Requirements
 
-> [!warning]
+[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** requirements:**
+
+* [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer) 
+* [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) 
+* [The latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) 
+
+* [x] Windows 10 and 11 just work.
+* [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se). 
+* [ ] Linux isn't really natively supported by Vortex and a bit of a pain, I'm not a Linux user and can't really help much there.
+
+> [!note]
 >
-> - Mac operating systems (OS) are not supported **PERIOD** due to lack of support from [Script Extender (SE)](https://github.com/Norbyte/bg3se) and game updates. Windows 10/11 work without much messing around, Linux systems have extra hoops to jump through, see the below drop down if you're a Linux user.
-> - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) requires [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer), the [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer) and [the latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed. You may already have them but it's best to check.
-
-<details>
-<summary>
-
-#### Linux Stuff Provided by DIQ Users in Thigh Highs
-
-</summary>
-
-> [!warning]
+> Limited Linux support: Related [Discord](https://discord.gg/baldursgoonsacks) thread - [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911)
 >
-> Sorry Linux users, I gotta refactor this lol.
-
-Related [Discord](https://discord.gg/baldursgoonsacks) thread: [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911) \*\*Note:\*\* Because there's a Linux version of Baldur's Gate 3 now, you \*\*must\*\* force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex) functionality. !\[\](https://i.postimg.cc/bJjYcSj8/image-34.png)
-
-:question: Kyozel's Endeavours to Play DIQ on EndeavourOS
-
-**Distro:** EndeavourOS **Setup:**
-
-- Steam through AUR
-- Nvidia GPU, using NVidia-open-dkms
-- DX11
-
-**Collections**:
-
-- DIQ
-- DIQ Extras
-
-**Installation:**
-
-- Issue 1) Symlink does not work through wine, `hardlink` deployment is required,
-- Issue 2) Using bottles or lutris did not work for me even when I symlinked the appdata folders, Vortex refused to identify the appdata folder as being on the same drive as the game and staging folder, therefore disabling Hardlinking,
-- SteamTinkerLaunch refused to install Vortex through its menu but for some reason `SteamTinkerLaunch-git` worked,
-- In STL, it can install vortex in a proton layer, I chose the same version as the one I'm running BG3 (not sure if Important),
-- In `Symlink` STL tab, inspect to make sure it properly linked your bg3 appdata to the vortex profile BEFORE running vortex for the first time,
-- Upon running Vortex, if it says there's a .NET 6 error and Vortex is unable to fix, don't fret. Download the \[installer\](https://dotnet.microsoft.com/en-us/download/dotnet/6.0 "installer(https://dotnet.microsoft.com/en-us/download/dotnet/6.0)") and run the following commands:
-
-`export WINEPREFIX="/home/[user]/.config/steamtinkerlaunch/vortex/compatdata/pfx"` `wine /home/user/Downloads/windowsdesktop-runtime-6.0.36-win-x64.exe`
-
-- This sets wine to install the runtime into the exported wineprefix,
-- Run Vortex, follow the settings from Modpack instructions, Validate Hardlink is enabled,
-- Follow rest of modpack instructions to download and install modpack,
-- Running Baldurs Gate 3 Mod Manager through Lutris/Bottles does work,,
-- Make sure to install .NET 8.0 and the latest C++ redistributable into the bottle or lutris profile containing [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
-
-on the main setup popup that appears when first running the app, Set `Game Data Path` , `Game Executable Path`, and `Override AppData Path`
-
-- In [BG3MM](https://github.com/LaughingLeader/BG3ModManager) when it says "Missing Mods in Load Order", Press Remove All Missing, It might not say 'removed x missing mods from current order\` but it has. Can check the active mod list to make sure,
-- Save updated load order to the json file and to `Current`. When I restarted my pc, because I didn't save on Current, it reset my mod load order but it was a simple fix,
-
-**STEAM:**
-
-- You must add `WINEDLLOVERRIDES="DWrite.dll=n,b" %command%  --skip-launcher` in Launch Options for the game to enable Script Extender to work properly or do it through winecfg,
-
-**Gameplay:**
-
-- Flawless, consistently hit 165 fps no stutters inside Nautiloud and on beach
-
-:question: Guide for Linux From Lina
-
-1\. to all of the insane people trying to run this shit on linux here's a tip for you: when you're pointing vortex to the game on steam it has no idea that the actual mods folder is in the corresponding proton wineprefix for baldur's gate 3 and you have to symlink it manually in the vortex wineprefix 2. this is presuming that you're running vortex off its own wineprefix which you should be doing through say lutris 3. so the command would be \`ln -s $HOME/.local/share/Steam/steamapps/compatdata/1086940/pfx/drive_c/users/steamuser/AppData/Local/Larian Studios/Baldur's Gate 3/ $WINEPREFIX/drive_c/users/user/AppData/Local/Larian Studios/Baldur's Gate 3\` or something to this extent change the wineprefix and username paths to what corresponds to your system 4. this step has to happen before Vortex starts managing baldurs gate 3 5. and you have to do the same thing with [BG3MM](https://github.com/LaughingLeader/BG3ModManager) but it's easier with [BG3MM](https://github.com/LaughingLeader/BG3ModManager) you add this string \` "DocumentsFolderPathOverride": "Z:home.steamsteamsteamappscompatdata1086940pfxdrive_cuserssteamuserAppDataLocalLarian StudiosBaldur's Gate 3",\` to \`Datasettings.json\`
+> Because there's a Linux version of Baldur's Gate 3 now, you must force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex) functionality.
+>
+> ![image-34.png](https://i.postimg.cc/bJjYcSj8/image-34.png)
 
 > [!tip]
 >
 > Video: [How to be a Linux User](https://www.youtube.com/watch?v=cC1CqyCN9Q0)
-
-</details>
 
 ---
 
