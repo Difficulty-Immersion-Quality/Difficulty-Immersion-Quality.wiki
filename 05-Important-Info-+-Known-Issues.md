@@ -34,6 +34,8 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 ---
 
+![Wiki_Banner_36.png](uploads/Banners/Wiki_Banner_36.png){width="1000" height="65"}
+
 ## Keybinds
 
 > [!tip]
@@ -48,6 +50,8 @@ title: "\U0001F4CC Important Info + Known Issues"
   * \-
 
 ---
+
+![Wiki_Banner_33.png](uploads/Banners/Wiki_Banner_33.png){width="1000" height="65"}
 
 ## :face_with_symbols_on_mouth: Difficulty: To Customise or Overcome?
 
