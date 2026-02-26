@@ -32,17 +32,20 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 # :video_game: Gameplay
 
+---
+
+## Keybinds
+
+> [!tip]
+>
+> You can configure many keybinds via [MCM](https://www.nexusmods.com/baldursgate3/mods/9162), and it will even tell you if there's conflicts with your base game keybinds.
+
 * [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:
   - Auto-run, by default with **_Shift_**+**_W_**.
   - Toggle between jogging and walking, by default with **_Insert_**.
-  - Toggle the mod on and off with **_Caps Lock_**.\
-    ![](https://i.postimg.cc/k5sgjq1b/781-1691761313-2064208011.webp)
-* [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) By default the party limit is still 4, edit the limit through the [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) in-game.\
-  **Note:** Increasing the party limit beyond 4 has its own set of bugs, educate yourself on the subject by reading the mod's page.
-* [Animate Dead Plus Plus - Necromancy Patch](https://www.nexusmods.com/baldursgate3/mods/642) and [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) will add some toggleable passives to your main character whenever you first Short Rest or toggle Non-Lethal Attacks.\
-  This GIF shows the two automation toggles for summons and the button to remove all these passives from your character, which is only really useful for updating or removing the mods.\
-  There is another which is not shown here which toggles the corpse requirement for Necromancy summons off.\
-  ![](https://i.postimg.cc/FsnDMTJf/Untitled-1000-x-250-px.gif)
+  - Toggle the mod on and off with **_Caps Lock_**.
+* [Better Dialogue Controls - SE](https://www.nexusmods.com/baldursgate3/mods/20908) keybinds:
+  * 
 
 ---
 
@@ -130,14 +133,19 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ## Making It Easier
 
-1. [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is the primary mod controlling the increased difficulty in this collection, for some users my [configuration file](https://www.nexusmods.com/baldursgate3/mods/9784) for [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is too much.
+1. A really easy way of decreasing difficulty is by giving yourself an edge in the action economy, you can increase your max party size via [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
+
+   > [!warning]
+   >
+   > There's some issues with increasing the party limit beyond 4 party members, please take not of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
+2. [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is the primary mod controlling the increased difficulty in this collection, for some users my [configuration file](https://www.nexusmods.com/baldursgate3/mods/9784) for [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is too much.
    * I encourage everyone to customise this config to their liking, I highly recommend you use [Visual Studio Code](https://code.visualstudio.com) as it will let you know if you've made errors, or at least [Notepad ++](https://notepad-plus-plus.org) instead of [Notepad](https://apps.microsoft.com/detail/9msmlrh6lzf3?hl=en-US&gl=US).
    * [Configuration Explained](https://github.com/Zehtukae/combat-extender/blob/main/Source/ConfigurationExplained.json#L281) is an overview of how the config works.
    * If your [Script Extender](https://github.com/Norbyte/bg3se) console is filling up with red texts usually referring to boosts not being applied then you've made errors.
    * You can make edits to your **_CombatExtender.json_** in `%AppData%\Local\Larian Studios\Baldur's Gate 3\Script Extender` while the game is running, and load a save to apply changes. Great for testing!
-   * While you can just remove the mod (**_Disable_** in [Vortex](https://www.nexusmods.com/about/vortex/), redo [BG3MM](https://github.com/LaughingLeader/BG3ModManager) steps) you will be missing out on some interesting gameplay changes, such as enemies using many more spells and abilities, keeping combat fresh and interesting.
-   * **Note:** [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) uses Tactician difficulty stats as a base, decreasing the difficulty from Tactician has no impact on the buffs provided to enemies through [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207)'s configuration file.
-   * Just bellow is the related lined for health, the `StaticBoost` 0.150 means all NPCs of that type have their health increased by a flat 15%, and the `HealthPerLevel` of 0.100 is giving another 10% per level of the creature. Given that the Tactician difficulty (used as a baseline) increases it by 30%, the collection essentially doubles the health of all NPCs at the higher levels.
+   * While you can just remove the mod you will be missing out on some interesting gameplay changes, such as enemies using many more spells and abilities, keeping combat fresh and interesting.
+   * [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) uses [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) stats as a base for its values, decreasing the in-game difficulty has little to no impact on the buffs provided to enemies through [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207)'s configuration file. [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) increases the base [hit points](http://bg3.wiki/wiki/Hit_points) of many NPCs by 30%, as well as giving them a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) and [Spell Save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC).
+   * Just bellow is the related lined for health, the `StaticBoost` `0.125` means all NPCs of that type have their health increased by a flat 12.5%, and the `HealthPerLevel` of `0.090` is giving another 9% per level of the creature.
    * **Note:** `Allies` does not apply to player characters.
 
      ```
@@ -159,10 +167,10 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
              "HealthPerLevel": 0.090
        }
      ```
-2. [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) can be a bit much to chew for some, even though it's not exactly just making the game harder.
-   * You can turn down the global application chance in MCM
-   * You can adjust multipliers for players, making it more of a system that benefits you and flavours dealing damage to enemies than a simulation and difficulty mod
-   * It's not recommended to clear all injuries on long rest in MCM - injuries are balanced around persisting for long periods of time. You'll find kits/recover spell slots - learn from the pain!
+3. [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) can be a bit much to chew for some, even though it's not exactly just making the game harder.
+   * You can turn down the global application chance in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
+   * You can adjust multipliers for players, making it more of a system that benefits you and flavours dealing damage to enemies than a simulation and difficulty mod.
+   * It's not recommended to clear all injuries on long rest in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) - injuries are balanced around persisting for long periods of time. You'll find kits/recover spell slots - learn from the pain!
 
 ---
 
