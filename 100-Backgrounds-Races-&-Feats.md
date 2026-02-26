@@ -286,12 +286,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 
 ---
 
-<details>
-<summary>
-
 ### Where's the Custom Race Mods?
-
-</summary>
 
 > [!note]
 >
@@ -304,8 +299,6 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 * **The inability to remove the mods:** Over the course of curating DIQ I have rarely had a save with issues I could not fix for someone, unless they had a bugged out honour save with no backups (don't do that).\
   \
   Throughout my updates I always keep in mind users with ongoing playthroughs, were a custom race to be a pain point and need removing it would be a bit of a predicament. Custom items can now be rather easily removed through Mod Uninstaller. Class mods are usually not a problem at all to remove, it's just not the same if a custom race is in use. Resculpt could be used through Appearance Edit Enhanced, but that's a last resort. I don't really trust that feature, even though some of its most glaring issues only appear to come up when it's used on Origin characters.
-
-</details>
 
 ---
 
