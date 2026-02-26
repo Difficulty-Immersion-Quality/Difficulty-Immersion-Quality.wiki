@@ -24,7 +24,7 @@ title: ✨ Spells
 
 ---
 
-![Wiki_Banner_60.png](uploads/Banners/Wiki_Banner_60.png){width="1000" height="65"}
+![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
 
 # Something
 
