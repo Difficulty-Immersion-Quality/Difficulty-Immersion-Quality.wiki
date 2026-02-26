@@ -245,8 +245,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [!warning]
    >
    > If in doubt, follow [Cleaning Out Your BG3 Game Install, Appdata and Caches](#-cleaning-out-your-bg3-game-install-appdata-and-caches) prior to continuing with the installation.
-
-   ---
 2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
 
    > [!tip]
@@ -254,8 +252,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!
 
    ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
-
-   ---
 3. Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC!
 
    > [!tip]
@@ -279,8 +275,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [!important]
    >
    > For more information please read [:bookmark_tabs: 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates).
-
-   ---
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
    ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
@@ -292,8 +286,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [!caution]
    >
    > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [:bookmark_tabs: 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates).
-
-   ---
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
 
    \
@@ -302,22 +294,16 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [!note]
    >
    > These are general recommendation for performance and stability, I've seen very few users have a better time with **_Vulkan_**.
-
-   ---
 4. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
 
    > [!note]
    >
    > Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
-
-   ---
 5. Launch into the game at least once on a clean game install to generate files.
 
    > [!important]
    >
    > This includes going through character creation and into the tutorial level!
-
-   ---
 6. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.
 
    > [!note]
@@ -325,8 +311,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
 
    ![](https://i.postimg.cc/FFBGjvP9/image.png)
-
-   ---
 7. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
    \
    ![](https://i.postimg.cc/HnxZTsBN/image.png)
@@ -344,8 +328,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
    \
    ![](https://i.postimg.cc/nL1GD6zZ/image.png)
-
-   ---
 2. **DO NOT** install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex), **_Uninstall_** it if need be and do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex) touching the load order and the application runs much faster without it overall.
 
    ![](https://i.postimg.cc/DyqFLgq5/image.png)
@@ -357,8 +339,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [!important]
    >
    > You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex), just don't get tricked into installing it.
-
-   ---
 3. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Download_** set the **_Downloads_** folder outside of the game files. Default path is fine, below is where I have mine located.
 
    ![](https://i.postimg.cc/SxgKYdh3/image.png)
@@ -370,13 +350,9 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [!tip]
    >
    > [Learn more about protected folders.](https://learn.microsoft.com/en-us/defender-endpoint/controlled-folders)
-
-   ---
 4. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** set the **_Mod Staging Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
    \
    ![](https://i.postimg.cc/4dLnC18p/image.png)
-
-   ---
 5. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
    > [!important]
@@ -388,23 +364,15 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [!warning]
    >
    > Always **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior to changing **_Deployment Methods_**. Otherwise mods already deployed to the game's folders could fail to be managed by [Vortex](https://www.nexusmods.com/about/vortex), and you will have to remove them manually just as you may have done towards the beginning of this guide.
-
-   ---
 6. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
    \
    ![](https://i.postimg.cc/brhNbFF0/image.png)
-
-   ---
 7. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
    \
    ![](https://i.postimg.cc/G28n2JLF/image.png)
-
-   ---
 8. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
    \
    ![](https://i.postimg.cc/wTbYYGcW/image.png)
-
-   ---
 9. **Restart your PC for changes to take affect.**\
    \
    ![](https://i.postimg.cc/3JWJGptc/image.png)
@@ -422,8 +390,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > If you have [Nexus Premium](https://www.nexusmods.com/premium) it will begin downloading all of the mods, if not you will have to click through the download prompts for each mod.
 
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png)
-
-   ---
 2. Read over **_5: Optional Mods_**:toolbox: for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
    \
    ![](https://i.postimg.cc/SsWFRMxK/9-Optional-Archived-Mods.png)
@@ -439,8 +405,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > **_Deploy_** means to send the mods (or symlinks for the mods) to the game files from [Vortex](https://www.nexusmods.com/about/vortex)'s staging folders.
 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
-
-   ---
 3. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex) (updating etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
 
    > [!note]
@@ -448,8 +412,6 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > **_Purging_** removes mods from the game files, it doesn't delete them permanently or harm your install. It increases the efficiency of [Vortex](https://www.nexusmods.com/about/vortex), and reduces the potential for issues to occur.
 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
-
-   ---
 4. It's at this point you may also wish to install [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
 
    > [!note]
@@ -463,19 +425,13 @@ on the main setup popup that appears when first running the app, Set `Game Data 
    > [!important]
    >
    > The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex).
-
-   ---
 5. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when updating the collection in the future.\
    Also toggle the column for **_Mod Type_** just for easier access to some of the more important mods, such as [Script Extender](https://github.com/Norbyte/bg3se), [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
    \
    ![](https://i.postimg.cc/rmF30Gqn/Screenshot-2024-02-29-115337.png)
-
-   ---
 6. Make sure to **_Deploy_** mods before moving on from [Vortex](https://www.nexusmods.com/about/vortex).\
    \
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
-
-   ---
 7. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)).
 
    > [!warning]
@@ -491,17 +447,9 @@ on the main setup popup that appears when first running the app, Set `Game Data 
 While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they will not have any of the custom settings which are **critical** for the functionality of DIQ.
 
 1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%AppData%\Local\Larian Studios\Baldur's Gate 3`
-
-   ---
 2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-configs_**.
-
-   ---
 3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%AppData%\Local\Larian Studios\Baldur's Gate 3`
-
-   ---
 4. Overwrite the existing files and `Script Extender` folder if they exist, if it doesn't exist then extracting the `.zip` will create it.
-
-   ---
 5. It should look like the following, with a bunch of different files and folders inside:\
    `Local Disk C:\Users\(Your account)\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
 
@@ -531,30 +479,20 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
     > [!tip]
     >
     > Don't use [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in fullscreen, the performance is a lot better when it's windowed.
-
-    ---
  2. **_Under Settings_** \> **_Preferences_** \> **_General_** check that your **_Game Data Path_** and **_Game Executable Path_** are correct, and match where you installed the game.\
     \
     ![](https://i.postimg.cc/FHVWQPSf/Screenshot-2024-03-22-041956.png)
-
-    ---
  3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
     \
     (You may need to create the `Orders` folder yourself, or select **_Save As_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to create a load order file and generate the folder.)\
     \
     ![](https://i.postimg.cc/5tjDpDQs/image-10.png)![](https://i.postimg.cc/sfGPLsH1/Screenshot-2024-07-30-215439.png)
-
-    ---
  4. Open or **_Refresh_** [BG3MM](https://github.com/LaughingLeader/BG3ModManager).\
     \
     ![](https://i.postimg.cc/nzw67dVR/image.png)
-
-    ---
  5. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager), select the `.json` file on the **_Mod Order_** drop-down menu. Make sure you've always got the correct load order selected, matching the collection revision you have installed.\
     \
     ![](https://i.postimg.cc/7LNCxzPY/image.png)
-
-    ---
  6. When prompted with **_Missing Mods in Load Order_** select **_REMOVE ALL MISSING_**, then **_OK_**.
 
     > [!note]
@@ -566,18 +504,12 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
     > [!caution]
     >
     > It won't provide any feedback for selecting **_REMOVE ALL MISSING_**. You can confirm that it's worked by saving the load order and refreshing [BG3MM](https://github.com/LaughingLeader/BG3ModManager), you will not get the popup again.
-
-    ---
  7. **_Save_** the load order.\
     \
     ![](https://i.postimg.cc/x1zxFffP/image.png)
-
-    ---
  8. **_Export_** the load order to game. You must do this anytime the load order changes, collection updates etc. No such thing as too much here, click it every time you launch into the game if you wish.\
     \
     ![](https://i.postimg.cc/HxHhyqC9/image.png)
-
-    ---
  9. When you go to **_Export_** the load order for the first time you will get the following popup, you can ignore it and select **_Ok_**.
 
     > [!note]
@@ -585,8 +517,6 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
     > [Script Extender](https://github.com/Norbyte/bg3se)'s updater DLL has been installed through [Vortex](https://www.nexusmods.com/about/vortex), but the updater won't download and install SE properly until the game is launched.
 
     ![](https://i.postimg.cc/N0CTwTjq/image.png)
-
-    ---
 10. We want to be particular about how we launch the game, so you should copy my [BG3MM](https://github.com/LaughingLeader/BG3ModManager) settings from below (with the exception of my **_Game Data Path_** and **_Game Executable Path_**), and launch the game from there. While you can launch from [Steam](https://store.steampowered.com/about/) or the .exe files directly (not [Vortex](https://www.nexusmods.com/about/vortex)), this comes recommended for the average user; and I don't really trust the launcher settings for confirming that you are indeed using the DX11 API.\
     \
     ![](https://i.postimg.cc/FHHgWXtv/Screenshot-2025-10-01-220052.png)![](https://i.postimg.cc/vBBJbN6V/Screenshot-2025-10-01-215227.png)![](https://i.postimg.cc/FRzH8GrS/image-2025-10-01-221220889.png)
@@ -654,8 +584,6 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
      > [!caution]
      >
      > Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.
-
-     ---
 2. Read the [[:book: Changelogs|04-Changelogs]], not just the most recent, but all [[:book: Changelogs|04-Changelogs]] from the revision you are currently on, up to the most recent.
 
    > [!important]
@@ -682,14 +610,10 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
  1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab.
 
     ![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png)
-
-    ---
  2. When prompted with **_Remove mods from old revision?_** select **_Remove All_**.
 
     \
     ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png)
-
-    ---
  3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you.
 
     > [!note]
@@ -702,8 +626,6 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
     > Always put your addon collections into the same profile as the main collection, just like original installation.
 
     ![](https://i.postimg.cc/Px1YTkYP/image-11.webp)
-
-    ---
  4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex) has just removed many mod files. You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
 
     ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png)
@@ -713,18 +635,12 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
     > [!tip]
     >
     > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
-
-    ---
  5. Go through the process of downloading updates, much the same as [:inbox_tray: Vortex: Download & Installation - Step #4](#inbox_tray-vortex-download--installation---step-4).
-
-    ---
  6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
 
     > [!important]
     >
     > In many cases when updating the mods it will not grab the new file for an optional mod, it will just delete it. This is due to signature changes with the mod and/or just [Vortex](https://www.nexusmods.com/about/vortex) not understanding that it's a new iteration of the same mod, for whatever reason.
-
-    ---
  7. On the [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
 
     > [!note]
@@ -736,8 +652,6 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
     > The only exception is the **_Enabled_** collection itself, don't remove that! While you're there smash the **_Endorse_** button!
     >
     > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png)
-
-    ---
  8. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.
 
     \
@@ -751,8 +665,6 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
     > If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.
     >
     > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)
-
-    ---
  9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex).
 
     ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67)
@@ -776,7 +688,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 > [!warning]
 >
-> The two following sections need updating and are not currently relevant.
+> The contents of the two following sections need updating and are not currently relevant.
 
 ---
 
@@ -805,8 +717,6 @@ At this stage most game updates from Larian aren't going to be more than a hotfi
 > If you update your game before there's a matching collection revision available it's out of my scope, and any issues which arise from playing the scrambled install are not my fault or responsibility. If the update is not benign for the functionality of the collection you will have to wait or downgrade.
 >
 > For example **_Patch #7/Hotfix #27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
-
----
 
 You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) to roll back your game version through depot downloads below listed below, or those found yourself if looking for a different game version.
 
@@ -841,7 +751,7 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
 
 ---
 
-[BG3MM](https://github.com/LaughingLeader/BG3ModManager) rollback for Patch #6/Hotfix #25 [Script Extender](https://github.com/Norbyte/bg3se) compatibility:
+[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** rollback for Patch #6/Hotfix #25 **[**Script Extender**](https://github.com/Norbyte/bg3se)** compatibility:**
 
 1. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager) under **_Settings_** select **_Open Preferences_**.\
    ![](https://i.postimg.cc/FRRfV0WJ/Screenshot-2024-09-06-132322.png)
@@ -851,9 +761,7 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
    ![](https://i.postimg.cc/MpqrKG3F/Screenshot-2024-09-06-132443.png)
 4. When updating to **_Patch #7_** just set it to **_Latest_**. This doesn't download the update itself, it just allows the **_Dwrite.dll_** installed with the collection to fetch the update on game launch.
 
----
-
-Ghetto Rollback
+**Ghetto Rollback:**
 
 - After launching into the game exit out and head to **_AppData \> Local \> BG3ScriptExtender \> ScriptExtender_** put the contents of the **_19.0.0.0_** folder into the **_20.0.0.0_** folder and overwrite.
 - Whenever you actually want to update [Script Extender](https://github.com/Norbyte/bg3se) just delete the **_19.0.0.0_** folder, the real one will be fetched on launch.
@@ -878,6 +786,8 @@ Ghetto Rollback
 ![Wiki_Banner_39.png](uploads/Banners/Wiki_Banner_39.png){width="1000" height="65"}
 
 ## :zap: The Basics
+
+---
 
 ### Basic Troubleshooting
 
@@ -962,21 +872,15 @@ No u
     - Everything except the `PlayerProfiles` folder.\
       \
       ![](https://i.postimg.cc/Pf6dmpLZ/Larian-appdata.png)
-
-    ---
  4. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles` and delete the:
     - Everything except the `Public` folder and `playerprofiles8.lsf` file.\
       \
       ![](https://i.postimg.cc/9QqznFdd/playerprofiles.png)
-
-    ---
  5. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` and delete the:
     - `modsettings.lsx`
     - `modsettings.lsx.backup`.
 
       ![](https://i.postimg.cc/mZzDDgn8/image-2025-10-10-123600121.png)
-
-    ---
  6. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Bin` and delete the:
     - `NativeMods` folder
     - `SDL2.dll`
@@ -989,8 +893,6 @@ No u
     - Any other non-vanilla files and folders not in the images below.
 
       ![](https://i.postimg.cc/DwSMXRrk/bin.png)
-
-    ---
  7. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data` and delete the:
     - `Cursors` folder
     - `Generated` folder
@@ -1003,24 +905,16 @@ No u
     > If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them.
 
     ![](https://i.postimg.cc/vZyvQj0g/data-1.png) ![](https://i.postimg.cc/258FWWRL/data-2.png)
-
-    ---
  8. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data\Localization` and delete the:
     - Any non-vanilla files and folders not in the images below, assuming your install is in English.
 
       ![](https://i.postimg.cc/YqfhKqjY/localisation.png)
-
-    ---
  9. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** and select **_Verify integrity of game files_**. You'll need to wait for this process to complete, and download any files it needs.
 
     ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
-
-    ---
 10. Run the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) executable file.
 
     ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
-
-    ---
 11. If you're getting errors about no deployment method being available:
     - Restart [Vortex](https://www.nexusmods.com/about/vortex), then, under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
@@ -1029,13 +923,9 @@ No u
     > The following errors don't matter, and can safely be ignored.
     >
     > ![](https://i.postimg.cc/jqJbBsZH/failed-to-migrate.png)
-
-    ---
 12. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
-
-    ---
 13. Make sure your configuration files and load order are handled properly, refer to:
     - [:floppy_disk: Manual Installation: Configuration Files - Step #5](#floppy_disk-manual-installation-configuration-files---step-5)
     - [:clipboard: BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6)
@@ -1085,15 +975,11 @@ Below are the multiple potential causes of this issue and their respective fixes
    Go over **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:\> :clipboard:**_BG3MM: Load Order Management - Step #6_** again.\
    \
    ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp)
-
-   ---
 2. Dirty or modified installation with a bad egg mod:\
    \
    Patch #7 exposed many mods as having malformed UUIDs and such in their `meta.lsx` files and they simply will not work in the active load order, in addition, [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts are no longer relevant as of that patch and are destructive unless housed in a `ForceRecompile.txt` file specifically. If you've been intentionally customising your install you will have to go through a process of elimination, removing the potential causes.\
    \
    ![](https://i.postimg.cc/fTNjxY1S/image-2025-09-25-173136376.png)
-
-   ---
 3. You need to delete any **_Debug_** profiles found in `%AppData%\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles`:\
    \
    I don't believe these simply existing is harmful anymore, but the information is here anyway. \
@@ -1103,8 +989,6 @@ Below are the multiple potential causes of this issue and their respective fixes
    - Refresh [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and check the **_Profile_** drop down menu, it should just show **_Public_**.\
      \
      ![](https://i.postimg.cc/fbrJBhLg/image-2025-09-25-172633134.png)
-
-   ---
 4. You need to delete your `modsettings.lsx` found in `%AppData%\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public`:
 
 > [!tip]
