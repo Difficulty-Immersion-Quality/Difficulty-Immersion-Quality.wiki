@@ -28,7 +28,7 @@ title: 'Character Creation: Classes'
 
 ---
 
-# **Overhauls:**
+# **Overhauls**
 
 * [Expansion Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) \
   Adds progressions for all vanilla classes up to level 20, and more.
