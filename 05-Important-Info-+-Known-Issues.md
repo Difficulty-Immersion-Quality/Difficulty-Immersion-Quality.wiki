@@ -190,15 +190,23 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 image
 
-# 🪲 Known Issues + Workarounds
+# :beetle: Known Issues + Workarounds
 
 ---
 
 image
 
-## ⚡️Crashes, Freezes & Soft Locks
+## :zap:Crashes, Freezes & Soft Locks
 
 ggg
+
+## **⚡️Gameplay Issues**
+
+ggg
+
+## **⚡️Cosmetic Issues**
+
+**ggg**
 
 ---
 
