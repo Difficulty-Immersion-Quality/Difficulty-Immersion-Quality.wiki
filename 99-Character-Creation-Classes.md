@@ -1,5 +1,5 @@
 ---
-title: 'Character Creation: Classes'
+title: "\U0001F9D9‍♂️ Character Creation: Classes"
 ---
 ![Wiki_Banner_46.png](uploads/Banners/Wiki_Banner_46.png){width="1000" height="65"}
 
