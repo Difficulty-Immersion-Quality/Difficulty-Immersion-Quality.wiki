@@ -299,6 +299,8 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 
 # :muscle: Feats
 
+## Vanilla Feats
+
 <table>
 <tr>
 <td>
@@ -598,7 +600,15 @@ If you start your turn with \<60% HP, gain HP = PB + CON Mod. SR = Full HP
 
 \-
 </td>
-<td>Adv on melee weapon attacks damage dice</td>
+<td>
+
+Choose one:
+
+* **Savage Attacker:** When making melee weapon attacks, you roll your damage twice and use the highest result.
+* **Savage Fister:** When making unarmed melee attacks, you roll your damage twice and use the highest result.
+* **Savage Shooter:** When making thrown or ranged weapon attacks, you roll your damage twice and use the highest result.
+* **Savage Caster:** When casting damaging spells, you roll your damage twice and use the highest result.
+</td>
 </tr>
 <tr>
 <td>
@@ -689,6 +699,25 @@ If you start your turn with \<60% HP, gain HP = PB + CON Mod. SR = Full HP
 </td>
 <td>STR, DEX</td>
 <td>You gain Prof with all weapons, and you can choose a weapon Fighting Style. You deal 1 additional damage with weapon attacks.</td>
+</tr>
+</table>
+
+## Custom Feats
+
+<table>
+<tr>
+<td>
+
+**NAME**
+</td>
+<td>
+
+**ABILITY**
+</td>
+<td>
+
+**DESCRIPTION**
+</td>
 </tr>
 <tr>
 <td>
@@ -785,39 +814,6 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 </td>
 <td>INT, WIS, CHA</td>
 <td>Gain Magic Allergy: if a spell or cantrip is cast close to the creature, it might react to the magic and trigger a random effect. Additionally, for Sorcerers, each time you cast a spell level 1 or higher, your magic might surge and trigger a random magical effect. For barbarians, each time you rage, a random magical effect will trigger.</td>
-</tr>
-<tr>
-<td>
-
-**Savage Fister**
-</td>
-<td>
-
-\-
-</td>
-<td>When making unarmed melee attacks, you roll your damage twice and use the highest result.</td>
-</tr>
-<tr>
-<td>
-
-**Savage Shooter**
-</td>
-<td>
-
-\-
-</td>
-<td>When making thrown or ranged weapon attacks, you roll your damage twice and use the highest result.</td>
-</tr>
-<tr>
-<td>
-
-**Savage Caster**
-</td>
-<td>
-
-\-
-</td>
-<td>When casting damaging spells, you roll your damage twice and use the highest result.</td>
 </tr>
 <tr>
 <td>
