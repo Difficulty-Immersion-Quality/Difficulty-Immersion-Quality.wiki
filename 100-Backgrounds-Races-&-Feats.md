@@ -755,7 +755,6 @@ Choose one:
 > * [**Valkrana's Skeleton Crew - Over 60 Random Undead Allies**](https://www.nexusmods.com/baldursgate3/mods/4496)
 > * [**Features from DnD 5E Planescape**](https://www.nexusmods.com/baldursgate3/mods/12096)
 > * [**Features from DnD 5E Spelljammer**](https://www.nexusmods.com/baldursgate3/mods/13195)
-> * [**Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases**](https://www.nexusmods.com/baldursgate3/mods/13238)
 > * **...**
 
 <table>
