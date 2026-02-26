@@ -11,11 +11,11 @@ Important-Info-+-Known-Issues: 05-Important-Info-+-Known-Issues
 important-info-+-known-issues: 05-Important-Info-+-Known-Issues
 Included-Mods: 06-Included-Mods
 included-mods: 06-Included-Mods
-9901---Backgrounds: 9901---stats
-9901---stats: 99-stats
-991-Classes: 99-Classes
-99-stats: 98-Character-Creation-Stats
-98-Character-Creation-Stats: 98-Backgrounds-Races-&-Feats
-99-Character-Creation-Classes: 99-Classes
+9901---Backgrounds: 100-Backgrounds-Races-&-Feats
+9901---stats: 100-Backgrounds-Races-&-Feats
+99-stats: 100-Backgrounds-Races-&-Feats
+98-Character-Creation-Stats: 100-Backgrounds-Races-&-Feats
 98-Backgrounds-Races-&-Feats: 100-Backgrounds-Races-&-Feats
+99-Character-Creation-Classes: 101-Classes
+991-Classes: 101-Classes
 99-Classes: 101-Classes
