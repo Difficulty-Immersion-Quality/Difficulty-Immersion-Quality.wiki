@@ -132,7 +132,7 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 ![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
 
-# :package: Custom Items and Where to Find Them
+## :package: Custom Items and Where to Find Them
 
 You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items primarily serve some gameplay functionality, and cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
 
@@ -158,11 +158,9 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ![Wiki_Banner_44.png](uploads/Banners/Wiki_Banner_44.png){width="1000" height="65"}
 
-# :tv: User Interface & Looting
+## :tv: User Interface & Looting
 
----
-
-## Better Hotbar
+### Better Hotbar
 
 If you're using an optional version of [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) you may need to configure the hotbar for each character.
 
@@ -170,7 +168,7 @@ Drag all of the red shutter bars as far left as you can, the final pane will the
 
 ![](https://i.imgur.com/PcrPfzg.gif)
 
-## Enhanced World Tooltips
+### Enhanced World Tooltips
 
 If you're using an optional version of [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) you may have loot preview functionality.
 
