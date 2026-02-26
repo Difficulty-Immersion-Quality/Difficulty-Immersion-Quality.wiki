@@ -24,6 +24,8 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 ---
 
+![Wiki_Banner_57.png](uploads/Banners/Wiki_Banner_57.png){width="1000" height="65"}
+
 # **:bookmark_tabs: Backgrounds**
 
 ## **Vanilla background changes:**
@@ -233,6 +235,8 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 ---
 
+![Wiki_Banner_50.png](uploads/Banners/Wiki_Banner_50.png){width="1000" height="65"}
+
 # 🧌 Races
 
 ### Dragonborn
@@ -269,6 +273,8 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 * Makes the selectable cantrips for High Elves and High Half-Elves use the **Spellcasting Ability Modifier** of your **current class** rather than always using Intelligence.
 
 ---
+
+![Wiki_Banner_45.png](uploads/Banners/Wiki_Banner_45.png){width="1000" height="65"}
 
 # Feats
 
