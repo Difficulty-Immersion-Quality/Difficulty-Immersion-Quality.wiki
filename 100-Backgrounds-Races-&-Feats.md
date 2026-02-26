@@ -266,17 +266,25 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 * **All the new abilities and the new action resource (breath weapon charges) have custom-made icons!**
 * **Extra Attack Compatibility: You can use your Dragonborn Breath Weapon in the place of an Attack when using the Extra Attack feature**.
 
+---
+
 ### Drow
 
-* Lolth-Sworn Drow can choose any deity/god
+* Lolth-Sworn Drow can choose any deity.
+
+---
 
 ### Dwarves, Gnomes, Halflings
 
 * Now move 9m / 30f instead of 7.5 m / 25 ft.
 
+---
+
 ### High-Elves, High Half-Elves
 
 * Makes the selectable cantrips for High Elves and High Half-Elves use the **Spellcasting Ability Modifier** of your **current class** rather than always using Intelligence.
+
+---
 
 <details>
 <summary>
