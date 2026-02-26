@@ -51,7 +51,6 @@ title: "\U0001F9D9‍♂️ Classes"
 * [5e Reckless Attack](https://www.nexusmods.com/baldursgate3/mods/10924)
 * [Dynamic Wildheart Barbarian](https://www.nexusmods.com/baldursgate3/mods/8274)
 * [OneDnD Barbarian - Relentless Rage](https://www.nexusmods.com/baldursgate3/mods/10007)
-* [Barbarian Quality of Life](https://www.nexusmods.com/baldursgate3/mods/8350)
 * [OneDnD UA8 Barbarian Short Rest Rage Recovery](https://www.nexusmods.com/baldursgate3/mods/6197) \
   **Subclasses:**
 * [5e Barbarian Subclasses Combined](https://www.nexusmods.com/baldursgate3/mods/15141) \
@@ -106,8 +105,6 @@ title: "\U0001F9D9‍♂️ Classes"
 * [Champion fighter PHB 2024](https://www.nexusmods.com/baldursgate3/mods/14957) \
   **Subclasses:**
 * [5e Fighter Subclasses Combined](https://www.nexusmods.com/baldursgate3/mods/15060)
-* [2024 Purple Dragon Knight (UA) - Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/15607)
-* [Green Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/10211)
 * [Witch Knight - Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/7984)
 * [The Guardian - A Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/13998)
 * [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939) + _RAW Level Progression_.
@@ -155,7 +152,6 @@ title: "\U0001F9D9‍♂️ Classes"
 
 * [Cunning Strike and Swashbuckler](https://www.nexusmods.com/baldursgate3/mods/507) _Cunning Strike_.\
   **Subclasses:**
-* [Pirate (Homebrew Rogue Subclass)](https://www.nexusmods.com/baldursgate3/mods/3070)
 * [Rogue Fencer Subclass](https://www.nexusmods.com/baldursgate3/mods/5170)
 * [Fencer Extra](https://www.nexusmods.com/baldursgate3/mods/9016)
 * [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512) + _Grappling Framework Extension_.
@@ -175,9 +171,6 @@ title: "\U0001F9D9‍♂️ Classes"
 * [Frozen Sorcery Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/16976)
 * [Favored Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/9369)
 * [Divine Right - A Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/14997)
-* [Giant Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/9960) _Raw leveling ver_.
-* [Stone Sorcery - Subclass for Sorcerer](https://www.nexusmods.com/baldursgate3/mods/8299) _Raw leveling ver_.
-* [Sea Sorcery - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/10402) _Raw leveling ver_.
 
 ### **Warlock Changes**
 
