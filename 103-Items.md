@@ -23,3 +23,9 @@ title: ⚔️ Items
 [[_TOC_]]
 
 ---
+
+![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png){width="1000" height="65"}
+
+# Something
+
+---

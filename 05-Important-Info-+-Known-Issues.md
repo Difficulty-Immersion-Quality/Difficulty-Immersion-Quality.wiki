@@ -188,7 +188,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png){width="1000" height="65"}
+![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png){width="1000" height="65"}
 
 # 🪲 Known Issues + Workarounds
 
@@ -200,6 +200,10 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ggg
 
+---
+
+![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png){width="1000" height="65"}
+
 ## **:zap: Gameplay Issues**
 
 ggg
@@ -210,15 +214,13 @@ ggg
 
 ---
 
-![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png){width="1000" height="65"}
+![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png){width="1000" height="65"}
 
 # :bookmark_tabs: Additional Information
 
 ---
 
-![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png){width="1000" height="65"}
-
-## :book: Mod Types
+## Mod Types
 
 * All mods with a specific **_Mod Type_** are listed as such in their instructions on Vortex and below.
 * All mods should be set as their correct type automatically upon finishing the installation process.
@@ -235,9 +237,7 @@ ggg
 
 ---
 
-![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png){width="1000" height="65"}
-
-## :book: Folder Locations
+## Folder Locations
 
 > [!note]
 >
@@ -254,9 +254,7 @@ ggg
 
 ---
 
-![Wiki_Banner_51.png](uploads/Banners/Wiki_Banner_51.png){width="1000" height="65"}
-
-## :zap: Mod Fixer Bad?!
+## Mod Fixer Bad?!
 
 **Post-Patch #7:**
 
