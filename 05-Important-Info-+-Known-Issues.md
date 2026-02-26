@@ -45,7 +45,80 @@ title: "\U0001F4CC Important Info + Known Issues"
   - Toggle between jogging and walking, by default with **_Insert_**.
   - Toggle the mod on and off with **_Caps Lock_**.
 * [Better Dialogue Controls - SE](https://www.nexusmods.com/baldursgate3/mods/20908) keybinds:
-  * 
+  * \-
+
+---
+
+## :face_with_symbols_on_mouth: Difficulty: To Customise or Overcome?
+
+> [!note]
+>
+> [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) will soon be removed in favour of [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217).
+
+### Optimal Strategies
+
+* Take advantage of [Sensible Ambushing - Stealth Combat Overhaul](https://www.nexusmods.com/baldursgate3/mods/13114)'s changes, get your characters [hidden](https://bg3.wiki/wiki/Hiding_\(Condition\)) before encounters and take advantage of the environment.
+* Adopt a more conservative play style, spread your party members out when appropriate and don't get tunnel vision.
+* Use lots of crowd control and preventative strategies, buffing your party and de-buffing hostile NPCs; damaging [spells](https://bg3.wiki/wiki/Spells) aren't always the best spells!
+* Casters using [Concentration](https://bg3.wiki/wiki/Concentration) [spells](https://bg3.wiki/wiki/Spells) should have [Constitution](https://bg3.wiki/wiki/Constitution) [Proficiency](https://bg3.wiki/wiki/Proficiency) to succeed [Saving Throws](https://bg3.wiki/wiki/Saving_throws) more often, you can get this from numerous sources, such as gear.
+* Use your [consumable items](https://bg3.wiki/wiki/Consumables), they won't do much good cluttering your inventory in the epilogue.
+* Think about synergistic builds and how best to set up your party.
+
+> [!tip]
+>
+> If you're lost on where to start with putting your party together start simple. I recommend a physical damage dealer such as a [Fighter](https://bg3.wiki/wiki/Fighter) who can take some hits, a support caster such as a [Cleric](https://bg3.wiki/wiki/Cleric), a damage/control caster such as a [Wizard](https://bg3.wiki/wiki/Wizard), and something of your choice to fill gaps. If it's a good pick in vanilla BG3 it's probably still good in DIQ!
+
+> [!note]
+>
+> The following are primarily for [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863).
+
+* [Temporary hit points](https://bg3.wiki/wiki/Hit_points#Temporary_hit_points) are really good for avoiding injuries as taking damage to your actual [hit points](http://bg3.wiki/wiki/Hit_points) is what contributes to meeting thresholds.
+* The lower your [hit points](http://bg3.wiki/wiki/Hit_points) is the higher your chances of receiving bad injuries from taking damage, stay healed up!
+* Have a character with a high [Medicine](https://bg3.wiki/wiki/Medicine) skill, give them the Triage Kit trinket from Arron that acts as a 1/day per character injury kit.
+* Getting a boatload of injuries is worse than burning through some supplies, don't push yourself too hard by taking on encounters without adequate means or you'll get punished; plan things out, don't zug zug!
+* Avoid going [down](https://bg3.wiki/wiki/Downed_\(Condition\)). It kind of goes without saying but it's not entirely benign like it is in vanilla, and will basically guarantees an injury.
+* Don't be too shy about burning a spell slot on [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration), if the medium severity injury that can be removed by it is a bother then it's probably worth it.
+
+### Making It Easier
+
+1. A really easy way of decreasing difficulty is by giving yourself an edge in the action economy, you can increase your max party size via [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
+
+   > [!warning]
+   >
+   > There's some issues with increasing the party limit beyond 4 party members, please take not of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
+2. [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is the primary mod controlling the increased difficulty in this collection, for some users my [configuration file](https://www.nexusmods.com/baldursgate3/mods/9784) for [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is too much.
+   * I encourage everyone to customise this config to their liking, I highly recommend you use [Visual Studio Code](https://code.visualstudio.com) as it will let you know if you've made errors, or at least [Notepad ++](https://notepad-plus-plus.org) instead of [Notepad](https://apps.microsoft.com/detail/9msmlrh6lzf3?hl=en-US&gl=US).
+   * [Configuration Explained](https://github.com/Zehtukae/combat-extender/blob/main/Source/ConfigurationExplained.json#L281) is an overview of how the config works.
+   * If your [Script Extender](https://github.com/Norbyte/bg3se) console is filling up with red texts usually referring to boosts not being applied then you've made errors.
+   * You can make edits to your **_CombatExtender.json_** in `%AppData%\Local\Larian Studios\Baldur's Gate 3\Script Extender` while the game is running, and load a save to apply changes. Great for testing!
+   * While you can just remove the mod you will be missing out on some interesting gameplay changes, such as enemies using many more spells and abilities, keeping combat fresh and interesting.
+   * [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) uses [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) stats as a base for its values, decreasing the in-game difficulty has little to no impact on the buffs provided to enemies through [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207)'s configuration file. [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) increases the base [hit points](http://bg3.wiki/wiki/Hit_points) of many NPCs by 30%, as well as giving them a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) and [Spell Save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC).
+   * Just bellow is the related lined for health, the `StaticBoost` `0.125` means all NPCs of that type have their health increased by a flat 12.5%, and the `HealthPerLevel` of `0.090` is giving another 9% per level of the creature.
+   * **Note:** `Allies` does not apply to player characters.
+
+     ```
+       {
+         "Health": {
+           "Allies": {
+             "HealthMultiplier": 0,
+             "StaticBoost": 0.125,
+             "HealthPerLevel": 0.090
+       },
+           "Bosses": {
+             "HealthMultiplier": 0,
+             "StaticBoost": 0.200,
+             "HealthPerLevel": 0.130
+       },
+           "Enemies": {
+             "HealthMultiplier": 0,
+             "StaticBoost": 0.125,
+             "HealthPerLevel": 0.090
+       }
+     ```
+3. [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) can be a bit much to chew for some, even though it's not exactly just making the game harder.
+   * You can turn down the global application chance in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
+   * You can adjust multipliers for players, making it more of a system that benefits you and flavours dealing damage to enemies than a simulation and difficulty mod.
+   * It's not recommended to clear all injuries on long rest in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) - injuries are balanced around persisting for long periods of time. You'll find kits/recover spell slots - learn from the pain!
 
 ---
 
@@ -98,79 +171,6 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
   6. Click on the empty slot and select the corpse's object to have it jump in to the slot - or your bags if you are unable to equip it for some reason.
 
      ![](https://i.postimg.cc/JzNqwfBk/Untitled-design.png)
-
----
-
-# :face_with_symbols_on_mouth: Difficulty: To Customise or Overcome?
-
-> [!note]
->
-> [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) will soon be removed in favour of [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217).
-
-## Optimal Strategies
-
-* Take advantage of [Sensible Ambushing - Stealth Combat Overhaul](https://www.nexusmods.com/baldursgate3/mods/13114)'s changes, get your characters [hidden](https://bg3.wiki/wiki/Hiding_\(Condition\)) before encounters and take advantage of the environment.
-* Adopt a more conservative play style, spread your party members out when appropriate and don't get tunnel vision.
-* Use lots of crowd control and preventative strategies, buffing your party and de-buffing hostile NPCs; damaging [spells](https://bg3.wiki/wiki/Spells) aren't always the best spells!
-* Casters using [Concentration](https://bg3.wiki/wiki/Concentration) [spells](https://bg3.wiki/wiki/Spells) should have [Constitution](https://bg3.wiki/wiki/Constitution) [Proficiency](https://bg3.wiki/wiki/Proficiency) to succeed [Saving Throws](https://bg3.wiki/wiki/Saving_throws) more often, you can get this from numerous sources, such as gear.
-* Use your [consumable items](https://bg3.wiki/wiki/Consumables), they won't do much good cluttering your inventory in the epilogue.
-* Think about synergistic builds and how best to set up your party.
-
-> [!tip]
->
-> If you're lost on where to start with putting your party together start simple. I recommend a physical damage dealer such as a [Fighter](https://bg3.wiki/wiki/Fighter) who can take some hits, a support caster such as a [Cleric](https://bg3.wiki/wiki/Cleric), a damage/control caster such as a [Wizard](https://bg3.wiki/wiki/Wizard), and something of your choice to fill gaps. If it's a good pick in vanilla BG3 it's probably still good in DIQ!
-
-> [!note]
->
-> The following are primarily for [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863).
-
-* [Temporary hit points](https://bg3.wiki/wiki/Hit_points#Temporary_hit_points) are really good for avoiding injuries as taking damage to your actual [hit points](http://bg3.wiki/wiki/Hit_points) is what contributes to meeting thresholds.
-* The lower your [hit points](http://bg3.wiki/wiki/Hit_points) is the higher your chances of receiving bad injuries from taking damage, stay healed up!
-* Have a character with a high [Medicine](https://bg3.wiki/wiki/Medicine) skill, give them the Triage Kit trinket from Arron that acts as a 1/day per character injury kit.
-* Getting a boatload of injuries is worse than burning through some supplies, don't push yourself too hard by taking on encounters without adequate means or you'll get punished; plan things out, don't zug zug!
-* Avoid going [down](https://bg3.wiki/wiki/Downed_\(Condition\)). It kind of goes without saying but it's not entirely benign like it is in vanilla, and will basically guarantees an injury.
-* Don't be too shy about burning a spell slot on [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration), if the medium severity injury that can be removed by it is a bother then it's probably worth it.
-
-## Making It Easier
-
-1. A really easy way of decreasing difficulty is by giving yourself an edge in the action economy, you can increase your max party size via [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
-
-   > [!warning]
-   >
-   > There's some issues with increasing the party limit beyond 4 party members, please take not of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
-2. [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is the primary mod controlling the increased difficulty in this collection, for some users my [configuration file](https://www.nexusmods.com/baldursgate3/mods/9784) for [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is too much.
-   * I encourage everyone to customise this config to their liking, I highly recommend you use [Visual Studio Code](https://code.visualstudio.com) as it will let you know if you've made errors, or at least [Notepad ++](https://notepad-plus-plus.org) instead of [Notepad](https://apps.microsoft.com/detail/9msmlrh6lzf3?hl=en-US&gl=US).
-   * [Configuration Explained](https://github.com/Zehtukae/combat-extender/blob/main/Source/ConfigurationExplained.json#L281) is an overview of how the config works.
-   * If your [Script Extender](https://github.com/Norbyte/bg3se) console is filling up with red texts usually referring to boosts not being applied then you've made errors.
-   * You can make edits to your **_CombatExtender.json_** in `%AppData%\Local\Larian Studios\Baldur's Gate 3\Script Extender` while the game is running, and load a save to apply changes. Great for testing!
-   * While you can just remove the mod you will be missing out on some interesting gameplay changes, such as enemies using many more spells and abilities, keeping combat fresh and interesting.
-   * [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) uses [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) stats as a base for its values, decreasing the in-game difficulty has little to no impact on the buffs provided to enemies through [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207)'s configuration file. [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) increases the base [hit points](http://bg3.wiki/wiki/Hit_points) of many NPCs by 30%, as well as giving them a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) and [Spell Save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC).
-   * Just bellow is the related lined for health, the `StaticBoost` `0.125` means all NPCs of that type have their health increased by a flat 12.5%, and the `HealthPerLevel` of `0.090` is giving another 9% per level of the creature.
-   * **Note:** `Allies` does not apply to player characters.
-
-     ```
-       {
-         "Health": {
-           "Allies": {
-             "HealthMultiplier": 0,
-             "StaticBoost": 0.125,
-             "HealthPerLevel": 0.090
-       },
-           "Bosses": {
-             "HealthMultiplier": 0,
-             "StaticBoost": 0.200,
-             "HealthPerLevel": 0.130
-       },
-           "Enemies": {
-             "HealthMultiplier": 0,
-             "StaticBoost": 0.125,
-             "HealthPerLevel": 0.090
-       }
-     ```
-3. [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) can be a bit much to chew for some, even though it's not exactly just making the game harder.
-   * You can turn down the global application chance in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
-   * You can adjust multipliers for players, making it more of a system that benefits you and flavours dealing damage to enemies than a simulation and difficulty mod.
-   * It's not recommended to clear all injuries on long rest in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) - injuries are balanced around persisting for long periods of time. You'll find kits/recover spell slots - learn from the pain!
 
 ---
 
