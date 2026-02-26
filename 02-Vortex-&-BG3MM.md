@@ -47,7 +47,7 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ![Wiki_Banner_19.png](uploads/Banners/Wiki_Banner_19.png){width="1000" height="65"}
 
-## :zap: Pre-Install: System Prerequisites - Step #0
+## :white_check_mark: Pre-Install: System Prerequisites - Step #0
 
 ---
 
@@ -570,7 +570,9 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ![Wiki_Banner_7.png](uploads/Banners/Wiki_Banner_7.png){width="1000" height="65"}
 
-## :zap: Pre-Update: Mid-Playthrough Updating
+## 
+
+## :white_check_mark: Pre-Update: Mid-Playthrough Updating
 
 > [!note]
 >
@@ -751,7 +753,7 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
 
 ---
 
-[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** rollback for Patch #6/Hotfix #25 **[**Script Extender**](https://github.com/Norbyte/bg3se)** compatibility:**
+[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)\*\* rollback for Patch #6/Hotfix #25 [**Script Extender**](https://github.com/Norbyte/bg3se) compatibility:\*\*
 
 1. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager) under **_Settings_** select **_Open Preferences_**.\
    ![](https://i.postimg.cc/FRRfV0WJ/Screenshot-2024-09-06-132322.png)
