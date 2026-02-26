@@ -34,7 +34,7 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 > [!note]
 >
-> [**Impactful Backgrounds**](https://www.nexusmods.com/baldursgate3/mods/8941) 
+> [**Impactful Backgrounds**](https://www.nexusmods.com/baldursgate3/mods/8941)
 
 * All [**_Backgrounds_**](https://bg3.wiki/wiki/Backgrounds) have visible passives on the character sheet with proper icons and information about what skill they provide
 * The 2 [**_Proficiencies_**](https://bg3.wiki/wiki/Proficiency) have been exchanged for 1 Proficiency & Expertise in the same skill
@@ -108,9 +108,9 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 > [!note]
 >
-> * [**JWL Histories and Occupations for Patch 7**](https://www.nexusmods.com/baldursgate3/mods/14867) 
-> * [**Features from DnD 5E Planescape**](https://www.nexusmods.com/baldursgate3/mods/12096) 
-> * [**Features from DnD 5E Spelljammer**](https://www.nexusmods.com/baldursgate3/mods/13195) 
+> * [**JWL Histories and Occupations for Patch 7**](https://www.nexusmods.com/baldursgate3/mods/14867)
+> * [**Features from DnD 5E Planescape**](https://www.nexusmods.com/baldursgate3/mods/12096)
+> * [**Features from DnD 5E Spelljammer**](https://www.nexusmods.com/baldursgate3/mods/13195)
 
 > [!warning]
 >
@@ -259,7 +259,7 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 > [!note]
 >
-> [**Dragonborn and Breath Weapon Enhanced - inspired by Fizban's Treasury of Dragons**](https://www.nexusmods.com/baldursgate3/mods/12169) 
+> [**Dragonborn and Breath Weapon Enhanced - inspired by Fizban's Treasury of Dragons**](https://www.nexusmods.com/baldursgate3/mods/12169)
 
 These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonborn fantasy by infusing your breath weapon with the might of dragons without becoming overpowered and add some quality of life changes as Dragonborn racials. Most changes are inspired by Fizban's Treasury of Dragons DnD book but there are also additional adjustments by me (a bit inspired by Divinity Original Sin 2) to further bring fun to the race and make it a worthwhile pick versus other races' racial features in Baldur's Gate 3's game balance.
 
@@ -286,7 +286,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 
 > [!note]
 >
-> [**Lolth-Sworn Drow Any Deity**](https://www.nexusmods.com/baldursgate3/mods/6202) 
+> [**Lolth-Sworn Drow Any Deity**](https://www.nexusmods.com/baldursgate3/mods/6202)
 
 * Lolth-Sworn Drow can choose any deity.
 
@@ -296,7 +296,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 
 > [!note]
 >
-> [**Goon's Short Legs Overhaul - Full Movement for Short Races**](https://www.nexusmods.com/baldursgate3/mods/17616) 
+> [**Goon's Short Legs Overhaul - Full Movement for Short Races**](https://www.nexusmods.com/baldursgate3/mods/17616)
 
 * Now move 9m / 30f instead of 7.5 m / 25 ft.
 
@@ -330,14 +330,19 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 
 ---
 
+## **Configuration:**
+
+* [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) \
+  Configure how many feats you want like never before!
+
 ## Vanilla Feats
 
 > [!note]
 >
-> * [**Feats Overhaul**](https://www.nexusmods.com/baldursgate3/mods/15044) 
-> * [**Automatic Spell Sniper List Modifier**](https://www.nexusmods.com/baldursgate3/mods/20821) 
-> * [**Savage Attacker Variants - Unarmed Spell Ranged and Thrown**](https://www.nexusmods.com/baldursgate3/mods/11834) 
-> * [**War Caster (2014 and 2024)**](https://www.nexusmods.com/baldursgate3/mods/5822) 
+> * [**Feats Overhaul**](https://www.nexusmods.com/baldursgate3/mods/15044)
+> * [**Automatic Spell Sniper List Modifier**](https://www.nexusmods.com/baldursgate3/mods/20821)
+> * [**Savage Attacker Variants - Unarmed Spell Ranged and Thrown**](https://www.nexusmods.com/baldursgate3/mods/11834)
+> * [**War Caster (2014 and 2024)**](https://www.nexusmods.com/baldursgate3/mods/5822)
 > * [**Difficulty Immersion Quality Collection - Misc Files**](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Misc Patches_
 
 <table>
@@ -747,10 +752,10 @@ Choose one:
 
 > [!note]
 >
-> * [**Valkrana's Skeleton Crew - Over 60 Random Undead Allies**](https://www.nexusmods.com/baldursgate3/mods/4496) 
+> * [**Valkrana's Skeleton Crew - Over 60 Random Undead Allies**](https://www.nexusmods.com/baldursgate3/mods/4496)
 > * [**Features from DnD 5E Planescape**](https://www.nexusmods.com/baldursgate3/mods/12096)
 > * [**Features from DnD 5E Spelljammer**](https://www.nexusmods.com/baldursgate3/mods/13195)
-> * [**Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases**](https://www.nexusmods.com/baldursgate3/mods/13238) 
+> * [**Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases**](https://www.nexusmods.com/baldursgate3/mods/13238)
 > * **...**
 
 <table>
