@@ -279,7 +279,9 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 
 </summary>
 
- I currently have a few reasons for not being interested in custom races.
+> [!note]
+>
+> It's older information, but at time of writing (Revision 144) it still holds true enough as reasoning for not including custom races.
 
 * **A lack of all in one patches for mods adding CC options:** Many mods have proprietary patches for X, Y, Z race mods. This is a problem when it comes to bloat, more pak files means longer loading times, and having potentially dozens of individual pak files so a single custom race can have more options doesn't feel like good bang for my buck. Many authors are against AIO patching and only offer individual patches, so I'm unsure if this is a resolvable problem.
 * **Unbalanced and overpowered racial stats:** This speaks for itself really, vanilla races are reasonably well balanced, many custom races are not.
