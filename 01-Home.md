@@ -123,18 +123,18 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 * [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
   A basic collection comprised of the building blocks for most mod lists.
 
-### Supported DIQ Addons :100:
+### Supported DIQ Addons
 
 * [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles: \
   A supplemental collection focused on adding more customisation options.
 * [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
   A supplemental collection focused on adding _adult activities_.
 
-### Unsupported DIQ Addons :x:
+### Unsupported DIQ Addons
 
 > [!note]
 >
-> Discontinued as of Revision 138
+> Support discontinued as of Revision 138.
 
 * [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) :rocket: \
   A supplemental collection focused on adding further build options.
