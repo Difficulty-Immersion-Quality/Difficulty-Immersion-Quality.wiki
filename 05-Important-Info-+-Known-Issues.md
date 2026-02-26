@@ -72,7 +72,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ---
 
-ggg
+![Wiki_Banner_44.png](uploads/Banners/Wiki_Banner_44.png){width="1000" height="65"}
 
 # 📺 User Interface & Looting
 
@@ -80,7 +80,6 @@ ggg
 
   Drag all of the red shutter bars as far left as you can, the final pane will then be available. The concertina which holds toggle passives etc. in vanilla is merged into the main hotbar.
 
-  \
   ![](https://i.imgur.com/PcrPfzg.gif)
 
 
@@ -97,7 +96,6 @@ ggg
   5. Unequip whatever item you have in that slot so that it doesn't automatically swap to the body (if you did this accidentally you can still get the item back using this method).
   6. Click on the empty slot and select the corpse's object to have it jump in to the slot - or your bags if you are unable to equip it for some reason.
 
-     \
      ![](https://i.postimg.cc/JzNqwfBk/Untitled-design.png){width="inherit" height="inherit"}
 
 ---
