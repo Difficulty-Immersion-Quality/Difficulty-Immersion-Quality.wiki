@@ -104,7 +104,7 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 
 ---
 
-![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png){width="1000" height="65"}
+![Wiki_Banner_47.png](uploads/Banners/Wiki_Banner_47.png){width="1000" height="65"}
 
 ## Section 6: Launching the game via Mod Organizer 2 and selecting optional mods
 
