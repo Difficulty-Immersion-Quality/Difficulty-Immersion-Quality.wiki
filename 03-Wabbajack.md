@@ -1,7 +1,7 @@
 ---
 title: "\U0001F7E3 Wabbajack"
 ---
-![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png){width="1000" height="65"}
+![Wiki_Banner_35.png](uploads/Banners/Wiki_Banner_35.png){width="1000" height="65"}
 
 # 📑 Wiki Pages
 
@@ -24,7 +24,7 @@ title: "\U0001F7E3 Wabbajack"
 
 ---
 
-![Wiki_Banner_32.png](uploads/Banners/Wiki_Banner_32.png){width="1000" height="65"}
+![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png){width="1000" height="65"}
 
 # 📑 1: Installation Guide - Wabbajack
 
@@ -34,7 +34,7 @@ title: "\U0001F7E3 Wabbajack"
 
 ---
 
-![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png){width="1000" height="65"}
+![Wiki_Banner_32.png](uploads/Banners/Wiki_Banner_32.png){width="1000" height="65"}
 
 ## Section 1: Requirements
 
@@ -104,7 +104,7 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 
 ---
 
-![Wiki_Banner_35.png](uploads/Banners/Wiki_Banner_35.png){width="1000" height="65"}
+![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png){width="1000" height="65"}
 
 ## Section 6: Launching the game via Mod Organizer 2 and selecting optional mods
 
