@@ -2,22 +2,23 @@
 title: "\U0001F3D8️ Home"
 ---
 ![Wiki_Banner_0.png](uploads/Banners/Wiki_Banner_0.png){width="1000" height="65"}
-# 📑 Wiki Pages
 
-[[🏘️ Home|01-Home]]
+# :bookmark_tabs: Wiki Pages
+
+[[:homes: Home|01-Home]]
 
 **Installation and updating:**
 
-- [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
-- [[🟣 Wabbajack|03-Wabbajack]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:purple_circle: Wabbajack|03-Wabbajack]]
 
 **Further information:**
 
-- [[📖 Changelogs|04-Changelogs]]
-- [[📌 Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[🗂 Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|04-Changelogs]]
+- [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[:dividers: Included Mods|06-Included-Mods]]
 
-# 📚 Table of Contents
+# :books: Table of Contents
 
 [[_TOC_]]
 
@@ -27,9 +28,9 @@ title: "\U0001F3D8️ Home"
 
 # Welcome to Difficulty, Immersion, Quality!
 
-Difficulty, Immersion, Quality (DIQ) is _probably_ the most polished publicly available large scale mod list for Baldur's Gate 3 (BG3). It has been consistently curated over the course of 2+ years in an attempt to capture a specific vision that's still being diligently worked towards.
+DIQ is an obsessively curated, patched, and polished mod list both inspired by classic CRPGs and reasonably faithful to 5th Edition D&D. The primary intention is to move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid narrative driven RPG bones of the vanilla game. 
 
-My hope with DIQ is to try and move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid narrative driven RPG bones of the base game.
+DIQ has been built up over more than 2 years with thousands of hours spent on development and a firm intent to capture a specific vision, to make it ever more worthy of its name. Despite the core vision, DIQ also boasts a large amount of customisation options and even optional adult mods; no stone is left unturned in the pursuit of offering the most robust and attractive end user experience, so long as it doesn't conflict with the core vision of DIQ itself.
 
 > [!important]
 >
@@ -40,7 +41,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 > [!caution]
 >
-> * ❌ Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or collection page, do not report bugs to authors when using the collection unless you're explicitly told it's okay. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time.
+> * :x: Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or collection page, do not report bugs to authors when using the collection unless you're explicitly told it's okay. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time.
 > * :white_check_mark: Report issues to me, I will diagnose things and filter more accurate information to relevant authors.
 
 > [!warning]
@@ -81,7 +82,7 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 - DIQ is a list focused on bringing a greater challenge for players with a background in CRPGs, tabletop, or even those unfamiliar who just like a punch in the nuts every now and then.
 - Difficulty isn't _only_ increased through the buffing of numbers, it's enhanced by the addition of systematic changes that truly change the game and the way you play it. From adjusting [help](https://www.nexusmods.com/baldursgate3/mods/10340) and [healing potions](https://www.nexusmods.com/baldursgate3/mods/15391), to [having NPCs with improved class functionality](https://www.nexusmods.com/baldursgate3/mods/15535), or adding a whole new system for [injuries, exhaustion and madness](https://www.nexusmods.com/baldursgate3/mods/14863) there should be plenty to make your playthrough challenging and satisfying.
-- It's not exceptionally difficult (haha) to reduce the difficulty DIQ brings, if that's a concern you can see [[📌 Important Info + Known Issues|05-Important-Info-+-Known-Issues]].
+- It's not exceptionally difficult (haha) to reduce the difficulty DIQ brings, if that's a concern you can see [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]].
 
 ---
 
@@ -103,52 +104,52 @@ My hope with DIQ is to try and move BG3 away from being a theme park ride and in
 
 ![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
 
-# 📑 All Of My Collections
+# :bookmark_tabs: All Of My Collections
 
 ---
 
-## 🎲 Baldur's Gate 3 🎲
+## :game_die: Baldur's Gate 3 :game_die:
 
-🔥 [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)🔥 \
+:fire: [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: \
 My primary collection, a full overhaul of Baldur's Gate 3. \
 :white_check_mark: [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: \
 A basic collection comprised of the building blocks for most mod lists. \
 :notebook:[BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv). :notebook:
 
-### 🔥 💯 Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons 💯 🔥
+### :fire: :100: Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons :100: :fire:
 
 :sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles: \
 A supplemental collection focused on adding more customisation options. \
 :hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) :hot_pepper: \
 A supplemental collection focused on adding _adult activities_.
 
-### ❌ Unsupported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 ❌
+### :x: Unsupported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
 
-🚀 [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) 🚀 \
+:rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) :rocket: \
 A supplemental collection focused on adding further build options.
 
-🛡️ [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) 🛡️ \
+:shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) :shield: \
 A supplemental collection focused on adding more equipment.
 
 ---
 
-## 🧙 Oblivion Remastered 🧙
+## :mage: Oblivion Remastered :mage:
 
-🛖 [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) 🛖 \
+:hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) :hut: \
 A currently abandoned WIP I made after release.
 
 ---
 
-## 🤺 Battle Brothers 🤺
+## :fencer: Battle Brothers :fencer:
 
 :crossed_swords: [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) :crossed_swords: \
 A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
 
-## 🪄 Hogwarts Legacy 🪄
+## :magic_wand: Hogwarts Legacy :magic_wand:
 
-⚡ [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) ⚡ \
+:zap: [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) :zap: \
 A small QoL list that you can still earn achievements with.
 
 ---
