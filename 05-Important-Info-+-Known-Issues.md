@@ -32,6 +32,10 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 # :video_game: Gameplay
 
+> [!note]
+>
+> Most mods are seamlessly integrated into the game's systems, some mods are a little more unique and should be taken note of; this whole page could use a lot more information over time.
+
 ---
 
 ![Wiki_Banner_36.png](uploads/Banners/Wiki_Banner_36.png){width="1000" height="65"}
@@ -40,7 +44,7 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 > [!tip]
 >
-> You can configure many keybinds via [MCM](https://www.nexusmods.com/baldursgate3/mods/9162), and it will even tell you if there's conflicts with your base game keybinds.
+> You can configure many keybinds via [MCM](https://www.nexusmods.com/baldursgate3/mods/9162), and it will even tell you if there's conflicts with your base game keybinds!
 
 * [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:
   - Auto-run, by default with **_Shift_**+**_W_**.
@@ -135,7 +139,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 * All items included for cosmetic purposes have stats that reflect that, and are not accessible outside in the game world as it would be clutter.
 * All other items are distributed through the game world for immersive and balanced acquisition. This is largely done by the mods that the items come from and not something heavily patched on my end.
 
-> [!note]
+> [!important]
 >
 > You don't really need to access cosmetics from Withers or elsewhere because you can just use [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) for all your transmogging needs! View the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
 
@@ -156,25 +160,33 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 # :tv: User Interface & Looting
 
-* If you're using an optional version of [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) you may need to configure the hotbar for each character.
+---
 
-  Drag all of the red shutter bars as far left as you can, the final pane will then be available. The concertina which holds toggle passives etc. in vanilla is merged into the main hotbar.
+## Better Hotbar
 
-  ![](https://i.imgur.com/PcrPfzg.gif)
-* If you're using an optional version of [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) you may have loot preview functionality.
+If you're using an optional version of [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) you may need to configure the hotbar for each character.
 
-  > [!note]
-  >
-  > At time of writing (Revision 144), the preview's scroll functionality does not work, limiting you to only previewing 4 items in the tooltip.
-  1. Seeing loot in the loot preview window which is unattainable? Read the pinned post for [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037).\
-     "After a bit of research, I decided to leave the preview in this state. This way you at least know that there is something unobtainable still in the inventory. And, there is a known trick that lets you get such items. See: [How to get unobtainable items from corpses](https://www.reddit.com/r/BaldursGate3/comments/15vt61g/tips_tricks_how_to_get_unlootable_items_off/)." - [Proxa](https://www.nexusmods.com/baldursgate3/users/4227774).
-  2. Find a looted corpse that doesn't show "empty" beside its name when you hold Alt. This indicates it has something equipped that you weren't able to loot.
-  3. Pick up the body
-  4. Click through a character's equipment slots and on one of them the item will show up as an **Equipped** item that, when moused over, shows it's equipped by the corpse. Do NOT click it yet.
-  5. Unequip whatever item you have in that slot so that it doesn't automatically swap to the body (if you did this accidentally you can still get the item back using this method).
-  6. Click on the empty slot and select the corpse's object to have it jump in to the slot - or your bags if you are unable to equip it for some reason.
+Drag all of the red shutter bars as far left as you can, the final pane will then be available. The concertina which holds toggle passives etc. in vanilla is merged into the main hotbar.
 
-     ![](https://i.postimg.cc/JzNqwfBk/Untitled-design.png)
+![](https://i.imgur.com/PcrPfzg.gif)
+
+## Enhanced World Tooltips
+
+If you're using an optional version of [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) you may have loot preview functionality.
+
+> [!note]
+>
+> At time of writing (Revision 144), the preview's scroll functionality does not work, limiting you to only previewing 4 items in the tooltip.
+
+1. Seeing loot in the loot preview window which is unattainable? Read the pinned post for [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037).\
+   "After a bit of research, I decided to leave the preview in this state. This way you at least know that there is something unobtainable still in the inventory. And, there is a known trick that lets you get such items. See: [How to get unobtainable items from corpses](https://www.reddit.com/r/BaldursGate3/comments/15vt61g/tips_tricks_how_to_get_unlootable_items_off/)." - [Proxa](https://www.nexusmods.com/baldursgate3/users/4227774).
+2. Find a looted corpse that doesn't show "empty" beside its name when you hold Alt. This indicates it has something equipped that you weren't able to loot.
+3. Pick up the body
+4. Click through a character's equipment slots and on one of them the item will show up as an **Equipped** item that, when moused over, shows it's equipped by the corpse. Do NOT click it yet.
+5. Unequip whatever item you have in that slot so that it doesn't automatically swap to the body (if you did this accidentally you can still get the item back using this method).
+6. Click on the empty slot and select the corpse's object to have it jump in to the slot - or your bags if you are unable to equip it for some reason.
+
+![](https://i.postimg.cc/JzNqwfBk/Untitled-design.png)
 
 ---
 
