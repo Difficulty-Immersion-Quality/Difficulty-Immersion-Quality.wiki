@@ -1,5 +1,5 @@
 ---
-title: "\U0001F9DD‍♀️ Character Creation: Stats"
+title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 ---
 ![Wiki_Banner_52.png](uploads/Banners/Wiki_Banner_52.png){width="1000" height="65"}
 
