@@ -8289,7 +8289,7 @@ I HIGHLY RECOMMEND RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEV
 
 ---
 
-# Revision 44 - Patch #5 - THIS IS A TEST REVISION FOR PATCH #5! EXPERIENCED MOD USERS ONLY! STAY ON HOTFIX #11 WITH REVISION #43 FOR A STABLE EXPERIENCE!\*\*
+# Revision 44 - Patch #5 - THIS IS A TEST REVISION FOR PATCH #5! EXPERIENCED MOD USERS ONLY! STAY ON HOTFIX #11 WITH REVISION #43 FOR A STABLE EXPERIENCE!
 
 **Join the **[**Discord**](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
 
@@ -9219,7 +9219,7 @@ Added:\
 [Glassy Gaze - Halloween Dice Skin](https://www.nexusmods.com/baldursgate3/mods/3275) \
 \
 Changed:\
-[Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) _Better Hotbar 2 16to10 4x23 grid 0.86 AutoHide_ \*\*to \*\*Better Hotbar 2 16to9 4x28 grid 0.86 AutoHide\_.\_\
+[Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) _Better Hotbar 2 16to10 4x23 grid 0.86 AutoHide_ to Better Hotbar 2 16to9 4x28 grid 0.86 AutoHide\_.\_\
 \
 Updated:\
 [NPC Eye Skin and Hair Colours for Tav](https://www.nexusmods.com/baldursgate3/mods/362) \
