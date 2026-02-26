@@ -1,7 +1,7 @@
 ---
 title: ✨ Spells
 ---
-![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
+![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
 
@@ -24,7 +24,7 @@ title: ✨ Spells
 
 ---
 
-![Wiki_Banner_51.png](uploads/Banners/Wiki_Banner_51.png){width="1000" height="65"}
+![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
 
 # Something
 
