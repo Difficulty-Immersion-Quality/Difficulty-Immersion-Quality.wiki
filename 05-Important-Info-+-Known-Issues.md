@@ -186,6 +186,17 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ![](https://i.postimg.cc/JzNqwfBk/Untitled-design.png)
 
+### Miscellaneous
+
+* **Incorrect tooltip information**:\
+  Tooltips can get stuck showing outdated information, primarily interrupts/reactions. Because of this bug the information displayed may be incorrect if it is trying to display anything dynamically. E.g. scaling damage increases after level up. Save then load the game to refresh the UI as necessary.
+* Since **_Patch #7_** many custom icons have been rendered non-functional due to the file structure changes. Lots are patched, but some action resource icons might still be defaulting to the ugly purple star despite a custom asset existing.
+* NPCs when inspected will show as having 0m Movement Speed, they still move in combat so it's definitely just cosmetic, I have no idea why and should investigate one day.
+
+> [!note]
+>
+> The last one is old and I have no idea if it's still the case.
+
 ---
 
 ![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png){width="1000" height="65"}
@@ -194,25 +205,65 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-![Wiki_Banner_53.png](uploads/Banners/Wiki_Banner_53.png){width="1000" height="65"}
-
-## Crashes, Freezes & Soft Locks
-
-ggg
-
----
-
 ![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png){width="1000" height="65"}
 
-## **Gameplay Issues**
+## ⚠️ Current Issues
 
-ggg
+> [!important]
+>
+> Bugs which are actively being hunted, or intend to be resolved can be found on the [DIQ Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1?filterQuery=), alongside everything else in progress.
+>
+> Some other important ones for the current revision I will list here:
+
+* Vortex 1.16+ has had issues, people have found success downgrading to 1.15.2 and running my soft reboot troubleshooting guide under section 3.\
+  **Edit:** 1.16.5+ should be fine, but if you have trouble just getting Vortex to work right 1.15.2 is still an option.
+* [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089) (optional mod) appears to correlate with save corruption.\
+  "Uninstalling the mod:\
+  Right-click the token in your inventory and select "Prepare Mod for Removal", then exit the game and remove the mod."
 
 ---
 
 ![Wiki_Banner_51.png](uploads/Banners/Wiki_Banner_51.png){width="1000" height="65"}
 
-## **Cosmetic Issues**
+## :zap: General Issues
+
+---
+
+### Crashes, Freezes & Soft Locks
+
+**During gameplay - Engine limits:**
+
+* Current [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) configurations are a bit bloated and can contribute to AI slowdown, NPCs skipping turns, etc. \
+  A full swap to [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) is planned for Revision 145. Spell choices will be handled via controlled randomisation of large pools that mirror the players' access to spells, creating more stable and diverse combat throughout the whole game.
+* There is such thing as too much, if you play with an increased party size, piles of summons, lots of auras, your game is just going to be more crash prone, especially in Act III. I personally play with a party of 4 and don't have issues, a party of 6 is probably the reasonable maximum. If your machine/game can't handle all the craziness, try reducing it some. \
+  \
+  This will generally come back to being a memory/CPU bottleneck, but despite hardware the game has its own limits too, and the same can be said for general AI slowdown etc.
+
+**On game launch:**
+
+* Make sure your system's anti-virus is not interfering with [Script Extender](https://github.com/Norbyte/bg3se), make an exception in your firewall(s) for BG3's .exe files if need be.
+* Don't launch the game as **_Administrator_**, with the exception of the initial launch on a fresh install where it asks for elevation to install redistributable etc.
+
+---
+
+### **Gameplay Issues**
+
+* "Someone in your party is not ready", inability to travel to a new region.
+
+  > [!caution]
+  >
+  > This might mean you actually just need to talk to companions and stuff, exhaust all other normal gameplay options before doing the following.
+  1. Trade with Withers, inside his Important Objects container locate and purchase the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) if you do not have one.
+  2. Use the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to travel to the next chronological section of the game.
+* There's some issues with increasing the party limit beyond 4 party members, please take not of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
+* Items looted from containers won't be auto-sorted into bags from [Simple Sorting Bags](https://www.nexusmods.com/baldursgate3/mods/7891). If items don't get auto-sorted into containers drag the bag to another character's inventory, then back again. It should suck the items up.
+* Loading a save which is mid-combat will result in [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) health boosts not being properly applied.
+* Scrolls with spell containers (multiple different version you can cast) need to be added to and cast from your hotbar to function.
+* The mini Grym pet reward for beating Grym 2.0 in [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) is very loud.
+
+---
+
+### **Cosmetic Issues**
 
 * Some Origin characters have messed up colours of the character creation screen. This is a side effect of them being customisable, however it's **ONLY** on the character creation screen. They will not look like this as NPC party members.\
   \
@@ -223,13 +274,9 @@ ggg
   **WARNING:** Wyll is a special case when it comes to Origin character editing, if he undergoes a certain transformation in Act I it will likely remove customisations made to him. He will not be further editable without resetting his appearance to his human form, which can be done via [Script Extender](https://github.com/Norbyte/bg3se). Be aware, that this will break any race/body type changing you have done and remove his devil form permanently: `Osi.RemoveTransforms("S_Player_Wyll_c774d764-4a17-48dc-b470-32ace9ce447d"`![](https://i.postimg.cc/CKGsmgsf/origin-characters-at-home.png)
 * Selecting **_Randomise Appearance_** in character creation will likely lead to some less than desirable outcomes. For example, slots such as the Dragonborn Jaw, or Horns can be used for layering hairstyles if you wish (layering hairstyles etc. may cause physics to negatively interact with each other). There's a great number of options, and you're best to build your character piece by piece. \
   Unless you're looking for some inspiration, like I have below.![](https://i.postimg.cc/WbpYzXPP/Screenshot-2024-05-19-075923.png)
-* **Incorrect tooltip information**:\
-  Tooltips can get stuck showing outdated information, primarily interrupts/reactions. Because of this bug the information displayed may be incorrect if it is trying to display any dynamic information. Save then load the game to refresh the UI if necessary, this is generally only going to be an issue after levelling up.
-* Since **_Patch #7_** many custom icons have been rendered non-functional. Lots are patched, but a bunch of action resource icons might still be the purple star.
-* :underage: In Game Nudity Toggles Not Working Properly:**\
+* :underage: **In Game Nudity Toggles Not Working Properly:**\
   If a custom/modded item uses the chest/camp clothes slot and does not cover genitalia the game is generally assuming that it does. This circumvents the nudity being disabled. This may also be the case if a modded outfit does not have visuals for your race/gender.
 * Unique bodies may not display correctly on clothing which modifies the body mesh/textures, such as outfits from [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) and some from [Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97).
-* NPCs when inspected will show as having 0m Movement Speed, they still move in combat so it's definitely just cosmetic, I have no idea why and should investigate one day.
 * [Ellian's heads](https://www.nexusmods.com/baldursgate3/mods/2939) has both Eyes of the Beholder and non-EOTB version of the heads in one download. Since we're not using EOTB, those additional heads will have mesh textured eyes and should not be used.
 
 ---
