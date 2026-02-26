@@ -190,7 +190,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 image
 
-# :beetle: Known Issues + Workarounds
+# 🪲 Known Issues + Workarounds
 
 ---
 
@@ -200,11 +200,11 @@ image
 
 ggg
 
-## **:zap:Gameplay Issues**
+## **:zap: Gameplay Issues**
 
 ggg
 
-## **:zap:Cosmetic Issues**
+## **:zap: Cosmetic Issues**
 
 **ggg**
 
