@@ -275,10 +275,10 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 <details>
 <summary>
 
-###  Where's the Custom Race Mods?
+### Where's the Custom Race Mods?
 
 </summary>
-I currently have a few reasons for not being interested in custom races.
+ I currently have a few reasons for not being interested in custom races.
 
 
 * **A lack of all in one patches for mods adding CC options:**
