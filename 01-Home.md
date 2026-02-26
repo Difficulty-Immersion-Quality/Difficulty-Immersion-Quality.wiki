@@ -1,7 +1,7 @@
 ---
 title: "\U0001F3D8️ Home"
 ---
-![Wiki_Banner_48.png](uploads/Banners/Wiki_Banner_48.png){width="1000" height="65"}
+![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
 
@@ -24,7 +24,7 @@ title: "\U0001F3D8️ Home"
 
 ---
 
-![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png){width="1000" height="65"}
+![Wiki_Banner_48.png](uploads/Banners/Wiki_Banner_48.png){width="1000" height="65"}
 
 # Welcome to Difficulty, Immersion, Quality!
 
