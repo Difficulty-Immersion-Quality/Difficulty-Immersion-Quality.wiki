@@ -15,5 +15,5 @@ included-mods: 06-Included-Mods
 9901---stats: 99-stats
 991-Classes: 99-Classes
 99-stats: 98-Character-Creation-Stats
-99-Classes: 99-Character-Creation-Classes
 98-Character-Creation-Stats: 98-Backgrounds-Races-&-Feats
+99-Character-Creation-Classes: 99-Classes
