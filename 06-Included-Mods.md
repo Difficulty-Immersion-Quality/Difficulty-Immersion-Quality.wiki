@@ -293,13 +293,13 @@ Image
 * [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) + _Injuries - JWL Discordant Instruments Patch_.\
   My magnus opus developed for DIQ collaboratively with [osirisofinternet](https://www.nexusmods.com/baldursgate3/users/6682532). The ultimate immersive CBT experience, or not, depends on how you want to configure it.
 
-#### New Encounters:
+#### New Encounters
 
 * [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639)
 * [Valkrana's Undead Encounters - New Bosses Fights Items and Allies - Including Act 3](https://www.nexusmods.com/baldursgate3/mods/9024)
 * [More Firewine Kobolds](https://www.nexusmods.com/baldursgate3/mods/16748)
 
-#### Modified Encounters:
+#### Modified Encounters
 
 * [Orin's True Bossfight](https://www.nexusmods.com/baldursgate3/mods/4107) \
   Once the \*redacted\* has been defeated you will fight Orin's \*redacted\*.
@@ -316,7 +316,7 @@ Image
 * [Attunement (And Rarity Limits)](https://www.nexusmods.com/baldursgate3/mods/14576) Restriction bloat of powerful items and forcing builds to get creative with otherwise underused items!
 * [Hardcore Healing Potions](https://www.nexusmods.com/baldursgate3/mods/15391) + _Treasure Tables_.
 
-#### Other combat changes:
+#### Other combat changes
 
 * [Goon's Condition and Surface Overhaul](https://www.nexusmods.com/baldursgate3/mods/17320)
 * [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712) _Common Effects_ & _Nerfs (Resonance Stone)_.
@@ -334,7 +334,7 @@ Image
 
 ## :cat: Quality of Life
 
-### Camera and movement:
+### Camera and movement
 
 * [Remove Camera Move](https://www.nexusmods.com/baldursgate3/mods/5046) \
   No longer will you attack the ground due to unneeded camera movement!
@@ -346,7 +346,7 @@ Image
   You can zoom zoom. Please be careful how much you zoom zoom. You can use [Ziphop - Teleport My Characters](https://www.nexusmods.com/baldursgate3/mods/15407) for if you get stuck under stairs or something, by default with my configs it's disabled.
 * [Ziphop - Teleport My Characters](https://www.nexusmods.com/baldursgate3/mods/15407)
 
-### Immersive + convenience mods:
+### Immersive + convenience mods
 
 * [More Reactive Companions](https://www.nexusmods.com/baldursgate3/mods/5447) \
   This mod makes it so your companions potentially speak up in place of Tav for observations of the environment etc.
@@ -369,7 +369,7 @@ Image
 * [I Surrender](https://www.nexusmods.com/baldursgate3/mods/19112)
 * [Attitude Adjuster - Approval Gains SE](https://www.nexusmods.com/baldursgate3/mods/20933)
 
-### Big convenience mods:
+### Big convenience mods
 
 * [Progression Preview - Full Class Progressions Shown Ingame](https://www.nexusmods.com/baldursgate3/mods/20193) \
   No more guessing, no more referencing the wiki or mod pages!
@@ -394,7 +394,7 @@ Image
 * [Concentration Failsafe](https://www.nexusmods.com/baldursgate3/mods/2833)
 * [Auto Wares - MCM](https://www.nexusmods.com/baldursgate3/mods/18924)
 
-### Minor convenience mods:
+### Minor convenience mods
 
 * [Spell List Sorter](https://www.nexusmods.com/baldursgate3/mods/9608) \
   Organises spells by name and level in spell lists for character creation and level up.
@@ -416,7 +416,7 @@ Image
 * [Multiplayer Party Swap](https://www.nexusmods.com/baldursgate3/mods/20759)
 * [Better Dialogue Controls - SE](https://www.nexusmods.com/baldursgate3/mods/20908)
 
-### Minor immersion mods:
+### Minor immersion mods
 
 * [JWL Art Dealer](https://www.nexusmods.com/baldursgate3/mods/7943) \
   Make all those paintings worth picking up.
@@ -432,9 +432,9 @@ Image
 
 ---
 
-# ⚡️Bug Fixes, Tweaks & Patches
+# :zap:Bug Fixes, Tweaks & Patches
 
-### Debugging tools:
+### Debugging tools
 
 * [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) \
   For removing items, passives, statuses etc. from mods in your save game.
@@ -446,7 +446,7 @@ Image
 * [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) \
   A cheat menu accessible through the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162).
 
-### Bug fixes for vanilla:
+### Bug fixes for vanilla
 
 * [Multiclass Preferred Casting Ability Fix](https://www.nexusmods.com/baldursgate3/mods/10209) \
   Appropriately selected spellcasting modifiers for multiclass builds.
@@ -465,7 +465,7 @@ Image
 * [Epilogue Letter Bug Fixes - Aylin Isobel and Kagha](https://www.nexusmods.com/baldursgate3/mods/18945)
 * [Hallowleaf Epilogue Letters](https://www.nexusmods.com/baldursgate3/mods/20647)
 
-### Bug fixes and patches for other mods:
+### Bug fixes and patches for other mods
 
 * [Extra Attack Fix SE](https://www.nexusmods.com/baldursgate3/mods/5475)
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Misc Patches_, _DIQ Misc Patches - Overrides_, _DIQ Dialogue Patches_.\
@@ -473,9 +473,9 @@ Image
 
 ---
 
-## 🫂Dialogue and cutscene Mods: Bug Fixes, Overhauls & New Content
+## :people_hugging:Dialogue and cutscene Mods: Bug Fixes, Overhauls & New Content
 
-### Other authors:
+### Other authors
 
 * [AA and Karlach Can Fuck](https://www.nexusmods.com/baldursgate3/mods/10789)
 * [Always Save Alfira](https://www.nexusmods.com/baldursgate3/mods/13740)
@@ -499,51 +499,51 @@ Image
 * [Wyrmway Original Cutscene](https://www.nexusmods.com/baldursgate3/mods/13456)
 * [Z'rell Ogre Execution Restored](https://www.nexusmods.com/baldursgate3/mods/18567)
 
-### iamy0urdad:
+### iamy0urdad
 
 * \-
 * \-
 * [Shadowheart and her pets](https://www.nexusmods.com/baldursgate3/mods/17943)
 * \-
 
-### whatsontheflip:
+### whatsontheflip
 
 * [Aylin Always Summons Moonlight Slivers](https://www.nexusmods.com/baldursgate3/mods/18079)
 * \-
 * [Stomp that Tadpole](https://www.nexusmods.com/baldursgate3/mods/17485)
 
-### Nikjima:
+### Nikjima
 
 * [Be My Bhaalentine - Romance partner can be abducted](https://www.nexusmods.com/baldursgate3/mods/19470)
 * [Raphael Restored - Last Light Fixes](https://www.nexusmods.com/baldursgate3/mods/17508)
 * [Dror Aggrn't - No more hostile goblin camp](https://www.nexusmods.com/baldursgate3/mods/18507)
 * [Rugan Restored - A Sweet Sight](https://www.nexusmods.com/baldursgate3/mods/17399)
 
-### Sinus23:
+### Sinus23
 
 * [Lae'zel Kiss Dialogue](https://www.nexusmods.com/baldursgate3/mods/17523)
 * [Minthara Oathbreaker Dialog](https://www.nexusmods.com/baldursgate3/mods/17578)
 * [Wyll Kiss Dialogue](https://www.nexusmods.com/baldursgate3/mods/18278)
 
-### almasy87:
+### almasy87
 
 * [Always hug the Dream Visitor](https://www.nexusmods.com/baldursgate3/mods/13735)
 * \-
 * \-
 * \-
 
-### freshcantaloupe42:
+### freshcantaloupe42
 
 * \-
 * [Gale Chose Partner Over Dialog Fix](https://www.nexusmods.com/baldursgate3/mods/14967)
 
-### kelocena:
+### kelocena
 
 * [Platonic Halsin - No Confession or Shy Halsin Versions](https://www.nexusmods.com/baldursgate3/mods/18583) _ShyHalsin_.
 * [Various Dialogue Fixes](https://www.nexusmods.com/baldursgate3/mods/17091) + _VDFShadowLaezelFight_.
 * [Waterproof Shadowheart](https://www.nexusmods.com/baldursgate3/mods/18548)
 
-### HyperspaceTowel:
+### HyperspaceTowel
 
 * [Astarion Act 3 - But you're MY leaking blood-bag](https://www.nexusmods.com/baldursgate3/mods/14069)
 * [Astarion Act 3 Rivington Romance Fix](https://www.nexusmods.com/baldursgate3/mods/21436)
@@ -575,14 +575,14 @@ Image
 * [Stop accidentally dating Gale](https://www.nexusmods.com/baldursgate3/mods/14661)
 * [Sussur Flower Dialogue Bug Fixes](https://www.nexusmods.com/baldursgate3/mods/14179)
 
-### moxifer3:
+### moxifer3
 
 * [Aeries' Gale Dekarios - Kisses and Hugs](https://www.nexusmods.com/baldursgate3/mods/10179)
 * \-
 * \-
 * [Vampire Lord Astarion - Epilogue Party Affection Dialog](https://www.nexusmods.com/baldursgate3/mods/12475)
 
-### magnetuning:
+### magnetuning
 
 * \-
 * [Astarion Romance Reactions Fixed](https://www.nexusmods.com/baldursgate3/mods/6539)
@@ -598,7 +598,7 @@ Image
 * [Wyllzel Flirty Banter Restored - Wyll Cinematic Universe Mod 3 (WCU)](https://www.nexusmods.com/baldursgate3/mods/14566)
 * [Zethino Love Test Buff Fix](https://www.nexusmods.com/baldursgate3/mods/19530)
 
-### Joell560:
+### Joell560
 
 * [Additional Grove Raid Dialogue Options](https://www.nexusmods.com/baldursgate3/mods/8517)
 * [Astarion Bugbear and Ogre Dialogue Priority](https://www.nexusmods.com/baldursgate3/mods/7721)
@@ -619,14 +619,14 @@ Image
 
 ---
 
-## 🔍Photo Mode
+## :mag:Photo Mode
 
-### Tools:
+### Tools
 
 * [Quick Small Animation Thingy (QSAT)](https://www.nexusmods.com/baldursgate3/mods/17737)
 * [Lighty Lights and Photo Mode stuff](https://www.nexusmods.com/baldursgate3/mods/14364)
 
-### Poses:
+### Poses
 
 * [Vanilla Expressions Enhanced - A Photo Mode Mod](https://www.nexusmods.com/baldursgate3/mods/17899)
 * [A.P.E.X. - Additional Photo Mode Expressions](https://www.nexusmods.com/baldursgate3/mods/17711)
@@ -634,15 +634,15 @@ Image
 * [Faerun Fashionistas Mega Pose Pack](https://www.nexusmods.com/baldursgate3/mods/19829)
 * [Faerun Fashionistas Mega Pose Patch](https://www.nexusmods.com/baldursgate3/mods/20159)
 
-### Other:
+### Other
 
 * [Creature Photo Mode Fix](https://www.nexusmods.com/baldursgate3/mods/18997)
 
 ---
 
-## 🧝🏼Races, Backgrounds & Deities
+## :elf_medium_light_skin_tone:Races, Backgrounds & Deities
 
-### Racials:
+### Racials
 
 * [Goon's Short Legs Overhaul - Full Movement for Short Races](https://www.nexusmods.com/baldursgate3/mods/17616) _UNSO_.
 * [Lolth-Sworn Drow Any Deity](https://www.nexusmods.com/baldursgate3/mods/6202)
@@ -654,7 +654,7 @@ Image
 * [Impactful Backgrounds](https://www.nexusmods.com/baldursgate3/mods/8941)
 * [JWL Histories and Occupations for Patch 7](https://www.nexusmods.com/baldursgate3/mods/14867) _JWL Histories and Occupations Plus_.
 
-### Languages:
+### Languages
 
 * [Languages of the Sword Coast](https://www.nexusmods.com/baldursgate3/mods/17594)
 
@@ -668,9 +668,9 @@ Image
 
 ---
 
-## 🧙🏼‍♂️Classes
+## :man_mage_medium_light_skin_tone:Classes
 
-### Overhauls:
+### Overhauls
 
 * [Expansion Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) \
   Adds progressions for all vanilla classes up to level 20, and more.
@@ -846,7 +846,7 @@ Image
 
 ---
 
-## 🔆Spells, Feats, Abilities etc.
+## :high_brightness:Spells, Feats, Abilities etc.
 
 ### Configuration
 
@@ -906,7 +906,7 @@ Image
 * [Buff Exploit Fix - MCM](https://www.nexusmods.com/baldursgate3/mods/13652) \
   No more camp buffer from outside the party.
 
-### Wild Magic:
+### Wild Magic
 
 * [Wild Magic D100 Table](https://www.nexusmods.com/baldursgate3/mods/2967)
 * [More Wild Magic effects](https://www.nexusmods.com/baldursgate3/mods/2022)
@@ -964,14 +964,14 @@ Image
 
 ---
 
-## 💅🏼 Character Customisation
+## :nail_care_tone2: Character Customisation
 
 More options than you'll ever need, but if it's not enough grab [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) too!
 
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) \
   For all your transmogging needs, view the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
 * [Character Preset Framework (CPF)](https://www.nexusmods.com/baldursgate3/mods/19805) \
-  Save, export and import character customisation presets! Check out **_#👀bg3-community-presets-transmogs_** in the [Discord](https://discord.gg/baldursgoonsacks) where you can view presets added directly to [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Community CPF Presets_, or get your presets added!
+  Save, export and import character customisation presets! Check out **_#:eyes:bg3-community-presets-transmogs_** in the [Discord](https://discord.gg/baldursgoonsacks) where you can view presets added directly to [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Community CPF Presets_, or get your presets added!
 * [Custom Disguise Self Appearance](https://www.nexusmods.com/baldursgate3/mods/21381)
 
 ### Colours
@@ -1009,24 +1009,24 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Feywild Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/9097)
 * [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)
 
-#### Makeup & Tattoo:
+#### Makeup & Tattoo
 
 * [VIVIDS - Makeup Lip and Tattoo Color Collection](https://www.nexusmods.com/baldursgate3/mods/5946)
 * [LVNDR's makeup and tattoo colours](https://www.nexusmods.com/baldursgate3/mods/5292)
 
-#### Other:
+#### Other
 
 * [Draconic Scales - Color Expansion](https://www.nexusmods.com/baldursgate3/mods/10686)
 * [Metallic Body Tattoo Colours in CC](https://www.nexusmods.com/baldursgate3/mods/19296)
 
 ### Hairstyles
 
-#### Configurable:
+#### Configurable
 
 * [Tav's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21259)
 * [Shadowheart's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21060)
 
-#### Replacer:
+#### Replacer
 
 * [Gnome More Clipping](https://www.nexusmods.com/baldursgate3/mods/18768)
 
@@ -1151,7 +1151,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Kazstra's CC Body Tattoo Selector](https://www.nexusmods.com/baldursgate3/mods/17702) + _OPTIONAL - Loose File Atlas_.
 * [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754) _Data_.
 
-### Other:
+### Other
 
 * [Eyepatch Collection](https://www.nexusmods.com/baldursgate3/mods/6525)
 * [Veils of Faerun](https://www.nexusmods.com/baldursgate3/mods/8629)
@@ -1217,7 +1217,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## 🫨NPC Customisation
+## :shaking_face:NPC Customisation
 
 ### All Companions
 
@@ -1325,13 +1325,13 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Aylin Takes off Her Helmet in Camp](https://www.nexusmods.com/baldursgate3/mods/16628)
 * [Barcus Wroot - Dynamic Appearances](https://www.nexusmods.com/baldursgate3/mods/21518)
 * [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) _NPC_Visual_Overhaul_, _NPC_Visual_Overhaul_Update_ & _NPC (all NPCs are separated)_.\
-  ![](https://i.postimg.cc/QMmBSnBD/Screenshot-2025-08-31-011645.png){width="inherit" height="inherit"}
+  ![](https://i.postimg.cc/QMmBSnBD/Screenshot-2025-08-31-011645.png)
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) _All in One Version (seperate paks)_.\
-  ![](https://i.postimg.cc/RZWXYW28/image-2026-02-11-015913797.png){width="inherit" height="inherit"}
+  ![](https://i.postimg.cc/RZWXYW28/image-2026-02-11-015913797.png)
 
 ---
 
-## 💻User Interface
+## :computer:User Interface
 
 > [!note]
 >
@@ -1415,7 +1415,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## 📷Models & Textures
+## :camera:Models & Textures
 
 ### Environment Models
 
@@ -1502,7 +1502,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## 📦Libraries & Utilities
+## :package:Libraries & Utilities
 
 ### Essential utilities
 
