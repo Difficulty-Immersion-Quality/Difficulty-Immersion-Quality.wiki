@@ -3,6 +3,14 @@ title: "\U0001F5C2 Included Mods"
 ---
 ![Wiki_Banner_30.png](uploads/Banners/Wiki_Banner_30.png){width="1000" height="65"}
 
+> [!caution]
+>
+> Ported from the collection page, needs cleaning up and refactoring.
+
+> [!tip]
+>
+> You can also refer to the [collection page mods tab](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/mods), or the [Wabbajack Archive Search](https://www.wabbajack.org/search/DIQ/DIQWabbajack) as alternative methods of viewing what mods are included.
+
 # :bookmark_tabs: Wiki Pages
 
 [[:homes: Home|01-Home]]
