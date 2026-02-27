@@ -619,7 +619,7 @@ Image
 
 ---
 
-## :mag:Photo Mode
+## :mag: Photo Mode
 
 ### Tools
 
