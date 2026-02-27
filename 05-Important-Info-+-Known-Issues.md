@@ -218,7 +218,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 <details>
 <summary>
 
-**:question: Instructions for updating mods yourself**
+**:question: Instructions for updating mods yourself with **[**Vortex**](https://www.nexusmods.com/about/vortex/)
 
 </summary>
 
@@ -238,11 +238,13 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 </details>
 
-* Vortex 1.16+ has had issues, people have found success downgrading to 1.15.2 and running my soft reboot troubleshooting guide under section 3.\
+* [Vortex](https://www.nexusmods.com/about/vortex/) 1.16+ has had issues, people have found success downgrading to 1.15.2 and [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install).\
   **Edit:** 1.16.5+ should be fine, but if you have trouble just getting Vortex to work right 1.15.2 is still an option.
-* [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089) (optional mod) appears to correlate with save corruption.\
-  "Uninstalling the mod:\
-  Right-click the token in your inventory and select "Prepare Mod for Removal", then exit the game and remove the mod."
+* [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089) (optional mod) appears to correlate with save corruption.
+* [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089) breaks NPC throwing of grenades and what not.
+
+  > "Uninstalling the mod:\
+  > Right-click the token in your inventory and select "Prepare Mod for Removal", then exit the game and remove the mod."
 
 ---
 
