@@ -26,6 +26,10 @@ title: ✨ Spells
 
 ![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png){width="1000" height="65"}
 
+# Something
+
+---
+
 ### **Configuration**
 
 * [More Spell Choices and Slots - MCM](https://www.nexusmods.com/baldursgate3/mods/13472) \
