@@ -218,7 +218,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 <details>
 <summary>
 
-**:question: Instructions for updating mods yourself with **[**Vortex**](https://www.nexusmods.com/about/vortex/)
+:question: Instructions for updating mods yourself with [Vortex](https://www.nexusmods.com/about/vortex/)
 
 </summary>
 
