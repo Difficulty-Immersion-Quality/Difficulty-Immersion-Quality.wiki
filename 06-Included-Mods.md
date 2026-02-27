@@ -473,7 +473,7 @@ Image
 
 ---
 
-## :people_hugging:Dialogue and cutscene Mods: Bug Fixes, Overhauls & New Content
+## :people_hugging: Dialogue and cutscene Mods: Bug Fixes, Overhauls & New Content
 
 ### Other authors
 
