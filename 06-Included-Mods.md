@@ -26,7 +26,7 @@ title: "\U0001F5C2 Included Mods"
 
 ![Wiki_Banner_38.png](uploads/Banners/Wiki_Banner_38.png){width="1000" height="65"}
 
-# 📑 Optional Mods
+# :bookmark_tabs: Optional Mods
 
 > [!warning]
 >
@@ -36,7 +36,7 @@ title: "\U0001F5C2 Included Mods"
 
 ---
 
-## 🎮Gameplay
+## :video_game:Gameplay
 
 ### WASD & NCT
 
@@ -73,7 +73,7 @@ title: "\U0001F5C2 Included Mods"
 
 ---
 
-## 🐱Quality of Life: Cheating, Convenience, Performance & Time Savers
+## :cat:Quality of Life Cheating, Convenience, Performance & Time Savers
 
 ### Goated
 
@@ -108,7 +108,7 @@ title: "\U0001F5C2 Included Mods"
 
 ---
 
-## 💅🏼Customisation: Tattoos, Makeup & Textures
+## :nail_care_tone2:Customisation Tattoos, Makeup & Textures
 
 ### Body Textures
 
@@ -125,9 +125,13 @@ These overwrite the vanilla makeup options for Tav only! Icons will remain vanil
 
 ### Gith Spots
 
-* [A Gith Can Change Their Spots](https://www.nexusmods.com/baldursgate3/mods/13134) In the middle of the Tattoo Style section Githyanki characters can select different spots to those on their head preset. Keep in mind that this does not alter the texture of the head, ridges and bumps will still be present but match the colour of your skin.\
-  **NOTE:** This is not really functional for races other than Githyanki, and when using this function you must choose your spots prior to selecting a tattoo, selecting Githyanki spots again will remove your tattoo selection.\
-  ![](https://i.postimg.cc/8cKTD1rf/Screenshot-2024-11-28-123549.png){width="inherit" height="inherit"}
+* [A Gith Can Change Their Spots](https://www.nexusmods.com/baldursgate3/mods/13134) In the middle of the Tattoo Style section Githyanki characters can select different spots to those on their head preset. Keep in mind that this does not alter the texture of the head, ridges and bumps will still be present but match the colour of your skin.
+
+  > [!note]
+  >
+  > This is not really functional for races other than Githyanki, and when using this function you must choose your spots prior to selecting a tattoo, selecting Githyanki spots again will remove your tattoo selection.
+
+  ![](https://i.postimg.cc/8cKTD1rf/Screenshot-2024-11-28-123549.png)
 
 ### Body Tattoos
 
@@ -143,11 +147,13 @@ Below is a list of some alternatives which I will update further in the future. 
 
 ---
 
-## 📷Models & Textures: Large Files & High Resolutions
+## :camera:Models & Textures Large Files & High Resolutions
 
-**Note:** The following optional texture mods will demand both more VRAM and storage space, and could negatively impact performance.
+> [!caution]
+>
+> The following optional texture mods will demand both more VRAM and storage space, and could negatively impact performance.
 
-### Visuals:
+### Visuals
 
 * [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) _Shadowcasting_, _Shadowed Torches -- Performance_, _Instanced Objects_ & _Instanced Objects Additions_.
 * [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) _Immersive World Textures - Loose files_.
@@ -157,11 +163,11 @@ Below is a list of some alternatives which I will update further in the future. 
 * [Vivid Landscapes - All in One](https://www.nexusmods.com/baldursgate3/mods/20021) _Vivid Landscapes AiO - Loose Files - 4k_ & _Vivid Landscapes - Rough Sea 4k_.
 
 Some of the above mods will cause "_Some mods are redundant_" warnings in [Vortex](https://www.nexusmods.com/about/vortex/), but they can be safely ignored.\
-![](https://i.postimg.cc/SQdzByrQ/Screenshot-2024-07-28-105158.png){width="inherit" height="inherit"}
+![](https://i.postimg.cc/SQdzByrQ/Screenshot-2024-07-28-105158.png)
 
 ---
 
-## 🫨NPC Customisation: Subjective Origin Changes
+## :shaking_face:NPC Customisation
 
 ### Karlach
 
@@ -191,15 +197,15 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ---
 
-## 👨‍👨‍👦‍👦Multiplayer
+## :family_mmbb:Multiplayer
 
 * [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353) For multiplayer, you really don't need this at all unless a text chat box in multiplayer sounds good. Safe to add/remove mid-playthrough.
 
 ---
 
-## 💻User Interface
+## :computer:User Interface
 
-### Core:
+### Core
 
 These just overwrite the main list's 16:9 inclusions. If you're playing multiplayer with someone not using an utlrawide the 16:9 mods are perfectly serviceable. Don't make your 16:9 homies install these.
 
@@ -226,13 +232,16 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 * [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) _Hide Looted - Preview_.
 * [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) _All-In-One_.
 
-### Font:
+### Font
 
 * [Hyperlegible Readability (A font for Dyslexia and Low Vision)](https://www.nexusmods.com/baldursgate3/mods/14196) _Hyperlegible Books_ & _Hyperlegible GUI_.
-* [Dragon Age - Origins Font Style](https://www.nexusmods.com/baldursgate3/mods/8052) \
-  **Note:** If installed it will always take priority over [Hyperlegible Readability](https://www.nexusmods.com/baldursgate3/mods/14196) as it's a loose file mod.
+* [Dragon Age - Origins Font Style](https://www.nexusmods.com/baldursgate3/mods/8052) 
 
-### Other:
+> [!note]
+>
+> If installed [Dragon Age - Origins Font Style](https://www.nexusmods.com/baldursgate3/mods/8052) will always take priority over [Hyperlegible Readability](https://www.nexusmods.com/baldursgate3/mods/14196) as it's a loose file mod.
+
+### Other
 
 * [Hit Chance - Percentage to DC](https://www.nexusmods.com/baldursgate3/mods/18418) \
   Changes the % to hit shown in tooltips to DC (minimum roll required) instead. Simple, unobtrusive, universally compatible (tm) and safe to install/uninstall mid-playthrough.
@@ -244,7 +253,7 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 
 ---
 
-## 🧠Advanced
+## :brain:Advanced
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs - Advanced_.\
   Enables logging and dev outputs.
@@ -257,7 +266,7 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 
 Image
 
-# 📑 Main List Mods
+# :bookmark_tabs: Main List Mods
 
 > [!note]
 >
