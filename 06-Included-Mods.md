@@ -432,7 +432,7 @@ Image
 
 ---
 
-# :zap:Bug Fixes, Tweaks & Patches
+# :zap: Bug Fixes, Tweaks & Patches
 
 ### Debugging tools
 
@@ -640,7 +640,7 @@ Image
 
 ---
 
-## :elf_medium_light_skin_tone:Races, Backgrounds & Deities
+## :elf_medium_light_skin_tone: Races, Backgrounds & Deities
 
 ### Racials
 
@@ -668,7 +668,7 @@ Image
 
 ---
 
-## :man_mage_medium_light_skin_tone:Classes
+## :man_mage_medium_light_skin_tone: Classes
 
 ### Overhauls
 
@@ -846,7 +846,7 @@ Image
 
 ---
 
-## :high_brightness:Spells, Feats, Abilities etc.
+## :high_brightness: Spells, Feats, Abilities etc.
 
 ### Configuration
 
@@ -1217,7 +1217,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## :shaking_face:NPC Customisation
+## :shaking_face: NPC Customisation
 
 ### All Companions
 
@@ -1331,7 +1331,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## :computer:User Interface
+## :computer: User Interface
 
 > [!note]
 >
@@ -1415,7 +1415,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## :camera:Models & Textures
+## :camera: Models & Textures
 
 ### Environment Models
 
@@ -1502,7 +1502,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## :package:Libraries & Utilities
+## :package: Libraries & Utilities
 
 ### Essential utilities
 
