@@ -127,9 +127,9 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ### Supported DIQ Addons
 
-* :sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg)  \
+* :sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) \
   A supplemental collection focused on adding more customisation options.
-* :hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm)  \
+* :hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) \
   A supplemental collection focused on adding _adult activities_.
 
 ### Unsupported DIQ Addons
@@ -138,30 +138,30 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 >
 > Support discontinued as of Revision 138.
 
-* :rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z)  \
+* :rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) \
   A supplemental collection focused on adding further build options.
-* :shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf)  \
+* :shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) \
   A supplemental collection focused on adding more equipment.
 
 ---
 
 ## :mage: Oblivion Remastered
 
-* :hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc)  \
+* :hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) \
   A currently abandoned WIP I made after release.
 
 ---
 
 ## :fencer: Battle Brothers
 
-* :crossed_swords: [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu)  \
+* :crossed_swords: [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) \
   A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
 
 ## :magic_wand: Hogwarts Legacy
 
-* :zap: [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy)  \
+* :zap: [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) \
   A small QoL list that you can still earn achievements with.
 
 ---
@@ -170,6 +170,7 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 # Attributions, Credits and Thanks
 
-- [BaldursGoonsack](https://www.nexusmods.com/profile/BaldursGoonsack)
+- [BaldursGoonsack](https://www.nexusmods.com/profile/BaldursGoonsack) - [Ko-fi](https://ko-fi.com/baldursgoonsack)
 - [Vexorant](https://www.nexusmods.com/profile/vexorant)
+- [Maradi/Maradichka](https://www.nexusmods.com/profile/maradi) - [Boosty](https://boosty.to/maradi)
 - All the folk I'm yet to list!
