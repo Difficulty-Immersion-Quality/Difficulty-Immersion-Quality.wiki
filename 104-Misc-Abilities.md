@@ -1,7 +1,7 @@
 ---
 title: Misc Abilities
 ---
-![Wiki_Banner_31.png](uploads/Banners/Wiki_Banner_31.png){width="1000" height="65"}
+image
 
 # :bookmark_tabs: Wiki Pages
 
