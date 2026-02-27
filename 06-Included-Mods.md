@@ -73,7 +73,7 @@ title: "\U0001F5C2 Included Mods"
 
 ---
 
-## :cat:Quality of Life Cheating, Convenience, Performance & Time Savers
+## :cat: Quality of Life Cheating, Convenience, Performance & Time Savers
 
 ### Goated
 
@@ -108,7 +108,7 @@ title: "\U0001F5C2 Included Mods"
 
 ---
 
-## :nail_care_tone2:Customisation Tattoos, Makeup & Textures
+## :nail_care_tone2: Customisation Tattoos, Makeup & Textures
 
 ### Body Textures
 
@@ -147,7 +147,7 @@ Below is a list of some alternatives which I will update further in the future. 
 
 ---
 
-## :camera:Models & Textures Large Files & High Resolutions
+## :camera: Models & Textures Large Files & High Resolutions
 
 > [!caution]
 >
@@ -167,7 +167,7 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ---
 
-## :shaking_face:NPC Customisation
+## :shaking_face: NPC Customisation
 
 ### Karlach
 
@@ -197,13 +197,13 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ---
 
-## :family_mmbb:Multiplayer
+## :family_mmbb: Multiplayer
 
 * [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353) For multiplayer, you really don't need this at all unless a text chat box in multiplayer sounds good. Safe to add/remove mid-playthrough.
 
 ---
 
-## :computer:User Interface
+## :computer: User Interface
 
 ### Core
 
@@ -235,7 +235,7 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 ### Font
 
 * [Hyperlegible Readability (A font for Dyslexia and Low Vision)](https://www.nexusmods.com/baldursgate3/mods/14196) _Hyperlegible Books_ & _Hyperlegible GUI_.
-* [Dragon Age - Origins Font Style](https://www.nexusmods.com/baldursgate3/mods/8052) 
+* [Dragon Age - Origins Font Style](https://www.nexusmods.com/baldursgate3/mods/8052)
 
 > [!note]
 >
@@ -253,7 +253,7 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 
 ---
 
-## :brain:Advanced
+## :brain: Advanced
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs - Advanced_.\
   Enables logging and dev outputs.
