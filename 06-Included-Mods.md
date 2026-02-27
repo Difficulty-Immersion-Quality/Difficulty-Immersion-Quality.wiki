@@ -432,7 +432,7 @@ Image
 
 ---
 
-# :zap: Bug Fixes, Tweaks & Patches
+## :zap: Bug Fixes, Tweaks & Patches
 
 ### Debugging tools
 
@@ -1197,7 +1197,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Kaz x Astralities - Scarred Visage](https://www.nexusmods.com/baldursgate3/mods/16595)
 * [Tav with a Backstory - Heavy Scarring Options](https://www.nexusmods.com/baldursgate3/mods/16782)
 
-### Replacers
+#### Replacers
 
 * [Upscaled Tattoos (and more)](https://www.nexusmods.com/baldursgate3/mods/1703)
 * [Odds and Ends for Lani](https://www.nexusmods.com/baldursgate3/mods/14041) _Edited Draconic Face Scales 4k._
@@ -1469,7 +1469,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Alpha Dither Shader Fix - Replacer and Standalone](https://www.nexusmods.com/baldursgate3/mods/18585) _REPLACER Dither Shader Fix_.
 * [Immersive Character Lighting](https://www.nexusmods.com/baldursgate3/mods/19337)
 
-## Dice
+### Dice
 
 * [Glass Gallery - A Dice Set](https://www.nexusmods.com/baldursgate3/mods/2355) **_"Moonlilia's Glass Gallery"_**.
 * [Astral Sea Dice Set](https://www.nexusmods.com/baldursgate3/mods/1266)
