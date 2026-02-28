@@ -55,6 +55,41 @@ title: "\U0001F4CC Important Info + Known Issues"
 
 ---
 
+## 📈 Experience Curve
+
+The experience curve is customised in a way to allow near instant levelling up to level 3, allowing all player characters to access their subclasses and face the increased challenge the collection provides. 
+
+By the end of the game you'll probably be level 17ish, you can edit the thresholds to your liking via [Expansion](https://www.nexusmods.com/baldursgate3/mods/279) in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
+
+> [!note]
+>
+> Any changes made won't be active until you restart the game after making them. Additionally, you will need to earn any amount of XP for changes to be reflected on your characters.
+
+| Level | 5e D&D | Vanilla BG3 | DIQ |
+|-------|--------|-------------|-----|
+| 1 | 300 | 300 | 1 |
+| 2 | 900 | 600 | 1 |
+| 3 | 2,700 | 1,800 | 1,500 |
+| 4 | 6,500 | 3,800 | 3,500 |
+| 5 | 14,000 | 6,500 | 7,000 |
+| 6 | 23,000 | 8,000 | 8,500 |
+| 7 | 34,000 | 9,000 | 9,500 |
+| 8 | 48,000 | 12,000 | 12,000 |
+| 9 | 64,000 | 14,000 | 14,000 |
+| 10 | 85,000 | 20,000 | 20,000 |
+| 11 | 100,000 | 24,000 | 24,000 |
+| 12 | 120,000 | 20,000 (Expansion) | 25,000 |
+| 13 | 140,000 | 20,000 (Expansion) | 25,000 |
+| 14 | 165,000 | 25,000 (Expansion) | 25,000 |
+| 15 | 195,000 | 30,000 (Expansion) | 30,000 |
+| 16 | 225,000 | 30,000 (Expansion) | 30,000 |
+| 17 | 265,000 | 40,000 (Expansion) | 40,000 |
+| 18 | 305,000 | 40,000 (Expansion) | 40,000 |
+| 19 | 355,000 | 50,000 (Expansion) | 50,000 |
+| 20+ | N/A | 50,000 (Expansion) | 50,000 |
+
+---
+
 ![Wiki_Banner_33.png](uploads/Banners/Wiki_Banner_33.png){width="1000" height="65"}
 
 ## :face_with_symbols_on_mouth: Difficulty: To Customise or Overcome?
