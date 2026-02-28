@@ -3,22 +3,22 @@ title: "\U0001F7E3 Wabbajack"
 ---
 ![Wiki_Banner_35.png](uploads/Banners/Wiki_Banner_35.png){width="1000" height="65"}
 
-# 📑 Wiki Pages
+# :bookmark_tabs: Wiki Pages
 
-[[🏘️ Home|01-Home]]
+[[:homes: Home|01-Home]]
 
 **Installation and updating:**
 
-- [[🟠 Vortex & BG3MM|02-Vortex-&-BG3MM]]
-- [[🟣 Wabbajack|03-Wabbajack]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:purple_circle: Wabbajack|03-Wabbajack]]
 
 **Further information:**
 
-- [[📖 Changelogs|04-Changelogs]]
-- [[📌 Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[🗂 Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|04-Changelogs]]
+- [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[:dividers: Included Mods|06-Included-Mods]]
 
-# 📚 Table of Contents
+# :books: Table of Contents
 
 [[_TOC_]]
 
@@ -26,7 +26,7 @@ title: "\U0001F7E3 Wabbajack"
 
 ![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png){width="1000" height="65"}
 
-# 📑 1: Installation Guide - Wabbajack
+# :bookmark_tabs: 1: Installation Guide - Wabbajack
 
 > [!tip]
 >
@@ -66,7 +66,7 @@ It is imperative that your BG3 root is fully clean. Before installing the [**Wa
 
 ![Wiki_Banner_37.png](uploads/Banners/Wiki_Banner_37.png){width="1000" height="65"}
 
-## Section 3: Creating a Difficulty, Immersion, Quality folder
+## Section 3: Creating a Difficulty, Immersion, Quality Folder
 
 Create a folder on your machine, preferentially as close to a root as possible. I use `D:\Modding\DIQ`, but you are free to use whatever you want. Just make it as close to the root of the drive as you possibly can. For those less versed in technology, the "root" of a drive is as close to the letter as you can be. An example of as close to the root as you can be would be `C:\DIQ`. You cannot possibly get closer to the root of the C drive than that, and the same goes for any other drive letter.
 
@@ -80,7 +80,7 @@ Now is time to download and install the list. There are two options for this.
 
 #### _Option 1 (primary method):_ 
 
-Install the list from the [**Wabbajack**](https://www.wabbajack.org/) launcher. Do this by opening [**Wabbajack**](https://www.wabbajack.org/), proceeding to "Browse Lists," selecting "Baldur's Gate 3" under the "Game" dropdown, and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing. You will then select the folder we created in section 2 to install the [**MO2**](https://www.modorganizer.org/) instance to via Wabbajack.
+Install the list from the [**Wabbajack**](https://www.wabbajack.org/) launcher. Do this by opening [**Wabbajack**](https://www.wabbajack.org/), proceeding to "Browse Lists," selecting "Baldur's Gate 3" under the "Game" dropdown, and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing. You will then select the folder we created in [Section 3: Creating a Difficulty, Immersion, Quality Folder](#section-3-creating-a-difficulty-immersion-quality-folder) to install the [**MO2**](https://www.modorganizer.org/) instance to via Wabbajack.
 
 #### Option 2 (secondary method): 
 
@@ -143,13 +143,13 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 
 ![Wiki_Banner_34.png](uploads/Banners/Wiki_Banner_34.png){width="1000" height="65"}
 
-# 📑 2: Updating Guide - Wabbajack
+# :bookmark_tabs: 2: Updating Guide - Wabbajack
 
 To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), follow the primary or secondary method again. Any mods that have not been changed, whether that be removal, addition, or modification, will not be redownloaded. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [**Wabbajack**](https://www.wabbajack.org/) again. After you update, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder.
 
 > [!important]
 >
-> Be sure to read any [[📖 Changelogs|04-Changelogs]] to ensure you follow all updating instructions needed for current playthroughs.
+> Be sure to read any [[:book: Changelogs|04-Changelogs]] to ensure you follow all updating instructions needed for current playthroughs.
 
 > [!warning]
 >
