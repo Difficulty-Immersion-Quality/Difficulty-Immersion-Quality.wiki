@@ -342,7 +342,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ## :inbox_tray: Vortex: Download & Installation - Step #4
 
-1. Click the orange **_Add collection_** button at the top of this page to begin the collection download.
+1. Click the orange **_Add collection_** button at the top of the [collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to begin the collection download.
 
    > [!note]
    >
@@ -518,7 +518,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
-![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp){width=165 height=165}
+![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp){width="165" height="165"}
 
 **THANKS AND HAVE FUN!**
 
