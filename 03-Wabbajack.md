@@ -34,7 +34,7 @@ title: "\U0001F7E3 Wabbajack"
 
 > [!caution]
 >
-> The 144.0 version of the Wabbajack isn't a perfect 1:1 of the collection, however, there's no game breaking issues and these inconsistencies will be resolved in the next release.
+> The 144.0 version of the Wabbajack isn't a perfect 1:1 of the collection, however, there's no game breaking issues and it's mostly just some missing cosmetic files. These inconsistencies will be resolved in the next release.
 
 ---
 
