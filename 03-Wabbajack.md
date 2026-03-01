@@ -28,9 +28,9 @@ title: "\U0001F7E3 Wabbajack"
 
 # :bookmark_tabs: 1: Installation Guide - Wabbajack
 
-> [!tip]
+> [!important]
 >
-> Thoroughly read this guide.
+> If you're looking to install DIQ via [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]], please see the other page. These are mutually exclusive installation methods.
 
 ---
 
