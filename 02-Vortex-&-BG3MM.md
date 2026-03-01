@@ -151,7 +151,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 >
 > Because there's a Linux version of Baldur's Gate 3 now, you must force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex) functionality.
 >
-> ![image-34.png](https://i.postimg.cc/bJjYcSj8/image-34.png)
+> ![Proton_Compatibility_Layer.png](uploads/Other/Proton_Compatibility_Layer.png){width="823" height="192"}
 
 > [!tip]
 >
@@ -176,14 +176,14 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 - You'll need to be able to view hidden files to easily access appdata folders etc.
   1. Search "hidden files" and select the following.\
      \
-     ![](https://i.postimg.cc/xdXmv642/Screenshot-2024-07-17-130344.png){width="415" height="272"}
+     ![Hidden_Files.png](uploads/Other/Hidden_Files.png){width="360" height="237"}
   2. **Enable "Show hidden and system files".**
 
      > [!tip]
      >
      > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
 
-     ![](https://i.postimg.cc/CKp071vx/Screenshot-2024-07-17-130415.png){width="790" height="150"}
+     ![Show_File_Extensions.png](uploads/Other/Show_File_Extensions.png){width="1004" height="192"}
 
 ---
 
