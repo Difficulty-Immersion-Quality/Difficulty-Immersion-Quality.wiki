@@ -32,6 +32,10 @@ title: "\U0001F7E3 Wabbajack"
 >
 > If you're looking to install DIQ via [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]], please see the other page. These are mutually exclusive installation methods.
 
+> [!caution]
+>
+> The 144.0 version of the Wabbajack isn't a perfect 1:1 of the collection, however, there's no game breaking issues and these inconsistencies will be resolved in the next release.
+
 ---
 
 ![Wiki_Banner_32.png](uploads/Banners/Wiki_Banner_32.png){width="1000" height="65"}
