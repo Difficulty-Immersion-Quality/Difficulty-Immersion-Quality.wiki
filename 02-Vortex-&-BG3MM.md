@@ -244,7 +244,11 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
 
    \
-   ![](https://i.postimg.cc/VLNQNzJm/image.png){width=559 height=102}![](https://i.postimg.cc/MpFWwv5C/image.png){width=552 height=187}![](https://i.postimg.cc/cChSbH65/image.png){width=546 height=182}
+   ![](https://i.postimg.cc/VLNQNzJm/image.png){width=559 height=102}
+   
+   ![](https://i.postimg.cc/MpFWwv5C/image.png){width=552 height=187}
+   
+   ![](https://i.postimg.cc/cChSbH65/image.png){width=546 height=182}
 
    > [!note]
    >
@@ -438,7 +442,9 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
     \
     (You may need to create the `Orders` folder yourself, or select **_Save As_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to create a load order file and generate the folder.)\
     \
-    ![](https://i.postimg.cc/5tjDpDQs/image-10.png){width=881 height=243}![](https://i.postimg.cc/sfGPLsH1/Screenshot-2024-07-30-215439.png){width=879 height=282}
+    ![](https://i.postimg.cc/5tjDpDQs/image-10.png){width=881 height=243}
+    
+    ![](https://i.postimg.cc/sfGPLsH1/Screenshot-2024-07-30-215439.png){width=879 height=282}
  4. Open or **_Refresh_** [BG3MM](https://github.com/LaughingLeader/BG3ModManager).\
     \
     ![](https://i.postimg.cc/nzw67dVR/image.png){width=924 height=36}
@@ -471,7 +477,11 @@ While [Script Extender](https://github.com/Norbyte/bg3se) based mods will genera
     ![](https://i.postimg.cc/N0CTwTjq/image.png){width=596 height=247}
 10. We want to be particular about how we launch the game, so you should copy my [BG3MM](https://github.com/LaughingLeader/BG3ModManager) settings from below (with the exception of my **_Game Data Path_** and **_Game Executable Path_**), and launch the game from there. While you can launch from [Steam](https://store.steampowered.com/about/) or the .exe files directly (not [Vortex](https://www.nexusmods.com/about/vortex)), this comes recommended for the average user; and I don't really trust the launcher settings for confirming that you are indeed using the DX11 API.\
     \
-    ![](https://i.postimg.cc/FHHgWXtv/Screenshot-2025-10-01-220052.png){width=382 height=147}![](https://i.postimg.cc/vBBJbN6V/Screenshot-2025-10-01-215227.png){width=793 height=604}![](https://i.postimg.cc/FRzH8GrS/image-2025-10-01-221220889.png){width=794 height=62}
+    ![](https://i.postimg.cc/FHHgWXtv/Screenshot-2025-10-01-220052.png){width=382 height=147}
+    
+    ![](https://i.postimg.cc/vBBJbN6V/Screenshot-2025-10-01-215227.png){width=793 height=604}
+    
+    ![](https://i.postimg.cc/FRzH8GrS/image-2025-10-01-221220889.png){width=794 height=62}
 
 ---
 
@@ -508,6 +518,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
+TODO
 ![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp)
 
 **THANKS AND HAVE FUN!**
@@ -856,7 +867,9 @@ No u
     >
     > If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them.
 
-    ![](https://i.postimg.cc/vZyvQj0g/data-1.png){width=525 height=774} ![](https://i.postimg.cc/258FWWRL/data-2.png){width=529 height=499}
+    ![](https://i.postimg.cc/vZyvQj0g/data-1.png){width=525 height=774} 
+    
+    ![](https://i.postimg.cc/258FWWRL/data-2.png){width=529 height=499}
  8. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data\Localization` and delete the:
     - Any non-vanilla files and folders not in the images below, assuming your install is in English.
 
