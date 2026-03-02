@@ -123,7 +123,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 > [!tip]
 >
-> Video: [How to Set and Adjust Virtual Memory In Windows 11 \[Guide\]](https://www.youtube.com/watch?v=xh91YywWaEo)
+> Video: [Should I Use Virtual Memory or Not](https://youtu.be/1QA0f31l9S8?si=FHh1hrvEwWE9_8YH)
 >
 > [Learn more about page files and virtual memory.](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file)
 
