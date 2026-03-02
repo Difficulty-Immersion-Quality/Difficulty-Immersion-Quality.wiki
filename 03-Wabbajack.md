@@ -118,7 +118,7 @@ In [**MO2**](https://www.modorganizer.org/), at the bottom of your list of mods 
 
 > [!note]
 >
-> Nothing of value is lost from this unless you're customising configs yourself in game, but given this is the initial installation there should be absolutely nothing of value in there.
+> Nothing of value is lost from this unless you're customising configs yourself in game, but given this is the initial installation there should be absolutely nothing of value in there. You can wipe the overwrite folder as much as you want, it might even be beneficial.
 
 ---
 
