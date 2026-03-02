@@ -104,13 +104,25 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 
 > [!important]
 >
-> This is to ensure that any future hotfixes that Larian pushes that often introduce new bugs or issues to the game are not automatically downloaded. Never launch the game via [**Steam**](https://store.steampowered.com/about), always launch the game via the [**Mod Organizer 2**](https://www.modorganizer.org/) program located in your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install. 
+> This is to ensure that any future hotfixes that Larian pushes that often introduce new bugs or issues to the game are not automatically downloaded. Never launch the game via [**Steam**](https://store.steampowered.com/about), always launch the game via the [**Mod Organizer 2**](https://www.modorganizer.org/) program located in your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install.
+
+---
+
+![Wiki_Banner_55.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_55.png){width="1000" height="65"}
+
+## Section 7: Clearing Your Overwrite
+
+In MO2, at the bottom of your list of mods you will see "Overwrite". Ensure this is cleared by right clicking it and selecting "Clear overwrite...", you will be prompted to recursively delete the contents, select "OK". 
+
+> [!note]
+>
+> Nothing of value is lost from this unless you're customising configs yourself in game, but given this is the initial installation there should be absolutely nothing of value in there.
 
 ---
 
 ![Wiki_Banner_47.png](uploads/Banners/Wiki_Banner_47.png){width="1000" height="65"}
 
-## Section 6: Launching the game via Mod Organizer 2 and selecting optional mods
+## Section 8: Launching the game via Mod Organizer 2 and selecting optional mods
 
 Congratulations! If you've reached this point, your installation is finished. The only thing left to do is select any optional mods you want and launch the game. Look for the ModOrganizer.exe inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it. If your install was successful, as of revision 137, your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) profile will list that there are 871 active mods. At the top right, you can use DX-11 or Vulkan, but DX-11 is recommended by [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s creator [Goonsack](https://www.nexusmods.com/profile/BaldursGoonsack). \
 \
@@ -134,7 +146,7 @@ Select any optional mod you want by clicking the empty checkmark box to the left
 
 ![Wiki_Banner_29.png](uploads/Banners/Wiki_Banner_29.png){width="1000" height="65"}
 
-## Section 7: In-Game Settings and Starting a Playthrough
+## Section 9: In-Game Settings and Starting a Playthrough
 
 [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) has a few in game settings that need adjusting. To start with, to ensure maximum compatibility with modded cosmetics, you absolutely MUST have "Animation Level of Detail" set to "High". Failure to do this will cause issues with modded heads and other cosmetics, such as hairs.\
 \
