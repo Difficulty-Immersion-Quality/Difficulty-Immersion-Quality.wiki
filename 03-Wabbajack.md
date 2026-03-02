@@ -112,9 +112,9 @@ Install the list from the _.wabbajack_ file hosted on the [**Discord**](https
 
 ## Section 7: Setting Up MO2 & Clearing Your Overwrite
 
-Look for the `ModOrganizer.exe` inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it.
+Look for the [**MO2**](https://www.modorganizer.org/) `ModOrganizer.exe` inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it.
 
-In MO2, at the bottom of your list of mods you will see "Overwrite". Ensure this is cleared by right clicking it and selecting "Clear overwrite...", you will be prompted to recursively delete the contents, select "OK".
+In [**MO2**](https://www.modorganizer.org/), at the bottom of your list of mods you will see "Overwrite". Ensure this is cleared by right clicking it and selecting "Clear overwrite...", you will be prompted to recursively delete the contents, select "OK".
 
 > [!note]
 >
@@ -126,7 +126,7 @@ In MO2, at the bottom of your list of mods you will see "Overwrite". Ensure this
 
 ## Section 8: Launching the game via Mod Organizer 2 and selecting optional mods
 
-Congratulations! If you've reached this point, your installation is finished. The only thing left to do is select any optional mods you want and launch the game. Look for the ModOrganizer.exe inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it.\
+The only thing left to do outside of the game is select any optional mods you want before launching the game.\
 \
 Select any optional mod you want by clicking the empty checkmark box to the left of the mod name. The [**Wabbajack**](https://www.wabbajack.org/) for Difficulty, Immersion, Quality contains EVERY [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addon collection prepackaged. Sort through them by typing in the following tags in the left pane of [**MO2**](https://www.modorganizer.org/) at the bottom that says "Filter."
 
