@@ -739,10 +739,6 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
 >
 > **Before** seeking assistance in the [Comments](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=comments) or [Discord](https://discord.gg/baldursgoonsacks) you should be viewing and following these guides.
 
-> [!warning]
->
-> 1.16+ of [Vortex](https://www.nexusmods.com/about/vortex) has been a bit problematic, it should be pretty decent with the release of 1.16.5, but if you experience issues with recursive or hung collection installs consider downgrading to 1.15.2 and [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install).
-
 ---
 
 ![Wiki_Banner_39.png](uploads/Banners/Wiki_Banner_39.png){width="1000" height="65"}
