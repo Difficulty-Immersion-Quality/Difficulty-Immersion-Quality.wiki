@@ -126,8 +126,16 @@ In [**MO2**](https://www.modorganizer.org/), at the bottom of your list of mods 
 
 ## Section 8: Launching the game via Mod Organizer 2 and selecting optional mods
 
-The only thing left to do outside of the game is select any optional mods you want before launching the game.\
-\
+The only thing left to do outside of the game is select any optional mods you want before launching the game.
+
+> [!warning]
+>
+> If you any of your game install and DIQ install on different drives you will need to swap the root builder from "link" to "copy".
+>
+> 1. Select root builder (the puzzle piece looking thing at the top of MO2)
+> 2. Change root builder from "link" to "copy"
+> 3. Close MO2 (If you skip this step, you will have to run the game twice to get your `modsettings.lsx` to properly load)
+
 Select any optional mod you want by clicking the empty checkmark box to the left of the mod name. The [**Wabbajack**](https://www.wabbajack.org/) for Difficulty, Immersion, Quality contains EVERY [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addon collection prepackaged. Sort through them by typing in the following tags in the left pane of [**MO2**](https://www.modorganizer.org/) at the bottom that says "Filter."
 
 > [!note]
