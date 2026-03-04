@@ -130,7 +130,7 @@ The only thing left to do outside of the game is select any optional mods you wa
 
 > [!warning]
 >
-> If you any of your game install and DIQ install on different drives you will need to swap the root builder from "link" to "copy".
+> If your game install and DIQ install are on different drives you will need to swap the root builder from "link" to "copy".
 >
 > 1. Select root builder (the puzzle piece looking thing at the top of MO2)
 > 2. Change root builder from "link" to "copy"
