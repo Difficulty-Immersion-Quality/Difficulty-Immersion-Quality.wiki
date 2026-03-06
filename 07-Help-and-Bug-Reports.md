@@ -16,20 +16,15 @@ title: ❗ Help and Bug Reports
 
 ## **Mandatory information for you to supply:**
 
-* If you did the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] or [[:purple_circle: Wabbajack|03-Wabbajack]] install
-* If you're using addon collections
-* The revision number(s) of the collection(s)
-* The patch and hotfix numbers for the game version you're on
-* Confirmation that you've run basic troubleshooting, looked at the [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]], don't have a dirty install, and use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495).
-* If your installation is customised with non-collection mods, provide an orderly and hyperlinked list of the mod pages
-
-## **Additional information that's good to supply:**
-
-* Is your collection customised in any way? If so, please explain adjustments you've made and hyperlink to the mod pages.
-* If you installed any optional mods did you read about them prior to installing them? List what optional mods you are using.
+* If you did the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] or [[:purple_circle: Wabbajack|03-Wabbajack]] installation
+* Confirmation that you've followed the installation guide and relevant troubleshooting guides for your installation method (list troubleshooting guides you followed)
+* If you're using addon collections and/or optional mods (please list)
+* The revision numbers for the collections or Wabbajack you're using
+* The patch and hotfix numbers for the game version you're on ([here's a good reference](https://bg3.wiki/wiki/Patch_Notes), don't just say "latest")
+* Viewed the [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]] page
+* Is your collection customised in any way? If so, please list adjustments you've made and hyperlink to the mod pages
 * Have you updated mid-playthrough at any point? If so, how many times and which revisions?
 * If you've updated mid-playthrough have updating instructions been followed, including instructions on changelogs?
-* Have you gone through the troubleshooting guides on the collection page? If so, what troubleshooting guides have you followed specifically?
 
 ## **If your issues are related to crashes and/or performance issues:**
 
@@ -37,7 +32,7 @@ title: ❗ Help and Bug Reports
 * Software you run alongside the game, especially overlays
 * Is your page file (virtual memory) on the same drive as your operating system?
 
-### **If relevant (in cases of crashing typically) please provide or be willing and able to provide files such as:**
+## **If relevant (in cases of crashing typically) please be able to provide files such as:**
 
 * Your save game found in `C:\Users\(User)\AppData\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` or by putting `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` into the File Explorer address bar. Then compress the relevant folder (**NOT** just the `.lsv`) into a _.zip_ for upload.
 * _CrashDump - (Date/Time).dmp_ files from `Steam\steamapps\common\Baldurs Gate 3\bin` so they can be analyzed in cases of crashing.
