@@ -20,9 +20,7 @@ title: ❗ Help and Bug Reports
 * If you're using addon collections
 * The revision number(s) of the collection(s)
 * The patch and hotfix numbers for the game version you're on
-* Confirmation that you've run basic troubleshooting, looked at the [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]], don't have a dirty install, and use the \[Auto-Clean-Cache Script for Baldur's Gate 3\](https://www.nexusmods.com/baldursgate3/mods/14495 "Auto-Clean-Cache Script for Baldur's Gate 3
-
-  (https://www.nexusmods.com/baldursgate3/mods/14495)")
+* Confirmation that you've run basic troubleshooting, looked at the [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]], don't have a dirty install, and use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495).
 * If your installation is customised with non-collection mods, provide an orderly and hyperlinked list of the mod pages
 
 ## **Additional information that's good to supply:**
@@ -44,6 +42,4 @@ title: ❗ Help and Bug Reports
 * Your save game found in `C:\Users\(User)\AppData\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` or by putting `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` into the File Explorer address bar. Then compress the relevant folder (**NOT** just the `.lsv`) into a _.zip_ for upload.
 * _CrashDump - (Date/Time).dmp_ files from `Steam\steamapps\common\Baldurs Gate 3\bin` so they can be analyzed in cases of crashing.
 * _Network_ and _Gold .log_ files can sometimes be a decent indicator but are very often useless to my eyes, they are also found in `Steam\steamapps\common\Baldurs Gate 3\bin`.
-* \[Script Extender\](https://github.com/Norbyte/bg3se "Script Extender
-
-  (https://github.com/Norbyte/bg3se)") logging is not on by default it can be used intentionally for complex issues as needed, this is due to the file size of the logs being very large and I will advise if it's necessary.
+* [Script Extender](https://github.com/Norbyte/bg3se) logging is not on by default it can be used intentionally for complex issues as needed, this is due to the file size of the logs being very large and I will advise if it's necessary.
