@@ -63,7 +63,7 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 [Discord](https://discord.gg/baldursgoonsacks)
 
-> The best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
+> **The best place to talk to me, report bugs, ask questions, etc. I will respond to **[**Comments**](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments)**, but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.**
 </th>
 <th>
 
@@ -75,6 +75,26 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 [Wabbajack: Load Order](https://loadorderlibrary.com/lists/difficulty-immersion-quality)
 </th>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>                                                                                                                                        </th>
+<th>
+
+> * If you're in Australia or the UK you need to have a verified adult account to access the server
+> * If you're using an IOS device you must enable adult servers for your account via the desktop version of Discord.
+
+                                                                                                  
+</th>
+<th>
+
+> Donations are in AUD and can be done by guest accounts.
+
+                                                                                                                                                                               
+</th>
+<th>                                                                           </th>
 </tr>
 </table>
 
