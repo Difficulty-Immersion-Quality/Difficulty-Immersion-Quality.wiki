@@ -1,7 +1,7 @@
 ---
 title: ❗ Help and Bug Reports
 ---
-# **This is only for big @DIQ gamers!**
+# **This is only for big DIQ gamers!**
 
 > * No support will be offered for pirated copies of the game
 > * No support will be offered if you're using a 3rd party script to download mods
