@@ -10,14 +10,14 @@ title: ❗ Help and Bug Reports
 ### Before seeking assistance in [comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments), [bug reports](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), ⁠:exclamation: [bg3-troubleshooting ](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840)or ⁠:beetle: [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657) threads please make sure you understand the following:
 
 * You have a system that meets every requirement and followed the wiki up to this point
-* Your issue hasn't been reported in an obvious enough fashion with another thread or [bug report](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), or in **⁠**📣 [diq-announcements](https://ptb.discord.com/channels/1174823496086470716/1278813786320535603) or ⁠📣 [gooning-in-progress](https://ptb.discord.com/channels/1174823496086470716/1378016756114784307); assuming you're in the [Discord](https://discord.gg/baldursgoonsacks) server.
+* Your issue hasn't been reported in an obvious enough fashion with another thread or [bug report](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), or in **⁠**:mega: [diq-announcements](https://ptb.discord.com/channels/1174823496086470716/1278813786320535603) or ⁠:mega: [gooning-in-progress](https://ptb.discord.com/channels/1174823496086470716/1378016756114784307); assuming you're in the [Discord](https://discord.gg/baldursgoonsacks) server.
 
 > I try to keep thread titles with decent SEO. E.g. search Lyrthindor and you'll find details of vanilla bugs.
 
 ## **Mandatory information for you to supply:**
 
 * If you did the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] or [[:purple_circle: Wabbajack|03-Wabbajack]] installation
-* Confirmation that you've followed the installation guide and relevant troubleshooting guides for your installation method (list troubleshooting guides you followed)
+* Confirmation that you've followed the installation guide and relevant troubleshooting guides for your installation method, list the troubleshooting guides you followed (found on the page for your installation method)
 * If you're using addon collections and/or optional mods (please list)
 * The revision numbers for the collections or Wabbajack you're using
 * The patch and hotfix numbers for the game version you're on ([here's a good reference](https://bg3.wiki/wiki/Patch_Notes), don't just say "latest")
