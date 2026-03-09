@@ -284,57 +284,60 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ## :bulb: Vortex: Setup - Step #3
 
-1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
-   \
-   ![](https://i.postimg.cc/nL1GD6zZ/image.png){width="856" height="214"}
-2. **DO NOT** install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex), **_Uninstall_** it if need be and do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex) touching the load order and the application runs much faster without it overall.
+ 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
+    \
+    ![](https://i.postimg.cc/nL1GD6zZ/image.png){width="856" height="214"}
+ 2. **DO NOT** install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex), **_Uninstall_** it if need be and do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex) touching the load order and the application runs much faster without it overall.
 
-   ![](https://i.postimg.cc/DyqFLgq5/image.png){width="707" height="399"}
+    ![](https://i.postimg.cc/DyqFLgq5/image.png){width="707" height="399"}
 
-   > [!caution]
-   >
-   > If you needed to uninstall the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please restart [Vortex](https://www.nexusmods.com/about/vortex) before continuing with the installation.
+    > [!caution]
+    >
+    > If you needed to uninstall the [LSLib/Divine Tool](https://github.com/Norbyte/lslib) please restart [Vortex](https://www.nexusmods.com/about/vortex) before continuing with the installation.
 
-   > [!important]
-   >
-   > You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex), just don't get tricked into installing it.
-3. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Download_** set the **_Downloads_** folder outside of the game files. Default path is fine, below is where I have mine located.
+    > [!important]
+    >
+    > You will get prompted to install it every time you open [Vortex](https://www.nexusmods.com/about/vortex), just don't get tricked into installing it.
+ 3. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Download_** set the **_Downloads_** folder outside of the game files. Default path is fine, below is where I have mine located.
 
-   ![](https://i.postimg.cc/SxgKYdh3/image.png){width="547" height="95"}
+    ![](https://i.postimg.cc/SxgKYdh3/image.png){width="547" height="95"}
 
-   > [!caution]
-   >
-   > If you're setting up a custom location it's important to not put them inside any of the game's folders, or any protected folders as it may cause issues.
+    > [!caution]
+    >
+    > If you're setting up a custom location it's important to not put them inside any of the game's folders, or any protected folders as it may cause issues.
 
-   > [!tip]
-   >
-   > [Learn more about protected folders.](https://learn.microsoft.com/en-us/defender-endpoint/controlled-folders)
-4. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** set the **_Mod Staging Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
-   \
-   ![](https://i.postimg.cc/4dLnC18p/image.png){width="597" height="100"}
-5. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
+    > [!tip]
+    >
+    > [Learn more about protected folders.](https://learn.microsoft.com/en-us/defender-endpoint/controlled-folders)
+ 4. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** set the **_Mod Staging Folder_** outside of the game files. Default path is fine, below is where I have mine located.\
+    \
+    ![](https://i.postimg.cc/4dLnC18p/image.png){width="597" height="100"}
+ 5. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
-   > [!important]
-   >
-   > **_Hardlink Deployment_** is the default, however **_Symlink Deployment_** is used when the Vortex staging folder is on a different storage device to the game's folders (including both the appdata folder and the game install). **_Symlink Deployment_** will also save you storage space, and is what I choose to use.
+    > [!important]
+    >
+    > **_Hardlink Deployment_** is the default, however **_Symlink Deployment_** is used as the default when the Vortex staging folder is on a different storage device to the game's folders (including both the appdata folder and the game install). **_Symlink Deployment_** will also save you storage space and is what I choose to use; it's just better period.
 
-   ![](https://i.postimg.cc/sXZbyjmK/image.png){width="389" height="131"}
+    > [!caution]
+    >
+    > Other deployment methods from the above are not worth considering.
+ 6. ![](https://i.postimg.cc/sXZbyjmK/image.png){width="389" height="131"}
 
-   > [!warning]
-   >
-   > Always **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior to changing **_Deployment Methods_**. Otherwise mods already deployed to the game's folders could fail to be managed by [Vortex](https://www.nexusmods.com/about/vortex), and you will have to remove them manually just as you may have done towards the beginning of this guide.
-6. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
-   \
-   ![](https://i.postimg.cc/brhNbFF0/image.png){width="481" height="87"}
-7. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
-   \
-   ![](https://i.postimg.cc/G28n2JLF/image.png){width="440" height="79"}
-8. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
-   \
-   ![](https://i.postimg.cc/wTbYYGcW/image.png){width="313" height="138"}
-9. **Restart your PC for changes to take affect.**\
-   \
-   ![](https://i.postimg.cc/3JWJGptc/image.png){width="145" height="31"}
+    > [!warning]
+    >
+    > Always **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior to changing **_Deployment Methods_**. Otherwise mods already deployed to the game's folders could fail to be managed by [Vortex](https://www.nexusmods.com/about/vortex), and you will have to remove them manually just as you may have done towards the beginning of this guide.
+ 7. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
+    \
+    ![](https://i.postimg.cc/brhNbFF0/image.png){width="481" height="87"}
+ 8. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
+    \
+    ![](https://i.postimg.cc/G28n2JLF/image.png){width="440" height="79"}
+ 9. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
+    \
+    ![](https://i.postimg.cc/wTbYYGcW/image.png){width="313" height="138"}
+10. **Restart your PC for changes to take affect.**\
+    \
+    ![](https://i.postimg.cc/3JWJGptc/image.png){width="145" height="31"}
 
 ---
 
