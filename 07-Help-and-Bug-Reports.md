@@ -16,8 +16,8 @@ title: ❗ Help and Bug Reports
 
 ## **Mandatory information for you to supply:**
 
-* If you did the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] or [[:purple_circle: Wabbajack|03-Wabbajack]] installation
-* Confirmation that you've followed the installation guide and relevant troubleshooting guides for your installation method, list the troubleshooting guides you followed (found on the page for your installation method)
+* If you did the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] or [[:purple_circle: Wabbajack|03-Wabbajack]] installation, with confirmation that the installation guide was followed
+* List troubleshooting guides you followed, found on the page for your installation method [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] or [[:purple_circle: Wabbajack|03-Wabbajack]]
 * If you're using addon collections and/or optional mods (please list)
 * The revision numbers for the collections or Wabbajack you're using
 * The patch and hotfix numbers for the game version you're on ([here's a good reference](https://bg3.wiki/wiki/Patch_Notes), don't just say "latest")
