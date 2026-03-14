@@ -847,7 +847,7 @@ No u
     - `NativeMods` folder
     - `SDL2.dll`
     - `Dwrite.dll`
-    - `bind2w64.dll`
+    - `bink2w64.dll`
     - `bink2w64_original.dll`
     - `ScriptExtenderSettings.json`
     - `ScriptExtenderUpdaterConfig.json`
