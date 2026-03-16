@@ -199,7 +199,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
    > [!warning]
    >
-   > If in doubt, follow [Cleaning Out Your BG3 Game Install, Appdata and Caches](#-cleaning-out-your-bg3-game-install-appdata-and-caches) prior to continuing with the installation.
+   > If in doubt, follow [Cleaning Out Your BG3 Game Install, Appdata and Caches](#zap-cleaning-out-your-bg3-game-install-appdata-and-caches) prior to continuing with the installation.
 2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
 
    > [!tip]
