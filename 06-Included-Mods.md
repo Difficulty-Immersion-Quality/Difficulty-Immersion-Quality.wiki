@@ -133,7 +133,8 @@ These overwrite the vanilla makeup options for Tav only! Icons will remain vanil
 
 ### Gith Spots
 
-* [A Gith Can Change Their Spots](https://www.nexusmods.com/baldursgate3/mods/13134) In the middle of the Tattoo Style section Githyanki characters can select different spots to those on their head preset. Keep in mind that this does not alter the texture of the head, ridges and bumps will still be present but match the colour of your skin.
+* [A Gith Can Change Their Spots](https://www.nexusmods.com/baldursgate3/mods/13134) \
+  In the middle of the Tattoo Style section Githyanki characters can select different spots to those on their head preset. Keep in mind that this does not alter the texture of the head, ridges and bumps will still be present but match the colour of your skin.
 
   > [!note]
   >
@@ -207,7 +208,8 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ## :family_mmbb: Multiplayer
 
-* [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353) For multiplayer, you really don't need this at all unless a text chat box in multiplayer sounds good. Safe to add/remove mid-playthrough.
+* [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353) \
+  For multiplayer, you really don't need this at all unless a text chat box in multiplayer sounds good. Safe to add/remove mid-playthrough.
 
 ---
 
@@ -314,9 +316,11 @@ Image
 
 #### Difficulty through immersive restrictions:
 
-* [Scroll Casting Revised](https://www.nexusmods.com/baldursgate3/mods/10027) \*If the spell is of a higher level than you can normally cast, you must make an ability check using your spellcasting ability to determine whether you cast it successfully. \*\
+* [Scroll Casting Revised](https://www.nexusmods.com/baldursgate3/mods/10027) \
+  \*If the spell is of a higher level than you can normally cast, you must make an ability check using your spellcasting ability to determine whether you cast it successfully. \*\
   Has [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) support, by default with collection configuration files all casting out of combat will succeed.
-* [Heavy Armor Impedes Movement (RAW)](https://www.nexusmods.com/baldursgate3/mods/10540) Wearing Heavy Armor with low Str. (lower than 13 or 15 depending on armor type) will reduce your movement speed by 3m. As it is in 5e rules.
+* [Heavy Armor Impedes Movement (RAW)](https://www.nexusmods.com/baldursgate3/mods/10540) \
+  Wearing Heavy Armor with low Str. (lower than 13 or 15 depending on armor type) will reduce your movement speed by 3m. As it is in 5e rules.
 * [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) _5R 2024_.\
   GWM changes from this mod are entirely overwritten.
 * [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376) Characters must succeed Acrobatics checks on jumps and falls or become Unbalanced, when taking fall damage do an additional check to prevent getting knocked down, Rogues and Monks receive some improvements to their mobility abilities. \
@@ -328,14 +332,18 @@ Image
 
 * [Goon's Condition and Surface Overhaul](https://www.nexusmods.com/baldursgate3/mods/17320)
 * [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712) _Common Effects_ & _Nerfs (Resonance Stone)_.
-* [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) _SE_. Let the stupid ass AI take control of your army of assorted animals! If you want of course.
-* [Critical Miss Has Consequences](https://www.nexusmods.com/baldursgate3/mods/1883) For the enemies too! Whenever a character is attacked with a Critical Miss they can take a free Attack of Opportunity against the attacker. Includes some support for ranged Attacks of Opportunity.
+* [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922) _SE_. \
+  Let the stupid ass AI take control of your army of assorted animals! If you want of course.
+* [Critical Miss Has Consequences](https://www.nexusmods.com/baldursgate3/mods/1883) \
+  For the enemies too! Whenever a character is attacked with a Critical Miss they can take a free Attack of Opportunity against the attacker. Includes some support for ranged Attacks of Opportunity.
 * [Critical Miss Has Consequences FIXED](https://www.nexusmods.com/baldursgate3/mods/6050)
-* [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646) IMMERSION! Sometimes you block instead of dodging!
-* [Initiative Variants](https://www.nexusmods.com/baldursgate3/mods/1247) _MCM - A_. Configured to be a d6 instead of the vanilla d4.\
-  **Note:** Player accessible initiative bonuses have been nerfed some, initiative in DIQ hits a sweet spot between the randomness of tabletop and predictability of the base game.
-* [Sensible Ambushing - Stealth Combat Overhaul](https://www.nexusmods.com/baldursgate3/mods/13114) Big willie mod, makes stealth not suck.
-* [PPMeter damage meter and combat statistics](https://www.nexusmods.com/baldursgate3/mods/14722) For the super nerds who want to parse.
+* [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646) \
+  IMMERSION! Sometimes you block instead of dodging!
+* [Initiative Variants](https://www.nexusmods.com/baldursgate3/mods/1247) _MCM - A_.
+* [Sensible Ambushing - Stealth Combat Overhaul](https://www.nexusmods.com/baldursgate3/mods/13114) \
+  Big willie mod, makes stealth not suck.
+* [PPMeter damage meter and combat statistics](https://www.nexusmods.com/baldursgate3/mods/14722) \
+  For the super nerds who want to parse.
 * [Auto Toggle Dual Wield](https://www.nexusmods.com/baldursgate3/mods/20726)
 
 ---
