@@ -38,17 +38,6 @@ title: "\U0001F4D6 Changelogs"
 * I expect issues with updating mid playthrough from Revision 142 to Revision 143 to not be a problem with this revision. [Relevant thread here](https://ptb.discord.com/channels/1174823496086470716/1473428017614159985).
 * Fixed many many bugs, all the ones that cropped up and then some.
 
-**❓ Revision 143 Issues that are fixed with Revision 144**
-
-- The latest unnamed hotfix works with the collection, no need for downgrading or anything.
-- If you're missing spells normally unlocked for class progressions and update [Spell List Customization Framework](https://www.nexusmods.com/baldursgate3/mods/21017) to 1.0.0.1.
-- Update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) *DIQ Misc Patches* to 1.4.3.3, and **add** DIQ Misc Patches - Overrides (loaded after DIQ Misc Patches) otherwise Honour Ruleset will not work properly. (But don't stress, the fix is 95% retroactive if updating mid-playthrough.)
-- Crashes in scenes with Gale, including the entire epilogue can be fixed by removing the [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705?tab=bugs) *Physics Gale Piercing* file.
-- If you don't use [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), then import the zip from [https://mod.io/g/baldursgate3/m/elledwyn-hairstyles1#description](https://mod.io/g/baldursgate3/m/elledwyn-hairstyles1#description "https://mod.io/g/baldursgate3/m/elledwyn-hairstyles1#description") into Vortex otherwise Kagha will be bald lmao. (She lowkey looks pretty cool bald ngl.)
-- Bald/naked/armour as useless helmets - Update [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834). You'll need to enter the mirror, level up, respec etc. for portraits to update.\
-  Additional related fixes include removing [Trade with Withers Addon - Containers](https://www.nexusmods.com/baldursgate3/mods/9397) files and getting all the latest from [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095).
-- Order Domain Cleric combat input delay and crashes: Update [5e Cleric Subclasses Combined](https://www.nexusmods.com/baldursgate3/mods/16007) to 1.6.2.0+.
-
 ---
 
 **Moved and removed: 📬**
@@ -101,6 +90,7 @@ title: "\U0001F4D6 Changelogs"
   There's a Hope visual overhaul included that I like.
 * [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705) _Physics Gale Piercing_.\
   This one was causing crashes.
+* [Barcus Wroot Edit - The Unfortunate Gnome's New Threads](https://www.nexusmods.com/baldursgate3/mods/17665) _Barcus Wroot - TUG New Threads - Darker Brown_.
 
 **Character customisation:👗**
 
@@ -287,15 +277,6 @@ title: "\U0001F4D6 Changelogs"
 * Update DIQ Misc Patches after updating to this revision, otherwise Honour Ruleset will not work properly. (But don't stress, the fix is 95% retroactive if updating mid-playthrough.)
 * If you don't use [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), then import the zip from [https://mod.io/g/baldursgate3/m/elledwyn-hairstyles1#description](https://mod.io/g/baldursgate3/m/elledwyn-hairstyles1#description "https://mod.io/g/baldursgate3/m/elledwyn-hairstyles1#description") into Vortex otherwise Kagha will be bald lmao. (She lowkey looks pretty cool bald ngl.)
 * Good luck and have fun, this should be a pretty damn stable update overall. Much time went into it, I went through a more anal process than usual even.
-
-**❓ Revision 142 Issues that are fixed with Revision 143**
-
-- Combat input delay and crashes: Fey Wanderer Ranger from [5e Ranger Subclasses Combined](https://www.nexusmods.com/baldursgate3/mods/15037).
-- [Wyll's Act 3 Romance Tweaks](https://www.nexusmods.com/baldursgate3/mods/11442) is under optional mods for some reason? It's intended as main list so grab it if you care; not a big deal.
-- If you can't use Injury Kits (missing cast animation) from [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) try splitting the kits from the stack and updating the mod.
-- Whoopsy, that mod most people were scared of was mistakenly in the main list instead of optional. [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884) can be disabled by adding its optional file *Sandi's Waypoint Only Fast Travel - Remover*.\
-  "Uninstaller. Important: After removing the mod, load this mod to cleanup to restore fast travel and fleeing with the flee button."\
-  Or just play in a sandbox without pocket dimension camps and teleportation. (sigma)
 
 ---
 
@@ -721,11 +702,6 @@ title: "\U0001F4D6 Changelogs"
 * No more inconsistent loading screen crashes.
 * Changes from Revision 141-142 are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 
-**❓ Revision 141 Issues that are fixed with Revision 142**
-
-- Crashing on launch or load? Disable/remove [The Archmage Patron - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/20162).
-- [Vivid Landscapes - All in One](https://www.nexusmods.com/baldursgate3/mods/20021) *Vivid Landscapes AiO - Loose Files - 4k* & *Vivid Landscapes - Rough Sea 4k* were in the main list instead of optional, disable them if your hardware cannot handle it.
-
 ---
 
 **Moved and removed: 📦**
@@ -907,11 +883,6 @@ title: "\U0001F4D6 Changelogs"
 * Issues with slow installations should be resolved.
 * So turns out that the vanilla game actually handled items no longer being present when you removed mods and that is was a Script Extender bug that prevented normal procedure from taking place, resulting in games crashing etc. So from now on [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) is going to be required a hell of a lot less, as this SE bug has been resolved at some point not too long ago. \
   TLDR; removing most mod from existing game don't crash game computer healthy good.
-
-**❓ Revision 140 Issues that are fixed with Revision 141**
-
-- The latest game version works fine, you can ignore the mismatch Vortex presents.
-- There's some issues on the back end that I ought to be able to resolve, just slowdown with the installation and such. Still works fine for most folk, but things aren't as fast as they should be.
 
 ---
 
@@ -1182,13 +1153,13 @@ Other:
 * Let me know in the replies if you prefer this changelog formatting with the drop downs or not.
 * Changes from Revision 139 and Revision 140 are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 
-**❓ Revision 139 Issues that are fixed with Revision 140**
+**:question:Revision 139 Issues that are fixed with Revision 140**
 
-- Cosmetic items showing in vendors and with stats? Utility spells not in the container? Other overwrites not present?\
-  ->Just update **every mod that I have authored** in [Vortex](https://www.nexusmods.com/about/vortex/) so they definitely have the correct packing priority, fresh install of my multitool borked me.
-- Shadow Blade has concentration and only lasts for 10 turns when it shouldn't.\
-  -> Update [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) *Level 2* in [Vortex](https://www.nexusmods.com/about/vortex/).
-- [Companion And NPC Face Texture Tweaks](https://www.nexusmods.com/baldursgate3/mods/36) broke for some reason, probably related to my new OS and transferring of files; I'll look at having a properly clean [Vortex](https://www.nexusmods.com/about/vortex/) environment for Revision 140; I tried troubleshooting it but it's simply not included for 139. If you want to add it (loose files version), delete the Human folder from `Generated\Public\Shared\Assets\Characters\_Models` in its staging folder, and set it to load BEFORE all the conflicts in the [Vortex](https://www.nexusmods.com/about/vortex/) rules.
+* Cosmetic items showing in vendors and with stats? Utility spells not in the container? Other overwrites not present?\
+  -\>Just update **every mod that I have authored** in [Vortex](https://www.nexusmods.com/about/vortex/) so they definitely have the correct packing priority, fresh install of my multitool borked me.
+* Shadow Blade has concentration and only lasts for 10 turns when it shouldn't.\
+  -\> Update [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) _Level 2_ in [Vortex](https://www.nexusmods.com/about/vortex/).
+* [Companion And NPC Face Texture Tweaks](https://www.nexusmods.com/baldursgate3/mods/36) broke for some reason, probably related to my new OS and transferring of files; I'll look at having a properly clean [Vortex](https://www.nexusmods.com/about/vortex/) environment for Revision 140; I tried troubleshooting it but it's simply not included for 139. If you want to add it (loose files version), delete the Human folder from `Generated\Public\Shared\Assets\Characters\_Models` in its staging folder, and set it to load BEFORE all the conflicts in the [Vortex](https://www.nexusmods.com/about/vortex/) rules.
 
 ---
 
@@ -1325,23 +1296,23 @@ Other:
 * The changes in this changelog are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 * Massively appreciate the continued support on my [Ko-fi](https://ko-fi.com/baldursgoonsack)! Help me reach that monthly goal maybe uwu.
 
-**❓ Revision 138 Issues that are fixed with Revision 139**
+**❓Revision 138 Issues that are fixed with Revision 139**
 
-- Wyll crashes the game when recruited and/or doesn't react to initiating dialogue, and Astarion pseudo-soft locks it from generic interaction (I made some oopsies.)\
-  -> Update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Dialogue Patches` & `DIQ Misc Patches` in [Vortex](https://www.nexusmods.com/about/vortex/).
-- You can also update [5e Oath of the Watchers - Paladin Subclass Lv20 Expansion (PATCH 8) ENG\_KOR](https://www.nexusmods.com/baldursgate3/mods/18306) to fix tooltip text and [Circle of Witchcraft - A Druid subclass](https://www.nexusmods.com/baldursgate3/mods/18772) to fix a progression conflict and Lightning Charges.
-- Shields aren't held correctly, and clip through the arm in the idle pose when wielding a rapier, dagger or shortsword in your main hand.\
-  -> Update [Goon's Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) `Goon's Gear and Throwing Overhaul` in [Vortex](https://www.nexusmods.com/about/vortex/).
-- First Vampire Warlock Drain Life, and Warlock variants of Sorcerer's Create Spell Slot both don't actually require or use spell slots.\
-  -> Update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches` in [Vortex](https://www.nexusmods.com/about/vortex/).\
-  -> Update [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834) in [Vortex](https://www.nexusmods.com/about/vortex/).
-- Only heavy weapons working with Great Weapon Master?\
-  -> Update [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - 5R 2024` in [Vortex](https://www.nexusmods.com/about/vortex/).
-- The `KavT_Normie_ELF_Softer` mod file from [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) will display as "redundant" in [Vortex](https://www.nexusmods.com/about/vortex/). It was supposed to be set to "replicate", with the 2 male body files removed and loaded after both KAVT [Ripped Physique - Body Retextures](https://www.nexusmods.com/baldursgate3/mods/13223) files. It's really not a big deal, your female player characters are just going to be a bit more jacked than I intended until 139. \
+* Wyll crashes the game when recruited and/or doesn't react to initiating dialogue, and Astarion pseudo-soft locks it from generic interaction (I made some oopsies.)\
+  -\> Update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Dialogue Patches` & `DIQ Misc Patches` in [Vortex](https://www.nexusmods.com/about/vortex/).
+* You can also update [5e Oath of the Watchers - Paladin Subclass Lv20 Expansion (PATCH 8) ENG_KOR](https://www.nexusmods.com/baldursgate3/mods/18306) to fix tooltip text and [Circle of Witchcraft - A Druid subclass](https://www.nexusmods.com/baldursgate3/mods/18772) to fix a progression conflict and Lightning Charges.
+* Shields aren't held correctly, and clip through the arm in the idle pose when wielding a rapier, dagger or shortsword in your main hand.\
+  -\> Update [Goon's Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) `Goon's Gear and Throwing Overhaul` in [Vortex](https://www.nexusmods.com/about/vortex/).
+* First Vampire Warlock Drain Life, and Warlock variants of Sorcerer's Create Spell Slot both don't actually require or use spell slots.\
+  -\> Update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches` in [Vortex](https://www.nexusmods.com/about/vortex/).\
+  -\> Update [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834) in [Vortex](https://www.nexusmods.com/about/vortex/).
+* Only heavy weapons working with Great Weapon Master?\
+  -\> Update [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - 5R 2024` in [Vortex](https://www.nexusmods.com/about/vortex/).
+* The `KavT_Normie_ELF_Softer` mod file from [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) will display as "redundant" in [Vortex](https://www.nexusmods.com/about/vortex/). It was supposed to be set to "replicate", with the 2 male body files removed and loaded after both KAVT [Ripped Physique - Body Retextures](https://www.nexusmods.com/baldursgate3/mods/13223) files. It's really not a big deal, your female player characters are just going to be a bit more jacked than I intended until 139. \
   \
   If you just HAVE to fix it for your female custom character, adjust the rules for overwrites to be as follows. \
   **Note:** You won't see `Ripped Body - AIO Hairy (VT)` unless you specifically installed that optional mod.\
-  &#x20;![](https://i.postimg.cc/j56pj6mj/Screenshot-2025-10-11-230409.png)![](https://i.postimg.cc/FFpt5ZjF/Screenshot-2025-10-11-230430.png)
+  ![](https://i.postimg.cc/j56pj6mj/Screenshot-2025-10-11-230409.png)![](https://i.postimg.cc/FFpt5ZjF/Screenshot-2025-10-11-230430.png)
 
 ---
 
@@ -1679,8 +1650,15 @@ Other:
 ---
 
 * Support for [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) and [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf) is being dropped, select mods will be included in the main collection.
+* ❗️Mid-playthrough updating will be pretty tedious if you were using [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) and/or [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf), you'll basically want to use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on every single mod from those collections, and I make no guarantee it will just work no problem.
+* A long standing issue with the House of Grief going hostile upon entry should be resolved. \
+  [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) had an improper overwrite of a minor character's stat entry leading them to turn up dead, this messed with things and was easily patched. If the issue persists after having visited lower city for the first time on Revision 138, please report it here in [Discord](https://discord.com/invite/baldursgoonsacks) -\> [Sharran Cloister is automatically hostile - House of Grief](https://ptb.discord.com/channels/1174823496086470716/1322592638947557510).
+* I spent many hours going over dialogue mods with a fine tooth comb, everything should be compatible and very functional. [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) is gone, but so too is the headache that came with including it, as it touched many files, many many files.
+* Configs were also gone over with a fine tooth comb, a number of changes were made; you can view them on the [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) changelog.
+* [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is now included in the load order, and does not require manual handling.
+* [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) replacing [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) was delayed, intended now for Revision 139. As always, you can see a decent enough outline of what's planned on the [DIQ Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1).
 
-**❓ Why drop support for those 2 addon packs?**
+**:question:Why drop support for those 2 addon packs?**
 
 * When it comes to bugs and troubleshooting I have to rule out whether or not people use those as a variable each time, overall this complicates every process of elimination
 * A number of bug reports are directly related to these mods, they tend to have more bugs and worse localisation
@@ -1691,28 +1669,28 @@ Other:
 * I have limited time, and have spent an absurd amount of it on DIQ, this would give me time back
 * The userbase in the Discord will be playing a much similar game, instead of getting build recommendations for mods they don't have installed etc. causing a fractured social experience instead of everyone just playing DIQ as intended
 * It's harder to gauge where difficulty should be for the list, when 50% of the userbase has a bunch of unintended OP crap, it robs me of good feedback
-* People can just add a class mod or whatever and come to ⁠❗ **_bg3-modified-list-help_** because it's generally not rocket science to add them, with few exceptions
+* People can just add a class mod or whatever and come to ⁠:exclamation:**_bg3-modified-list-help_** because it's generally not rocket science to add them, with few exceptions
 * Realistically the addon packs were a recycling bin for crap I no longer wanted, then just became a dumping ground for things others may find cool that didn't seem like they would set the list on fire; I have no passion for them at all.
-* ❗️ Mid-playthrough updating will be pretty tedious if you were using [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) and/or [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf), you'll basically want to use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on every single mod from those collections, and I make no guarantee it will just work no problem.
-* A long standing issue with the House of Grief going hostile upon entry should be resolved. \
-  [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) had an improper overwrite of a minor character's stat entry leading them to turn up dead, this messed with things and was easily patched. If the issue persists after having visited lower city for the first time on Revision 138, please report it here in [Discord](https://discord.com/invite/baldursgoonsacks) -\> [Sharran Cloister is automatically hostile - House of Grief](https://ptb.discord.com/channels/1174823496086470716/1322592638947557510).
-* I spent many hours going over dialogue mods with a fine tooth comb, everything should be compatible and very functional. [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) is gone, but so too is the headache that came with including it, as it touched many files, many many files.
-* Configs were also gone over with a fine tooth comb, a number of changes were made; you can view them on the [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) changelog.
-* [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is now included in the load order, and does not require manual handling.
-* [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) replacing [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) was delayed, intended now for Revision 139. As always, you can see a decent enough outline of what's planned on the [DIQ Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1).
 
-**❓ Revision 137 Issues that are fixed with Revision 138**
+g
 
-- If you've updated to Patch #8/Hotfix #34 you can probably just update the following mods in [Vortex](https://www.nexusmods.com/about/vortex/) (or MO2 is using the Wabbajack) and be fine.\
-  ❓ Hit ***Check for Updates***, let it do its thing, click the orange cloud icons to update the mods (the specific ones below, not everything), ignore dependency warning (you won't break the list), deploy mods, W![](https://i.postimg.cc/9fmcXJ1C/image-33.png)
-- If you have any issues related to [Script Extender](https://github.com/Norbyte/bg3se) please view ***3: Troubleshooting Guides***⚡️->⚡️***Script Extender Won't Update + Missing Console Window and/or Achievements***.
-- [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) is under moderation review and cannot be downloaded. The reason for that is due to code that's not present in the current collection version of the mod, so I have no qualms in saying you can download the correct version [here from mod.io](https://g-6715.modapi.io/v1/games/6715/mods/4979078/files/6515254/download) (direct download link for 2.0.2.6), and import that into [Vortex](https://www.nexusmods.com/about/vortex/) instead. This will not complete the collection install technically, but it does practically.\
-  ❓ You can either ignore the unfinished collection install, or set the Nexus file for [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) to "Ignore" in the collections tab of [Vortex](https://www.nexusmods.com/about/vortex/).
-- [Halsin Minthara Confrontation CFM Workaround](https://www.nexusmods.com/baldursgate3/mods/14090) breaks the game over screen, you can just remove it.
-- [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) needs to be manually updated to version 2.2.0.0 to prevent [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) from stacking passives provided to NPCs; which can cause them to do insane damage, have larger HP than usual, and continue stacking boost in multiple different contexts, including when they are hit, on their turn, when they take damage, etc.\
-  ❓ Right click it in [Vortex](https://www.nexusmods.com/about/vortex/), check for updates, click update icon, ignore dependency warning (you won't break the list), deploy mods, W
-- [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) cooks instrument/trinket tooltips when they're equipped. It's Larian's fault and [Caites](https://www.nexusmods.com/baldursgate3/users/703937) can't fix it as of right now. Removing the mod is an option, but you lose all the good it brings too.\
-   ![](https://i.postimg.cc/764fPn7b/clZscS7.png)
+**:question:Revision 137 Issues that are fixed with Revision 139**
+
+* Wyll crashes the game when recruited and/or doesn't react to initiating dialogue, and Astarion pseudo-soft locks it from generic interaction (I made some oopsies.)\
+  -\> Update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Dialogue Patches` & `DIQ Misc Patches` in [Vortex](https://www.nexusmods.com/about/vortex/).
+* You can also update [5e Oath of the Watchers - Paladin Subclass Lv20 Expansion (PATCH 8) ENG_KOR](https://www.nexusmods.com/baldursgate3/mods/18306) to fix tooltip text and [Circle of Witchcraft - A Druid subclass](https://www.nexusmods.com/baldursgate3/mods/18772) to fix a progression conflict and Lightning Charges.
+* Shields aren't held correctly, and clip through the arm in the idle pose when wielding a rapier, dagger or shortsword in your main hand.\
+  -\> Update [Goon's Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) `Goon's Gear and Throwing Overhaul` in [Vortex](https://www.nexusmods.com/about/vortex/).
+* First Vampire Warlock Drain Life, and Warlock variants of Sorcerer's Create Spell Slot both don't actually require or use spell slots.\
+  -\> Update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches` in [Vortex](https://www.nexusmods.com/about/vortex/).\
+  -\> Update [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834) in [Vortex](https://www.nexusmods.com/about/vortex/).
+* Only heavy weapons working with Great Weapon Master?\
+  -\> Update [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - 5R 2024` in [Vortex](https://www.nexusmods.com/about/vortex/).
+* The `KavT_Normie_ELF_Softer` mod file from [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) will display as "redundant" in [Vortex](https://www.nexusmods.com/about/vortex/). It was supposed to be set to "replicate", with the 2 male body files removed and loaded after both KAVT [Ripped Physique - Body Retextures](https://www.nexusmods.com/baldursgate3/mods/13223) files. It's really not a big deal, your female player characters are just going to be a bit more jacked than I intended until 139. \
+  \
+  If you just HAVE to fix it for your female custom character, adjust the rules for overwrites to be as follows. \
+  **Note:** You won't see `Ripped Body - AIO Hairy (VT)` unless you specifically installed that optional mod.\
+  ![](https://i.postimg.cc/j56pj6mj/Screenshot-2025-10-11-230409.png)![](https://i.postimg.cc/FFpt5ZjF/Screenshot-2025-10-11-230430.png)
 
 ---
 
@@ -2024,6 +2002,19 @@ Other:
   **Note:** Keep in mind that body tattoo selection via character creation is a single channel, and body tattoos can have 3 channels. Not all atlases you add will be created with this limitation in mind, for the exceptions you ought to use the new addition [Character Appearance Editor (Charactery Character Editory Editor) (CCEE) WIP](https://www.nexusmods.com/baldursgate3/mods/17123).
 * Full transition to [KAVT](https://www.nexusmods.com/baldursgate3/mods/16325) and virtual textures. We lost some cool Origin customisation in the process, mainly [Shart's concept art tattoos](https://www.nexusmods.com/baldursgate3/mods/8115). But less graphical issues and new features such as glowing stuff is cool and worth it. Will see what can be done about Shart's tattoos in the future, because I'll definitely miss them.
 * Early game onboarding should be improved by providing 2 Injury Kits to each character and reducing the global application % chance by 20% for [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863)!
+
+**❓Revision 137 Issues that are fixed with Revision 138**
+
+* If you've updated to Patch #8/Hotfix #34 you can probably just update the following mods in [Vortex](https://www.nexusmods.com/about/vortex/) (or MO2 is using the Wabbajack) and be fine.\
+  ❓Hit **_Check for Updates_**, let it do its thing, click the orange cloud icons to update the mods (the specific ones below, not everything), ignore dependency warning (you won't break the list), deploy mods, W![](https://i.postimg.cc/9fmcXJ1C/image-33.png)
+* If you have any issues related to [Script Extender](https://github.com/Norbyte/bg3se) please view **_3: Troubleshooting Guides_**⚡️-\>⚡️\*\*_Script Extender Won't Update + Missing Console Window and/or Achievements_\*\*.
+* [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) is under moderation review and cannot be downloaded. The reason for that is due to code that's not present in the current collection version of the mod, so I have no qualms in saying you can download the correct version [here from mod.io](https://g-6715.modapi.io/v1/games/6715/mods/4979078/files/6515254/download) (direct download link for 2.0.2.6), and import that into [Vortex](https://www.nexusmods.com/about/vortex/) instead. This will not complete the collection install technically, but it does practically.\
+  ❓You can either ignore the unfinished collection install, or set the Nexus file for [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) to "Ignore" in the collections tab of [Vortex](https://www.nexusmods.com/about/vortex/).
+* [Halsin Minthara Confrontation CFM Workaround](https://www.nexusmods.com/baldursgate3/mods/14090) breaks the game over screen, you can just remove it.
+* [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) needs to be manually updated to version 2.2.0.0 to prevent [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) from stacking passives provided to NPCs; which can cause them to do insane damage, have larger HP than usual, and continue stacking boost in multiple different contexts, including when they are hit, on their turn, when they take damage, etc.\
+  ❓Right click it in [Vortex](https://www.nexusmods.com/about/vortex/), check for updates, click update icon, ignore dependency warning (you won't break the list), deploy mods, W
+* [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) cooks instrument/trinket tooltips when they're equipped. It's Larian's fault and [Caites](https://www.nexusmods.com/baldursgate3/users/703937) can't fix it as of right now. Removing the mod is an option, but you lose all the good it brings too.\
+  ![](https://i.postimg.cc/764fPn7b/clZscS7.png)
 
 ---
 
