@@ -256,6 +256,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
 4. If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
 
+   `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
+
 > [!caution]
 >
 > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
