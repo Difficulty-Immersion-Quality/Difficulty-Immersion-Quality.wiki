@@ -85,7 +85,9 @@ title: '✅ Pre-Install: Prerequisites'
 
 The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is about 173GB; which is comprised of 71GB downloaded as `.zip` archives, and 102GB extracted (installed) from them.
 
- is 
+> [!tip]
+>
+> You can delete the 
 
 > [!important]
 >
@@ -99,16 +101,12 @@ The download and installation uses a substantial amount of storage space. As of 
 
 > [!caution]
 >
-> As of Revision 147, 
+> As of Revision 147,
 >
 > [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
 >
 > * The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** and **_Download_** folders to a different drive from your game installation.
 > * The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
->
-> [[:purple_circle: Wabbajack|03-Wabbajack]]
->
-> * \~195GB of space for the download and install. You can save \~88GB of space by deleting the downloaded archives after installation. 
 
 ---
 
@@ -197,12 +195,6 @@ The download and installation uses a substantial amount of storage space. As of 
 * [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
 
 [Discord](https://discord.gg/baldursgoonsacks) thread [# :penguin: unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
-
-> [!caution]
->
-> If you're mad enough to bother with [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] on Linux... "Because there's a Linux version of Baldur's Gate 3 now, you must force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex) functionality."
->
-> ![Proton_Compatibility_Layer.png](uploads/Other/Proton_Compatibility_Layer.png){width="823" height="192"}
 
 > [!tip]
 >
