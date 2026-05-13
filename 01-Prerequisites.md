@@ -1,5 +1,5 @@
 ---
-title: '✅ Pre-Install: Prerequisites'
+title: '✅ Pre-Install: System Prerequisites'
 ---
 > [!warning]
 >
@@ -30,13 +30,15 @@ title: '✅ Pre-Install: Prerequisites'
 
 ![Wiki_Banner_19.png](uploads/Banners/Wiki_Banner_19.png){width="1000" height="65"}
 
-# :white_check_mark: 1: System Prerequisites
+# :white_check_mark: Pre-Install: System Prerequisites
 
 > [!note]
 >
 > In addition to the following requirements a [Nexus Premium subscription](https://www.nexusmods.com/premium) is heavily recommended for a smooth downloading experience., otherwise your installation will require many manual clicks and take multiple hours.
 
 ---
+
+ggg
 
 ## :computer: Hardware Requirements
 
@@ -52,7 +54,7 @@ title: '✅ Pre-Install: Prerequisites'
 <tr>
 <th>
 
-**MINIMUM:**
+MINIMUM:
 
 - Requires a 64-bit processor and operating system
 - OS: Windows 10 64-bit
@@ -65,7 +67,7 @@ title: '✅ Pre-Install: Prerequisites'
 </th>
 <th>
 
-**RECOMMENDED:**
+RECOMMENDED:
 
 - Requires a 64-bit processor and operating system
 - OS: Windows 10 64-bit
