@@ -102,7 +102,7 @@ No u
 
 * The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex) installs, but it's very rarely the case and likely just diagnosis something that the [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install) guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
 * If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:.
-* Basically everyone who fixes it does so by following my existing troubleshooting guides.
+* Basically everyone who fixes it does so by following my existing [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]].
 * When in doubt go full nuclear, wipe it all and start from scratch.
 
 ---
