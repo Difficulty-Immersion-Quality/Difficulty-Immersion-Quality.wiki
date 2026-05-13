@@ -38,7 +38,7 @@ title: '✅ Pre-Install: System Prerequisites'
 
 ---
 
-ggg
+![Wiki_Banner_62.png](uploads/Banners/Wiki_Banner_62.png){width="1000" height="65"}
 
 ## :computer: Hardware Requirements
 
