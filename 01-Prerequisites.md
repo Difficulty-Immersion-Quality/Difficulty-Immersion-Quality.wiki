@@ -32,6 +32,8 @@ title: '✅ Pre-Install: Prerequisites'
 
 ## :computer: Hardware Requirements
 
+---
+
 As a general guideline for appropriate hardware you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
 
 <table>
@@ -67,7 +69,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ---
 
-#### Storage Requirements
+### Storage Requirements
 
 - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install. This is primarily so [Vortex](https://www.nexusmods.com/about/vortex) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
 
@@ -87,7 +89,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ---
 
-#### Memory Requirements
+### Memory Requirements
 
 > [!note]
 >
@@ -112,13 +114,17 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ## :computer: Software Requirements
 
+---
+
 [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager) **requirements:**
 
 * [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer)
 * [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer)
 * [The latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
-**Supported operating systems:**
+---
+
+### **Supported operating systems**
 
 * [x] Windows 10 and 11 just work.
 * [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
@@ -169,6 +175,12 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 ![Wiki_Banner_16.png](uploads/Banners/Wiki_Banner_16.png){width="1000" height="65"}
 
 # :white_check_mark: 2: Having and Maintaining a Clean Install
+
+---
+
+## title
+
+---
 
 1. If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled.
 
