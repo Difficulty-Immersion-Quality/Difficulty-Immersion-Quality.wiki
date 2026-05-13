@@ -87,7 +87,7 @@ The download and installation uses a substantial amount of storage space. As of 
 
 > [!tip]
 >
-> You can delete the 
+> You can delete the
 
 > [!important]
 >
@@ -191,7 +191,7 @@ The download and installation uses a substantial amount of storage space. As of 
 
 * [x] Windows 10 and 11 just work.
 * [x] Linux is "unofficially" supported for the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
-* [ ] Linux isn't natively supported by [Vortex](https://www.nexusmods.com/about/vortex) and it's much harder to get it working compared to [Wabbajack](https://www.wabbajack.org/).
+* [ ] Linux isn't supported at all for the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] install.
 * [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
 
 [Discord](https://discord.gg/baldursgoonsacks) thread [# :penguin: unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
