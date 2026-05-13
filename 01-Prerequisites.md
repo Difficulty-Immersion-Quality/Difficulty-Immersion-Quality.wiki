@@ -95,7 +95,7 @@ title: '✅ Pre-Install: Prerequisites'
 
 The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is about **173 GB**; which is comprised of **71 GB** downloaded as `.zip` archives, and **102 GB** extracted (installed) from them.
 
-Additionally, \[OPTIONAL\] mods take up a very large portion of the estimated \~127.7 GB for the main collection.
+Additionally, optional mods (large texture packs and such) make up a very large portion of the estimated \~127.7 GB for the main collection, so it's quite a bit smaller than advertised for a user not installing those mods.
 
 |  | [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) | [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) | [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) | Total |
 |--|------------------------------------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------------------|-------|
