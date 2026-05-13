@@ -93,9 +93,9 @@ title: '✅ Pre-Install: Prerequisites'
 > * Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
 > * [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
 
-The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is about **173 GB**; which is comprised of **71 GB** downloaded as `.zip` archives, and **102 GB** extracted (installed) from them.
+The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is about **\~173 GB**; which is comprised of **\~71 GB** downloaded as `.zip` archives, and \~**102 GB** extracted (installed) from them.
 
-Additionally, optional mods (large texture packs and such) make up a very large portion of the estimated \~127.7 GB for the main collection, so it's quite a bit smaller than advertised for a user not downloading those mods.
+Additionally, optional mods (large texture packs and such) make up a very large portion of the estimated **\~127.7 GB** for the main collection, so it's quite a bit smaller than advertised for a user not downloading those mods.
 
 |  | [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) | [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) | [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) | Total |
 |--|------------------------------------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------------------|-------|
