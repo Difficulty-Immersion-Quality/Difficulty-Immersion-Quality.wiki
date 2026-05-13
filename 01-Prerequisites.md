@@ -34,7 +34,7 @@ title: '✅ Pre-Install: System Prerequisites'
 
 > [!note]
 >
-> In addition to the following requirements a [Nexus Premium subscription](https://www.nexusmods.com/premium) is heavily recommended for a smooth downloading experience., otherwise your installation will require many manual clicks and take multiple hours.
+> In addition to the following requirements a [Nexus Premium subscription](https://www.nexusmods.com/premium) is heavily recommended for a smooth downloading experience, otherwise your installation will require many manual clicks and take multiple hours.
 
 > [!tip]
 >
