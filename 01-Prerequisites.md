@@ -254,7 +254,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 3. Delete the `LarianStudios` `%localappdata%` folder.
 
    `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
-4. If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the %localappdata% folder.
+4. If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
 
 > [!caution]
 >
