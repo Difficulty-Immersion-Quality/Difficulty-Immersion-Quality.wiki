@@ -236,7 +236,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ---
 
-## title
+## :bomb: Nuking Your Install
 
 ---
 
