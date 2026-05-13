@@ -132,7 +132,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ![Wiki_Banner_22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
 
-## :computer: Software Requirements
+## :floppy_disk: Software Requirements
 
 ---
 
@@ -232,11 +232,11 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ![Wiki_Banner_16.png](uploads/Banners/Wiki_Banner_16.png){width="1000" height="65"}
 
-# :white_check_mark: 2: Having and Maintaining a Clean Install
+## :sponge: Having and Maintaining a Clean Install
 
 ---
 
-## :bomb: Nuking Your Install
+### :bomb: Nuking Your Install
 
 ---
 
