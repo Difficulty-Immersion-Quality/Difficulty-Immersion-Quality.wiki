@@ -83,6 +83,10 @@ title: '✅ Pre-Install: Prerequisites'
 
 ### Storage Requirements
 
+The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is about 173GB; which is comprised of 71GB downloaded as `.zip` archives, and 102GB extracted (installed) from them.
+
+ is 
+
 > [!important]
 >
 > - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.
@@ -94,6 +98,8 @@ title: '✅ Pre-Install: Prerequisites'
 > * [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
 
 > [!caution]
+>
+> As of Revision 147, 
 >
 > [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
 >
