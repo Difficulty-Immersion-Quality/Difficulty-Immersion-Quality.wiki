@@ -252,7 +252,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 1. Uninstall the game via [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), whichever you have.
 2. Delete your installation folder for BG3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en).
 
-   This is found within your Steam Library.
+   [**Steam**](https://store.steampowered.com/about): `SteamLibrary\steamapps\common\Baldurs Gate 3`
 3. Delete the `LarianStudios` `%localappdata%` folder.
 4. If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the %localappdata% folder.
 
