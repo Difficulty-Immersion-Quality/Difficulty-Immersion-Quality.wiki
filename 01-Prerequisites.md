@@ -165,7 +165,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 </td>
 <td>
 
-* [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer)
+* [.NET SDK 8.0.421](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.421-windows-x64-installer) or [whatever the latest is](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
 </td>
 </tr>
 </table>
