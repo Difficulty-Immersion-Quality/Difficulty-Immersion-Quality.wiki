@@ -176,13 +176,14 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 * [x] Windows 10 and 11 just work.
 * [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
-* [ ] Linux isn't really natively supported by Vortex and a bit of a pain, I'm not a Linux user and can't really help much there.
+* [ ] Linux isn't really natively supported by [Vortex](https://www.nexusmods.com/about/vortex) and it's much harder to get it working.
+* [x] Linux is "unofficially" supported for the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
 
-> [!note]
+[Discord](https://discord.gg/baldursgoonsacks) thread [#:penguin:unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
+
+> [!caution]
 >
-> Limited Linux support: Related [Discord](https://discord.gg/baldursgoonsacks) thread - [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911)
->
-> Because there's a Linux version of Baldur's Gate 3 now, you must force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex) functionality.
+> If you're mad enough to bother with [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] on Linux... "Because there's a Linux version of Baldur's Gate 3 now, you must force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex) functionality."
 >
 > ![Proton_Compatibility_Layer.png](uploads/Other/Proton_Compatibility_Layer.png){width="823" height="192"}
 
