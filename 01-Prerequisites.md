@@ -118,11 +118,53 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ---
 
-[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager) **requirements:**
+### .NET and C++
 
-* [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer)
+> [!important]
+>
+> These common redistributables are required for many applications to function, you cannot skip having these.
+>
+> The versions provided here are for Windows x64-bit systems as it's the standard.
+
+<table>
+<tr>
+<th>
+
+[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Both installations
+</th>
+<th>
+
+[🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) [Wabbajack](https://www.wabbajack.org/)
+</th>
+<th>
+
+[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [Vortex](https://www.nexusmods.com/about/vortex)
+</th>
+<th>
+
+[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
+</th>
+</tr>
+<tr>
+<td>
+
+* The latest [Microsoft Visual C++ Redistributable](https://aka.ms/vc14/vc_redist.x64.exe)
+* [.NET Desktop Runtime 8.0.27](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.27-windows-x64-installer) or [whatever the latest is](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+</td>
+<td>
+
+* [.NET Desktop Runtime 6.0.36](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.36-windows-x64-installer) or [whatever the latest is](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+</td>
+<td>
+
+* Installs its own dependencies
+</td>
+<td>
+
 * [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer)
-* [The latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe)
+</td>
+</tr>
+</table>
 
 ---
 
