@@ -1,6 +1,10 @@
 ---
 title: '✅ Pre-Install: Prerequisites'
 ---
+> [!warning]
+>
+> This page is a work in progress, creating a cohesive guide for prerequisites for both installation methods. This information is otherwise attainable on the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] and [[:purple_circle: Wabbajack|03-Wabbajack]] pages for the moment.
+
 ![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
@@ -130,19 +134,19 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 <tr>
 <th>
 
-[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Both installations
+[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [:purple_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Both installations
 </th>
 <th>
 
-[🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) [Wabbajack](https://www.wabbajack.org/)
+[:purple_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) [Wabbajack](https://www.wabbajack.org/)
 </th>
 <th>
 
-[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [Vortex](https://www.nexusmods.com/about/vortex)
+[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [Vortex](https://www.nexusmods.com/about/vortex)
 </th>
 <th>
 
-[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
+[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
 </th>
 </tr>
 <tr>
