@@ -95,10 +95,14 @@ title: '✅ Pre-Install: Prerequisites'
 
 > [!caution]
 >
-> [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] 
+> [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
 >
 > * The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** and **_Download_** folders to a different drive from your game installation.
 > * The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
+>
+> [[:purple_circle: Wabbajack|03-Wabbajack]]
+>
+> * \~195GB of space for the download and install. You can save \~88GB of space by deleting the downloaded archives after installation. 
 
 ---
 
