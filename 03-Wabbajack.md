@@ -160,6 +160,10 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 \
 ![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)
 
+---
+
+![Wiki_Banner_61.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_29.png){width="1000" height="65"}
+
 ## Section 10: Unofficial Linux Support
 
 > [!important]
