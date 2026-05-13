@@ -5,7 +5,7 @@ title: "\U0001F5C2 Included Mods"
 
 > [!caution]
 >
-> Ported from the collection page, needs cleaning up and refactoring.
+> Ported from the collection page, needs updating, cleaning up and refactoring.
 
 > [!tip]
 >
