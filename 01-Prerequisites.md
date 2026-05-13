@@ -125,9 +125,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 > [!tip]
 >
-> Video: [Should I Use Virtual Memory or Not](https://youtu.be/1QA0f31l9S8?si=FHh1hrvEwWE9_8YH)
->
-> [Learn more about page files and virtual memory.](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file)
+> * Video: [Should I Use Virtual Memory or Not](https://youtu.be/1QA0f31l9S8?si=FHh1hrvEwWE9_8YH)
+> * [Learn more about page files and virtual memory.](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file)
 
 ---
 
