@@ -83,7 +83,19 @@ title: '✅ Pre-Install: Prerequisites'
 
 ### Storage Requirements
 
+> [!important]
+>
+> * Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.
+> * If the drives you're using for this installation are formatted to FAT32, exFAT, etc. it will likely result in dysfunction.
+
+> [!tip]
+>
+> * Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
+> * [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
+
 The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is about **173 GB**; which is comprised of **71 GB** downloaded as `.zip` archives, and **102 GB** extracted (installed) from them.
+
+Additionally, \[OPTIONAL\] mods take up a very large portion of the estimated \~127.7 GB for the main collection.
 
 |  | [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) | [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) | [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) | Total |
 |--|------------------------------------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------------------|-------|
@@ -91,28 +103,10 @@ The download and installation uses a substantial amount of storage space. As of 
 | Installation | \~75.3 GB | \~26.0 GB | \~0.74 GB | \~102 GB |
 | Combined | \~127.7 GB | \~44.1 GB | \~1.26 GB | \~173 GB |
 
-> [!tip]
+> [!note]
 >
-> You can delete the
-
-> [!important]
->
-> - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.
-> - If the drives you're using for this installation are formatted to FAT32, exFAT, etc. it will likely result in dysfunction.
-
-> [!tip]
->
-> * Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
-> * [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
-
-> [!caution]
->
-> As of Revision 147,
->
-> [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
->
-> * The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** and **_Download_** folders to a different drive from your game installation.
-> * The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
+> * Unlike the [[:purple_circle: Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] download, making it the the most friendly for a user restricted on storage space.
+> * The [Vortex](https://www.nexusmods.com/about/vortex) or [Wabbajack](https://www.wabbajack.org/) downloads folder can be deleted after installation in an effort to save space, but the above values must be available to begin with otherwise you cannot properly install DIQ.
 
 ---
 
