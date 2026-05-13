@@ -176,8 +176,8 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 * [x] Windows 10 and 11 just work.
 * [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
-* [ ] Linux isn't really natively supported by [Vortex](https://www.nexusmods.com/about/vortex) and it's much harder to get it working.
 * [x] Linux is "unofficially" supported for the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
+* [ ] Linux isn't natively supported by [Vortex](https://www.nexusmods.com/about/vortex) and it's much harder to get it working compared to [Wabbajack](https://www.wabbajack.org/).
 
 [Discord](https://discord.gg/baldursgoonsacks) thread [# :penguin: unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
 
