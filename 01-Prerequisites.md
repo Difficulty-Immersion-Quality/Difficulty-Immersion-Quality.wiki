@@ -179,7 +179,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 * [ ] Linux isn't really natively supported by [Vortex](https://www.nexusmods.com/about/vortex) and it's much harder to get it working.
 * [x] Linux is "unofficially" supported for the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
 
-[Discord](https://discord.gg/baldursgoonsacks) thread [#:penguin:unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
+[Discord](https://discord.gg/baldursgoonsacks) thread [# :penguin: unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
 
 > [!caution]
 >
