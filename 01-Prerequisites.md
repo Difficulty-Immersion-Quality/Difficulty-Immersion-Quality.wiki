@@ -243,8 +243,6 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ### Nuking Your Install
 
----
-
 > [!important]
 >
 > If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled. Having a clean install is as mandatory as it comes.
@@ -254,6 +252,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
    [**Steam**](https://store.steampowered.com/about): `SteamLibrary\steamapps\common\Baldurs Gate 3`
 3. Delete the `LarianStudios` `%localappdata%` folder.
+
+   `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
 4. If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the %localappdata% folder.
 
 > [!caution]
