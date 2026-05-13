@@ -34,6 +34,8 @@ title: '✅ Pre-Install: Prerequisites'
 
 ---
 
+### Minimum and Recommend Specs
+
 As a general guideline for appropriate hardware you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
 
 <table>
