@@ -36,6 +36,10 @@ title: '✅ Pre-Install: System Prerequisites'
 >
 > In addition to the following requirements a [Nexus Premium subscription](https://www.nexusmods.com/premium) is heavily recommended for a smooth downloading experience., otherwise your installation will require many manual clicks and take multiple hours.
 
+> [!tip]
+>
+> Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC! [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
+
 ---
 
 ![Wiki_Banner_62.png](uploads/Banners/Wiki_Banner_62.png){width="1000" height="65"}
@@ -142,9 +146,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 > [!important]
 >
-> These common redistributables are required for many applications to function, you cannot skip having these.
->
-> The versions provided here are for Windows x64-bit systems, as it's the standard for most users.
+> * These common redistributables are required for many applications to function, you cannot skip having these.
+> * The versions provided here are for Windows x64-bit systems, as it's the standard for most users.
 
 <table>
 <tr>
@@ -238,7 +241,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ---
 
-### :bomb: Nuking Your Install
+### Nuking Your Install
 
 ---
 
@@ -253,15 +256,24 @@ Additionally, optional mods (large texture packs and such) make up a very large 
   >
   > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
 
-2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
+---
 
-   > [!tip]
-   >
-   > Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!
+### Cleaning Out Your Install
 
-   ![](https://i.postimg.cc/qML7qJyM/cache-clean.png){width="881" height="418"}
-3. Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC!
+ggg
 
-   > [!tip]
-   >
-   > [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
+---
+
+### Maintenance and Removal of Temp Files
+
+[Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
+
+> [!note]
+>
+> This script is less effective for the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
+
+> [!tip]
+>
+> Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!
+
+![](https://i.postimg.cc/qML7qJyM/cache-clean.png){width="881" height="418"}
