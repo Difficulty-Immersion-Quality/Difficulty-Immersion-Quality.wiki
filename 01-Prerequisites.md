@@ -32,6 +32,10 @@ title: '✅ Pre-Install: Prerequisites'
 
 # :white_check_mark: 1: System Prerequisites
 
+> [!note]
+>
+> In addition to the following requirements a [Nexus Premium subscription](https://www.nexusmods.com/premium) is heavily recommended for a smooth downloading experience., otherwise your installation will require many manual clicks and take multiple hours.
+
 ---
 
 ## :computer: Hardware Requirements
@@ -40,7 +44,9 @@ title: '✅ Pre-Install: Prerequisites'
 
 ### Minimum and Recommend Specs
 
-As a general guideline for appropriate hardware you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
+> [!important]
+>
+> As a general guideline for appropriate hardware you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
 
 <table>
 <tr>
@@ -77,21 +83,22 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ### Storage Requirements
 
-- Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install. This is primarily so [Vortex](https://www.nexusmods.com/about/vortex) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
+> [!important]
+>
+> - Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.
+> - If the drives you're using for this installation are formatted to FAT32, exFAT, etc. it will likely result in dysfunction.
 
 > [!tip]
 >
-> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
-
-- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** and **_Download_** folders to a different drive from your game installation.
+> * Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
+> * [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
 
 > [!caution]
 >
-> The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
-
-> [!tip]
+> [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] 
 >
-> [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
+> * The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** and **_Download_** folders to a different drive from your game installation.
+> * The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
 
 ---
 
@@ -104,7 +111,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 - To play the collection with 16GB of Random Access Memory (RAM) you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your page file (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied upon long-term.
 - A functional page file may be required even if you have a large quantity of RAM, but it's 100% non-negotiable if you don't have adequate RAM; you will experience crashes, and you may not even be able to reach the main menu.
 
-> [!caution]
+> [!important]
 >
 > Your page file should be on the same storage device as your operating system e.g.: drive (C:) if you're using Windows, as for an unknown reason it will not allocate the page file from other drives to the game's process. If you have more information on this conundrum please share it with me!
 
@@ -128,7 +135,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 >
 > These common redistributables are required for many applications to function, you cannot skip having these.
 >
-> The versions provided here are for Windows x64-bit systems as it's the standard.
+> The versions provided here are for Windows x64-bit systems, as it's the standard for most users.
 
 <table>
 <tr>
