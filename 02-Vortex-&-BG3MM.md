@@ -193,13 +193,15 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 1. If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled.
 
+* Uninstall the game via [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), whichever you have.
+* Delete your installation folder for BG3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en). This is found within your Steam Library.
+* Delete the `LarianStudios` `%localappdata%` folder.
+* If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the %localappdata% folder.
+
    > [!caution]
    >
    > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
 
-   > [!warning]
-   >
-   > If in doubt, follow [Cleaning Out Your BG3 Game Install, Appdata and Caches](#zap-cleaning-out-your-bg3-game-install-appdata-and-caches) prior to continuing with the installation.
 2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
 
    > [!tip]
