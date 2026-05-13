@@ -175,9 +175,9 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 ### **Supported operating systems**
 
 * [x] Windows 10 and 11 just work.
-* [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
 * [x] Linux is "unofficially" supported for the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
 * [ ] Linux isn't natively supported by [Vortex](https://www.nexusmods.com/about/vortex) and it's much harder to get it working compared to [Wabbajack](https://www.wabbajack.org/).
+* [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
 
 [Discord](https://discord.gg/baldursgoonsacks) thread [# :penguin: unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
 
@@ -196,7 +196,7 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 ### 3rd Party Applications
 
 - There have been cases of 3rd party software interfering with DIQ's ability to function. E.g. an outdated [RivaTuner Server Statistics](https://www.rivatuner.org) install. Be aware of what's on your system and running in the background.
-- Overlays are generally bad news, avoid all but the one's you can't live without.
+- Overlays are generally bad news, avoid all but the ones you cannot live without.
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
 
   > [!caution]
@@ -207,17 +207,20 @@ As a general guideline for appropriate hardware you should consider Larian's **r
 
 ### Navigating File Explorer
 
-- You'll need to be able to view hidden files to easily access appdata folders etc.
-  1. Search "hidden files" and select the following.\
-     \
-     ![Hidden_Files.png](uploads/Other/Hidden_Files.png){width="360" height="237"}
-  2. **Enable "Show hidden and system files".**
+> [!important]
+>
+> You'll need to be able to view hidden files to easily access appdata folders etc.
 
-     > [!tip]
-     >
-     > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
+1. Search "hidden files" and select the following.\
+   \
+   ![Hidden_Files.png](uploads/Other/Hidden_Files.png){width="360" height="237"}
+2. **Enable "Show hidden and system files".**
 
-     ![Show_File_Extensions.png](uploads/Other/Show_File_Extensions.png){width="1004" height="192"}
+   > [!tip]
+   >
+   > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
+
+   ![Show_File_Extensions.png](uploads/Other/Show_File_Extensions.png){width="1004" height="192"}
 
 ---
 
