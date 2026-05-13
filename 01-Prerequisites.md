@@ -262,12 +262,6 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ---
 
-### Cleaning Out Your Install
-
-ggg
-
----
-
 ### Maintenance and Removal of Temp Files
 
 [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
