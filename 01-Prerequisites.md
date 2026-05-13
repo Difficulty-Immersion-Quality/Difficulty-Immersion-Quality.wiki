@@ -257,6 +257,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 4. If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
 
    `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
+5. Reinstall BG3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) and launch the the vanilla game once, creating a new game and going into the tutorial.
+6. Now you're ready to mod!
 
 > [!caution]
 >
