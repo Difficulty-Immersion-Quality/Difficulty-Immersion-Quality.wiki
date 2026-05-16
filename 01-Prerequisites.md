@@ -30,7 +30,7 @@ title: '✅ Pre-Install: System Requirements'
 
 ![Wiki_Banner_19.png](uploads/Banners/Wiki_Banner_19.png){width="1000" height="65"}
 
-# :white_check_mark: Pre-Install: System Prerequisites
+# :white_check_mark: Pre-Install: System Requirements
 
 > [!note]
 >
@@ -257,12 +257,26 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 4. If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
 
    `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
-5. Reinstall BG3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) and launch the the vanilla game once, creating a new game and going into the tutorial.
+5. Reinstall BG3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) and launch the the vanilla game once, creating a new game and going into the tutorial to ensure it functions and that all vanilla files are created.
 6. Now you're ready to mod!
 
 > [!caution]
 >
 > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
+
+---
+
+### Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager
+
+Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+
+> [!note]
+>
+> Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+
+> [!caution]
+>
+> If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in game mod manager.
 
 ---
 
