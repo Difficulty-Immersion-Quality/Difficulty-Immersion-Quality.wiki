@@ -1,5 +1,5 @@
 ---
-title: '✅ Pre-Install: System Prerequisites'
+title: '✅ Pre-Install: System Requirements'
 ---
 > [!warning]
 >
