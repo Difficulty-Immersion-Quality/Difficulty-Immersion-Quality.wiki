@@ -171,6 +171,7 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 
 You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items primarily serve some gameplay functionality, and cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
 
+* The "tutorial chest", which is used by the community as a dumping ground for custom items is not accessible.
 * All items included for cosmetic purposes have stats that reflect that, and are not accessible outside in the game world as it would be clutter.
 * All other items are distributed through the game world for immersive and balanced acquisition. This is largely done by the mods that the items come from and not something heavily patched on my end.
 
@@ -180,8 +181,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 > [!caution]
 >
-> * [Yield to Temptation - Tutorial Chest Anti-Cheat](https://www.nexusmods.com/baldursgate3/mods/4913) is included for a multitude of reasons, removing it defeats the purpose of all the item curation and will probably just crash your game on the nautaloid.
-> * If [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed trading with Withers will take substantially longer and seemingly freeze the game temporarily.
+> * If [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed, trading with Withers will take substantially longer and seemingly freeze the game temporarily.
 
 > [!tip]
 >
