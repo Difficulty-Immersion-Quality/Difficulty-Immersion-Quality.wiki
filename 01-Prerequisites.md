@@ -241,24 +241,28 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ---
 
-### Nuking Your Install
+### Nuking Your Install + Installing Fresh
 
 > [!important]
 >
 > If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled. Having a clean install is as mandatory as it comes.
 
 1. Uninstall the game via [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), whichever you have.
-2. Delete your installation folder for BG3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en).
+2. Delete your installation folder for Baldur's Gate 3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en).
 
-   [**Steam**](https://store.steampowered.com/about): `SteamLibrary\steamapps\common\Baldurs Gate 3`
+   [Steam](https://store.steampowered.com/about) path: `SteamLibrary\steamapps\common\Baldurs Gate 3`
 3. Delete the `LarianStudios` `%localappdata%` folder.
 
    `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
-4. If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
+4. If you have previously modded Baldur's Gate 3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
 
    `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
-5. Reinstall BG3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) and launch the the vanilla game once, creating a new game and going into the tutorial to ensure it functions and that all vanilla files are created.
-6. Now you're ready to mod!
+5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
+6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
+
+![](https://user-content.gitlab-static.net/5440bbab8328527920122a2e6e469d08c7fd6183/68747470733a2f2f692e706f7374696d672e63632f676b6a714a3764662f696d61676531313131313131313131313131313131313131312e706e67){width="803" height="357"}
+
+7\. Launch into the game and create a new game. Go through character creation and into the tutorial to ensure it functions, and that all vanilla files are created.
 
 > [!caution]
 >
@@ -277,6 +281,14 @@ Make sure you're not signed in to **ANY** in game accounts, including the launch
 > [!caution]
 >
 > If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in game mod manager.
+
+---
+
+### In Game Settings
+
+> [!important]
+>
+> Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
 
 ---
 
