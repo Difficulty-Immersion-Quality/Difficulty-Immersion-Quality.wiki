@@ -17,8 +17,8 @@ title: "\U0001F7E3 Wabbajack"
 **Support:**
 
 - [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
@@ -45,18 +45,7 @@ title: "\U0001F7E3 Wabbajack"
 
 ## Section 1: Requirements
 
-* Windows 10 or 11 operating system, as MacOS is not supported. Linux is unofficially supported. See more below.
-* Meet the BG3 minimum requirements for PC specs.
-* An SSD is **HIGHLY RECOMMENDED.** HDDs will struggle heavily with this list.
-* \~195GB of space for the download and install. You can save \~88GB of space by deleting the downloaded archives after installation. 
-* 16GB minimum of RAM. Playing with 16GB of RAM is not recommended, but is possible if all other applications are closed. Expect slowdowns and performance issues, primarily in Act III. For Linux users, the list is generally less performant than Windows. As such, 32GB of RAM is heavily recommended for Linux.
-* A legal copy of Baldur's Gate 3 obtained through [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), installed and ran one time before [**Wabbajack**](https://www.wabbajack.org/) installation.
-* An entirely clean Baldur's Gate 3 root.
-* A Nexus premium account is VERY HEAVILY recommended.
-* The [**Wabbajack**](https://www.wabbajack.org/) program.
-* Install [**Visual C++ x64**](https://aka.ms/vs/17/release/vc_redist.x64.exe).
-* Install [**.NET Runtime 8.X.X Desktop x64**](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.13-windows-x64-installer).
-* Install [**.NET 6.0 Runtime Desktop x64**](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.30-windows-x64-installer).
+Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
 
 ---
 
