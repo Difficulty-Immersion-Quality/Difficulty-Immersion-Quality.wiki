@@ -270,7 +270,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
    > [!tip]
    > * If you have only one drive, you can utilize the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) to create a new library for your games that is not contained within Program Files.
-   > * Examples of root folder installation: 
+   > * Examples of root folder installation:
    >   * `C:\SteamLibrary\steamapps\common\BaldursGate3`
    >   * `D:\Steam\steamapps\common\BaldursGate3`
 6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
@@ -290,15 +290,16 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
 
-![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png){width=316 height=165}
+![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png){width="316" height="165"}
 
-> [!note]
+> [!warning]
 >
-> Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+> The mods from the in-game mod manager will always download to `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Mods`. If that happens because you're signed in you can delete them from there after signing out to ensure your install is still clean.
 
 > [!tip]
 >
-> If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in game mod manager.
+> * Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+> * If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in game mod manager.
 
 ---
 
