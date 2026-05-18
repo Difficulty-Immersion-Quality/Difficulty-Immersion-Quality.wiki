@@ -7,6 +7,8 @@ title: '✅ Pre-Install: System Requirements'
 
 ![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
 
+<!--TODO: new banner-->
+
 # :bookmark_tabs: Wiki Pages
 
 [[:homes: Home|01-Home]]
@@ -288,11 +290,11 @@ Make sure you're not signed in to **ANY** in game accounts, including the launch
 
 1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
 
-   ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png){width="807" height="328"}
-
    > [!caution]
    >
-   > There's a good reason for this, you don't want to update the game prior to collection revisions coming out, if there's an update available without a matching collection revision set [Steam](https://store.steampowered.com/about/) into **_Offline Mode_** prior to launching.
+   > There's a good reason for this, you don't want to update the game prior to collection revisions coming out.
+
+   ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png){width="807" height="328"}
 
    > [!important]
    >
@@ -344,6 +346,16 @@ Make sure you're not signed in to **ANY** in game accounts, including the launch
 > [!important]
 >
 > Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
+
+Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
+
+* Anisotropic Filtering to "x16"
+* Negative LOD Bias to "Allow"
+* Texture Filtering Quality to Quality (NOT HIGH QUALITY).
+
+> [!tip]
+>
+> [Nvidia Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector) is a cooler alternative to Nvidia Control Panel.
 
 ---
 
