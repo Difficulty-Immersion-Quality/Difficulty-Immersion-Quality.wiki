@@ -68,7 +68,7 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ![Wiki_Banner_9.png](uploads/Banners/Wiki_Banner_9.png){width="1000" height="65"}
 
-## :bulb: Vortex: Setup - Step #1
+## :bulb: Vortex: Setup - Step #2
 
 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
    \
