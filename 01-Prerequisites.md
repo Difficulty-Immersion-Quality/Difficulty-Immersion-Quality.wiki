@@ -341,7 +341,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 7. Some settings don't properly work in game and have to be forced externally. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
    * Anisotropic Filtering to "x16"
    * Negative LOD Bias to "Allow"
-   * Texture Filtering Quality to Quality (NOT HIGH QUALITY).
+   * Texture Filtering Quality to "Quality" (NOT HIGH QUALITY).
 
      If you don't do this hair, beard, and scalp textures will just look awful.
 
