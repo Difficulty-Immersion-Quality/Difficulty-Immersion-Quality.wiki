@@ -260,13 +260,17 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
      > [!caution]
      >
-     > If you wish to back up previous saves, manually installed mods, or configuration files, they can be found in: 
+     > If you wish to back up previous saves, manually installed mods, or configuration files, they can be found in:
      > * `Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story`
      > * `Larian Studios\Baldur's Gate 3\Mods`
      > * `Larian Studios\Baldur's Gate 3\Script Extender`
 4. If you have previously modded Baldur's Gate 3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
    * `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
-5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
+5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) into a root folder. Installing to a root folder and outside of `ProgramFiles` or other system managed folders ensures there won't be permission issues during your modding process.
+
+   > [!tip]
+   > * If you have only one drive, you can utilize the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) to create a new library for your games that is not contained within Program Files.
+   > * Root folder install examples include but are not limited to `C:\SteamLibrary\steamapps\common\BaldursGate3` or `D:\Steam\steamapps\common\BaldursGate3`.
 6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
    ![](https://user-content.gitlab-static.net/5440bbab8328527920122a2e6e469d08c7fd6183/68747470733a2f2f692e706f7374696d672e63632f676b6a714a3764662f696d61676531313131313131313131313131313131313131312e706e67){width="803" height="357"}
@@ -280,13 +284,15 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ### Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager
 
-Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+> [!important]
+>
+> Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
 
 > [!note]
 >
 > Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
 
-> [!caution]
+> [!tip]
 >
 > If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in game mod manager.
 
