@@ -43,7 +43,7 @@ title: "\U0001F4E5 Updating"
 
 > [!note]
 >
-> If you are not updating mid-playthrough you can just view [:orange_circle: Updating: Vortex & BG3MM](#-updating-vortex--bg3mm) or [:purple_circle: Updating: Wabbajack respectively.](#-updating-wabbajack)
+> If you are not updating mid-playthrough you can just view [:orange_circle: Updating: Vortex & BG3MM](#orange_circle-updating-vortex--bg3mm) or [:purple_circle: Updating: Wabbajack respectively.](#purple_circle-updating-wabbajack)
 
 > [!warning]
 >
