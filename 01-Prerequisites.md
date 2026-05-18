@@ -254,14 +254,11 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 1. Uninstall the game via [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), whichever you have.
 2. Delete your installation folder for Baldur's Gate 3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en).
-
-   [Steam](https://store.steampowered.com/about) path: `SteamLibrary\steamapps\common\Baldurs Gate 3`
+   * [Steam](https://store.steampowered.com/about) path: `SteamLibrary\steamapps\common\Baldurs Gate 3`
 3. Delete the `LarianStudios` `%localappdata%` folder.
-
-   `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
+   * `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
 4. If you have previously modded Baldur's Gate 3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
-
-   `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
+   * `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
 5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
 6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
