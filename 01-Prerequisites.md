@@ -284,7 +284,62 @@ Make sure you're not signed in to **ANY** in game accounts, including the launch
 
 ---
 
-### In Game Settings
+### Launcher and Game Settings
+
+1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
+
+   ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png){width="807" height="328"}
+
+   > [!caution]
+   >
+   > There's a good reason for this, you don't want to update the game prior to collection revisions coming out, if there's an update available without a matching collection revision set [Steam](https://store.steampowered.com/about/) into **_Offline Mode_** prior to launching.
+
+   > [!important]
+   >
+   > For more information please read [:bookmark_tabs: 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates).
+2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
+
+   ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png){width="803" height="357"}
+
+   > [!note]
+   >
+   > I've even seen fresh installs get fixed from doing this, you are not above this step!
+
+   > [!caution]
+   >
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [:bookmark_tabs: 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates).
+3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
+
+   \
+   ![](https://i.postimg.cc/VLNQNzJm/image.png){width="559" height="102"}
+
+   ![](https://i.postimg.cc/MpFWwv5C/image.png){width="552" height="187"}
+
+   ![](https://i.postimg.cc/cChSbH65/image.png){width="546" height="182"}
+
+   > [!note]
+   >
+   > These are general recommendation for performance and stability, I've seen very few users have a better time with **_Vulkan_**.
+4. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+
+   > [!note]
+   >
+   > Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+5. Launch into the game at least once on a clean game install to generate files.
+
+   > [!important]
+   >
+   > This includes going through character creation and into the tutorial level!
+6. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.
+
+   > [!note]
+   >
+   > Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
+
+   ![](https://i.postimg.cc/FFBGjvP9/image.png){width="807" height="164"}
+7. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
+   \
+   ![](https://i.postimg.cc/HnxZTsBN/image.png){width="807" height="154"}
 
 > [!important]
 >
