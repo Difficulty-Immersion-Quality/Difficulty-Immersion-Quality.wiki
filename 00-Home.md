@@ -84,7 +84,7 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ---
 
-### ⛓️‍💥 Additional Links 
+## :broken_chain: Additional Links
 
 <table>
 <tr>
