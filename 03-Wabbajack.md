@@ -1,5 +1,5 @@
 ---
-title: "\U0001F7E3 Wabbajack"
+title: "\U0001F7E3 Install: Wabbajack"
 ---
 ![Wiki_Banner_35.png](uploads/Banners/Wiki_Banner_35.png){width="1000" height="65"}
 
@@ -299,19 +299,3 @@ Root Builder will look like this. Once you've done all of these steps, close Roo
 > **DO NOT EVER UNLOCK MO2 WHILE THE GAME IS RUNNING. ALLOW MO2 TO LOCK AND UNLOCK WHEN THE PROGRAM LAUNCHES, AND ALLOW IT TO LOCK WHEN CLOSING THE GAME. FAILURE TO DO SO CAN CAUSE ISSUES WITH YOUR SAVE!!!**
 
 This concludes the unofficial Linux DIQ guide. Any questions please direct them to the [Discord](https://discord.gg/baldursgoonsacks) in the #unofficial-linux-help channel.
-
----
-
-![Wiki_Banner_34.png](uploads/Banners/Wiki_Banner_34.png){width="1000" height="65"}
-
-# :bookmark_tabs: 2: Updating Guide - Wabbajack
-
-To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), follow the primary or secondary method again. Any mods that have not been changed, whether that be removal, addition, or modification, will not be redownloaded. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [**Wabbajack**](https://www.wabbajack.org/) again. After you update, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder.
-
-> [!important]
->
-> Be sure to read any [[:book: Changelogs|04-Changelogs]] to ensure you follow all updating instructions needed for current playthroughs.
-
-> [!warning]
->
-> Not every update will be save safe, so make sure to read, read, read!
