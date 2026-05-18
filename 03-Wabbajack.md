@@ -47,6 +47,10 @@ title: "\U0001F7E3 Wabbajack"
 
 Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
 
+> [!warning]
+>
+> This is mandatory and much more than hardware, don't just think "I have a powerful PC and think you can skip anything."
+
 ---
 
 ![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png){width="1000" height="65"}
