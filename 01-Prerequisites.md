@@ -262,9 +262,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
 6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
-![](https://user-content.gitlab-static.net/5440bbab8328527920122a2e6e469d08c7fd6183/68747470733a2f2f692e706f7374696d672e63632f676b6a714a3764662f696d61676531313131313131313131313131313131313131312e706e67){width="803" height="357"}
-
-7\. Launch into the game and create a new game. Go through character creation and into the tutorial to ensure it functions, and that all vanilla files are created.
+   ![](https://user-content.gitlab-static.net/5440bbab8328527920122a2e6e469d08c7fd6183/68747470733a2f2f692e706f7374696d672e63632f676b6a714a3764662f696d61676531313131313131313131313131313131313131312e706e67){width="803" height="357"}
+7. Launch into the game and create a new game. Go through character creation and into the tutorial to ensure it functions, and that all vanilla files are created.
 
 > [!caution]
 >
