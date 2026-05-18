@@ -46,6 +46,7 @@ title: ❗ Help and Bug Reports
 > Before seeking assistance in [comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments), [bug reports](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), ⁠:exclamation: [bg3-troubleshooting ](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840)or ⁠:beetle: [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657) threads please make sure you understand the following:
 >
 > - You have a system that meets every requirement in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]], and followed the wiki up to this point.
+> - Your issue isn't accounted for in [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]].
 > - Your issue hasn't been reported in an obvious enough fashion with another thread or [bug report](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), or in **⁠**:mega: [diq-announcements](https://ptb.discord.com/channels/1174823496086470716/1278813786320535603) or ⁠:mega: [gooning-in-progress](https://ptb.discord.com/channels/1174823496086470716/1378016756114784307); assuming you're in the [Discord](https://discord.gg/baldursgoonsacks) server.
 
 ## **Mandatory information for you to supply:**
