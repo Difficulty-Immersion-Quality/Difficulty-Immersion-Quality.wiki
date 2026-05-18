@@ -204,7 +204,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
 ## :busts_in_silhouette: Multiplayer Issues & Troubleshooting
 
-Patch #7 was a bad time for multiplayer, and it seems that with Patch #8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's 100% not an inherent issue with the collection, or the mods included in the collection.
+Patch #7 was a bad time for multiplayer, and it seems that with Patch #8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's very likely to not be an inherent issue with the collection, or the mods included in the collection.
 
 Some general information for successfully playing modded multiplayer:
 
@@ -213,12 +213,12 @@ Some general information for successfully playing modded multiplayer:
 * All players should have the same configs provided for the collection, even though most only matter for the host there are exceptions. E.g. configuring [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) to increase the number of feats you gain.
 * Sometimes the game is just circumstantially bad about letting people connect. E.g. you may need to finish up camp events before it lets people join.
 
-"We've tried everything, so it must be the collection's fault!"
+> "We've tried everything, so it must be the collection's fault!"
 
 No u
 
 * The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex) installs, but it's very rarely the case and likely just diagnosis something that the [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install) guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
-* If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:.
+* If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]].
 * Basically everyone who fixes it does so by following my existing [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]].
 * When in doubt go full nuclear, wipe it all and start from scratch.
 
