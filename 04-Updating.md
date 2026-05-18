@@ -33,11 +33,7 @@ title: "\U0001F4E5 Updating"
 
 ![Wiki_Banner_18.png](uploads/Banners/Wiki_Banner_18.png){width="1000" height="65"}
 
-# :inbox_tray: Updating
-
-> [!caution]
->
-> This page is yet to be adapted to support the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
+# :inbox_tray: DIQ Updates
 
 ---
 
@@ -47,7 +43,11 @@ title: "\U0001F4E5 Updating"
 
 > [!note]
 >
-> If you are starting a new game skip to [:bulb: Updating: Vortex, BG3MM & Configs](#bulb-updating-vortex-bg3mm--configs).
+> If you are not updating mid-playthrough you can just view [:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) Updating: Vortex & BG3MM or [:purple_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Updating: Wabbajack respectively.
+
+> [!warning]
+>
+> Not every update will be save safe, so make sure to read, read, read!
 
 Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
 
@@ -73,7 +73,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ![Wiki_Banner_10.png](uploads/Banners/Wiki_Banner_10.png){width="1000" height="65"}
 
-## :bulb: Updating: Vortex, BG3MM & Configs
+## [🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) Updating: Vortex & BG3MM
 
  1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab.
 
@@ -150,9 +150,17 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ---
 
+![Wiki_Banner_34.png](uploads/Banners/Wiki_Banner_34.png){width="1000" height="65"}
+
+## [🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Updating: Wabbajack
+
+To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), follow the primary or secondary method again. Any mods that have not been changed, whether that be removal, addition, or modification, will not be redownloaded. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [**Wabbajack**](https://www.wabbajack.org/) again. After you update, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder.
+
+---
+
 ![Wiki_Banner_15.png](uploads/Banners/Wiki_Banner_15.png){width="1000" height="65"}
 
-## :warning: Game & Script Extender Updates
+# :warning: Game & Script Extender Updates
 
 > [!warning]
 >
@@ -160,7 +168,9 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ---
 
-### BG3 Version Control
+<!--TODO: new banner-->
+
+## :dvd: BG3 Version Control
 
 At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue. However, it's best to get confirmation from my posts or in the [Discord](https://discord.gg/baldursgoonsacks) prior to committing to updating the game to a version that the collection was not explicitly made for.
 
@@ -203,7 +213,9 @@ You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game 
 
 ---
 
-### Script Extender Version Control
+<!--TODO: new banner-->
+
+## :desktop: Script Extender Version Control
 
 > [!note]
 >
