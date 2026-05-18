@@ -154,7 +154,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ## :purple_circle: Updating: Wabbajack
 
-To update DIQ, follow [[:purple_circle: Wabbajack - Section 4: Downloading and installing Difficulty, Immersion, Quality via Wabbajack|03-Wabbajack#section-4-downloading-and-installing-difficulty-immersion-quality-via-wabbajack]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
+To update DIQ, follow [[:purple_circle: Wabbajack - Section 3: Downloading and installing Difficulty, Immersion, Quality via Wabbajack|03-Wabbajack#section-3-downloading-and-installing-difficulty-immersion-quality-via-wabbajack]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
 
 > [!tip]
 >
