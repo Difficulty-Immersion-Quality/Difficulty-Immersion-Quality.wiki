@@ -15,8 +15,10 @@ title: '✅ Pre-Install: System Requirements'
 
 **Installation and updating:**
 
+- 
 - [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
 - [[:purple_circle: Wabbajack|03-Wabbajack]]
+- :inbox_tray: [Updating](04-Updating)
 
 **Further information:**
 
