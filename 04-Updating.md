@@ -1,7 +1,7 @@
 ---
 title: "\U0001F4E5 Updating"
 ---
-<!--TODO: new banner-->
+![Wiki_Banner_2.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
 
