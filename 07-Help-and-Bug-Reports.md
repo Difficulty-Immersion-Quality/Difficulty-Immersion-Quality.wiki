@@ -1,7 +1,7 @@
 ---
 title: ❗ Help and Bug Reports
 ---
-<!--TODO: new banner-->
+![Wiki_Banner_42.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_42.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
 
