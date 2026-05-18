@@ -43,7 +43,7 @@ title: ⚡ Troubleshooting Guides
 
 > [!important]
 >
-> **Before** seeking assistance in the [Comments](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=comments) or [Discord](https://discord.gg/baldursgoonsacks) you should be viewing and following these guides.
+> Refer to [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]] if these guides are not resolving any issues you're experiencing.
 
 ---
 
@@ -98,7 +98,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
 ![Wiki_Banner_41.png](uploads/Banners/Wiki_Banner_41.png){width="1000" height="65"}
 
-## 🧹 Cleaning Out Your BG3 Game Install, Appdata and Caches
+## :broom: Cleaning Out Your BG3 Game Install, Appdata and Caches
 
 * You can also view [How to Remove All Mods from BG3](https://wiki.bg3.community/en/Tutorials/Mod-Use/How-to-remove-mods) and [Cleaning Cache](https://steamcommunity.com/sharedfiles/filedetails/?id=3018203217), but my guide is preferable in the context of the collection.
 * File paths shown below are based on a default [Steam](https://store.steampowered.com/about/) install.
@@ -226,7 +226,7 @@ No u
 
 ![Wiki_Banner_56.png](uploads/Banners/Wiki_Banner_56.png){width="1000" height="65"}
 
-## 🔨 Stuff Is Missing or Broken
+## :hammer: Stuff Is Missing or Broken
 
 > [!tip]
 >
