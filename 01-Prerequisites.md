@@ -1,9 +1,7 @@
 ---
 title: '✅ Pre-Install: System Requirements'
 ---
-![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
-
-<!--TODO: new banner-->
+![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
 
@@ -284,25 +282,6 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ---
 
-### Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager
-
-> [!important]
->
-> Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
-
-![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png){width="316" height="165"}
-
-> [!warning]
->
-> The mods from the in-game mod manager will always download to `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Mods`. If that happens because you're signed in you can delete them from there after signing out to ensure your install is still clean.
-
-> [!tip]
->
-> * Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
-> * If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in game mod manager.
-
----
-
 ### Launcher and Game Settings
 
 1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
@@ -310,12 +289,10 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > [!caution]
    >
    > There's a good reason for this, you don't want to update the game prior to collection revisions coming out.
+   >
+   > For more information please read [[:inbox_tray: Updating|04-Updating]].
 
    ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png){width="807" height="328"}
-
-   > [!important]
-   >
-   > For more information please read [:bookmark_tabs: 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates).
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
    ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png){width="803" height="357"}
@@ -326,7 +303,9 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
    > [!caution]
    >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [:bookmark_tabs: 2: Updating Guide - Collection & Game Updates](#-2-updating-guide---collection--game-updates).
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step.
+   >
+   > For more information please read [[:inbox_tray: Updating|04-Updating]].
 3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
 
    \
@@ -339,11 +318,9 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > [!note]
    >
    > These are general recommendation for performance and stability, I've seen very few users have a better time with **_Vulkan_**.
-4. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+4. Make sure you're not signed in to **ANY** in game accounts, including the launcher! 
 
-   > [!note]
-   >
-   > Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+   For more information see [Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager](#staying-signed-out-of-in-game-accounts--not-using-the-in-game-mod-manager).
 5. Launch into the game at least once on a clean game install to generate files.
 
    > [!important]
@@ -377,6 +354,25 @@ Some settings don't properly work in game and have to be forced externally. Forc
 > [!tip]
 >
 > [Nvidia Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector) is a cooler alternative to Nvidia Control Panel.
+
+---
+
+### Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager
+
+> [!important]
+>
+> Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+
+![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png){width="316" height="165"}
+
+> [!warning]
+>
+> The mods from the in-game mod manager will always download to `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Mods`. If that happens because you're signed in you can delete them from there after signing out to ensure your install is still clean.
+
+> [!tip]
+>
+> * Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
+> * If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in game mod manager.
 
 ---
 
