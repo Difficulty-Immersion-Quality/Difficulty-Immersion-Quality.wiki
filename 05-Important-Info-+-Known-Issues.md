@@ -273,7 +273,6 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 </details>
 
-* [Vortex](https://www.nexusmods.com/about/vortex/) 1.16.6 might show the collection as not being finished installing when it is, but it's just cosmetic as you'll get a notification for it completing and it will update if the page is refreshed.
 * If you're experiencing 93% load issues it's either that your page file/virtual memory isn't configured good or you need to update some of [Nzx's](https://www.nexusmods.com/profile/Nzx/mods) mods.
 * [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089) (optional mod) appears to correlate with save corruption.
 * [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089) breaks NPC throwing of grenades and what not.
