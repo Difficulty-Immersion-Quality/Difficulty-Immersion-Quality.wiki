@@ -250,8 +250,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled. Having a clean install is as mandatory as it comes.
 
-1. Uninstall the game via [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), whichever you have.
-2. Delete your installation folder for Baldur's Gate 3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en).
+1. Uninstall the game via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en), whichever you have.
+2. Delete your installation folder for Baldur's Gate 3 from [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
    * [Steam](https://store.steampowered.com/about) path: `SteamLibrary\steamapps\common\Baldurs Gate 3`
 3. Delete the `LarianStudios` `%localappdata%` folder.
    * `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
@@ -273,7 +273,17 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >   * `D:\Steam\steamapps\common\BaldursGate3`
 6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
+   > [!important]
+   >
+   > I've even seen fresh installs get fixed from doing this, you are not above this step!
+
    ![](https://user-content.gitlab-static.net/5440bbab8328527920122a2e6e469d08c7fd6183/68747470733a2f2f692e706f7374696d672e63632f676b6a714a3764662f696d61676531313131313131313131313131313131313131312e706e67){width="803" height="357"}
+
+   > [!caution]
+   >
+   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step.
+   >
+   > For more information on updates you can view [[:inbox_tray: Updating|04-Updating]].
 7. Launch into the game and create a new game. Go through character creation and into the tutorial to ensure it functions, and that all vanilla files are created.
 
 > [!caution]
@@ -290,23 +300,14 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > There's a good reason for this, you don't want to update the game prior to collection revisions coming out.
    >
-   > For more information please read [[:inbox_tray: Updating|04-Updating]].
+   > For more information on updates you can view [[:inbox_tray: Updating|04-Updating]].
 
    ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png){width="807" height="328"}
-2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
-
-   > [!important]
-   >
-   > I've even seen fresh installs get fixed from doing this, you are not above this step!
-
-   ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png){width="803" height="357"}
+2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
 
    > [!caution]
    >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step.
-   >
-   > For more information please read [[:inbox_tray: Updating|04-Updating]].
-3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
+   > **_Vulkan_** bad.
 
    \
    ![](https://i.postimg.cc/VLNQNzJm/image.png){width="559" height="102"}
@@ -314,42 +315,40 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    ![](https://i.postimg.cc/MpFWwv5C/image.png){width="552" height="187"}
 
    ![](https://i.postimg.cc/cChSbH65/image.png){width="546" height="182"}
-
-   > [!note]
-   >
-   > These are general recommendation for performance and stability, I've seen very few users have a better time with **_Vulkan_**.
-4. Make sure you're not signed in to **ANY** in game accounts, including the launcher!
+3. Make sure you're not signed in to **ANY** in game accounts, including the launcher!
 
    > [!note]
    >
    > For more information see [Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager](#staying-signed-out-of-in-game-accounts--not-using-the-in-game-mod-manager).
-5. Launch into the game at least once on a clean game install to generate files.
+4. Launch into the game and create a new game on a clean install to generate files.
 
    > [!important]
    >
    > This includes going through character creation and into the tutorial level!
-6. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.
+5. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.
 
-   > [!note]
+   > [!tip]
    >
    > Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
 
    ![](https://i.postimg.cc/FFBGjvP9/image.png){width="807" height="164"}
-7. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
+6. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
    \
    ![](https://i.postimg.cc/HnxZTsBN/image.png){width="807" height="154"}
 
    > [!important]
    >
    > Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
-8. Some settings don't properly work in game and have to be forced externally. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
+7. Some settings don't properly work in game and have to be forced externally. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
    * Anisotropic Filtering to "x16"
    * Negative LOD Bias to "Allow"
    * Texture Filtering Quality to Quality (NOT HIGH QUALITY).
 
-   > [!note]
-   > * If you don't do this hair, beard, and scalp textures will just look awful.
-   > * [Nvidia Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector) is a cooler alternative to Nvidia Control Panel.
+     If you don't do this hair, beard, and scalp textures will just look awful.
+
+   > [!tip]
+   >
+   > [Nvidia Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector) is a cooler alternative to Nvidia Control Panel.
 
 ---
 
