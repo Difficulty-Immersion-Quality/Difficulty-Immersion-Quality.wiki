@@ -33,7 +33,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 ![Wiki_Banner_43.png](uploads/Banners/Wiki_Banner_43.png){width="1000" height="65"}
 
-# :bookmark_tabs: 1: Installation Guide - Vortex, BG3MM & Configs
+# :orange_circle: Installation Guide - Vortex & BG3MM
 
 > [!important]
 >
@@ -45,7 +45,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation guide! (Deprecated)](https://youtu.be/5u67KMwlfQY?si=vwGaGvDgRbtcuRf1)
 
-> [!caution]
+> [!warning]
 >
 > * :exclamation: It's essential to follow along the with written guides for clarity and updated information.
 > * :warning: Consider this video complimentary, it's not a full replacement for reading.
