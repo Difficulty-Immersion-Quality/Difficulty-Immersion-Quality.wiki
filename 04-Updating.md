@@ -154,7 +154,13 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ## :purple_circle: Updating: Wabbajack
 
-To update DIQ, follow [[:purple_circle: Wabbajack - Section 4: Downloading and installing Difficulty, Immersion, Quality via Wabbajack|03-Wabbajack#section-4-downloading-and-installing-difficulty-immersion-quality-via-wabbajack]]. Any mods that have not been changed, whether that be removal, addition, or modification, will not be redownloaded. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [**Wabbajack**](https://www.wabbajack.org/) again. After you update, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder.
+To update DIQ, follow [[:purple_circle: Wabbajack - Section 4: Downloading and installing Difficulty, Immersion, Quality via Wabbajack|03-Wabbajack#section-4-downloading-and-installing-difficulty-immersion-quality-via-wabbajack]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
+
+> [!tip]
+>
+> If you've customised your install with additional mods and do not wish for them to be removed in the updating process, edit the mod names with \[NODELETE\] prefixed at the front.
+
+After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495). Alternatively, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder; though this won't clear out old shaders and other temp files.
 
 ---
 
