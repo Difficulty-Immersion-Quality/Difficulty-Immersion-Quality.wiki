@@ -70,5 +70,5 @@ title: ❗ Help and Bug Reports
 ## **If relevant (in cases of crashing typically) please be able to provide files such as:**
 
 * _CrashDump - (Date/Time).dmp_ files from `Steam\steamapps\common\Baldurs Gate 3\bin` so they can be analyzed in cases of crashing.
-* [Script Extender](https://github.com/Norbyte/bg3se) runtime logs can be found in `Steam\steamapps\common\Baldurs Gate 3\bin\Big Fat Logs`.
+* [Script Extender](https://github.com/Norbyte/bg3se) runtime logs can be found in `Steam\steamapps\common\Baldurs Gate 3\bin\Big Fat Logs`, if you have the \[OPTIONAL\] _BG3SE Configs - Advanced_ enabled.
 * _Network_ and _Gold .log_ files can sometimes be a decent indicator but are very often useless to my eyes, they are also found in `Steam\steamapps\common\Baldurs Gate 3\bin`.
