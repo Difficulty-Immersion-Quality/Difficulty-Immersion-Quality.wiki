@@ -53,33 +53,21 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ---
 
-![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png){width="1000" height="65"}
-
-## Section 2: Ensuring a clean BG3 Root
-
-It is imperative that your BG3 root is fully clean. Before installing the [**Wabbajack**](https://www.wabbajack.org/), nuke BG3 by performing the following steps:
-
-* Boot BG3 and ensure that you are not logged into the in-game mod manager (IGMM) by loading into the main title screen and clicking your profile icon in the bottom right of the main menu. If you are not logged in, it will say `mod.io disconnected`. This is what we want. If you are logged in, log out and deactivate all IGMM mods.
-* Uninstall the game via [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en), whichever you have.
-* Delete your installation folder for BG3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en). This is found within your Steam Library.
-* Delete the `LarianStudios` `%localappdata%` folder.
-* If you have previously modded BG3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the %localappdata% folder.
-* Reinstall BG3 from [**Steam**](https://store.steampowered.com/about) or [**GOG**](https://www.gog.com/en) onto a root folder. This is absolutely a necessary step. If you have only one drive, you can utilize the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) to create a new library for your games that is not contained within Program Files. Examples are not limited to but include `D:\Steam\steamapps\common\BaldursGate3` or `C:\SteamLibrary\steamapps\common\BaldursGate3`. Installing to a root folder and outside of _ProgramFiles_ ensures maximum compatibility with [**Wabbajack**](https://www.wabbajack.org/).
-* Launch the game once to ensure everything is working purely vanilla.
-
----
-
 ![Wiki_Banner_37.png](uploads/Banners/Wiki_Banner_37.png){width="1000" height="65"}
 
-## Section 3: Creating a Difficulty, Immersion, Quality Folder
+## Section 2: Creating a Difficulty, Immersion, Quality Folder
 
-Create a folder on your machine, preferentially as close to a root as possible. I use `D:\Modding\DIQ`, but you are free to use whatever you want. Just make it as close to the root of the drive as you possibly can. For those less versed in technology, the "root" of a drive is as close to the letter as you can be. An example of as close to the root as you can be would be `C:\DIQ`. You cannot possibly get closer to the root of the C drive than that, and the same goes for any other drive letter. We will refer to this directory as the MO2 instance from here on out. If I reference MO2 instance, it refers to this folder.
+Create a folder on your machine, preferentially as close to a root as possible. I use `D:\Modding\DIQ`, but you are free to use whatever you want. Just make it as close to the root of the drive as you possibly can.We will refer to this directory as the MO2 instance from here on out. If I reference MO2 instance, it refers to this folder.
+
+> [!note]
+>
+> For those less versed in technology, the "root" of a drive is as close to the letter as you can be. An example of as close to the root as you can be would be `C:\DIQ`. You cannot possibly get closer to the root of the C drive than that, and the same goes for any other drive letter.
 
 ---
 
 ![Wiki_Banner_40.png](uploads/Banners/Wiki_Banner_40.png){width="1000" height="65"}
 
-## Section 4: Downloading and installing Difficulty, Immersion, Quality via Wabbajack
+## Section 3: Downloading and installing Difficulty, Immersion, Quality via Wabbajack
 
 Now is time to download and install the list. Do this by opening [**Wabbajack**](https://www.wabbajack.org/), proceeding to "Browse Lists," selecting "Baldur's Gate 3" under the "Game" dropdown, filtering for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing. You will then select the folder we created in [Section 3: Creating a Difficulty, Immersion, Quality Folder](#section-3-creating-a-difficulty-immersion-quality-folder) to install the [**MO2**](https://www.modorganizer.org/) instance to via Wabbajack. Wabbajack will then assign a downloads folder inside of the DIQ folder you just made. You may change this if you wish, but for simplicity's sake, I prefer to keep my downloaded archives inside of the MO2 instance.
 
@@ -89,7 +77,7 @@ Nexus Premium is heavily recommended, as outlined in Section 1. This will dramat
 
 ![Wiki_Banner_42.png](uploads/Banners/Wiki_Banner_42.png){width="1000" height="65"}
 
-## Section 5: Disabling auto-updates for Baldur's Gate 3 on Steam
+## Section 4: Disabling auto-updates for Baldur's Gate 3 on Steam
 
 * Open your [**Steam**](https://store.steampowered.com/about) and navigate to your Games Library
 * Right click the Baldur's Gate 3 listing
@@ -105,7 +93,7 @@ Nexus Premium is heavily recommended, as outlined in Section 1. This will dramat
 
 ![Wiki_Banner_55.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_55.png){width="1000" height="65"}
 
-## Section 7: Setting Up MO2 & Clearing Your Overwrite
+## Section 5: Setting Up MO2 & Clearing Your Overwrite
 
 Look for the [**MO2**](https://www.modorganizer.org/) `ModOrganizer.exe` inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it.
 
@@ -119,7 +107,7 @@ In [**MO2**](https://www.modorganizer.org/), at the bottom of your list of mods 
 
 ![Wiki_Banner_47.png](uploads/Banners/Wiki_Banner_47.png){width="1000" height="65"}
 
-## Section 8: Launching the game via Mod Organizer 2 and selecting optional mods
+## Section 6: Launching the game via Mod Organizer 2 and selecting optional mods
 
 The only thing left to do outside of the game is select any optional mods you want before launching the game.
 
@@ -151,7 +139,7 @@ Select any optional mod you want by clicking the empty checkmark box to the left
 
 ![Wiki_Banner_29.png](uploads/Banners/Wiki_Banner_29.png){width="1000" height="65"}
 
-## Section 9: In-Game Settings and Starting a Playthrough
+## Section 7: In-Game Settings and Starting a Playthrough
 
 [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) has a few in game settings that need adjusting. To start with, to ensure maximum compatibility with modded cosmetics, you absolutely **MUST** have "Animation Level of Detail" set to "High". Failure to do this will cause issues with modded heads and other cosmetics, such as hairs.\
 \
@@ -164,7 +152,7 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 
 ![Wiki_Banner_61.png](uploads/Banners/Wiki_Banner_61.png){width="1000" height="65"}
 
-## Section 10: Unofficial Linux Support
+## Section 8: Unofficial Linux Support
 
 > [!important]
 >
