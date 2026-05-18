@@ -181,9 +181,14 @@ To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldu
 - **_Verifying integrity of game files_** will fetch files from the latest release, don't do it. If your install is cooked you'll have to use the [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) guide to get previous patch/hotfix data.
 
   <details>
-  <summary>❓ Example of download commands for an older version</summary>
+  <summary>
+
+  :question: Example of download commands for an older version
+
+  </summary>
 
   **Patch #7/Hotfix #26 files:** **Game ID:** 1086940
+
   1. (Game files) Gustav Content: **Package ID:** 1086941 **ManifestID:** 6483822355797047945\
      **Command:** `download_depot 1086940 1086941 6483822355797047945`
   2. (Executables) Gustav Content - Bin: **Package ID:** 1419652 **ManifestID:** 2842160510861147200\
@@ -238,7 +243,7 @@ To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldu
 
 ---
 
-[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)\*\* rollback for Patch #6/Hotfix #25 [**Script Extender**](https://github.com/Norbyte/bg3se) compatibility:\*\*
+[BG3MM](https://github.com/LaughingLeader/BG3ModManager) rollback for Patch #6/Hotfix #25 [Script Extender](https://github.com/Norbyte/bg3se) compatibility:
 
 1. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager) under **_Settings_** select **_Open Preferences_**.\
    ![](https://i.postimg.cc/FRRfV0WJ/Screenshot-2024-09-06-132322.png){width="276" height="135"}
