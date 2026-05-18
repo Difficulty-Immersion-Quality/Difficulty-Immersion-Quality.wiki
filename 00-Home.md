@@ -17,8 +17,8 @@ title: "\U0001F3D8️ Home"
 **Support:**
 
 - [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
@@ -33,7 +33,7 @@ title: "\U0001F3D8️ Home"
 
 ![Wiki_Banner_24.png](uploads/Banners/Wiki_Banner_24.png){width="1000" height="65"}
 
-# Welcome to Difficulty, Immersion, Quality!
+# 💪 Welcome to Difficulty, Immersion, Quality!
 
 DIQ is an obsessively curated, patched, and polished mod list both inspired by classic CRPGs and reasonably faithful to 5th Edition D&D. The primary intention is to move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid narrative driven RPG bones of the vanilla game.
 
@@ -93,7 +93,7 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ---
 
-## Difficulty
+## :crossed_swords: Difficulty
 
 - DIQ is a list focused on bringing a greater challenge for players with a background in CRPGs, tabletop, or even those unfamiliar who just like a punch in the nuts every now and then.
 - Difficulty isn't _only_ increased through the buffing of numbers, it's enhanced by the addition of systematic changes that truly change the game and the way you play it. From adjusting [help](https://www.nexusmods.com/baldursgate3/mods/10340) and [healing potions](https://www.nexusmods.com/baldursgate3/mods/15391), to [having NPCs with improved class functionality](https://www.nexusmods.com/baldursgate3/mods/15535), or adding a whole new system for [injuries, exhaustion and madness](https://www.nexusmods.com/baldursgate3/mods/14863) there should be plenty to make your playthrough challenging and satisfying.
@@ -101,7 +101,7 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ---
 
-## Immersion
+## :troll: Immersion
 
 - It's all about the little things adding up when it comes to capturing a more immersive experience. From something small like [taking off your shoes before bed](https://www.nexusmods.com/baldursgate3/mods/14726), to something creative like [Gale's Netherese affliction being more mechanically involved](https://www.nexusmods.com/baldursgate3/mods/14442) or something that really shouldn't need to be a mod, like [giving Minthara her own space](https://www.nexusmods.com/baldursgate3/mods/14148).
 - While I don't adhere to rules as written (RAW) religiously, D&D 5th Edition (2014) serves as a solid foundation for balance, and I try not to have things stray too far from it, even if it's Larian who strayed from the path in their design. You won't see a lot of 2024 stuff here as I don't like a whole lot of the changes, some are great, most are just power-creep for power-creep sake.
@@ -109,7 +109,7 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 ---
 
-## Quality
+## 💯 Quality
 
 - I am a mod author, and many of the authors whose mods are in the collection are also present and active within the [Discord](https://discord.gg/baldursgoonsacks); such as [osirisofinternet](https://www.nexusmods.com/baldursgate3/users/6682532) (Di Immortalis), [actualsailorcat](https://www.nexusmods.com/baldursgate3/users/78518828), [Cahooots](https://www.nexusmods.com/baldursgate3/users/50497581), [wtfbengt](https://www.nexusmods.com/baldursgate3/users/16726234), [TheWailingBard](https://www.nexusmods.com/baldursgate3/users/60264956), [sumradagnoth8](https://www.nexusmods.com/baldursgate3/users/186661377), [NellsRelo](https://www.nexusmods.com/baldursgate3/users/244952) and [Lumaterian](https://www.nexusmods.com/baldursgate3/users/193037348).
 - Players report issues and they're continually addressed to offer the best experience possible, all players with feedback and reports are responded to, addressed and helped as is reasonable.
