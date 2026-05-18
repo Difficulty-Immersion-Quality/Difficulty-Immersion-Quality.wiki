@@ -73,7 +73,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ![Wiki_Banner_10.png](uploads/Banners/Wiki_Banner_10.png){width="1000" height="65"}
 
-## [:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) Updating: Vortex & BG3MM
+## :orange_circle: Updating: Vortex & BG3MM
 
  1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab.
 
@@ -152,7 +152,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ![Wiki_Banner_34.png](uploads/Banners/Wiki_Banner_34.png){width="1000" height="65"}
 
-## [:purple_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Updating: Wabbajack
+## :purple_circle: Updating: Wabbajack
 
 To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), follow the primary or secondary method again. Any mods that have not been changed, whether that be removal, addition, or modification, will not be redownloaded. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [**Wabbajack**](https://www.wabbajack.org/) again. After you update, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder.
 
