@@ -257,6 +257,13 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    * [Steam](https://store.steampowered.com/about) path: `SteamLibrary\steamapps\common\Baldurs Gate 3`
 3. Delete the `LarianStudios` `%localappdata%` folder.
    * `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
+
+     > [!caution]
+     >
+     > If you wish to back up previous saves, manually installed mods, or configuration files, they can be found in: 
+     > * `Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story`
+     > * `Larian Studios\Baldur's Gate 3\Mods`
+     > * `Larian Studios\Baldur's Gate 3\Script Extender`
 4. If you have previously modded Baldur's Gate 3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
    * `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
 5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
@@ -365,10 +372,6 @@ Some settings don't properly work in game and have to be forced externally. Forc
 ### Maintenance and Removal of Temp Files
 
 [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
-
-> [!note]
->
-> This script is less effective for the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
 
 > [!tip]
 >
