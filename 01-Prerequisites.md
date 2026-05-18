@@ -1,10 +1,6 @@
 ---
 title: '✅ Pre-Install: System Requirements'
 ---
-> [!warning]
->
-> This page is a work in progress, creating a cohesive guide for prerequisites for both installation methods. This information is otherwise attainable on the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] and [[:purple_circle: Wabbajack|03-Wabbajack]] pages for the moment.
-
 ![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
 
 <!--TODO: new banner-->
