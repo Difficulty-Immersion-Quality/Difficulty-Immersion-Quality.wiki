@@ -33,7 +33,7 @@ title: "\U0001F7E3 Install: Wabbajack"
 
 ![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png){width="1000" height="65"}
 
-# :bookmark_tabs: 1: Installation Guide - Wabbajack
+# :purple_circle: Installation Guide - Wabbajack
 
 > [!important]
 >
