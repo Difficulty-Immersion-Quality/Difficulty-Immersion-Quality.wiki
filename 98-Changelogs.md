@@ -5,7 +5,8 @@ title: "\U0001F4D6 Changelogs"
 
 > [!note]
 >
-> Formatting might be a bit scuffed from transferring all the changelogs from the collection page. Will likely be cleaned up in the future.
+> * Formatting might be a bit scuffed from transferring all the changelogs from the collection page. Will likely be cleaned up in the future.
+> * If there's changelogs missing you can otherwise find the latest ones on the [collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/changelog).
 
 ---
 
@@ -23,8 +24,8 @@ title: "\U0001F4D6 Changelogs"
 **Support:**
 
 - [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
