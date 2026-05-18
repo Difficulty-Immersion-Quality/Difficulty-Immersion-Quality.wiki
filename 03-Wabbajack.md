@@ -69,9 +69,11 @@ Create a folder on your machine, preferentially as close to a root as possible. 
 
 ## Section 3: Downloading and installing Difficulty, Immersion, Quality via Wabbajack
 
-Now is time to download and install the list. Do this by opening [Wabbajack](https://www.wabbajack.org/), proceeding to "Browse Lists," selecting "Baldur's Gate 3" under the "Game" dropdown, filtering for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing. You will then select the folder we created in [Section 3: Creating a Difficulty, Immersion, Quality Folder](#section-3-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance to via Wabbajack. Wabbajack will then assign a downloads folder inside of the DIQ folder you just made. You may change this if you wish, but for simplicity's sake, I prefer to keep my downloaded archives inside of the MO2 instance.
+Now is time to download and install the list. Do this by opening [Wabbajack](https://www.wabbajack.org/), proceeding to "Browse Lists," selecting "Baldur's Gate 3" under the "Game" dropdown, filtering for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing. You will then select the folder we created in [Section 2: Creating a Difficulty, Immersion, Quality Folder](#section-2-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance to via Wabbajack. Wabbajack will then assign a downloads folder inside of the DIQ folder you just made. You may change this if you wish, but for simplicity's sake, I prefer to keep my downloaded archives inside of the MO2 instance.
 
-Nexus Premium is heavily recommended, as outlined in Section 1. This will dramatically speed up the process and make it a simple waiting game. The program will then download archives, unpack them, and reinstall file for file the instance directly into the folder you've selected. Do not close or stop the program during this period, even if it appears to be not responding.
+> [!tip]
+>
+> Nexus Premium is heavily recommended, as outlined in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]. This will dramatically speed up the process and make it a simple waiting game. The program will then download archives, unpack them, and reinstall file for file the instance directly into the folder you've selected. Do not close or stop the program during this period, even if it appears to be not responding.
 
 ---
 
@@ -103,7 +105,7 @@ The only thing left to do outside of the game is select any optional mods you wa
 > 2. Change root builder from "link" to "copy"
 > 3. Close MO2 (If you skip this step, you will have to run the game twice to get your `modsettings.lsx` to properly load)
 
-Select any optional mod you want by clicking the empty checkmark box to the left of the mod name. The [**Wabbajack**](https://www.wabbajack.org/) for Difficulty, Immersion, Quality contains EVERY [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addon collection prepackaged. Sort through them by typing in the following tags in the left pane of [MO2](https://www.modorganizer.org/) at the bottom that says "Filter."
+Select any optional mod you want by clicking the empty checkmark box to the left of the mod name. The [Wabbajack](https://www.wabbajack.org/) for Difficulty, Immersion, Quality contains EVERY [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addon collection prepackaged. Sort through them by typing in the following tags in the left pane of [MO2](https://www.modorganizer.org/) at the bottom that says "Filter."
 
 > [!note]
 >
