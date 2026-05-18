@@ -49,7 +49,7 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 > [!warning]
 >
-> This is mandatory and much more than hardware, don't just think "I have a powerful PC and think you can skip anything."
+> This is mandatory and much more than hardware, don't just think "I have a powerful PC" and try to skip anything.
 
 ---
 
