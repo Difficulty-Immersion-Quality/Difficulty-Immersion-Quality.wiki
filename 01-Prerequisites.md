@@ -270,7 +270,9 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
    > [!tip]
    > * If you have only one drive, you can utilize the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) to create a new library for your games that is not contained within Program Files.
-   > * Root folder install examples include but are not limited to `C:\SteamLibrary\steamapps\common\BaldursGate3` or `D:\Steam\steamapps\common\BaldursGate3`.
+   > * Examples of root folder installation: 
+   >   * `C:\SteamLibrary\steamapps\common\BaldursGate3`
+   >   * `D:\Steam\steamapps\common\BaldursGate3`
 6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
    ![](https://user-content.gitlab-static.net/5440bbab8328527920122a2e6e469d08c7fd6183/68747470733a2f2f692e706f7374696d672e63632f676b6a714a3764662f696d61676531313131313131313131313131313131313131312e706e67){width="803" height="357"}
