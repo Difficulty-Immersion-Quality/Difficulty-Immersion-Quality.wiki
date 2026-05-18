@@ -290,6 +290,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
 
+![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png){width=316 height=165}
+
 > [!note]
 >
 > Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
