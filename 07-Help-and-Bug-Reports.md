@@ -52,11 +52,10 @@ title: ❗ Help and Bug Reports
 ## **Mandatory information for you to supply:**
 
 * If you did the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] or [[:purple_circle: Wabbajack|03-Wabbajack]] installation, with confirmation that the installation guide was followed
-* List troubleshooting guides you followed, found on the page for your installation method [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] or [[:purple_circle: Wabbajack|03-Wabbajack]]
+* List troubleshooting guides you followed [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
 * If you're using addon collections and/or optional mods (please list)
 * The revision numbers for the collections or Wabbajack you're using
 * The patch and hotfix numbers for the game version you're on ([here's a good reference](https://bg3.wiki/wiki/Patch_Notes), don't just say "latest")
-* Viewed the [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]] page
 * Is your collection customised in any way? If so, please list adjustments you've made and hyperlink to the mod pages
 * Have you updated mid-playthrough at any point? If so, how many times and which revisions?
 * If you've updated mid-playthrough have updating instructions been followed, including instructions on changelogs?
