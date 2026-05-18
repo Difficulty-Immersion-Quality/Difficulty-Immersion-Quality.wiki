@@ -59,9 +59,9 @@ Prior to updating It is recommended that you do the following to maintain the he
 >
 > Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.
 
-Read the [[:book: Changelogs|04-Changelogs]], not just the most recent, but all [[:book: Changelogs|04-Changelogs]] from the revision you are currently on, up to the most recent.
-
 > [!important]
+>
+> Read the [[:book: Changelogs|04-Changelogs]], not just the most recent, but all [[:book: Changelogs|04-Changelogs]] from the revision you are currently on, up to the most recent.
 >
 > For mid-playthrough updating you must follow any specific instructions found on the [[:book: Changelogs|04-Changelogs]]. This may consist of things such as: Respeccing character classes, unequipping items, etc.
 
