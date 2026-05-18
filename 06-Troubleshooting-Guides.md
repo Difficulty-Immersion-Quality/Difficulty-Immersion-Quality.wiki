@@ -19,8 +19,8 @@ title: ⚡ Troubleshooting Guides
 **Support:**
 
 - [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
@@ -35,7 +35,11 @@ title: ⚡ Troubleshooting Guides
 
 ![Wiki_Banner_23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
 
-# :bookmark_tabs: 1: Troubleshooting Guides
+# :zap: Troubleshooting Guides
+
+> [!caution]
+>
+> This page is yet to be adapted to support the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
 
 > [!important]
 >
@@ -45,7 +49,7 @@ title: ⚡ Troubleshooting Guides
 
 ![Wiki_Banner_39.png](uploads/Banners/Wiki_Banner_39.png){width="1000" height="65"}
 
-## :zap: The Basics
+## :bookmark_tabs: The Basics
 
 ---
 
@@ -92,31 +96,9 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
 ---
 
-### Multiplayer Issues & Troubleshooting
-
-Patch #7 was a bad time for multiplayer, and it seems that with Patch #8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's 100% not an inherent issue with the collection, or the mods included in the collection.
-
-Some general information for successfully playing modded multiplayer:
-
-* Direct connect is the best means of connecting, no Steam, no Larian account, no BS; it just works™.
-* All mods in your active load order must match, only loose files can be different. E.g. Some of the optional texture mods.
-* All players should have the same configs provided for the collection, even though most only matter for the host there are exceptions. E.g. configuring [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) to increase the number of feats you gain.
-* Sometimes the game is just circumstantially bad about letting people connect. E.g. you may need to finish up camp events before it lets people join.
-
-"We've tried everything, so it must be the collection's fault!"
-
-No u
-
-* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex) installs, but it's very rarely the case and likely just diagnosis something that the [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install) guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
-* If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:.
-* Basically everyone who fixes it does so by following my existing [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]].
-* When in doubt go full nuclear, wipe it all and start from scratch.
-
----
-
 ![Wiki_Banner_41.png](uploads/Banners/Wiki_Banner_41.png){width="1000" height="65"}
 
-## :zap: Cleaning Out Your BG3 Game Install, Appdata and Caches
+## 🧹 Cleaning Out Your BG3 Game Install, Appdata and Caches
 
 * You can also view [How to Remove All Mods from BG3](https://wiki.bg3.community/en/Tutorials/Mod-Use/How-to-remove-mods) and [Cleaning Cache](https://steamcommunity.com/sharedfiles/filedetails/?id=3018203217), but my guide is preferable in the context of the collection.
 * File paths shown below are based on a default [Steam](https://store.steampowered.com/about/) install.
@@ -218,9 +200,33 @@ No u
 
 ---
 
+<!--TODO: new banner-->
+
+## :busts_in_silhouette: Multiplayer Issues & Troubleshooting
+
+Patch #7 was a bad time for multiplayer, and it seems that with Patch #8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's 100% not an inherent issue with the collection, or the mods included in the collection.
+
+Some general information for successfully playing modded multiplayer:
+
+* Direct connect is the best means of connecting, no Steam, no Larian account, no BS; it just works™.
+* All mods in your active load order must match, only loose files can be different. E.g. Some of the optional texture mods.
+* All players should have the same configs provided for the collection, even though most only matter for the host there are exceptions. E.g. configuring [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) to increase the number of feats you gain.
+* Sometimes the game is just circumstantially bad about letting people connect. E.g. you may need to finish up camp events before it lets people join.
+
+"We've tried everything, so it must be the collection's fault!"
+
+No u
+
+* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex) installs, but it's very rarely the case and likely just diagnosis something that the [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install) guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
+* If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in **_1: Installation Guide - Vortex, BG3MM & Configs_**:bulb:.
+* Basically everyone who fixes it does so by following my existing [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]].
+* When in doubt go full nuclear, wipe it all and start from scratch.
+
+---
+
 ![Wiki_Banner_56.png](uploads/Banners/Wiki_Banner_56.png){width="1000" height="65"}
 
-## :zap: Stuff Is Missing or Broken
+## 🔨 Stuff Is Missing or Broken
 
 > [!tip]
 >
