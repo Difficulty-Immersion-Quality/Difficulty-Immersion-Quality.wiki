@@ -33,7 +33,11 @@ title: "\U0001F4E5 Updating"
 
 ![Wiki_Banner_18.png](uploads/Banners/Wiki_Banner_18.png){width="1000" height="65"}
 
-# :bookmark_tabs: 2: Updating Guide - Collection & Game Updates
+# :inbox_tray: Updating
+
+> [!caution]
+>
+> This page is yet to be adapted to support the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
 
 ---
 
@@ -45,30 +49,25 @@ title: "\U0001F4E5 Updating"
 >
 > If you are starting a new game skip to [:bulb: Updating: Vortex, BG3MM & Configs](#bulb-updating-vortex-bg3mm--configs).
 
-1. Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
-   * [ ] Deactivate ALL toggle passives on your hotbars.
-   * [ ] Respec all characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating. This includes companions, hirelings, Tavs and Durges, both actively in the party and at camp.
-   * [ ] Long rest to remove other temporary statuses and just for the sake of ruling weirdness out.
+Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
 
-     > [!caution]
-     >
-     > Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.
-2. Read the [[:book: Changelogs|04-Changelogs]], not just the most recent, but all [[:book: Changelogs|04-Changelogs]] from the revision you are currently on, up to the most recent.
+* [x] Deactivate ALL toggle passives on your hotbars.
+* [x] Respec all characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating. This includes companions, hirelings, Tavs and Durges, both actively in the party and at camp.
+* [x] Long rest to remove other temporary statuses and just for the sake of ruling weirdness out.
 
-   > [!important]
-   >
-   > For mid-playthrough updating you must follow any specific instructions found on the [[:book: Changelogs|04-Changelogs]]. This may consist of things such as: Respeccing character classes, unequipping or deleting items and uninstalling a mod through [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701).
+> [!caution]
+>
+> Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.
 
-   [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) allows you to remove mods via the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) interface, making it easier to cleanly uninstall mods that add items, passives, statuses etc. by removing them from the game world, for that saved game specifically.\
-   \
-   **Using **[**Mod Uninstaller**](https://www.nexusmods.com/baldursgate3/mods/9701)**:**
-   1. Open the [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) in game while loaded into the save you wish to continue playing on
-   2. Select the [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) tab and wait for data to be analyzed
-   3. Select the mod(s) you want to uninstall, click **_uninstall_**
-   4. Save your game and exit, the mods are now ready to be safely removed outside of the game.\
-      \
-      _Example of using_ [_Mod Uninstaller_](https://www.nexusmods.com/baldursgate3/mods/9701): (The interface looks a bit different nowadays)\
-      ![](https://i.imgur.com/ZWL1YkP.gif){width="890" height="500"}
+Read the [[:book: Changelogs|04-Changelogs]], not just the most recent, but all [[:book: Changelogs|04-Changelogs]] from the revision you are currently on, up to the most recent.
+
+> [!important]
+>
+> For mid-playthrough updating you must follow any specific instructions found on the [[:book: Changelogs|04-Changelogs]]. This may consist of things such as: Respeccing character classes, unequipping items, etc.
+
+> [!note]
+>
+> Previously [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) would be used on select mods, but it's largely unneeded since late 2025 when [Script Extender](https://github.com/Norbyte/bg3se) received and update that fixed mod validation or whatever blah blah with its achievement enabling functionality.
 
 ---
 
