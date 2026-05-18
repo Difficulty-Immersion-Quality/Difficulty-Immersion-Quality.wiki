@@ -172,11 +172,31 @@ To update [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldu
 
 ## :dvd: BG3 Version Control
 
-At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue. However, it's best to get confirmation from my posts or in the [Discord](https://discord.gg/baldursgoonsacks) prior to committing to updating the game to a version that the collection was not explicitly made for.
+> [!important]
+>
+> At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue. However, it's best to get confirmation from my posts or in the [Discord](https://discord.gg/baldursgoonsacks) prior to committing to updating the game to a version that the collection was not explicitly made for.
 
 - If [Steam](https://store.steampowered.com/about/) is not open, you don't use a [Steam](https://store.steampowered.com/about/) shortcut for the game executable, and you don't have **_Launch Through Steam_** enabled in [BG3MM](https://github.com/LaughingLeader/BG3ModManager), [Steam](https://store.steampowered.com/about/) will not open and no updates will be downloaded.
 - If [Steam](https://store.steampowered.com/about/) is open it **HAS** to be in in **_Offline Mode_** prior to launching the game, in addition to **_Automatic Updates_** being set to **_Only update this game when I launch it_** per the setup instructions for this collection.
 - **_Verifying integrity of game files_** will fetch files from the latest release, don't do it. If your install is cooked you'll have to use the [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) guide to get previous patch/hotfix data.
+
+  <details>
+  <summary>❓ Example of download commands for an older version</summary>
+
+  **Patch #7/Hotfix #26 files:** **Game ID:** 1086940
+  1. (Game files) Gustav Content: **Package ID:** 1086941 **ManifestID:** 6483822355797047945\
+     **Command:** `download_depot 1086940 1086941 6483822355797047945`
+  2. (Executables) Gustav Content - Bin: **Package ID:** 1419652 **ManifestID:** 2842160510861147200\
+     **Command:** `download_depot 1086940 1419652 2842160510861147200`
+  3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 1768323781032205484\
+     **Command:** `download_depot 1086940 1419653 1768323781032205484`
+
+     > [!note]
+     >
+     > The folder location of the download will be shown in the console window, open it in your file explorer. Overwrite the game install with the downloaded packages, **_purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior.
+
+  </details>
+
 - If your copy of BG3 is from [GOG](https://www.gog.com/galaxy) it's much easier to avoid updating. From the game's page in your [GOG Galaxy](https://www.gog.com/galaxy) library select **_Manage Installation_** then **_Configure..._**, underneath **_Installation_** untick the box for **_Automatically update to newest version_**.
 
 > [!tip]
@@ -196,32 +216,19 @@ At this stage most game updates from Larian aren't going to be more than a hotfi
 >
 > For example **_Patch #7/Hotfix #27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
 
-You can use this guide [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) to roll back your game version through depot downloads below listed below, or those found yourself if looking for a different game version.
-
-> [!note]
->
-> The folder location of the download will be shown in the console window, open it in your file explorer. Overwrite the game install with the downloaded packages, **_purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior.
-
-**Patch #7/Hotfix #26 files:** **Game ID:** 1086940
-
-1. (Game files) Gustav Content: **Package ID:** 1086941 **ManifestID:** 6483822355797047945\
-   **Command:** `download_depot 1086940 1086941 6483822355797047945`
-2. (Executables) Gustav Content - Bin: **Package ID:** 1419652 **ManifestID:** 2842160510861147200\
-   **Command:** `download_depot 1086940 1419652 2842160510861147200`
-3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 1768323781032205484\
-   **Command:** `download_depot 1086940 1419653 1768323781032205484`
-
 ---
 
 <!--TODO: new banner-->
 
 ## :desktop: Script Extender Version Control
 
-> [!note]
+> [!important]
 >
-> As of Revision 134, [Script Extender](https://github.com/Norbyte/bg3se) will not auto-update to Patch #8 versions, 23.0.0.0+. When the collection is updated for Patch #8 this version control will be lifted, and the collection will begin fetching automatic updates again.
+> This is generally not something end users need to worry about, but the old information exists here anyway.
 
-**Everything below the following image is simply for your reference, and not a reflection of currently used versions.**
+> [!caution]
+>
+> **Everything below the following image is simply for your reference, and not a reflection of currently used versions.**
 
 ![](https://i.postimg.cc/YqwKrcDM/image-26.png){width="463" height="406"}
 
