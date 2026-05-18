@@ -250,6 +250,10 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled. Having a clean install is as mandatory as it comes.
 
+> [!caution]
+>
+> Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
+
 1. Uninstall the game via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en), whichever you have.
 2. Delete your installation folder for Baldur's Gate 3 from [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
    * [Steam](https://store.steampowered.com/about) path: `SteamLibrary\steamapps\common\Baldurs Gate 3`
@@ -284,11 +288,6 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step.
    >
    > For more information on updates you can view [[:inbox_tray: Updating|04-Updating]].
-7. Launch into the game and create a new game. Go through character creation and into the tutorial to ensure it functions, and that all vanilla files are created.
-
-> [!caution]
->
-> Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
 
 ---
 
