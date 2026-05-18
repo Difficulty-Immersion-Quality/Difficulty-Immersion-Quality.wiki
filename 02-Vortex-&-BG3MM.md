@@ -17,8 +17,8 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 **Support:**
 
 - [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
@@ -54,171 +54,15 @@ Video: [BG3 Mods: Difficulty, Immersion, Quality Collection full installation gu
 
 ![Wiki_Banner_19.png](uploads/Banners/Wiki_Banner_19.png){width="1000" height="65"}
 
-## :white_check_mark: Pre-Install: System Prerequisites - Step #0
+## :white_check_mark: Pre-Install: System Requirements - Step #1
 
 ---
 
-### Hardware Requirements
+Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]] 
 
-As a general guideline for appropriate hardware you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
-
-<table>
-<tr>
-<th>
-
-**MINIMUM:**
-
-- Requires a 64-bit processor and operating system
-- OS: Windows 10 64-bit
-- PROCESSOR: Intel I5 4690 / AMD FX 8350 / Snapdragon X Elite
-- MEMORY: 8 GB RAM
-- GRAPHICS: Nvidia GTX 970 / RX 480 / Intel Arc A380 / Qualcomm Adreno X1 (4GB+ of VRAM)
-- DIRECTX: Version 11
-- STORAGE: 150 GB available space
-- ADDITIONAL NOTES: SSD required
-</th>
-<th>
-
-**RECOMMENDED:**
-
-- Requires a 64-bit processor and operating system
-- OS: Windows 10 64-bit
-- PROCESSOR: Intel i7 8700K / AMD r5 3600
-- MEMORY: 16 GB RAM
-- GRAPHICS: Nvidia 2060 Super / RX 5700 XT / Intel Arc A580 (8GB+ of VRAM)
-- DIRECTX: Version 11
-- STORAGE: 150 GB available space
-- ADDITIONAL NOTES: SSD required
-</th>
-</tr>
-</table>
-
----
-
-#### Storage Requirements
-
-- Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install. This is primarily so [Vortex](https://www.nexusmods.com/about/vortex) can actually deploy the mods, if your drive is formatted to FAT or anything else it will likely result in the collection not functioning.
-
-> [!tip]
+> [!warning]
 >
-> Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
-
-- The GB size listed at the top of the collection page includes optional mods, but the mods are **stored twice** on your system, once in the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** folder and a second time as `.zip` file archives in the **_Download_** folder. On the plus side, using **_Symlink Deployment_** in [Vortex](https://www.nexusmods.com/about/vortex) as your **_Deployment Method_** you can set the [Vortex](https://www.nexusmods.com/about/vortex) **_Staging_** and **_Download_** folders to a different drive from your game installation.
-
-> [!caution]
->
-> The **_Download_** folder can be housed on a Hard Disk Drive (HDD) instead of an SSD, if that is your preference for saving space, but you cannot have the **_Staging_** folder on an HDD due to performance and stability issues.
-
-> [!tip]
->
-> [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
-
----
-
-#### Memory Requirements
-
-> [!note]
->
-> Your PC likely comes with the page file enabled for the C: drive by default, with Windows managing the size dynamically. In most cases this is preferred and it's unlikely you will have to change anything.
-
-- To play the collection with 16GB of Random Access Memory (RAM) you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your page file (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied upon long-term.
-- A functional page file may be required even if you have a large quantity of RAM, but it's 100% non-negotiable if you don't have adequate RAM; you will experience crashes, and you may not even be able to reach the main menu.
-
-> [!caution]
->
-> Your page file should be on the same storage device as your operating system e.g.: drive (C:) if you're using Windows, as for an unknown reason it will not allocate the page file from other drives to the game's process. If you have more information on this conundrum please share it with me!
-
-> [!tip]
->
-> Video: [Should I Use Virtual Memory or Not](https://youtu.be/1QA0f31l9S8?si=FHh1hrvEwWE9_8YH)
->
-> [Learn more about page files and virtual memory.](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file)
-
----
-
-![Wiki_Banner_22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
-
-### Software Requirements
-
-[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager) **requirements:**
-
-* [.NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer)
-* [.NET 8.0 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.416-windows-x64-installer)
-* [The latest C++ redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe)
-
-**Supported operating systems:**
-
-* [x] Windows 10 and 11 just work.
-* [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
-* [ ] Linux isn't really natively supported by Vortex and a bit of a pain, I'm not a Linux user and can't really help much there.
-
-> [!note]
->
-> Limited Linux support: Related [Discord](https://discord.gg/baldursgoonsacks) thread - [Adventures Through Linux Gaming ( R&D Thread )](https://ptb.discord.com/channels/1174823496086470716/1357103513162874911)
->
-> Because there's a Linux version of Baldur's Gate 3 now, you must force compatibility with a proton layer in the Steam settings, otherwise it will download and install the native Linux version, which will break [Vortex](https://www.nexusmods.com/about/vortex) functionality.
->
-> ![Proton_Compatibility_Layer.png](uploads/Other/Proton_Compatibility_Layer.png){width="823" height="192"}
-
-> [!tip]
->
-> Video: [How to be a Linux User](https://www.youtube.com/watch?v=cC1CqyCN9Q0)
-
----
-
-#### 3rd Party Applications
-
-- There have been cases of 3rd party software interfering with DIQ's ability to function. E.g. an outdated [RivaTuner Server Statistics](https://www.rivatuner.org) install. Be aware of what's on your system and running in the background.
-- Overlays are generally bad news, avoid all but the one's you can't live without.
-- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org) with your modded BG3, there's been a few occurrences of save instability correlated with use of these programs. For cheating and debug needs use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
-
-  > [!caution]
-  >
-  > The above mods are not foolproof and can also damage saves depending on how they're used.
-
----
-
-#### Navigating File Explorer
-
-- You'll need to be able to view hidden files to easily access appdata folders etc.
-  1. Search "hidden files" and select the following.\
-     \
-     ![Hidden_Files.png](uploads/Other/Hidden_Files.png){width="360" height="237"}
-  2. **Enable "Show hidden and system files".**
-
-     > [!tip]
-     >
-     > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
-
-     ![Show_File_Extensions.png](uploads/Other/Show_File_Extensions.png){width="1004" height="192"}
-
----
-
-![Wiki_Banner_16.png](uploads/Banners/Wiki_Banner_16.png){width="1000" height="65"}
-
-## :white_check_mark: Pre-Install: Having and Maintaining a Clean Install - Step #1
-
-1. If you haven't confirmed that the folder you've installed the game to was empty prior to downloading the game, you might have a dirty install. You might also just be unaware of how much is stored in Larian's appdata folder, and how little is removed when the game itself is uninstalled.
-
-   > [!caution]
-   >
-   > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
-
-   > [!warning]
-   >
-   > If in doubt, follow [Cleaning Out Your BG3 Game Install, Appdata and Caches](#zap-cleaning-out-your-bg3-game-install-appdata-and-caches) prior to continuing with the installation.
-2. [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is an executable script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
-
-   > [!tip]
-   >
-   > Alternatively, you can just run the executable file manually before playing the game, keep it on your desktop or wherever you want!
-
-   ![](https://i.postimg.cc/qML7qJyM/cache-clean.png){width="881" height="418"}
-3. Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC!
-
-   > [!tip]
-   >
-   > [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
+> This is mandatory and much more than hardware, don't just think "I have a powerful PC and think you can skip anything."
 
 ---
 
