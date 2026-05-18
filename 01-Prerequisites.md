@@ -295,11 +295,11 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png){width="807" height="328"}
 2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
-   ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png){width="803" height="357"}
-
-   > [!note]
+   > [!important]
    >
    > I've even seen fresh installs get fixed from doing this, you are not above this step!
+
+   ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png){width="803" height="357"}
 
    > [!caution]
    >
@@ -318,9 +318,11 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > [!note]
    >
    > These are general recommendation for performance and stability, I've seen very few users have a better time with **_Vulkan_**.
-4. Make sure you're not signed in to **ANY** in game accounts, including the launcher! 
+4. Make sure you're not signed in to **ANY** in game accounts, including the launcher!
 
-   For more information see [Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager](#staying-signed-out-of-in-game-accounts--not-using-the-in-game-mod-manager).
+   > [!note]
+   >
+   > For more information see [Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager](#staying-signed-out-of-in-game-accounts--not-using-the-in-game-mod-manager).
 5. Launch into the game at least once on a clean game install to generate files.
 
    > [!important]
@@ -337,23 +339,17 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    \
    ![](https://i.postimg.cc/HnxZTsBN/image.png){width="807" height="154"}
 
-> [!important]
->
-> Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
+   > [!important]
+   >
+   > Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
+8. Some settings don't properly work in game and have to be forced externally. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
+   * Anisotropic Filtering to "x16"
+   * Negative LOD Bias to "Allow"
+   * Texture Filtering Quality to Quality (NOT HIGH QUALITY).
 
-Some settings don't properly work in game and have to be forced externally. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
-
-* Anisotropic Filtering to "x16"
-* Negative LOD Bias to "Allow"
-* Texture Filtering Quality to Quality (NOT HIGH QUALITY).
-
-> [!note]
->
-> If you don't do this hair, beard, and scalp textures will just look awful.
-
-> [!tip]
->
-> [Nvidia Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector) is a cooler alternative to Nvidia Control Panel.
+   > [!note]
+   > * If you don't do this hair, beard, and scalp textures will just look awful.
+   > * [Nvidia Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector) is a cooler alternative to Nvidia Control Panel.
 
 ---
 
