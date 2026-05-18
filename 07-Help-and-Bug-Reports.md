@@ -59,6 +59,7 @@ title: ❗ Help and Bug Reports
 * Is your collection customised in any way? If so, please list adjustments you've made and hyperlink to the mod pages
 * Have you updated mid-playthrough at any point? If so, how many times and which revisions?
 * If you've updated mid-playthrough have updating instructions been followed, including instructions on changelogs?
+* Your (relevant) save game(s) found in `C:\Users\(User)\AppData\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` or by putting `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` into the File Explorer address bar. Then compress the relevant folder (**NOT** just the `.lsv`) into a _.zip_ for upload.
 
 ## **If your issues are related to crashes and/or performance issues:**
 
@@ -68,7 +69,6 @@ title: ❗ Help and Bug Reports
 
 ## **If relevant (in cases of crashing typically) please be able to provide files such as:**
 
-* Your save game found in `C:\Users\(User)\AppData\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` or by putting `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` into the File Explorer address bar. Then compress the relevant folder (**NOT** just the `.lsv`) into a _.zip_ for upload.
 * _CrashDump - (Date/Time).dmp_ files from `Steam\steamapps\common\Baldurs Gate 3\bin` so they can be analyzed in cases of crashing.
+* [Script Extender](https://github.com/Norbyte/bg3se) runtime logs can be found in `Steam\steamapps\common\Baldurs Gate 3\bin\Big Fat Logs`.
 * _Network_ and _Gold .log_ files can sometimes be a decent indicator but are very often useless to my eyes, they are also found in `Steam\steamapps\common\Baldurs Gate 3\bin`.
-* [Script Extender](https://github.com/Norbyte/bg3se) logging is not on by default it can be used intentionally for complex issues as needed, this is due to the file size of the logs being very large and I will advise if it's necessary.
