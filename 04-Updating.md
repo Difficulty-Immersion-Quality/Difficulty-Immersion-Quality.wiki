@@ -158,7 +158,7 @@ To update DIQ, follow [[:purple_circle: Wabbajack - Section 4: Downloading and i
 
 > [!tip]
 >
-> If you've customised your install with additional mods and do not wish for them to be removed in the updating process, edit the mod names with \[NODELETE\] prefixed at the front.
+> If you've customised your install with additional mods and do not wish for them to be removed in the updating process, edit the mod names with `[NODELETE]` prefixed at the front.
 
 After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495). Alternatively, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder; though this won't clear out old shaders and other temp files.
 
