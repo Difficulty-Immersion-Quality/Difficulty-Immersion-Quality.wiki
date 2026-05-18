@@ -66,74 +66,9 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ---
 
-![Wiki_Banner_2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
-
-## :bulb: Game: Setup - Step #2
-
-1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
-
-   ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png){width="807" height="328"}
-
-   > [!caution]
-   >
-   > There's a good reason for this, you don't want to update the game prior to collection revisions coming out, if there's an update available without a matching collection revision set [Steam](https://store.steampowered.com/about/) into **_Offline Mode_** prior to launching.
-
-   > [!important]
-   >
-   > For more information please read [[:inbox_tray: Updating|04-Updating]].
-2. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
-
-   ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png){width="803" height="357"}
-
-   > [!note]
-   >
-   > I've even seen fresh installs get fixed from doing this, you are not above this step!
-
-   > [!caution]
-   >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step. For more information please read [[:inbox_tray: Updating|04-Updating]].
-3. Once your install is finished being verified by [Steam](https://store.steampowered.com/about/) launch the game to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
-
-   \
-   ![](https://i.postimg.cc/VLNQNzJm/image.png){width="559" height="102"}
-
-   ![](https://i.postimg.cc/MpFWwv5C/image.png){width="552" height="187"}
-
-   ![](https://i.postimg.cc/cChSbH65/image.png){width="546" height="182"}
-
-   > [!note]
-   >
-   > These are general recommendation for performance and stability, I've seen very few users have a better time with **_Vulkan_**.
-4. Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when [[:inbox_tray: Updating|04-Updating]] DIQ.
-
-   > [!note]
-   >
-   > Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
-5. Launch into the game at least once on a clean game install to generate files.
-
-   > [!important]
-   >
-   > This includes going through character creation and into the tutorial level!
-6. Under **_Video_** -\> **_General_** set **_Display Mode_** to **_Fullscreen_**.
-
-   > [!note]
-   >
-   > Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
-
-   ![](https://i.postimg.cc/FFBGjvP9/image.png){width="807" height="164"}
-7. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
-   \
-   ![](https://i.postimg.cc/HnxZTsBN/image.png){width="807" height="154"}
-
-   > [!important]
-   >
-   > Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
-
----
-
 ![Wiki_Banner_9.png](uploads/Banners/Wiki_Banner_9.png){width="1000" height="65"}
 
-## :bulb: Vortex: Setup - Step #3
+## :bulb: Vortex: Setup - Step #1
 
 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
    \
@@ -195,7 +130,7 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ![Wiki_Banner_13.png](uploads/Banners/Wiki_Banner_13.png){width="1000" height="65"}
 
-## :inbox_tray: Vortex: Download & Installation - Step #4
+## :inbox_tray: Vortex: Download & Installation - Step #3
 
 1. Click the orange **_Add collection_** button at the top of the [collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to begin the collection download.
 
@@ -253,7 +188,7 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ![Wiki_Banner_20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
 
-## :floppy_disk: Manual Installation: Configuration Files - Step #5
+## :floppy_disk: Manual Installation: Configuration Files - Step #4
 
 > [!important]
 >
@@ -270,7 +205,7 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ![Wiki_Banner_5.png](uploads/Banners/Wiki_Banner_5.png){width="1000" height="65"}
 
-## :clipboard: BG3MM: Load Order Management - Step #6
+## :clipboard: BG3MM: Load Order Management - Step #5
 
 > [!important]
 >
@@ -344,7 +279,7 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ![Wiki_Banner_21.png](uploads/Banners/Wiki_Banner_21.png){width="1000" height="65"}
 
-## :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #7
+## :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #6
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
