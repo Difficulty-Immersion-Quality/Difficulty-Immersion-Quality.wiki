@@ -21,8 +21,8 @@ title: "\U0001F4CC Important Info + Known Issues"
 **Support:**
 
 - [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
-- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
@@ -176,19 +176,19 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 
 ## :package: Custom Items and Where to Find Them
 
-You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items primarily serve some gameplay functionality, and cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
+You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items primarily serve some gameplay functionality, however, cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
+
+> [!caution]
+>
+> If [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed, trading with Withers will take substantially longer and seemingly freeze the game temporarily.
+
+> [!tip]
+>
+> **Highly recommended:** You don't really need to access cosmetics from Withers or elsewhere because you can just use [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) for all your transmogging needs! View the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
 
 * The "tutorial chest", which is used by the community as a dumping ground for custom items is not accessible.
 * All items included for cosmetic purposes have stats that reflect that, and are not accessible outside in the game world as it would be clutter.
 * All other items are distributed through the game world for immersive and balanced acquisition. This is largely done by the mods that the items come from and not something heavily patched on my end.
-
-> [!important]
->
-> You don't really need to access cosmetics from Withers or elsewhere because you can just use [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) for all your transmogging needs! View the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
-
-> [!caution]
->
-> * If [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed, trading with Withers will take substantially longer and seemingly freeze the game temporarily.
 
 > [!tip]
 >
