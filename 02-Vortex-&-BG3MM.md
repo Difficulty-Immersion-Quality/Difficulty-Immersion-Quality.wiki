@@ -39,6 +39,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 >
 > * If you're looking to install DIQ via [[:purple_circle: Wabbajack|03-Wabbajack]], please see the other page. These are mutually exclusive installation methods.
 > * Ensure you've met all the [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]] before continuing. This is mandatory and much more than hardware, don't just think "I have a powerful PC" and try to skip anything.
+> * You must complete all 5 steps on this page to have properly installed DIQ.
 
 > [!note]
 >
@@ -48,7 +49,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 ![Wiki_Banner_9.png](uploads/Banners/Wiki_Banner_9.png){width="1000" height="65"}
 
-## :bulb: Vortex: Setup - Step #1
+## :bulb: Step #1 - Vortex: Setup
 
 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
    \
@@ -110,7 +111,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 ![Wiki_Banner_13.png](uploads/Banners/Wiki_Banner_13.png){width="1000" height="65"}
 
-## :inbox_tray: Vortex: Download & Installation - Step #2
+## :inbox_tray: Step #2 - Vortex: Download & Installation
 
 1. Click the orange **_Add collection_** button at the top of the [collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to begin the collection download.
 
@@ -168,7 +169,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 ![Wiki_Banner_20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
 
-## :floppy_disk: Manual Installation: Configuration Files - Step #3
+## :floppy_disk: Step #3 - Manual Installation: Configuration Files
 
 > [!important]
 >
@@ -185,7 +186,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 ![Wiki_Banner_5.png](uploads/Banners/Wiki_Banner_5.png){width="1000" height="65"}
 
-## :clipboard: BG3MM: Load Order Management - Step #4
+## :clipboard: Step #4 - BG3MM: Load Order Management
 
 > [!important]
 >
@@ -259,7 +260,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 ![Wiki_Banner_21.png](uploads/Banners/Wiki_Banner_21.png){width="1000" height="65"}
 
-## :face_holding_back_tears: IMPORTANT: Creating a New Game! - Step #5
+## :face_holding_back_tears: Step #5 - In Game: Creating a New Game!
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
