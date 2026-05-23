@@ -39,7 +39,7 @@ title: ⚡ Troubleshooting Guides
 
 > [!caution]
 >
-> This page is yet to be adapted to support the [[:purple_circle: Wabbajack|03-Wabbajack]] install.
+> This page is yet to be adapted to explicitly support the [[:purple_circle: Wabbajack|03-Wabbajack]] install, though some of what exists here is still relevant for it.
 
 > [!important]
 >
