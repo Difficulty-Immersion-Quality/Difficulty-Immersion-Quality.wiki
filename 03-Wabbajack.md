@@ -57,9 +57,11 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ## Section 2: Creating a Difficulty, Immersion, Quality Folder
 
+---
+
 Create a folder on your machine, as close to a root as possible. I use `D:\Mod Organizer Instances\DIQ`, but you are free to use whatever you want. This folder will be our MO2 install directory. If I refer to install directory from here on out, this is the folder that I mean.
 
-![Screenshot 2026-05-29 132047.png](uploads/ba193396b8b8ee5ee22f0cbeb1efcc16/Screenshot_2026-05-29_132047.png){width=900 height=488}
+![Screenshot 2026-05-29 132047.png](uploads/ba193396b8b8ee5ee22f0cbeb1efcc16/Screenshot_2026-05-29_132047.png){width="900" height="488"}
 
 > [!note]
 >
@@ -71,13 +73,15 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
 
 ## Section 3: Downloading Wabbajack Into its Own Directory and Installing DIQ
 
+---
+
 Navigate to the [Wabbajack website](https://www.wabbajack.org) and download the program by clicking on the "Download Now" button.
 
-![Screenshot 2026-05-29 132356.png](uploads/b312926ac81d25b94920769f6ca07a25/Screenshot_2026-05-29_132356.png){width=900 height=440}
+![Screenshot 2026-05-29 132356.png](uploads/b312926ac81d25b94920769f6ca07a25/Screenshot_2026-05-29_132356.png){width="900" height="440"}
 
 Next up, move Wabbajack.exe into its own folder, as close to the root of your drive as possible. Here, you can see I use D:\\Wabbajack.
 
-![Screenshot 2026-05-29 132702.png](uploads/5c3f3e2505eeae23d699fed34cb277c7/Screenshot_2026-05-29_132702.png){width=900 height=485}
+![Screenshot 2026-05-29 132702.png](uploads/5c3f3e2505eeae23d699fed34cb277c7/Screenshot_2026-05-29_132702.png){width="900" height="485"}
 
 > [!important]
 >
@@ -85,11 +89,11 @@ Next up, move Wabbajack.exe into its own folder, as close to the root of your dr
 
 Next, open the Wabbajack.exe program. You will be greeted by a screen similar to this. First, we want to ensure we are logged into and authorized to use Nexus Mods via Wabbajack. To do so, navigate to the "Settings" cog in the bottom left of the program.
 
-![Screenshot 2026-05-29 134520.png](uploads/bd0ec50b1a515d76c80551a09c005197/Screenshot_2026-05-29_134520.png){width=900 height=431}
+![Screenshot 2026-05-29 134520.png](uploads/bd0ec50b1a515d76c80551a09c005197/Screenshot_2026-05-29_134520.png){width="900" height="431"}
 
 Next, you will see this screen below or something similar to it. Log into Nexus Mods by clicking the Login button on its respective link.
 
-![Screenshot 2026-05-29 134606.png](uploads/117547873e7904b637d316de989da1d1/Screenshot_2026-05-29_134606.png){width=900 height=430}
+![Screenshot 2026-05-29 134606.png](uploads/117547873e7904b637d316de989da1d1/Screenshot_2026-05-29_134606.png){width="900" height="430"}
 
 If you've done it correctly, you will see yourself logged in similarly to the image I've provided above.
 
@@ -99,17 +103,17 @@ If you've done it correctly, you will see yourself logged in similarly to the im
 
 Now is time to download and install the list. Proceed to "Browse Lists." You now must filter for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.
 
-![Screenshot 2026-05-29 134747.png](uploads/133cb30ea0b5533f07114e5e987d3168/Screenshot_2026-05-29_134747.png){width=900 height=431}
+![Screenshot 2026-05-29 134747.png](uploads/133cb30ea0b5533f07114e5e987d3168/Screenshot_2026-05-29_134747.png){width="900" height="431"}
 
 > [!caution]
 >
 > DIQ's banner may change! This is what it looks like as of revision 147. Please ensure you are downloading the correct modlist!
 
-![Screenshot 2026-05-29 134937.png](uploads/48d7cd1414b89aa71f211e9bd827e885/Screenshot_2026-05-29_134937.png){width=900 height=432}
+![Screenshot 2026-05-29 134937.png](uploads/48d7cd1414b89aa71f211e9bd827e885/Screenshot_2026-05-29_134937.png){width="900" height="432"}
 
-You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Section 2: Creating a Difficulty, Immersion, Quality Folder](#section-2-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have  your downloads folder elsewhere, but inside of the instance folder is recommended.
+You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Section 2: Creating a Difficulty, Immersion, Quality Folder](#section-2-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have your downloads folder elsewhere, but inside of the instance folder is recommended.
 
-![Screenshot 2026-05-29 135004.png](uploads/889456b5b6ad27e992316a9167a3e7b8/Screenshot_2026-05-29_135004.png){width=900 height=432}
+![Screenshot 2026-05-29 135004.png](uploads/889456b5b6ad27e992316a9167a3e7b8/Screenshot_2026-05-29_135004.png){width="900" height="432"}
 
 > [!important]
 >
@@ -121,58 +125,63 @@ You will then be greeted by this screen or one similar to it. For installation l
 
 Once your installation has completed, enter your instance folder and ensure it looks like this. You may be missing the "downloads" folder if you placed the archives elsewhere during DIQ installation, and the "overwrite" folder if you have not previously installed DIQ. This is normal and fine.
 
-![Screenshot 2026-05-29 135656.png](uploads/edaf6f435d70434fc047d14633d2d25e/Screenshot_2026-05-29_135656.png){width=900 height=486}
+![Screenshot 2026-05-29 135656.png](uploads/edaf6f435d70434fc047d14633d2d25e/Screenshot_2026-05-29_135656.png){width="900" height="486"}
 
 ---
 
 ![Wiki_Banner_55.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_55.png){width="1000" height="65"}
 
-## Section 4: Open MO2
+## Section 4: Opening MO2, Creating a Custom Profile, and Selecting Optional Mods
 
-Look for the [MO2](https://www.modorganizer.org/) `ModOrganizer.exe` inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it.
+---
 
-In [MO2](https://www.modorganizer.org/), at the bottom of your list of mods you will see "Overwrite". Ensure this is cleared by right clicking it and selecting "Clear overwrite...", you will be prompted to recursively delete the contents, select "OK".
+Look for the [MO2](https://www.modorganizer.org/) `ModOrganizer.exe` inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it. You will be greeted by this screen or one that looks similar to it.
 
-> [!note]
+![Screenshot 2026-05-29 135923.png](uploads/80196e76b69ef3df2bae175a9396e3be/Screenshot_2026-05-29_135923.png){width=900 height=487}
+
+We will want to create a custom profile in order to ensure our DIQ installation can be returned properly to a vanilla state if necessary. Do that by selecting the "Profile" dropdown box and clicking on \<Manage...\>.
+
+![Screenshot 2026-05-29 140055.png](uploads/07fb9419fccd7f6348739803551cbaec/Screenshot_2026-05-29_140055.png){width=900 height=475}
+
+After this, select the DIQ default profile and copy it. You can name this profile whatever you'd like, but I name mine DIQ - Vex to be easily identifiable from the default profile.
+
+![Screenshot 2026-05-29 140143.png](uploads/4b80a3180e42d207929d1df7410a59b3/Screenshot_2026-05-29_140143.png){width=318 height=207}![Screenshot 2026-05-29 140156.png](uploads/e1667f3c96e5958d43da9cbc8d922f5a/Screenshot_2026-05-29_140156.png){width=311 height=208}
+
+Once done, click "Select" to ensure that your profile becomes the active profile in MO2. You will then be returned to the main screen with your new custom profile as the newly active profile. You can verify this by seeing the name at the top as DIQ - Vex.
+
+![Screenshot 2026-05-29 140246.png](uploads/dc2d134e8b2ca79e40a248f68142d177/Screenshot_2026-05-29_140246.png){width=900 height=482}
+
+Now you are free to select optional mods from the DIQ addon collections or optionals from the main collection. Do so by filtering the left pane in MO2 using the following tags. See the below image to identify where to type these tags into.
+
+* **\[OPTIONAL\]** for main collection optional mods.
+* **\[EXTRAS\]** for DIQ Extras addon mods.
+* **\[HORNY\]** for DIQ Horny addon mods.
+
+![image.png](uploads/edf5f206c269e17b33741b2cc5ab29ea/image.png){width=813 height=600}
+
+> [!warning]
 >
-> Nothing of value is lost from this unless you're customizing configs yourself in game, but given this is the initial installation there should be absolutely nothing of value in here. You can wipe the overwrite folder as much as you want, it might even be beneficial.
+> **ENSURE THAT YOU READ ALL OPTIONAL NOTES PLACED BESIDE EACH MOD IN MO2.** Do not just enable all mods for a specific tag. Notes are there for a REASON. See the below screenshot for a prime example of why you need to read my notes instead of enable all mods under a tag!
+>
+> ![image.png](uploads/5fec0f7313abe95e04852286baa7bdd6/image.png){width=900 height=58}
+
+Repeat this process for all 3 tags as desired. Once this is done, you are ready to launch DIQ! Simply press the orange "run" button next to "Start Difficulty, Immersion, Quality" in the top right of MO2.
+
+![image.png](uploads/7a726be72be68a79f66e9faa5dd11a3d/image.png){width=900 height=485}
+
+> [!warning]
+>
+> If your game install for BG3 and DIQ instance are on two separate drives, you will need to complete the following steps to ensure that your game will launch.
+>
+> * Click the puzzle piece looking thing at the top of MO2
+> * Select root builder
+> * Change root builder from "link" to "copy"
+> * Close MO2
+> * Re-open MO2 and launch game
 
 ---
 
 ![Wiki_Banner_47.png](uploads/Banners/Wiki_Banner_47.png){width="1000" height="65"}
-
-## Section 5: Launching the game via Mod Organizer 2 and selecting optional mods
-
-The only thing left to do outside of the game is select any optional mods you want before launching the game.
-
-> [!warning]
->
-> If your game install and DIQ install are on different drives you will need to swap the root builder from "link" to "copy".
->
-> 1. Select root builder (the puzzle piece looking icon at the top of MO2)
-> 2. Change root builder from "link" to "copy"
-> 3. Close MO2 (If you skip this step, you will have to run the game twice to get your `modsettings.lsx` to properly load)
-
-Select any optional mod you want by clicking the empty checkmark box to the left of the mod name. The [Wabbajack](https://www.wabbajack.org/) for Difficulty, Immersion, Quality contains EVERY [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addon collection prepackaged. Sort through them by typing in the following tags in the left pane of [MO2](https://www.modorganizer.org/) at the bottom that says "Filter."
-
-> [!note]
->
-> \[OPTIONAL\] for [main collection](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) optional mods.\
-> \[EXTRAS\] for [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) mods.\
-> \[HORNY\] for [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) mods.
-
-> [!caution]
->
-> If you're using addon collections (EXTRAS or HORNY) it's recommend you enable all of the mods with the tag. While using just some is likely possible it's intended that they are used together, not enabling all of them may lead to unintended loss of functionality. However, be sure to **READ** all optional or addon mods that have notes beside them. Notes in white are important information about the mod, while notes in red are **MUST READ!**
-
-> [!important]
->
-> * Be sure to read any notes for the mods directly to the right of the mod name. Red note lines are inserted by me to offer additional steps for certain optional or extras mods.
-> * Never launch the game via [Steam](https://store.steampowered.com/about) if you are playing with mods, always launch the game via the [Mod Organizer 2](https://www.modorganizer.org/) program located in your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install.
-
----
-
-![Wiki_Banner_29.png](uploads/Banners/Wiki_Banner_29.png){width="1000" height="65"}
 
 ## Section 6: In-Game Settings and Starting a Playthrough
 
@@ -323,4 +332,4 @@ Root Builder will look like this. Once you've done all of these steps, close Roo
 
 This concludes the unofficial Linux DIQ guide. Any questions please direct them to the [Discord](https://discord.gg/baldursgoonsacks) in the #unofficial-linux-help channel.
 
-![Screenshot 2026-05-29 132047.png](uploads/b01bcbec4df706d764fe760d47ab6970/Screenshot_2026-05-29_132047.png){width=900 height=488}
+![Screenshot 2026-05-29 132047.png](uploads/b01bcbec4df706d764fe760d47ab6970/Screenshot_2026-05-29_132047.png){width="900" height="488"}
