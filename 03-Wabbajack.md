@@ -57,7 +57,9 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 
 ## Section 2: Creating a Difficulty, Immersion, Quality Folder
 
-Create a folder on your machine, preferentially as close to a root as possible. I use `D:\Modding\DIQ`, but you are free to use whatever you want. Just make it as close to the root of the drive as you possibly can.We will refer to this directory as the MO2 instance from here on out. If I reference MO2 instance, it refers to this folder.
+Create a folder on your machine, as close to a root as possible. I use `D:\Mod Organizer Instances\DIQ`, but you are free to use whatever you want. This folder will be our MO2 install directory. If I refer to install directory from here on out, this is the folder that I mean.
+
+![Screenshot 2026-05-29 132047.png](uploads/ba193396b8b8ee5ee22f0cbeb1efcc16/Screenshot_2026-05-29_132047.png){width=900 height=488}
 
 > [!note]
 >
@@ -67,19 +69,65 @@ Create a folder on your machine, preferentially as close to a root as possible. 
 
 ![Wiki_Banner_40.png](uploads/Banners/Wiki_Banner_40.png){width="1000" height="65"}
 
-## Section 3: Downloading and installing Difficulty, Immersion, Quality via Wabbajack
+## Section 3: Downloading Wabbajack Into its Own Directory and Installing DIQ
 
-Now is time to download and install the list. Do this by opening [Wabbajack](https://www.wabbajack.org/), proceeding to "Browse Lists," selecting "Baldur's Gate 3" under the "Game" dropdown, filtering for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing. You will then select the folder we created in [Section 2: Creating a Difficulty, Immersion, Quality Folder](#section-2-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance to via Wabbajack. Wabbajack will then assign a downloads folder inside of the DIQ folder you just made. You may change this if you wish, but for simplicity's sake, I prefer to keep my downloaded archives inside of the MO2 instance.
+Navigate to the [Wabbajack website](https://www.wabbajack.org) and download the program by clicking on the "Download Now" button.
+
+![Screenshot 2026-05-29 132356.png](uploads/b312926ac81d25b94920769f6ca07a25/Screenshot_2026-05-29_132356.png){width=900 height=440}
+
+Next up, move Wabbajack.exe into its own folder, as close to the root of your drive as possible. Here, you can see I use D:\\Wabbajack.
+
+![Screenshot 2026-05-29 132702.png](uploads/5c3f3e2505eeae23d699fed34cb277c7/Screenshot_2026-05-29_132702.png){width=900 height=485}
+
+> [!important]
+>
+> You will likely not have the same folders as me. This is totally fine. DIQ Compilations and other versions of Wabbajack are not important for you to have here. Always use the latest version of Wabbajack unless specifically stated otherwise by DIQ staff.
+
+Next, open the Wabbajack.exe program. You will be greeted by a screen similar to this. First, we want to ensure we are logged into and authorized to use Nexus Mods via Wabbajack. To do so, navigate to the "Settings" cog in the bottom left of the program.
+
+![Screenshot 2026-05-29 134520.png](uploads/bd0ec50b1a515d76c80551a09c005197/Screenshot_2026-05-29_134520.png){width=900 height=431}
+
+Next, you will see this screen below or something similar to it. Log into Nexus Mods by clicking the Login button on its respective link.
+
+![Screenshot 2026-05-29 134606.png](uploads/117547873e7904b637d316de989da1d1/Screenshot_2026-05-29_134606.png){width=900 height=430}
+
+If you've done it correctly, you will see yourself logged in similarly to the image I've provided above.
+
+> [!important]
+>
+> You will likely not see the "Wabbajack CDN" section on your Wabbajack that is visible on the above screenshot. This is unimportant, as it's only for modlist authors. You can ignore this! Focus only on ensuring you are signed into your Nexus Mods account.
+
+Now is time to download and install the list. Proceed to "Browse Lists." You now must filter for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.
+
+![Screenshot 2026-05-29 134747.png](uploads/133cb30ea0b5533f07114e5e987d3168/Screenshot_2026-05-29_134747.png){width=900 height=431}
+
+> [!caution]
+>
+> DIQ's banner may change! This is what it looks like as of revision 147. Please ensure you are downloading the correct modlist!
+
+![Screenshot 2026-05-29 134937.png](uploads/48d7cd1414b89aa71f211e9bd827e885/Screenshot_2026-05-29_134937.png){width=900 height=432}
+
+You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Section 2: Creating a Difficulty, Immersion, Quality Folder](#section-2-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have  your downloads folder elsewhere, but inside of the instance folder is recommended.
+
+![Screenshot 2026-05-29 135004.png](uploads/889456b5b6ad27e992316a9167a3e7b8/Screenshot_2026-05-29_135004.png){width=900 height=432}
+
+> [!important]
+>
+> Placing your downloaded archives on an SSD is **highly** recommended. Extraction and installation of the DIQ MO2 instance will be much faster if the downloads are located on an SSD. If you need to save space, simply move them to an HDD after installation, or delete the downloads folder.
 
 > [!tip]
 >
-> Nexus Premium is heavily recommended, as outlined in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]. This will dramatically speed up the process and make it a simple waiting game. The program will then download archives, unpack them, and reinstall file for file the instance directly into the folder you've selected. Do not close or stop the program during this period, even if it appears to be not responding.
+> Nexus Premium is heavily recommended, as outlined in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]. This will dramatically speed up the process and make it a simple waiting game.
+
+Once your installation has completed, enter your instance folder and ensure it looks like this. You may be missing the "downloads" folder if you placed the archives elsewhere during DIQ installation, and the "overwrite" folder if you have not previously installed DIQ. This is normal and fine.
+
+![Screenshot 2026-05-29 135656.png](uploads/edaf6f435d70434fc047d14633d2d25e/Screenshot_2026-05-29_135656.png){width=900 height=486}
 
 ---
 
 ![Wiki_Banner_55.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_55.png){width="1000" height="65"}
 
-## Section 4: Setting Up MO2 & Clearing Your Overwrite
+## Section 4: Open MO2
 
 Look for the [MO2](https://www.modorganizer.org/) `ModOrganizer.exe` inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it.
 
@@ -274,3 +322,5 @@ Root Builder will look like this. Once you've done all of these steps, close Roo
 > **DO NOT EVER UNLOCK MO2 WHILE THE GAME IS RUNNING. ALLOW MO2 TO LOCK AND UNLOCK WHEN THE PROGRAM LAUNCHES, AND ALLOW IT TO LOCK WHEN CLOSING THE GAME. FAILURE TO DO SO CAN CAUSE ISSUES WITH YOUR SAVE!!!**
 
 This concludes the unofficial Linux DIQ guide. Any questions please direct them to the [Discord](https://discord.gg/baldursgoonsacks) in the #unofficial-linux-help channel.
+
+![Screenshot 2026-05-29 132047.png](uploads/b01bcbec4df706d764fe760d47ab6970/Screenshot_2026-05-29_132047.png){width=900 height=488}
