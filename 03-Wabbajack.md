@@ -187,7 +187,7 @@ Repeat this process for all 3 tags as desired. Once this is done, you are ready 
 
 > [!important]
 >
-> This section of the wiki is currently slightly outdated, as the visuals for selecting the correct rulesets have changed due to Goon updating the configs. The configs will now default to selection of the custom ruleset. This will be updated at the earliest convenience.
+> This section of the wiki is currently slightly outdated, as the visuals for selecting the correct rulesets have changed due to Goon updating the configs. The in game settings will now default to selection of the custom ruleset. This will be updated at the earliest convenience.
 
 [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) has a few in game settings that need adjusting. To start with, to ensure maximum compatibility with modded cosmetics, you absolutely **MUST** have "Animation Level of Detail" set to "High". Failure to do this will cause issues with modded heads and other cosmetics, such as hairs.\
 \
