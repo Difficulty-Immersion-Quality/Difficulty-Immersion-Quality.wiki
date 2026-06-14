@@ -183,7 +183,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 **You can easily return the game to a near-vanilla state temporarily by:**
 
 1. **_Purging_** mods in [Vortex](https://www.nexusmods.com/about/vortex/), or swapping to another empty **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex/).
-2. **_Exporting_** an empty load order with [BG3MM](https://github.com/LaughingLeader/BG3ModManager), or, you can just delete the `modsettings.lsx` inside `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story`.
+2. **_Exporting_** an empty load order with [BG3MM](https://github.com/LaughingLeader/BG3ModManager), or, you can just delete the `modsettings.lsx` inside `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public`.
 
 > [!note]
 >
@@ -365,5 +365,3 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 * Your install might be dirty.
 * Maybe your graphics drivers are out of date or have issues.
 * It's exceedingly rare.
-
----
