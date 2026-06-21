@@ -57,6 +57,7 @@ title: ❗ Help and Bug Reports
 * The revision numbers for the collections or Wabbajack you're using
 * The patch and hotfix numbers for the game version you're on ([here's a good reference](https://bg3.wiki/wiki/Patch_Notes), don't just say "latest")
 * Is your collection customised in any way? If so, please list adjustments you've made and hyperlink to the mod pages
+* Have you used console commands, 3rd party programs, or other utilities to modify the game state or cheat anything? Please explain specifics if so.
 * Have you updated mid-playthrough at any point? If so, how many times and which revisions?
 * If you've updated mid-playthrough have updating instructions been followed, including instructions on changelogs?
 * Your (relevant) save game(s) found in `C:\Users\(User)\AppData\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` or by putting `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` into the File Explorer address bar. Then compress the relevant folder (**NOT** just the `.lsv`) into a _.zip_ for upload.
