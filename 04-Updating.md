@@ -239,7 +239,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 
 > [!caution]
 >
-> **Everything below the following image is simply for your reference, and not a reflection of currently used versions.**
+> **Everything below, including the following image, is simply for your reference, not a reflection of currently used versions, and in no way a recommendation of what should be used.**
 
 ![](https://i.postimg.cc/YqwKrcDM/image-26.png){width="463" height="406"}
 
