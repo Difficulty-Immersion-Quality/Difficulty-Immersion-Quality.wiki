@@ -271,7 +271,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) into a root folder. Installing to a root folder and outside of `ProgramFiles` or other system managed folders ensures there won't be permission issues during your modding process.
 
    > [!tip]
-   > * If you have only one drive, you can utilize the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) or [**steam-library-setup-tool**](https://github.com/LostDragonist/steam-library-setup-tool) to create a new library for your games that is not contained within Program Files.
+   > * If you have only one drive, you can utilize the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) or [steam-library-setup-tool](https://github.com/LostDragonist/steam-library-setup-tool) to create a new library for your games that is not contained within Program Files.
    > * Examples of root folder installation:
    >   * `C:\SteamLibrary\steamapps\common\BaldursGate3`
    >   * `D:\Steam\steamapps\common\BaldursGate3`
