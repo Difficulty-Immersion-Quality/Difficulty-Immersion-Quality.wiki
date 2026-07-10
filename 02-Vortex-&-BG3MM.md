@@ -175,12 +175,12 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 >
 > While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they will not have any of the custom settings which are **CRITICAL** for the functionality of DIQ.
 
-1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%AppData%\Local\Larian Studios\Baldur's Gate 3`
+1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%LocalAppData%\Larian Studios\Baldur's Gate 3`
 2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-configs_**.
-3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%AppData%\Local\Larian Studios\Baldur's Gate 3`
+3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%LocalAppData%\Larian Studios\Baldur's Gate 3`
 4. Overwrite the existing files and `Script Extender` folder if they exist, if it doesn't exist then extracting the `.zip` will create it.
 5. It should look like the following, with a bunch of different files and folders inside:\
-   `Local Disk C:\Users\(Your account)\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
+   `Local Disk C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
 
 ---
 
