@@ -210,13 +210,13 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
 
 First of all, ensure you have read and followed section 1, excluding the requirements for C++ and .NET runtimes and NTFS filesystem. You will absolutely need to meet the minimum requirements to run DIQ on Linux, as it's a bit less performant than on Windows.
 
-After following section 1 of this guide, ensure you have selected the proton compatibility layer you'd like to use in Baldur's Gate 3 on Steam and launch and run the game to the main menu at least one time. For our purposes, we will be using GE-Proton 10-34. You will also need Protontricks. If you are unfamiliar with Protontricks, Google is your friend! Look up how to get it.
+After following section 1 of this guide, ensure you have selected the proton compatibility layer you'd like to use in Baldur's Gate 3 on Steam and launch and run the game to the main menu at least one time. For our purposes, we will be using Proton CachyOS-Latest. You will also need Protontricks. If you are unfamiliar with Protontricks, Google is your friend! Look up how to get it.
 
 > [!warning]
 >
-> Currently, Proton 11 is unconfirmed to work with DIQ on Linux. For your sanity, use a tool such as ProtonPlus to download the last release of Proton 10 for your chosen compatibility layer. If you are unfamiliar with ProtonPlus and how to install it, Google is your friend! Examples of recommended layers include GE-Proton 10-34 and cachyos-10.0-20260425-slr.
+> For your sanity, use a tool such as ProtonPlus to download the last release of Proton 11 for your chosen compatibility layer. If you are unfamiliar with ProtonPlus and how to install it, Google is your friend! Examples of recommended layers include GE-Proton Latest (11) and Cachy-OS Latest.
 
-![image.png](uploads/4a0713941274201d5c47506beaf5bb4a/image.png){width="848" height="600"}
+![image.png](uploads/72643692f38faaead1bd1fb6ebdaa460/image.png){width=837 height=600}
 
 While still in Steam, add the following command to the "General" tab for Baldur's Gate 3.
 
@@ -224,7 +224,7 @@ While still in Steam, add the following command to the "General" tab for Baldur'
 WINEDLLOVERRIDES="DWrite.dll=n,b" %command% --skip-launcher
 ```
 
-After doing this and having your compatibility layer selected, launch the game to the main menu entirely vanilla before continuing. You absolutely MUST reach the main menu.
+After doing this and having your compatibility layer selected, launch the game to the main menu entirely vanilla before continuing.
 
 > [!warning]
 >
@@ -279,6 +279,18 @@ Select Baldur's Gate 3: 1086940 and press OK. You will then see the following wi
 Now select the default wine prefix and press OK again.
 
 ![image.png](uploads/290992f0fab03c234f11bf66bfcdacc8/image.png){width="668" height="471"}
+
+Select "Install a Windows DLL or component" and press OK. A window of a lot of different things will pop up. They are sorted alphabetically. You will be looking for the following items:
+
+dotnet6, dotnet7, dotnet8, dotnet9, and vcrun2022.
+
+![image.png](uploads/a43a91a4036a57aca0dde6b55e765684/image.png){width=666 height=469}
+
+![image.png](uploads/ac43942bdb31cfd4269dc078fba04593/image.png){width=669 height=468}
+
+All of these items will need to be installed. Click on them to highlight them in this window, and then press OK. Windows will pop up asking you to install things. Proceed as normal, installing each package by manually clicking the install buttons. Repeat this process until everything is installed into the prefix. Below is an example of one of the dotnet packages and an example of a VCRedist package we will need to install.
+
+![image.png](uploads/1fa30178a4f62fdca039b20d832a1f38/image.png){width=354 height=223}
 
 You will then see Baldur's Goonsack's scary face pop up on your screen and MO2 will open. It may ask you to associate the program with NXM links. It does not matter what you select here, as it won't work without further NaK configuration, which I am not getting into in this guide. You will then see this screen.
 
