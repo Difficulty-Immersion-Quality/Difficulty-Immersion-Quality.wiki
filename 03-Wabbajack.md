@@ -221,7 +221,7 @@ After following section 1 of this guide, ensure you have selected the proton com
 While still in Steam, add the following command to the "General" tab for Baldur's Gate 3.
 
 ```
-WINEDLLOVERRIDES="DWrite.dll=n,b" %command% --skip-launcher
+WINEDLLOVERRIDES="dwrite=n,b;bink2w64=n,b" %command% --skip-launcher
 ```
 
 After doing this and having your compatibility layer selected, launch the game to the main menu entirely vanilla before continuing.
@@ -286,27 +286,35 @@ dotnet6, dotnet7, dotnet8, dotnet9.
 
 ![image.png](uploads/a43a91a4036a57aca0dde6b55e765684/image.png){width="666" height="469"}
 
-All of these items will need to be installed. Click on them to highlight them in this window, and then press OK. Windows will pop up asking you to install things. Proceed as normal, installing each package by manually clicking the install buttons. Repeat this process until everything is installed into the prefix. 
+All of these items will need to be installed. Click on them to highlight them in this window, and then press OK. Windows will pop up asking you to install things. Proceed as normal, installing each package by manually clicking the install buttons. Repeat this process until everything is installed into the prefix.
 
 Next, click on "Run winecfg" and OK.
 
-![image.png](uploads/232a01e0cd375cd58b46aab77f0ed1ca/image.png){width=669 height=471}
+![image.png](uploads/232a01e0cd375cd58b46aab77f0ed1ca/image.png){width="669" height="471"}
 
 Select the "Libraries" tab and type into "New override for library" dwrite.dll and click "Add." Then click Apply and OK.
 
-![image.png](uploads/6caf16022580c9edd10595017f76262b/image.png){width=299 height=360}
+![image.png](uploads/6caf16022580c9edd10595017f76262b/image.png){width="299" height="360"}
 
 Now you can close out of Protontricks completely. Now we add a shortcut to Steam to launch DIQ easily. Open Steam and add a non-steam game. You'll be searching for your DIQ MO2 directory here.
 
-![image.png](uploads/5af17a55b8c1d4ff99b3e422a11cb22e/image.png){width=900 height=590}
+![image.png](uploads/5af17a55b8c1d4ff99b3e422a11cb22e/image.png){width="900" height="590"}
 
 Once you've added this as a non-steam game in Steam, right click ModOrganizer.exe in your Steam Library and go to Properties. Run this program through the same compatibility layer you've selected for BG3. In our case, this is Proton CachyOS-Latest.
 
-![image.png](uploads/2770dda5f08c64e93027e57c7cb4ef39/image.png){width=900 height=533}
+![image.png](uploads/2770dda5f08c64e93027e57c7cb4ef39/image.png){width="900" height="533"}
+
+Now we add the same launch options to this shortcut that we added to the BG3 executable in steam, being 
+
+```
+WINEDLLOVERRIDES="dwrite=n,b;bink2w64=n,b" %command% --skip-launcher
+```
+
+![image.png](uploads/5a5cc29bd9c86e504924ea83be42dd5c/image.png){width=851 height=600}
 
 You can now launch this shortcut for ModOrganizer.exe and rename it to whatever you desire. I will rename mine to DIQ.
 
-![image.png](uploads/4d058a1964947fef4aa02f5712d0d76b/image.png){width=900 height=509}
+![image.png](uploads/4d058a1964947fef4aa02f5712d0d76b/image.png){width="900" height="509"}
 
 You will then see Baldur's Goonsack's scary face pop up on your screen and MO2 will open. It may ask you to associate the program with NXM links. It does not matter what you select here, as it won't work without further and more in-depth configuration which will not be covered here.
 
