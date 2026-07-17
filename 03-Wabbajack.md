@@ -208,27 +208,29 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 
 Currently, I (vexorant) do "unofficially" support Linux users that wish to utilize the Wabbajack fork. There are some specific instructions these users will have to follow to use the list on Linux. I currently use the list on CachyOS. Before I get into the meat of the guide, a special thank you to UncleSlapnuts and Ashesofamind on the Baldur's Goonsacks discord for paving the path to get this list working on Linux. Without them, this unofficial guide would not exist on the Wiki. Be sure to give them your thanks if you join the discord!
 
-First of all, ensure you have read and followed section 1, excluding the requirements for C++ and .NET runtimes. You will absolutely need to meet the minimum requirements to run DIQ on Linux, as it's a bit less performant than on Windows.
+First of all, ensure you have read and followed section 1, excluding the requirements for C++ and .NET runtimes and NTFS filesystem. You will absolutely need to meet the minimum requirements to run DIQ on Linux, as it's a bit less performant than on Windows.
 
-After following section 1 of this guide, ensure you have selected the proton compatibility layer you'd like to use in Baldur's Gate 3 on Steam and launch and run the game to the main menu at least one time.
-
-> [!note]
->
-> You are theoretically able to use any compatibility layer for DIQ and BG3, but Proton-CachyOS, Proton-GE, and Proton Experimental are the most recommended and highest success rate.
-
-![image.png](uploads/05f3400d255a91fb77e964efa622f7a0/image.png){width="835" height="600"}
+After following section 1 of this guide, ensure you have selected the proton compatibility layer you'd like to use in Baldur's Gate 3 on Steam and launch and run the game to the main menu at least one time. For our purposes, we will be using GE-Proton 10-34. You will also need Protontricks. If you are unfamiliar with Protontricks, Google is your friend! Look up how to get it.
 
 > [!warning]
 >
-> **Ensure that you have selected your compatibility layer and run the game to the main menu at least one time before continuing! Failure to do so will be _catastrophic_ and result in issues!**
+> Currently, Proton 11 is unconfirmed to work with DIQ on Linux. For your sanity, use a tool such as ProtonPlus to download the last release of Proton 10 for your chosen compatibility layer. If you are unfamiliar with ProtonPlus and how to install it, Google is your friend! Examples of recommended layers include GE-Proton 10-34 and cachyos-10.0-20260425-slr.
+
+![image.png](uploads/4a0713941274201d5c47506beaf5bb4a/image.png){width="848" height="600"}
 
 While still in Steam, add the following command to the "General" tab for Baldur's Gate 3.
 
 ```
-gamemoderun WINEDLLOVERRIDES="DWrite.dll=n,b" %command% --skip-launcher
+WINEDLLOVERRIDES="DWrite.dll=n,b" %command% --skip-launcher
 ```
 
-![image.png](uploads/ac74aad19c57eead3f62e6157af19a1c/image.png){width="835" height="600"}
+After doing this and having your compatibility layer selected, launch the game to the main menu entirely vanilla before continuing. You absolutely MUST reach the main menu.
+
+> [!warning]
+>
+> **Ensure that you have selected your compatibility layer and run the game to the main menu at least one time before continuing! Failure to do so will be catastrophic and result in issues!**
+
+![image.png](uploads/0472dc65b9aaea4e87753ff821855c9c/image.png){width="839" height="600"}
 
 Next, ensure your system is entirely up to date. For my distro, which is CachyOS, that is done through the terminal using "sudo pacman -Syu." Research what your update command is for your distro. I cannot provide this for you.
 
@@ -260,45 +262,23 @@ Once this looks correct, press "Start Installation." If your directories are pre
 
 ![image.png](uploads/a9df0db8d8fab33b10ec4c2a23b94ff4/image.png){width="557" height="592"}
 
-Jackify will then pop up with the box above. Simply select continue, as we will handle all configuration using the NaK tool. Allow the modlist to download and install to the directory you've selected. Once it's finished, the folder should look like this.
+Allow Jackify to download and install the DIQ MO2 instance for you. Upon completion, Jackify will now pop up with a configuration message. We want to press "No" on this message, as we will be doing manual configuration to ensure that everything works properly.
 
-![image.png](uploads/af0aa44b514385c767d47d7be7c5b794/image.png){width="900" height="532"}
+![image.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/cda9cf708c28a0699891b56d89636990/image.png){width="814" height="600"}
 
-> [!note]
->
-> Jackify may warn you about its inability to automatically configure the list. That is fine, as it does not concern us.
+Finally, you can now close Jackify. Once closed, verify that your MO2 install directory for DIQ looks like this.
 
-Now it's time to download and install [NaK.](https://github.com/SulfurNitride/NaK) Get it from the Releases tab of the linked GitHub. Unzip the .zip file into a directory you will remember. It will contain only a single file. Double click the file in the directory and you will see the following screen.
+![image.png](uploads/af0aa44b514385c767d47d7be7c5b794/image.png){width="900" height="532"}Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, which was mentioned at the beginning of this guide. If you have followed all of the steps to this point properly, you will see Baldur's Gate 3 near the top of your Protontricks window.
 
-![image.png](uploads/ad7629aba789150c0ca092de8a8f129a/image.png){width="577" height="600"}
+![image.png](uploads/f1d607d3cda4b0bda513a43a4139461d/image.png){width="657" height="441"}
 
-Now click the MO2 tab on the left side of the program. Click the "Setup Existing MO2" button.
+Select Baldur's Gate 3: 1086940 and press OK. You will then see the following window. Simply press OK, this is safe to ignore.
 
-![image.png](uploads/e69d1b742beb5ecf3e83435ae945fcf6/image.png){width="577" height="600"}
+![image.png](uploads/2f505b28d7fdffeb656bf4451dbe626a/image.png){width="589" height="162"}
 
-Insert the name you'd like your Steam shortcut to have in your Steam library. I use the name "Difficulty, Immersion, Quality."
+Now select the default wine prefix and press OK again.
 
-![image.png](uploads/6eb43f5be311e5a8e7c5a08167af2cb0/image.png){width="577" height="600"}
-
-Click Next. Type in your existing MO2 directory. Mine, as previously mentioned, is at /home/vexorant/Games/DIQ.
-
-![image.png](uploads/2165a5e846ce3b63d5ca9dbaf8242085/image.png){width="580" height="600"}
-
-You will now see a page that looks like this.
-
-![image.png](uploads/ed141476af8b344c570d9e1514faf5bd/image.png){width="582" height="600"}
-
-Here, you absolutely must select the proton compatibility layer you are using for Baldur's Gate 3. In my case, it will be Proton-CachyOS Latest. Then, click Setup Instance. You may have different options for proton, but if you've followed all the instructions up to this point, the proton layer you used for Baldur's Gate 3 should absolutely be here in this list. Allow NaK to run and do it's thing. It will take a few minutes.
-
-![image.png](uploads/5633b5bbee6f516fc0820cbe7dd18e0b/image.png){width="581" height="600"}
-
-The following screen will pop up. I recommend to just keep the settings to default.
-
-![image.png](uploads/e46db1475006db30fb3486e1ad11f391/image.png){width="581" height="600"}
-
-Finally, you will see this screen. This means your DIQ is ready to launch. Navigate to Steam and open the new game listing in your library called "Difficulty, Immersion, Quality" or whatever you named it.
-
-![image.png](uploads/cca5e30c707a82e2723c688f604010da/image.png){width="581" height="600"}
+![image.png](uploads/290992f0fab03c234f11bf66bfcdacc8/image.png){width="668" height="471"}
 
 You will then see Baldur's Goonsack's scary face pop up on your screen and MO2 will open. It may ask you to associate the program with NXM links. It does not matter what you select here, as it won't work without further NaK configuration, which I am not getting into in this guide. You will then see this screen.
 
