@@ -169,11 +169,23 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 ![Wiki_Banner_20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
 
-## :floppy_disk: Step #3 - Manual Installation: Configuration Files
+## :floppy_disk: Step #3 - Manual: Configuration Files
 
 > [!warning]
 >
 > While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they **WILL NOT** have any of the custom settings which are **CRITICAL** for the functionality of DIQ.
+>
+> This step is mandatory, and important to be done right. If not, you will experience the following:
+>
+> * Unable to equip magical weapons due to low attunement requirements.
+> * Large groups of skeletons ganking you in every combat.
+> * Much faster movement speed than vanilla.
+> * Loot getting randomly sorted between characters and camp chest.
+> * Much steeper difficulty in the beginning that falls off, half functional NPC class archetypes.
+> * Higher camp supply costs for long rest.
+> * Incorrect origin deities.
+> * Incorrect tooltip highlights.
+> * And much more!
 
 1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%LocalAppData%\Larian Studios\Baldur's Gate 3`
 2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-configs_**.
