@@ -216,7 +216,7 @@ After following section 1 of this guide, ensure you have selected the proton com
 >
 > For your sanity, use a tool such as ProtonPlus to download the last release of Proton 11 for your chosen compatibility layer. If you are unfamiliar with ProtonPlus and how to install it, Google is your friend! Examples of recommended layers include GE-Proton Latest (11) and Cachy-OS Latest.
 
-![image.png](uploads/72643692f38faaead1bd1fb6ebdaa460/image.png){width=837 height=600}
+![image.png](uploads/72643692f38faaead1bd1fb6ebdaa460/image.png){width="837" height="600"}
 
 While still in Steam, add the following command to the "General" tab for Baldur's Gate 3.
 
@@ -282,17 +282,33 @@ Now select the default wine prefix and press OK again.
 
 Select "Install a Windows DLL or component" and press OK. A window of a lot of different things will pop up. They are sorted alphabetically. You will be looking for the following items:
 
-dotnet6, dotnet7, dotnet8, dotnet9, and vcrun2022.
+dotnet6, dotnet7, dotnet8, dotnet9.
 
-![image.png](uploads/a43a91a4036a57aca0dde6b55e765684/image.png){width=666 height=469}
+![image.png](uploads/a43a91a4036a57aca0dde6b55e765684/image.png){width="666" height="469"}
 
-![image.png](uploads/ac43942bdb31cfd4269dc078fba04593/image.png){width=669 height=468}
+All of these items will need to be installed. Click on them to highlight them in this window, and then press OK. Windows will pop up asking you to install things. Proceed as normal, installing each package by manually clicking the install buttons. Repeat this process until everything is installed into the prefix. 
 
-All of these items will need to be installed. Click on them to highlight them in this window, and then press OK. Windows will pop up asking you to install things. Proceed as normal, installing each package by manually clicking the install buttons. Repeat this process until everything is installed into the prefix. Below is an example of one of the dotnet packages and an example of a VCRedist package we will need to install.
+Next, click on "Run winecfg" and OK.
 
-![image.png](uploads/1fa30178a4f62fdca039b20d832a1f38/image.png){width=354 height=223}
+![image.png](uploads/232a01e0cd375cd58b46aab77f0ed1ca/image.png){width=669 height=471}
 
-You will then see Baldur's Goonsack's scary face pop up on your screen and MO2 will open. It may ask you to associate the program with NXM links. It does not matter what you select here, as it won't work without further NaK configuration, which I am not getting into in this guide. You will then see this screen.
+Select the "Libraries" tab and type into "New override for library" dwrite.dll and click "Add." Then click Apply and OK.
+
+![image.png](uploads/6caf16022580c9edd10595017f76262b/image.png){width=299 height=360}
+
+Now you can close out of Protontricks completely. Now we add a shortcut to Steam to launch DIQ easily. Open Steam and add a non-steam game. You'll be searching for your DIQ MO2 directory here.
+
+![image.png](uploads/5af17a55b8c1d4ff99b3e422a11cb22e/image.png){width=900 height=590}
+
+Once you've added this as a non-steam game in Steam, right click ModOrganizer.exe in your Steam Library and go to Properties. Run this program through the same compatibility layer you've selected for BG3. In our case, this is Proton CachyOS-Latest.
+
+![image.png](uploads/2770dda5f08c64e93027e57c7cb4ef39/image.png){width=900 height=533}
+
+You can now launch this shortcut for ModOrganizer.exe and rename it to whatever you desire. I will rename mine to DIQ.
+
+![image.png](uploads/4d058a1964947fef4aa02f5712d0d76b/image.png){width=900 height=509}
+
+You will then see Baldur's Goonsack's scary face pop up on your screen and MO2 will open. It may ask you to associate the program with NXM links. It does not matter what you select here, as it won't work without further and more in-depth configuration which will not be covered here.
 
 ![image.png](uploads/4f8cb30c405c59a221d8762461e59b64/image.png){width="900" height="547"}
 
@@ -310,22 +326,10 @@ Here is an example of what sorting for \[OPTIONAL\] looks like.
 >
 > Make sure to read all the notes attached to each optional, extras, and horny mod. Some of them are marked as do not enable, or incompatible currently with the collection, and are only there for 1:1 parity with the main Difficulty, Immersion, Quality branch on Vortex.
 
-Once you are done getting whatever optionals you want, click the red and white puzzle piece at the top of MO2. Open the Root Builder menu.
-
-![image.png](uploads/ed849b930412bc47be9093567be1f76f/image.png){width="900" height="551"}
-
-Ensure that Root Builder is set to Copy. It may default to Link. You absolutely must change it to Copy, as seen below.
-
-![image.png](uploads/701ad727afc8be1c08f607dd9626f98a/image.png){width="900" height="551"}
-
-After selecting the Copy option, click "Build," and then click "Sync." Any time you make changes to your mods in MO2 on Linux, you must "Clear" in Root Builder. Then you must Build and Sync again.
-
-Root Builder will look like this. Once you've done all of these steps, close Root Builder and you can now launch DIQ using MO2 by clicking the orange "Run" button in the top right of MO2. MO2 may hang for a moment. Allow it to work. The MO2 program will then lock, and you should see the game launch and a Script Extender console open.
+Once you are done getting whatever optionals you want, you are free to click the orange "Run" button to start DIQ!
 
 > [!warning]
 >
 > **DO NOT EVER UNLOCK MO2 WHILE THE GAME IS RUNNING. ALLOW MO2 TO LOCK AND UNLOCK WHEN THE PROGRAM LAUNCHES, AND ALLOW IT TO LOCK WHEN CLOSING THE GAME. FAILURE TO DO SO CAN CAUSE ISSUES WITH YOUR SAVE!!!**
 
 This concludes the unofficial Linux DIQ guide. Any questions please direct them to the [Discord](https://discord.gg/baldursgoonsacks) in the #unofficial-linux-help channel.
-
-![Screenshot 2026-05-29 132047.png](uploads/b01bcbec4df706d764fe760d47ab6970/Screenshot_2026-05-29_132047.png){width="900" height="488"}
