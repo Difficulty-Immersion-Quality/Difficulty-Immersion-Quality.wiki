@@ -230,7 +230,7 @@ After doing this and having your compatibility layer selected, launch the game t
 >
 > **Ensure that you have selected your compatibility layer and run the game to the main menu at least one time before continuing! Failure to do so will be catastrophic and result in issues!**
 
-**![image.png](uploads/efb40388f8b90011676a9027730af42d/image.png){width=842 height=600}**
+![image.png](uploads/efb40388f8b90011676a9027730af42d/image.png){width=842 height=600}
 
 Next, ensure your system is entirely up to date. For my distro, which is CachyOS, that is done through the terminal using "sudo pacman -Syu." Research what your update command is for your distro. I cannot provide this for you.
 
