@@ -177,6 +177,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 >
 > This step is mandatory, and important to be done right. If not, you will experience the following:
 >
+> * Not being granted level 3 after earning any amount of XP.
 > * Unable to equip magical weapons due to low attunement requirements.
 > * Large groups of skeletons ganking you in every combat.
 > * Much faster movement speed than vanilla.
