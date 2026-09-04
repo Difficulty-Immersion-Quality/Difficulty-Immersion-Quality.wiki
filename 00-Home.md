@@ -127,7 +127,9 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 > [!important]
 >
-> Only DIQ has been forked to [Wabbajack](https://www.wabbajack.org/) by [Vexorant](https://www.nexusmods.com/profile/vexorant), everything else below is for [Vortex](https://www.nexusmods.com/about/vortex).
+> Only [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) and its addons, [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm), have been forked to [Wabbajack](https://www.wabbajack.org/) by [Vexorant](https://www.nexusmods.com/profile/vexorant), everything else below is for [Vortex](https://www.nexusmods.com/about/vortex).
+>
+> **Note:** The DIQ addons are included alongside DIQ in a single [Wabbajack](https://www.wabbajack.org/) download, and are not offered modularly outside of [Vortex](https://www.nexusmods.com/about/vortex).
 
 ---
 
