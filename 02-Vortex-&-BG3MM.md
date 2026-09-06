@@ -37,7 +37,7 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 > [!important]
 >
-> * If you're looking to install DIQ via [[:purple_circle: Wabbajack|03-Wabbajack]], please see the other page. These are mutually exclusive installation methods.
+> If you're looking to install DIQ via [[:purple_circle: Wabbajack|03-Wabbajack]], please see the other page. These are mutually exclusive installation methods.
 
 > [!warning]
 >
