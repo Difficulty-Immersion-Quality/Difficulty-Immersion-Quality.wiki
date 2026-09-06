@@ -129,49 +129,42 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
 
 ---
 
-Look for the [MO2](https://www.modorganizer.org/) `ModOrganizer.exe` inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it. You will be greeted by this screen or one that looks similar to it.
+1. Look for the [MO2](https://www.modorganizer.org/) `ModOrganizer.exe` inside of your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double click it. You will be greeted by this screen or one that looks similar to it.
 
-![Screenshot 2026-05-29 135923.png](uploads/80196e76b69ef3df2bae175a9396e3be/Screenshot_2026-05-29_135923.png){width="900" height="487"}
+   ![Screenshot 2026-05-29 135923.png](uploads/80196e76b69ef3df2bae175a9396e3be/Screenshot_2026-05-29_135923.png){width="900" height="487"}
+2. We will want to create a custom profile in order to ensure our DIQ installation can be returned properly to a vanilla state if necessary. Do that by selecting the "Profile" dropdown box and clicking on \<Manage...\>.
 
-We will want to create a custom profile in order to ensure our DIQ installation can be returned properly to a vanilla state if necessary. Do that by selecting the "Profile" dropdown box and clicking on \<Manage...\>.
+   ![Screenshot 2026-05-29 140055.png](uploads/07fb9419fccd7f6348739803551cbaec/Screenshot_2026-05-29_140055.png){width="900" height="475"}
+3. After this, select the DIQ default profile and copy it. You can name this profile whatever you'd like, but I name mine DIQ - Vex to be easily identifiable from the default profile.
 
-![Screenshot 2026-05-29 140055.png](uploads/07fb9419fccd7f6348739803551cbaec/Screenshot_2026-05-29_140055.png){width="900" height="475"}
+   ![Screenshot 2026-05-29 140143.png](uploads/4b80a3180e42d207929d1df7410a59b3/Screenshot_2026-05-29_140143.png){width="318" height="207"}![Screenshot 2026-05-29 140156.png](uploads/e1667f3c96e5958d43da9cbc8d922f5a/Screenshot_2026-05-29_140156.png){width="311" height="208"}
+4. Once done, click "Select" to ensure that your profile becomes the active profile in MO2. You will then be returned to the main screen with your new custom profile as the newly active profile. You can verify this by seeing the name at the top as DIQ - Vex.
 
-After this, select the DIQ default profile and copy it. You can name this profile whatever you'd like, but I name mine DIQ - Vex to be easily identifiable from the default profile.
+   ![Screenshot 2026-05-29 140246.png](uploads/dc2d134e8b2ca79e40a248f68142d177/Screenshot_2026-05-29_140246.png){width="900" height="482"}
+5. Now you are free to select optional mods from the DIQ addon collections or optionals from the main collection. Do so by filtering the left pane in MO2 using the following tags. See the below image to identify where to type these tags into.
+   * **\[OPTIONAL\]** for main collection optional mods.
+   * **\[EXTRAS\]** for DIQ Extras addon mods.
+   * **\[HORNY\]** for DIQ Horny addon mods.
 
-![Screenshot 2026-05-29 140143.png](uploads/4b80a3180e42d207929d1df7410a59b3/Screenshot_2026-05-29_140143.png){width="318" height="207"}![Screenshot 2026-05-29 140156.png](uploads/e1667f3c96e5958d43da9cbc8d922f5a/Screenshot_2026-05-29_140156.png){width="311" height="208"}
+   ![image.png](uploads/edf5f206c269e17b33741b2cc5ab29ea/image.png){width="813" height="600"}
 
-Once done, click "Select" to ensure that your profile becomes the active profile in MO2. You will then be returned to the main screen with your new custom profile as the newly active profile. You can verify this by seeing the name at the top as DIQ - Vex.
+   > [!warning]
+   >
+   > **ENSURE THAT YOU READ ALL OPTIONAL NOTES PLACED BESIDE EACH MOD IN MO2.** Do not just enable all mods for a specific tag. Notes are there for a REASON. See the below screenshot for a prime example of why you need to read my notes instead of enable all mods under a tag!
+   >
+   > ![image.png](uploads/5fec0f7313abe95e04852286baa7bdd6/image.png){width="900" height="58"}
+6. Repeat this process for all 3 tags as desired. Once this is done, you are ready to launch DIQ! Simply press the orange "run" button next to "Start Difficulty, Immersion, Quality" in the top right of MO2.
 
-![Screenshot 2026-05-29 140246.png](uploads/dc2d134e8b2ca79e40a248f68142d177/Screenshot_2026-05-29_140246.png){width="900" height="482"}
+   ![image.png](uploads/7a726be72be68a79f66e9faa5dd11a3d/image.png){width="900" height="485"}
 
-Now you are free to select optional mods from the DIQ addon collections or optionals from the main collection. Do so by filtering the left pane in MO2 using the following tags. See the below image to identify where to type these tags into.
-
-* **\[OPTIONAL\]** for main collection optional mods.
-* **\[EXTRAS\]** for DIQ Extras addon mods.
-* **\[HORNY\]** for DIQ Horny addon mods.
-
-![image.png](uploads/edf5f206c269e17b33741b2cc5ab29ea/image.png){width="813" height="600"}
-
-> [!warning]
->
-> **ENSURE THAT YOU READ ALL OPTIONAL NOTES PLACED BESIDE EACH MOD IN MO2.** Do not just enable all mods for a specific tag. Notes are there for a REASON. See the below screenshot for a prime example of why you need to read my notes instead of enable all mods under a tag!
->
-> ![image.png](uploads/5fec0f7313abe95e04852286baa7bdd6/image.png){width="900" height="58"}
-
-Repeat this process for all 3 tags as desired. Once this is done, you are ready to launch DIQ! Simply press the orange "run" button next to "Start Difficulty, Immersion, Quality" in the top right of MO2.
-
-![image.png](uploads/7a726be72be68a79f66e9faa5dd11a3d/image.png){width="900" height="485"}
-
-> [!warning]
->
-> If your game install for BG3 and DIQ instance are on two separate drives, you will need to complete the following steps to ensure that your game will launch.
->
-> * Click the puzzle piece looking thing at the top of MO2
-> * Select root builder
-> * Change root builder from "link" to "copy"
-> * Close MO2
-> * Re-open MO2 and launch game
+   > [!warning]
+   >
+   > If your game install for BG3 and DIQ instance are on two separate drives, you will need to complete the following steps to ensure that your game will launch.
+   > 1. Click the puzzle piece looking thing at the top of MO2
+   > 2. Select root builder
+   > 3. Change root builder from "link" to "copy"
+   > 4. Close MO2
+   > 5. Re-open MO2 and launch game.
 
 ---
 
@@ -276,11 +269,11 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
    Finish this step by selecting an install and downloads directory. Mine are as shown below. Yours can be whatever you'd like.
 
    ![image.png](uploads/a065588a7c3ab1dd6de984160ea7a898/image.png){width="900" height="521"}
-6. Once the prior step looks correct, press "Start Installation." If your directories are previously uncreated, Jackify will ask you if you'd like to create them. Simply select "Yes." 
+6. Once the prior step looks correct, press "Start Installation." If your directories are previously uncreated, Jackify will ask you if you'd like to create them. Simply select "Yes."
 
    ![image.png](uploads/a9df0db8d8fab33b10ec4c2a23b94ff4/image.png){width="557" height="592"}
 
-   Allow Jackify to download and install the DIQ MO2 instance for you. Upon completion, Jackify will now pop up with a configuration message. We want to press "No" on this message, as we will be doing manual configuration to ensure that everything works properly. 
+   Allow Jackify to download and install the DIQ MO2 instance for you. Upon completion, Jackify will now pop up with a configuration message. We want to press "No" on this message, as we will be doing manual configuration to ensure that everything works properly.
 
    ![image.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/cda9cf708c28a0699891b56d89636990/image.png){width="814" height="600"}
 7. Finally, you can now close Jackify. Once closed, verify that your MO2 install directory for DIQ looks like this.
@@ -291,7 +284,7 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
 
 ## Step #2 - Wine Prefix Configuration
 
-Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, which was mentioned at the beginning of this guide. If you have followed all of the steps to this point properly, you will see Baldur's Gate 3 near the top of your Protontricks window. 
+Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, which was mentioned at the beginning of this guide. If you have followed all of the steps to this point properly, you will see Baldur's Gate 3 near the top of your Protontricks window.
 
 ![image.png](uploads/f1d607d3cda4b0bda513a43a4139461d/image.png){width="657" height="441"}
 
@@ -301,7 +294,7 @@ Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, wh
  2. Now select the default wine prefix and press OK again.
 
     ![image.png](uploads/290992f0fab03c234f11bf66bfcdacc8/image.png){width="668" height="471"}
- 3. Select "Install a Windows DLL or component" and press OK. A window of a lot of different things will pop up. They are sorted alphabetically. 
+ 3. Select "Install a Windows DLL or component" and press OK. A window of a lot of different things will pop up. They are sorted alphabetically.
 
     You will be looking for the following items: **dotnet6**, **dotnet7**, **dotnet8**, and **dotnet9**.
 
@@ -329,7 +322,7 @@ Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, wh
 
     ![image.png](uploads/5a5cc29bd9c86e504924ea83be42dd5c/image.png){width="851" height="600"}
 
-    ![image.png](uploads/80781a58c2df8a85cdf57a38353b82ad/image.png){width=851 height=600}
+    ![image.png](uploads/80781a58c2df8a85cdf57a38353b82ad/image.png){width="851" height="600"}
 10. You can now launch this shortcut for ModOrganizer.exe and rename it to whatever you desire. I will rename mine to DIQ.
 
     ![image.png](uploads/4d058a1964947fef4aa02f5712d0d76b/image.png){width="900" height="509"}
