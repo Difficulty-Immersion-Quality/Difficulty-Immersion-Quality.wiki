@@ -45,7 +45,7 @@ title: "\U0001F7E3 Install: Wabbajack"
 
 ## Section 1: Requirements
 
-Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
+Ensure you've properly gone through [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]].
 
 > [!warning]
 >
