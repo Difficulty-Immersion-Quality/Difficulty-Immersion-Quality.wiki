@@ -75,33 +75,22 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
 
 ---
 
-Navigate to the [Wabbajack website](https://www.wabbajack.org) and download the program by clicking on the "Download Now" button.
+1. Navigate to the [Wabbajack website](https://www.wabbajack.org) and download the program by clicking on the "Download Now" button.![Screenshot 2026-05-29 132356.png](uploads/b312926ac81d25b94920769f6ca07a25/Screenshot_2026-05-29_132356.png){width="900" height="440"}
+2. Next up, move Wabbajack.exe into its own folder, as close to the root of your drive as possible. Here, you can see I use D:\\Wabbajack.![Screenshot 2026-05-29 132702.png](uploads/5c3f3e2505eeae23d699fed34cb277c7/Screenshot_2026-05-29_132702.png){width="900" height="485"}
 
-![Screenshot 2026-05-29 132356.png](uploads/b312926ac81d25b94920769f6ca07a25/Screenshot_2026-05-29_132356.png){width="900" height="440"}
+   > [!important]
+   >
+   > You will likely not have the same folders as me. This is totally fine. DIQ Compilations and other versions of Wabbajack are not important for you to have here. Always use the latest version of Wabbajack unless specifically stated otherwise by DIQ staff.
+3. Next, open the Wabbajack.exe program. You will be greeted by a screen similar to this. First, we want to ensure we are logged into and authorized to use Nexus Mods via Wabbajack. To do so, navigate to the "Settings" cog in the bottom left of the program.![Screenshot 2026-05-29 134520.png](uploads/bd0ec50b1a515d76c80551a09c005197/Screenshot_2026-05-29_134520.png){width="900" height="431"}
 
-Next up, move Wabbajack.exe into its own folder, as close to the root of your drive as possible. Here, you can see I use D:\\Wabbajack.
+   Next, you will see this screen below or something similar to it. Log into Nexus Mods by clicking the Login button on its respective link.![Screenshot 2026-05-29 134606.png](uploads/117547873e7904b637d316de989da1d1/Screenshot_2026-05-29_134606.png){width="900" height="430"}
 
-![Screenshot 2026-05-29 132702.png](uploads/5c3f3e2505eeae23d699fed34cb277c7/Screenshot_2026-05-29_132702.png){width="900" height="485"}
+   If you've done it correctly, you will see yourself logged in similarly to the image I've provided above.
 
-> [!important]
->
-> You will likely not have the same folders as me. This is totally fine. DIQ Compilations and other versions of Wabbajack are not important for you to have here. Always use the latest version of Wabbajack unless specifically stated otherwise by DIQ staff.
-
-Next, open the Wabbajack.exe program. You will be greeted by a screen similar to this. First, we want to ensure we are logged into and authorized to use Nexus Mods via Wabbajack. To do so, navigate to the "Settings" cog in the bottom left of the program.
-
-![Screenshot 2026-05-29 134520.png](uploads/bd0ec50b1a515d76c80551a09c005197/Screenshot_2026-05-29_134520.png){width="900" height="431"}
-
-Next, you will see this screen below or something similar to it. Log into Nexus Mods by clicking the Login button on its respective link.
-
-![Screenshot 2026-05-29 134606.png](uploads/117547873e7904b637d316de989da1d1/Screenshot_2026-05-29_134606.png){width="900" height="430"}
-
-If you've done it correctly, you will see yourself logged in similarly to the image I've provided above.
-
-> [!important]
->
-> You will likely not see the "Wabbajack CDN" section on your Wabbajack that is visible on the above screenshot. This is unimportant, as it's only for modlist authors. You can ignore this! Focus only on ensuring you are signed into your Nexus Mods account.
-
-Now is time to download and install the list. Proceed to "Browse Lists." You now must filter for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.
+   > [!important]
+   >
+   > You will likely not see the "Wabbajack CDN" section on your Wabbajack that is visible on the above screenshot. This is unimportant, as it's only for modlist authors. You can ignore this! Focus only on ensuring you are signed into your Nexus Mods account.
+4. Now is time to download and install the list. Proceed to "Browse Lists." You now must filter for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.
 
 ![Screenshot 2026-05-29 134747.png](uploads/133cb30ea0b5533f07114e5e987d3168/Screenshot_2026-05-29_134747.png){width="900" height="431"}
 
