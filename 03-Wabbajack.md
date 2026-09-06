@@ -276,84 +276,84 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
    Finish this step by selecting an install and downloads directory. Mine are as shown below. Yours can be whatever you'd like.
 
    ![image.png](uploads/a065588a7c3ab1dd6de984160ea7a898/image.png){width="900" height="521"}
-6. Once the prior step looks correct, press "Start Installation." If your directories are previously uncreated, Jackify will ask you if you'd like to create them. Simply select "Yes." ![image.png](uploads/a9df0db8d8fab33b10ec4c2a23b94ff4/image.png){width="557" height="592"}
+6. Once the prior step looks correct, press "Start Installation." If your directories are previously uncreated, Jackify will ask you if you'd like to create them. Simply select "Yes." 
 
-Allow Jackify to download and install the DIQ MO2 instance for you. Upon completion, Jackify will now pop up with a configuration message. We want to press "No" on this message, as we will be doing manual configuration to ensure that everything works properly.
+   ![image.png](uploads/a9df0db8d8fab33b10ec4c2a23b94ff4/image.png){width="557" height="592"}
 
-![image.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/cda9cf708c28a0699891b56d89636990/image.png){width="814" height="600"}
+   Allow Jackify to download and install the DIQ MO2 instance for you. Upon completion, Jackify will now pop up with a configuration message. We want to press "No" on this message, as we will be doing manual configuration to ensure that everything works properly. 
 
-Finally, you can now close Jackify. Once closed, verify that your MO2 install directory for DIQ looks like this.
+   ![image.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/cda9cf708c28a0699891b56d89636990/image.png){width="814" height="600"}
+7. Finally, you can now close Jackify. Once closed, verify that your MO2 install directory for DIQ looks like this.
 
-![image.png](uploads/af0aa44b514385c767d47d7be7c5b794/image.png){width="900" height="532"}Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, which was mentioned at the beginning of this guide. If you have followed all of the steps to this point properly, you will see Baldur's Gate 3 near the top of your Protontricks window.
+   ![image.png](uploads/af0aa44b514385c767d47d7be7c5b794/image.png){width="900" height="532"}
+
+---
+
+## Step #2 - Wine Prefix Configuration
+
+Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, which was mentioned at the beginning of this guide. If you have followed all of the steps to this point properly, you will see Baldur's Gate 3 near the top of your Protontricks window. 
 
 ![image.png](uploads/f1d607d3cda4b0bda513a43a4139461d/image.png){width="657" height="441"}
 
-Select Baldur's Gate 3: 1086940 and press OK. You will then see the following window. Simply press OK, this is safe to ignore.
+ 1. Select Baldur's Gate 3: 1086940 and press OK. You will then see the following window. Simply press OK, this is safe to ignore.
 
-![image.png](uploads/2f505b28d7fdffeb656bf4451dbe626a/image.png){width="589" height="162"}
+    ![image.png](uploads/2f505b28d7fdffeb656bf4451dbe626a/image.png){width="589" height="162"}
+ 2. Now select the default wine prefix and press OK again.
 
-Now select the default wine prefix and press OK again.
+    ![image.png](uploads/290992f0fab03c234f11bf66bfcdacc8/image.png){width="668" height="471"}
+ 3. Select "Install a Windows DLL or component" and press OK. A window of a lot of different things will pop up. They are sorted alphabetically. 
 
-![image.png](uploads/290992f0fab03c234f11bf66bfcdacc8/image.png){width="668" height="471"}
+    You will be looking for the following items: **dotnet6**, **dotnet7**, **dotnet8**, and **dotnet9**.
 
-Select "Install a Windows DLL or component" and press OK. A window of a lot of different things will pop up. They are sorted alphabetically. You will be looking for the following items:
+    All of these items will need to be installed. Click on them to highlight them in this window, and then press OK.
 
-dotnet6, dotnet7, dotnet8, dotnet9.
+    ![image.png](uploads/a43a91a4036a57aca0dde6b55e765684/image.png){width="666" height="469"}
+ 4. Windows will pop up asking you to install things. Proceed as normal, installing each package by manually clicking the install buttons. Repeat this process until everything is installed into the prefix.
+ 5. Next, click on "Run winecfg" and OK.
 
-![image.png](uploads/a43a91a4036a57aca0dde6b55e765684/image.png){width="666" height="469"}
+    ![image.png](uploads/232a01e0cd375cd58b46aab77f0ed1ca/image.png){width="669" height="471"}
+ 6. Select the "Libraries" tab and type into "New override for library" dwrite.dll and click "Add." Then click Apply and OK. After that, you can close out of Protontricks completely.
 
-All of these items will need to be installed. Click on them to highlight them in this window, and then press OK. Windows will pop up asking you to install things. Proceed as normal, installing each package by manually clicking the install buttons. Repeat this process until everything is installed into the prefix.
+    ![image.png](uploads/6caf16022580c9edd10595017f76262b/image.png){width="299" height="360"}
+ 7. Now we add a shortcut to Steam to launch DIQ easily. Open Steam and add a non-steam game. You'll be searching for your DIQ MO2 directory here.
 
-Next, click on "Run winecfg" and OK.
+    ![image.png](uploads/5af17a55b8c1d4ff99b3e422a11cb22e/image.png){width="900" height="590"}
+ 8. Once you've added this as a non-steam game in Steam, right click ModOrganizer.exe in your Steam Library and go to Properties. Run this program through the same compatibility layer you've selected for BG3. In our case, this is Proton CachyOS-Latest.
 
-![image.png](uploads/232a01e0cd375cd58b46aab77f0ed1ca/image.png){width="669" height="471"}
+    ![image.png](uploads/2770dda5f08c64e93027e57c7cb4ef39/image.png){width="900" height="533"}
+ 9. Now we add the same launch options to this shortcut that we added to the BG3 executable in steam, being
 
-Select the "Libraries" tab and type into "New override for library" dwrite.dll and click "Add." Then click Apply and OK.
+    ```
+    WINEDLLOVERRIDES="dwrite=n,b;bink2w64=n,b" %command%
+    ```
 
-![image.png](uploads/6caf16022580c9edd10595017f76262b/image.png){width="299" height="360"}
+    ![image.png](uploads/5a5cc29bd9c86e504924ea83be42dd5c/image.png){width="851" height="600"}
 
-Now you can close out of Protontricks completely. Now we add a shortcut to Steam to launch DIQ easily. Open Steam and add a non-steam game. You'll be searching for your DIQ MO2 directory here.
+    ![image.png](uploads/80781a58c2df8a85cdf57a38353b82ad/image.png){width=851 height=600}
+10. You can now launch this shortcut for ModOrganizer.exe and rename it to whatever you desire. I will rename mine to DIQ.
 
-![image.png](uploads/5af17a55b8c1d4ff99b3e422a11cb22e/image.png){width="900" height="590"}
+    ![image.png](uploads/4d058a1964947fef4aa02f5712d0d76b/image.png){width="900" height="509"}
+11. You will then see Baldur's Goonsack's scary face pop up on your screen and MO2 will open. It may ask you to associate the program with NXM links. It does not matter what you select here, as it won't work without further and more in-depth configuration which will not be covered here.
 
-Once you've added this as a non-steam game in Steam, right click ModOrganizer.exe in your Steam Library and go to Properties. Run this program through the same compatibility layer you've selected for BG3. In our case, this is Proton CachyOS-Latest.
+    ![image.png](uploads/4f8cb30c405c59a221d8762461e59b64/image.png){width="900" height="547"}
+12. I recommend you copy a new profile by clicking the "Profile" box dropdown, selecting \<Manage\>, and copying the default Difficulty, Immersion, Quality profile. This is so that you don't touch the default settings in case something goes wrong.
 
-![image.png](uploads/2770dda5f08c64e93027e57c7cb4ef39/image.png){width="900" height="533"}
+    This is what I've named mine:
 
-Now we add the same launch options to this shortcut that we added to the BG3 executable in steam, being
+    ![image.png](uploads/d5862b8bf0e2e06fc7d97cb7b3bf5a00/image.png){width="380" height="272"}
+13. Once you've created that profile, select it with the button in the bottom of that window. You are now free to sort the \[OPTIONAL\], \[EXTRAS\], and \[HORNY\] mods using the "Filter" on the bottom of the left pane in MO2.
 
-```
-WINEDLLOVERRIDES="dwrite=n,b;bink2w64=n,b" %command%
-```
+    ![image.png](uploads/c86c01d336bf39c359b9b1bbef3979b3/image.png){width="900" height="551"}
 
-![image.png](uploads/5a5cc29bd9c86e504924ea83be42dd5c/image.png){width="851" height="600"}
+    Here is an example of what sorting for \[OPTIONAL\] looks like.
 
-You can now launch this shortcut for ModOrganizer.exe and rename it to whatever you desire. I will rename mine to DIQ.
+    > [!warning]
+    >
+    > Make sure to read all the notes attached to each optional, extras, and horny mod. Some of them are marked as do not enable, or incompatible currently with the collection, and are only there for 1:1 parity with the main Difficulty, Immersion, Quality branch on Vortex.
+14. Once you are done getting whatever optionals you want, you are free to click the orange "Run" button to start DIQ!
 
-![image.png](uploads/4d058a1964947fef4aa02f5712d0d76b/image.png){width="900" height="509"}
+    > [!warning]
+    >
+    > **DO NOT EVER UNLOCK MO2 WHILE THE GAME IS RUNNING. ALLOW MO2 TO LOCK AND UNLOCK WHEN THE PROGRAM LAUNCHES, AND ALLOW IT TO LOCK WHEN CLOSING THE GAME. FAILURE TO DO SO CAN CAUSE ISSUES WITH YOUR SAVE!!!**
 
-You will then see Baldur's Goonsack's scary face pop up on your screen and MO2 will open. It may ask you to associate the program with NXM links. It does not matter what you select here, as it won't work without further and more in-depth configuration which will not be covered here.
-
-![image.png](uploads/4f8cb30c405c59a221d8762461e59b64/image.png){width="900" height="547"}
-
-I recommend you copy a new profile by clicking the "Profile" box dropdown, selecting \<Manage\>, and copying the default Difficulty, Immersion, Quality profile. This is so that you don't touch the default settings in case something goes wrong.
-
-![image.png](uploads/d5862b8bf0e2e06fc7d97cb7b3bf5a00/image.png){width="380" height="272"}
-
-This is what I've named mine. Once you've created that profile, select it with the button in the bottom of that window. You are now free to sort the \[OPTIONAL\], \[EXTRAS\], and \[HORNY\] mods using the "Filter" on the bottom of the left pane in MO2.
-
-![image.png](uploads/c86c01d336bf39c359b9b1bbef3979b3/image.png){width="900" height="551"}
-
-Here is an example of what sorting for \[OPTIONAL\] looks like.
-
-> [!warning]
->
-> Make sure to read all the notes attached to each optional, extras, and horny mod. Some of them are marked as do not enable, or incompatible currently with the collection, and are only there for 1:1 parity with the main Difficulty, Immersion, Quality branch on Vortex.
-
-Once you are done getting whatever optionals you want, you are free to click the orange "Run" button to start DIQ!
-
-> [!warning]
->
-> **DO NOT EVER UNLOCK MO2 WHILE THE GAME IS RUNNING. ALLOW MO2 TO LOCK AND UNLOCK WHEN THE PROGRAM LAUNCHES, AND ALLOW IT TO LOCK WHEN CLOSING THE GAME. FAILURE TO DO SO CAN CAUSE ISSUES WITH YOUR SAVE!!!**
-
-This concludes the unofficial Linux DIQ guide. Any questions please direct them to the [Discord](https://discord.gg/baldursgoonsacks) in the #unofficial-linux-help channel.
+    This concludes the unofficial Linux DIQ guide. Any questions please direct them to the [Discord](https://discord.gg/baldursgoonsacks) in the #unofficial-linux-help channel.
