@@ -200,7 +200,7 @@ When starting a new playthrough, select the custom difficulty option. Hit the 
 
 ![Wiki_Banner_61.png](uploads/Banners/Wiki_Banner_61.png){width="1000" height="65"}
 
-## Section 7: Unofficial Linux Support
+# 🐧 Unofficial Linux Support
 
 > [!important]
 >
