@@ -38,8 +38,12 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 > [!important]
 >
 > * If you're looking to install DIQ via [[:purple_circle: Wabbajack|03-Wabbajack]], please see the other page. These are mutually exclusive installation methods.
-> * Ensure you've met all the [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]] before continuing. This is mandatory and much more than hardware, don't just think "I have a powerful PC" and try to skip anything.
-> * You must complete all 5 steps on this page to have properly installed DIQ.
+
+> [!warning]
+>
+> Ensure you've properly followed [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]] before continuing.
+>
+> This is mandatory and much more than hardware, don't just think "I have a powerful PC" and try to skip anything.
 
 > [!note]
 >
