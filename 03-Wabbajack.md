@@ -185,22 +185,40 @@ Repeat this process for all 3 tags as desired. Once this is done, you are ready 
 
 ## Section 5: In-Game Settings and Starting a Playthrough
 
-> [!important]
+Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
+\
+**_Honour Ruleset_** does not make the game super scary, it introduces [balance changes](https://bg3.wiki/wiki/Guide:Undocumented_Patch_5_updates#Honour_mode) and gives bosses new [Legendary Actions](https://bg3.wiki/wiki/Legendary_actions). The collection is designed with this ruleset in mind so it will provide the most consistent experience.
+
+![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif){width="704" height="502"}
+
+> [!note]
 >
-> This section of the wiki is currently slightly outdated, as the visuals for selecting the correct rulesets have changed due to Goon updating the configs. The in game settings will now default to selection of the custom ruleset. This will be updated at the earliest convenience.
+> Having a single save file is not inherent with the **_Honour Ruleset_**, it's an optional setting just below it and otherwise a feature of the **_Honour Mode_** difficulty.
 
-[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) has a few in game settings that need adjusting. To start with, to ensure maximum compatibility with modded cosmetics, you absolutely **MUST** have "Animation Level of Detail" set to "High". Failure to do this will cause issues with modded heads and other cosmetics, such as hairs.\
-\
-When starting a new playthrough, select the custom difficulty option. Hit the "_Restore Default_" button, and select the "_Honour Ruleset_" at the top to play [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s intended experience. If you don't do this now, you will not be able to do it later, and the Honour Ruleset is very important to play the intended experience!
+> [!tip]
+>
+> _For further information on difficulty modes check out the _[_wiki page_](https://bg3.wiki/wiki/Difficulty)_._
 
-\
-![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)
+> [!warning]
+>
+> **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby, you should do so by set up the game solo then get your homie(s) to join via **_direct connect_**.
+>
+> Double check once you're in the game that **_honour ruleset_** is active.
+
+- Don't sleep on further information provided on this wiki, such as [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]] and [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]] if something goes wrong or you end up with questions.
+- Don't update mid-playthrough without reading [[:inbox_tray: Updating|04-Updating]] and [[:book: Changelogs|04-Changelogs]]!
+- If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
+- If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
+
+![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp){width="165" height="165"}
+
+**THANKS AND HAVE FUN!**
 
 ---
 
 ![Wiki_Banner_61.png](uploads/Banners/Wiki_Banner_61.png){width="1000" height="65"}
 
-# 🐧 Unofficial Linux Support
+# :penguin: Unofficial Linux Support
 
 > [!important]
 >
