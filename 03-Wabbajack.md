@@ -39,25 +39,21 @@ title: "\U0001F7E3 Install: Wabbajack"
 >
 > If you're looking to install DIQ via [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]], please see the other page. These are mutually exclusive installation methods.
 
----
-
-![Wiki_Banner_32.png](uploads/Banners/Wiki_Banner_32.png){width="1000" height="65"}
-
-## Section 1: Requirements
-
-Ensure you've properly gone through [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]].
-
 > [!warning]
+>
+> Ensure you've properly followed [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]] before continuing.
 >
 > This is mandatory and much more than hardware, don't just think "I have a powerful PC" and try to skip anything.
 
-If you're a Linux user, jump to [[:penguin: Unofficial Linux Support|03-Wabbajack#penguin-unofficial-linux-support]], otherwise head to the next section.
+> [!note]
+>
+> If you're a Linux user, jump to [[:penguin: Unofficial Linux Support|03-Wabbajack#penguin-unofficial-linux-support]], everyone else, continue with the installation guide below.
 
 ---
 
 ![Wiki_Banner_37.png](uploads/Banners/Wiki_Banner_37.png){width="1000" height="65"}
 
-## Section 2: Creating a Difficulty, Immersion, Quality Folder
+## Step #1 - Creating a Difficulty, Immersion, Quality Folder
 
 ---
 
@@ -73,7 +69,7 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
 
 ![Wiki_Banner_40.png](uploads/Banners/Wiki_Banner_40.png){width="1000" height="65"}
 
-## Section 3: Downloading Wabbajack Into its Own Directory and Installing DIQ
+## Step #2 - Downloading Wabbajack Into its Own Directory and Installing DIQ
 
 ---
 
@@ -127,9 +123,9 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
 
 ---
 
-![Wiki_Banner_55.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_55.png){width="1000" height="65"}
+![Wiki_Banner_32.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_32.png){width="1000" height="65"}
 
-## Section 4: Opening MO2, Creating a Custom Profile, and Selecting Optional Mods
+## Step #3 - Opening MO2, Creating a Custom Profile, and Selecting Optional Mods
 
 ---
 
@@ -181,7 +177,7 @@ Repeat this process for all 3 tags as desired. Once this is done, you are ready 
 
 ![Wiki_Banner_47.png](uploads/Banners/Wiki_Banner_47.png){width="1000" height="65"}
 
-## Section 5: In-Game Settings and Starting a Playthrough
+## Step #4 - In-Game Settings and Starting a Playthrough
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
@@ -224,45 +220,50 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 Currently, I (vexorant) do "unofficially" support Linux users that wish to utilize the Wabbajack fork. There are some specific instructions these users will have to follow to use the list on Linux. I currently use the list on CachyOS. Before I get into the meat of the guide, a special thank you to UncleSlapnuts and Ashesofamind on the Baldur's Goonsacks discord for paving the path to get this list working on Linux. Without them, this unofficial guide would not exist on the Wiki. Be sure to give them your thanks if you join the discord!
 
-First of all, ensure you have read and followed section 1, excluding the requirements for C++ and .NET runtimes and NTFS filesystem. You will absolutely need to meet the minimum requirements to run DIQ on Linux, as it's a bit less performant than on Windows.
+1. First of all, ensure you have read and followed [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]], excluding the requirements for C++ and .NET runtimes and NTFS filesystem. You will absolutely need to meet the minimum requirements to run DIQ on Linux, as it's a bit less performant than on Windows.
+2. After that, ensure you have selected the proton compatibility layer you'd like to use in Baldur's Gate 3 on Steam and launch and run the game to the main menu at least one time. For our purposes, we will be using Proton CachyOS-Latest. You will also need Protontricks. If you are unfamiliar with Protontricks, Google is your friend! Look up how to get it.
 
-After following section 1 of this guide, ensure you have selected the proton compatibility layer you'd like to use in Baldur's Gate 3 on Steam and launch and run the game to the main menu at least one time. For our purposes, we will be using Proton CachyOS-Latest. You will also need Protontricks. If you are unfamiliar with Protontricks, Google is your friend! Look up how to get it.
+   > [!warning]
+   >
+   > For your sanity, use a tool such as ProtonPlus to download the last release of Proton 11 for your chosen compatibility layer. If you are unfamiliar with ProtonPlus and how to install it, Google is your friend! Examples of recommended layers include GE-Proton Latest (11) and Cachy-OS Latest.
 
-> [!warning]
->
-> For your sanity, use a tool such as ProtonPlus to download the last release of Proton 11 for your chosen compatibility layer. If you are unfamiliar with ProtonPlus and how to install it, Google is your friend! Examples of recommended layers include GE-Proton Latest (11) and Cachy-OS Latest.
+---
 
-![image.png](uploads/72643692f38faaead1bd1fb6ebdaa460/image.png){width="837" height="600"}
+## Step #1 - Time to Pull Up Your Programmer Socks
 
-While still in Steam, add the following command to the "General" tab for Baldur's Gate 3.
+1. While still in Steam, add the following command to the "General" tab for Baldur's Gate 3.
 
-```
-WINEDLLOVERRIDES="dwrite=n,b;bink2w64=n,b" %command% --skip-launcher
-```
+   ```
+   WINEDLLOVERRIDES="dwrite=n,b;bink2w64=n,b" %command% --skip-launcher
+   ```
 
-After doing this and having your compatibility layer selected, launch the game to the main menu entirely vanilla before continuing.
+   ![image.png](uploads/72643692f38faaead1bd1fb6ebdaa460/image.png){width="837" height="600"}
 
-> [!warning]
->
-> **Ensure that you have selected your compatibility layer and run the game to the main menu at least one time before continuing! Failure to do so will be catastrophic and result in issues!**
+   ![image.png](uploads/efb40388f8b90011676a9027730af42d/image.png){width="842" height="600"}
+2. After doing this and having your compatibility layer selected, launch the game to the main menu entirely vanilla before continuing.
 
-![image.png](uploads/efb40388f8b90011676a9027730af42d/image.png){width="842" height="600"}
+   > [!warning]
+   >
+   > **Ensure that you have selected your compatibility layer and run the game to the main menu at least one time before continuing! Failure to do so will be catastrophic and result in issues!**
+3. Next, ensure your system is entirely up to date. For my distro, which is CachyOS, that is done through the terminal using "sudo pacman -Syu." Research what your update command is for your distro. I cannot provide this for you.
+4. Now download and install [Jackify](https://github.com/Omni-guides/Jackify) from GitHub. 
 
-Next, ensure your system is entirely up to date. For my distro, which is CachyOS, that is done through the terminal using "sudo pacman -Syu." Research what your update command is for your distro. I cannot provide this for you.
+   ![image.png](uploads/1971535351b01fffb7c92206b537cca9/image.png){width="900" height="108"}
 
-![image.png](uploads/1971535351b01fffb7c92206b537cca9/image.png){width="900" height="108"}
+   In my use case, I am using the AppImage provided in the Releases tab on the Jackify GitHub. All credit to Omniborous for this spectacular software. I keep my Jackify inside of /home/vexorant/Documents/Jackify. You are welcome to keep it anywhere you'd like, but make sure you remember where you're placing the AppImage. As with all AppImage applications, you will have to ensure the AppImage has executable permissions. If your Jackify is in the same place as mine, your command in terminal to make the AppImage executable would look like this.
 
-Now download and install [Jackify](https://github.com/Omni-guides/Jackify) from GitHub. In my use case, I am using the AppImage provided in the Releases tab on the Jackify GitHub. All credit to Omniborous for this spectacular software. I keep my Jackify inside of /home/vexorant/Documents/Jackify. You are welcome to keep it anywhere you'd like, but make sure you remember where you're placing the AppImage. As with all AppImage applications, you will have to ensure the AppImage has executable permissions. If your Jackify is in the same place as mine, your command in terminal to make the AppImage executable would look like this.
+   ```
+   cd /home/vexorant/Documents/Jackify
+   ```
 
-_cd /home/vexorant/Documents/Jackify_
+   ```
+   chmod +x Jackify.AppImage
+   ```
 
-_chmod +x Jackify.AppImage_
-
-> [!note]
->
-> Alternatively, if your file manager supports such an option, you can right click the AppImage, select properties, and tick the executable box, or "Allow this file to run as a program."
-
-Now, in Jackify, click the "Modlist Tasks" button. Then click "Install a Modlist (Automated)." Under "Game Type," select "Other." Then, click on "Select Modlist." Search for DIQ on Jackify.
+   > [!note]
+   >
+   > Alternatively, if your file manager supports such an option, you can right click the AppImage, select properties, and tick the executable box, or "Allow this file to run as a program."
+5. Now, in Jackify, click the "Modlist Tasks" button. Then click "Install a Modlist (Automated)." Under "Game Type," select "Other." Then, click on "Select Modlist." Search for DIQ on Jackify.
 
 > [!important]
 >
