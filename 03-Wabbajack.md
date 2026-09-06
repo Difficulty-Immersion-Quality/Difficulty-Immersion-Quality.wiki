@@ -51,7 +51,7 @@ Moved to [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]
 >
 > This is mandatory and much more than hardware, don't just think "I have a powerful PC" and try to skip anything.
 
-If you're a Linux user, jump to [[penguin: Unofficial Linux Support|#penguin-unofficial-linux-support]].
+If you're a Linux user, jump to [[:penguin: Unofficial Linux Support|03-Wabbajack#penguin-unofficial-linux-support]].
 
 ---
 
