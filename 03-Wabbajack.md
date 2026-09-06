@@ -229,6 +229,8 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
 
 ---
 
+![Wiki_Banner_55.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_55.png){width="1000" height="65"}
+
 ## Step #1 - Time to Pull Up Your Programmer Socks
 
 1. While still in Steam, add the following command to the "General" tab for Baldur's Gate 3.
@@ -246,7 +248,7 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
    >
    > **Ensure that you have selected your compatibility layer and run the game to the main menu at least one time before continuing! Failure to do so will be catastrophic and result in issues!**
 3. Next, ensure your system is entirely up to date. For my distro, which is CachyOS, that is done through the terminal using "sudo pacman -Syu." Research what your update command is for your distro. I cannot provide this for you.
-4. Now download and install [Jackify](https://github.com/Omni-guides/Jackify) from GitHub. 
+4. Now download and install [Jackify](https://github.com/Omni-guides/Jackify) from GitHub.
 
    ![image.png](uploads/1971535351b01fffb7c92206b537cca9/image.png){width="900" height="108"}
 
@@ -265,19 +267,16 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
    > Alternatively, if your file manager supports such an option, you can right click the AppImage, select properties, and tick the executable box, or "Allow this file to run as a program."
 5. Now, in Jackify, click the "Modlist Tasks" button. Then click "Install a Modlist (Automated)." Under "Game Type," select "Other." Then, click on "Select Modlist." Search for DIQ on Jackify.
 
-> [!important]
->
-> Ensure when searching within Jackify that the "Show NSFW" box is ticked. If this is not selected, DIQ will not appear.
+   > [!important]
+   >
+   > Ensure when searching within Jackify that the "Show NSFW" box is ticked. If this is not selected, DIQ will not appear.
+   >
+   > ![image.png](uploads/e386b36cc1fd11bd76922c5a27f856e7/image.png){width="900" height="555"}
 
-![image.png](uploads/e386b36cc1fd11bd76922c5a27f856e7/image.png){width="900" height="555"}
+   Finish this step by selecting an install and downloads directory. Mine are as shown below. Yours can be whatever you'd like.
 
-Finish this step by selecting an install and downloads directory. Mine are as shown below. Yours can be whatever you'd like.
-
-![image.png](uploads/a065588a7c3ab1dd6de984160ea7a898/image.png){width="900" height="521"}
-
-Once this looks correct, press "Start Installation." If your directories are previously uncreated, Jackify will ask you if you'd like to create them. Simply select "Yes."
-
-![image.png](uploads/a9df0db8d8fab33b10ec4c2a23b94ff4/image.png){width="557" height="592"}
+   ![image.png](uploads/a065588a7c3ab1dd6de984160ea7a898/image.png){width="900" height="521"}
+6. Once the prior step looks correct, press "Start Installation." If your directories are previously uncreated, Jackify will ask you if you'd like to create them. Simply select "Yes." ![image.png](uploads/a9df0db8d8fab33b10ec4c2a23b94ff4/image.png){width="557" height="592"}
 
 Allow Jackify to download and install the DIQ MO2 instance for you. Upon completion, Jackify will now pop up with a configuration message. We want to press "No" on this message, as we will be doing manual configuration to ensure that everything works properly.
 
