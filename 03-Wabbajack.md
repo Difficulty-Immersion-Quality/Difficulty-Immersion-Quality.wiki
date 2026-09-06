@@ -90,31 +90,23 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
    > [!important]
    >
    > You will likely not see the "Wabbajack CDN" section on your Wabbajack that is visible on the above screenshot. This is unimportant, as it's only for modlist authors. You can ignore this! Focus only on ensuring you are signed into your Nexus Mods account.
-4. Now is time to download and install the list. Proceed to "Browse Lists." You now must filter for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.
+4. Now is time to download and install the list. Proceed to "Browse Lists." You now must filter for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.![Screenshot 2026-05-29 134747.png](uploads/133cb30ea0b5533f07114e5e987d3168/Screenshot_2026-05-29_134747.png){width="900" height="431"}
 
-![Screenshot 2026-05-29 134747.png](uploads/133cb30ea0b5533f07114e5e987d3168/Screenshot_2026-05-29_134747.png){width="900" height="431"}
+   > [!caution]
+   >
+   > DIQ's banner may change! This is what it looks like as of Revision 147.
+   >
+   > Please ensure you are downloading the correct modlist!![Screenshot 2026-05-29 134937.png](uploads/48d7cd1414b89aa71f211e9bd827e885/Screenshot_2026-05-29_134937.png){width="900" height="432"}
+5. You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Section 2: Creating a Difficulty, Immersion, Quality Folder](#section-2-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have your downloads folder elsewhere, but inside of the instance folder is recommended.![Screenshot 2026-05-29 135004.png](uploads/889456b5b6ad27e992316a9167a3e7b8/Screenshot_2026-05-29_135004.png){width="900" height="432"}
 
-> [!caution]
->
-> DIQ's banner may change! This is what it looks like as of revision 147. Please ensure you are downloading the correct modlist!
+   > [!important]
+   >
+   > Placing your downloaded archives on an SSD is **highly** recommended. Extraction and installation of the DIQ MO2 instance will be much faster if the downloads are located on an SSD. If you need to save space, simply move them to an HDD after installation, or delete the downloads folder.
 
-![Screenshot 2026-05-29 134937.png](uploads/48d7cd1414b89aa71f211e9bd827e885/Screenshot_2026-05-29_134937.png){width="900" height="432"}
-
-You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Section 2: Creating a Difficulty, Immersion, Quality Folder](#section-2-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have your downloads folder elsewhere, but inside of the instance folder is recommended.
-
-![Screenshot 2026-05-29 135004.png](uploads/889456b5b6ad27e992316a9167a3e7b8/Screenshot_2026-05-29_135004.png){width="900" height="432"}
-
-> [!important]
->
-> Placing your downloaded archives on an SSD is **highly** recommended. Extraction and installation of the DIQ MO2 instance will be much faster if the downloads are located on an SSD. If you need to save space, simply move them to an HDD after installation, or delete the downloads folder.
-
-> [!tip]
->
-> Nexus Premium is heavily recommended, as outlined in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]. This will dramatically speed up the process and make it a simple waiting game.
-
-Once your installation has completed, enter your instance folder and ensure it looks like this. You may be missing the "downloads" folder if you placed the archives elsewhere during DIQ installation, and the "overwrite" folder if you have not previously installed DIQ. This is normal and fine.
-
-![Screenshot 2026-05-29 135656.png](uploads/edaf6f435d70434fc047d14633d2d25e/Screenshot_2026-05-29_135656.png){width="900" height="486"}
+   > [!tip]
+   >
+   > Nexus Premium is heavily recommended, as outlined in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]. This will dramatically speed up the process and make it a simple waiting game.
+6. Once your installation has completed, enter your instance folder and ensure it looks like this. You may be missing the "downloads" folder if you placed the archives elsewhere during DIQ installation, and the "overwrite" folder if you have not previously installed DIQ. This is normal and fine.![Screenshot 2026-05-29 135656.png](uploads/edaf6f435d70434fc047d14633d2d25e/Screenshot_2026-05-29_135656.png){width="900" height="486"}
 
 ---
 
