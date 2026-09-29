@@ -211,6 +211,7 @@ Some general information for successfully playing modded multiplayer:
 * Direct connect is the best means of connecting, no Steam, no Larian account, no BS; it just works™.
 * All mods in your active load order must match, only loose files can be different. E.g. Some of the optional texture mods.
 * All players should have the same configs provided for the collection, even though most only matter for the host there are exceptions. E.g. configuring [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) to increase the number of feats you gain.
+* All players should have their games in the same language.
 * Sometimes the game is just circumstantially bad about letting people connect. E.g. you may need to finish up camp events before it lets people join.
 
 > "We've tried everything, so it must be the collection's fault!"
