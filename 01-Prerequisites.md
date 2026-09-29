@@ -277,6 +277,10 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > * Examples of root folder installation:
    >   * `C:\SteamLibrary\steamapps\common\BaldursGate3`
    >   * `D:\Steam\steamapps\common\BaldursGate3`
+
+   > [!warning]
+   >
+   > **Turkish players:** For some reason the Turkish language does not really work with DIQ. One option is allegedly disabling [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037), swapping the game to English and starting a new game, then once it's saved you can swap your game to Turkish and load the save.
 6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
    > [!important]
