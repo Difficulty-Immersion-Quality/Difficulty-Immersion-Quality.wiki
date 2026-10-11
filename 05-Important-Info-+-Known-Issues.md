@@ -281,7 +281,10 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 </details>
 
 * If you're experiencing 93% load issues it's probably that your virtual memory/page file isn't configured properly. [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-* If you're crashing on launch when using the optional mod [Native Camera Tweaks with GUI](https://www.nexusmods.com/baldursgate3/mods/22892), it's probably because you're using some sort of 3rd party upscaler or overlay software; or using Vulkan instead of DX11.
+* If you're crashing on launch when using the optional mod [Native Camera Tweaks with GUI](https://www.nexusmods.com/baldursgate3/mods/22892), there's a few factors:
+  * Using fullscreen instead of borderless (which is the opposite of the installation guide's recommendation)
+  * Using Vulkan instead of DX11
+  * Using other 3rd party software, such as overlays or upscalers. 
 * If you're seeing some bugged out feats, there's a patch you can easily add already:
   * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) _Stackable ASI Feats - Essential Feats Patch_. Load it after (below) [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623).
   * %%% Lance of Lethargy won't be fixed by adding the above, just don't take that selection.
