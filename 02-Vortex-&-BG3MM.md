@@ -129,7 +129,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
    > [!tip]
    >
-   > If you see a game version mismatch with the current revision, it's either a big deal or not a problem at all. If you have the latest version it's probably fine, if you have some old version of the game it's probably not. Take a look at your installed version and compare with https://bg3.wiki/wiki/Patch_notes if you're in doubt. 
+   > If you see a game version mismatch with the current revision, it's either a big deal or not a problem at all. If you have the latest version it's probably fine, if you have some old version of the game it's probably not. Take a look at your installed version and compare with https://bg3.wiki/wiki/Patch_notes if you're in doubt.
    >
    > Hot fixes Larian pushes typically don't break anything, if native mods or Script Extender get broken they're pretty quick to be updated. All in all, just don't assume the worst and jump the gun into downgrading when it's very likely to just be a complete waste of time.
 
@@ -296,12 +296,11 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ![Wiki_Banner_20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
 
-## :floppy_disk: Configuration Files
+## :floppy_disk: Old: Configuration Files
 
 > [!caution]
 >
-> This was previously step #3, but it's not really relevant as with Reivison 151+ and Vortex 2.8+ the configs are natively included in Vortex.
-> There's some things to document around that, but until then just take note of the following list to know if they're not working.
+> This was previously step #3, but it's not really relevant as with Reivison 151+ and Vortex 2.8+ the configs are natively included in Vortex. There's some things to document around that, but until then just take note of the following list to know if they're not working.
 
 > [!warning]
 >
