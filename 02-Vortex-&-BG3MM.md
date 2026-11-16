@@ -51,7 +51,7 @@ title: '🟠 Install: Vortex & BG3MM'
 >
 > If you want to use the legacy UI this guide is currently based on: head to _Home_ \> _Settings_ \> _Theme_ and enable _Use legacy Vortex UI_.
 >
-> ![image_2026-11-17_052235392.png](uploads/526218f3ff5a83768e7f590d2f203749/image_2026-11-17_052235392.png){width=900 height=357}
+> ![image_2026-11-17_052235392.png](uploads/526218f3ff5a83768e7f590d2f203749/image_2026-11-17_052235392.png){width="900" height="357"}
 
 ---
 
@@ -126,6 +126,12 @@ title: '🟠 Install: Vortex & BG3MM'
    > [!note]
    >
    > If you have [Nexus Premium](https://www.nexusmods.com/premium) it will begin downloading all of the mods, if not you will have to click through the download prompts for each mod.
+
+   > [!tip]
+   >
+   > If you see a game version mismatch with the current revision, it's either a big deal or not a problem at all. If you have the latest version it's probably fine, if you have some old version of the game it's probably not. Take a look at your installed version and compare with https://bg3.wiki/wiki/Patch_notes if you're in doubt. 
+   >
+   > Hot fixes Larian pushes typically don't break anything, if native mods or Script Extender get broken they're pretty quick to be updated. All in all, just don't assume the worst and jump the gun into downgrading when it's very likely to just be a complete waste of time.
 
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png){width="333" height="133"}
 2. Read over [:bookmark_tabs: Optional Mods](06-Included-Mods#bookmark_tabs-optional-mods) for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
