@@ -105,8 +105,12 @@ title: '🟠 Install: Vortex & BG3MM'
 6. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Mods_** disable **_Auto export load order_**.\
    \
    ![](https://i.postimg.cc/brhNbFF0/image.png){width="481" height="87"}
-7. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.\
-   \
+7. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Workarounds_** enable **_Allow Symlinks without elevation_**.
+
+   > [!warning]
+   >
+   > As of some version of [Vortex](https://www.nexusmods.com/about/vortex) past 2.0, this feature is seemingly broken for some people. It's just for quality of life, so if the setting won't save after restarting your PC later it just it was it is.
+
    ![](https://i.postimg.cc/G28n2JLF/image.png){width="440" height="79"}
 8. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
    \
@@ -147,7 +151,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
    > [!warning]
    >
-   > As of 2.8+ of Vortex, deployment is broken due to `%LocalAppData%\Larian Studios\Baldur's Gate 3\Script Extender` not existing as a native folder. You can create it manually and deploy/purge operations will immediately be fixed.
+   > As of 2.8+ of [Vortex](https://www.nexusmods.com/about/vortex), deployment is broken due to `%LocalAppData%\Larian Studios\Baldur's Gate 3\Script Extender` not existing as a native folder. You can create it manually and deploy/purge operations will immediately be fixed.
    >
    > It should look like the following:
    >
