@@ -208,6 +208,12 @@ title: '🟠 Install: Vortex & BG3MM'
  2. **_Under Settings_** \> **_Preferences_** \> **_General_** check that your **_Game Data Path_** and **_Game Executable Path_** are correct, and match where you installed the game.\
     \
     ![](https://i.postimg.cc/FHVWQPSf/Screenshot-2024-03-22-041956.png){width="892" height="143"}
+
+    **You'll also want to alter these critical settings:**
+
+    Disable _Add Missing Dependencies When Exporting_, and enable _DirectX 11_.
+
+    ![image_2026-11-17_061306101.png](uploads/ec1c34a40c8478cf0e667d7bb7c06b66/image_2026-11-17_061306101.png){width=900 height=326}
  3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
     \
     (You may need to create the `Orders` folder yourself, or select **_Save As_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to create a load order file and generate the folder.)\
@@ -245,11 +251,9 @@ title: '🟠 Install: Vortex & BG3MM'
     > [Script Extender](https://github.com/Norbyte/bg3se)'s updater DLL has been installed through [Vortex](https://www.nexusmods.com/about/vortex), but the updater won't download and install SE properly until the game is launched.
 
     ![](https://i.postimg.cc/N0CTwTjq/image.png){width="596" height="247"}
-10. We want to be particular about how we launch the game, so you should copy my [BG3MM](https://github.com/LaughingLeader/BG3ModManager) settings from below (with the exception of my **_Game Data Path_** and **_Game Executable Path_**), and launch the game from there. While you can launch from [Steam](https://store.steampowered.com/about/) or the .exe files directly (not [Vortex](https://www.nexusmods.com/about/vortex)), this comes recommended for the average user; and I don't really trust the launcher settings for confirming that you are indeed using the DX11 API.\
-    \
-    ![](https://i.postimg.cc/FHHgWXtv/Screenshot-2025-10-01-220052.png){width="382" height="147"}
+10. We want to be particular about launching the game from [BG3MM](https://github.com/LaughingLeader/BG3ModManager) instead of alternatives.
 
-    ![](https://i.postimg.cc/vBBJbN6V/Screenshot-2025-10-01-215227.png){width="793" height="604"}
+    While you can launch from [Steam](https://store.steampowered.com/about/) or the .exe files directly (not [Vortex](https://www.nexusmods.com/about/vortex)), this comes recommended for the average user; and I don't really trust the launcher settings for confirming that you are indeed using the DX11 graphics API.
 
     ![](https://i.postimg.cc/FRzH8GrS/image-2025-10-01-221220889.png){width="794" height="62"}
 
