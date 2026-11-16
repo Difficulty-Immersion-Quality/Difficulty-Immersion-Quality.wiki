@@ -241,7 +241,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 1. You did something incorrectly when handling the load order in [BG3MM](https://github.com/LaughingLeader/BG3ModManager):\
    \
-   Go over [[:clipboard: Step #4 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-4---bg3mm-load-order-management]] again.\
+   Go over [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]] again.\
    \
    ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp){width="256" height="148"}
 2. Dirty or modified installation with a bad egg mod:\

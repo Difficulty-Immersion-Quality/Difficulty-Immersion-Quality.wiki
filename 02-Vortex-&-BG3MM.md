@@ -181,39 +181,9 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ---
 
-![Wiki_Banner_20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
-
-## :floppy_disk: Step #3 - Manual: Configuration Files
-
-> [!warning]
->
-> While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they **WILL NOT** have any of the custom settings which are **CRITICAL** for the functionality of DIQ.
->
-> This step is mandatory, and important to be done right. If not, you will experience the following:
->
-> * Not being granted level 3 after earning any amount of XP
-> * Unable to equip magical weapons due to low attunement requirements
-> * Large groups of skeletons ganking you in every combat
-> * Much faster movement speed than vanilla
-> * Loot getting randomly sorted between characters and camp chest
-> * Much steeper difficulty in the beginning that falls off, half functional NPC class archetypes
-> * Higher camp supply costs for long rest
-> * Incorrect origin deities
-> * Incorrect tooltip highlights
-> * And much more!
-
-1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%LocalAppData%\Larian Studios\Baldur's Gate 3`
-2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-configs_**.
-3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%LocalAppData%\Larian Studios\Baldur's Gate 3`
-4. Overwrite the existing files and `Script Extender` folder if they exist, if it doesn't exist then extracting the `.zip` will create it.
-5. It should look like the following, with a bunch of different files and folders inside:\
-   `Local Disk C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
-
----
-
 ![Wiki_Banner_5.png](uploads/Banners/Wiki_Banner_5.png){width="1000" height="65"}
 
-## :clipboard: Step #4 - BG3MM: Load Order Management
+## :clipboard: Step #3 - BG3MM: Load Order Management
 
 > [!important]
 >
@@ -287,7 +257,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_21.png](uploads/Banners/Wiki_Banner_21.png){width="1000" height="65"}
 
-## :face_holding_back_tears: Step #5 - In Game: Creating a New Game!
+## :face_holding_back_tears: Step #4 - In Game: Creating a New Game!
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
@@ -321,3 +291,38 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 ![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp){width="165" height="165"}
 
 **THANKS AND HAVE FUN!**
+
+---
+
+![Wiki_Banner_20.png](uploads/Banners/Wiki_Banner_20.png){width="1000" height="65"}
+
+## :floppy_disk: Configuration Files
+
+> [!caution]
+>
+> This was previously step #3, but it's not really relevant as with Reivison 151+ and Vortex 2.8+ the configs are natively included in Vortex.
+> There's some things to document around that, but until then just take note of the following list to know if they're not working.
+
+> [!warning]
+>
+> While [Script Extender](https://github.com/Norbyte/bg3se) based mods will generate their configuration files upon creating/loading a game they **WILL NOT** have any of the custom settings which are **CRITICAL** for the functionality of DIQ.
+>
+> This step is mandatory, and important to be done right. If not, you will experience the following:
+>
+> * Not being granted level 3 after earning any amount of XP
+> * Unable to equip magical weapons due to low attunement requirements
+> * Large groups of skeletons ganking you in every combat
+> * Much faster movement speed than vanilla
+> * Loot getting randomly sorted between characters and camp chest
+> * Much steeper difficulty in the beginning that falls off, half functional NPC class archetypes
+> * Higher camp supply costs for long rest
+> * Incorrect origin deities
+> * Incorrect tooltip highlights
+> * And much more!
+
+1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%LocalAppData%\Larian Studios\Baldur's Gate 3`
+2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-configs_**.
+3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%LocalAppData%\Larian Studios\Baldur's Gate 3`
+4. Overwrite the existing files and `Script Extender` folder if they exist, if it doesn't exist then extracting the `.zip` will create it.
+5. It should look like the following, with a bunch of different files and folders inside:\
+   `Local Disk C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
