@@ -209,11 +209,11 @@ title: '🟠 Install: Vortex & BG3MM'
     \
     ![](https://i.postimg.cc/FHVWQPSf/Screenshot-2024-03-22-041956.png){width="892" height="143"}
 
-    **You'll also want to alter these critical settings:**
+    You'll also want to alter these critical settings:
 
-    Disable _Add Missing Dependencies When Exporting_, and enable _DirectX 11_.
+    Disable **_Add Missing Dependencies When Exporting_**, and enable **_DirectX 11_**.
 
-    ![image_2026-11-17_061306101.png](uploads/ec1c34a40c8478cf0e667d7bb7c06b66/image_2026-11-17_061306101.png){width=900 height=326}
+    ![image_2026-11-17_061306101.png](uploads/ec1c34a40c8478cf0e667d7bb7c06b66/image_2026-11-17_061306101.png){width="900" height="326"}
  3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
     \
     (You may need to create the `Orders` folder yourself, or select **_Save As_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to create a load order file and generate the folder.)\
