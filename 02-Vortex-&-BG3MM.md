@@ -1,5 +1,5 @@
 ---
-title: "\U0001F7E0 Install: Vortex & BG3MM"
+title: '🟠 Install: Vortex & BG3MM'
 ---
 ![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
 
@@ -47,7 +47,11 @@ title: "\U0001F7E0 Install: Vortex & BG3MM"
 
 > [!note]
 >
-> This guide needs some updating for small interface changes that happened with the release of [Vortex](https://www.nexusmods.com/about/vortex) 2.0+.
+> This guide needs some updating for numerous interface changes that happened with the release of [Vortex](https://www.nexusmods.com/about/vortex) 2.0+.
+>
+> If you want to use the legacy UI this guide is currently based on: head to _Home_ \> _Settings_ \> _Theme_ and enable _Use legacy Vortex UI_.
+>
+> ![image_2026-11-17_052235392.png](uploads/526218f3ff5a83768e7f590d2f203749/image_2026-11-17_052235392.png){width=900 height=357}
 
 ---
 
@@ -291,7 +295,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 > [!tip]
 >
-> _For further information on difficulty modes check out the _[_wiki page_](https://bg3.wiki/wiki/Difficulty)_._
+> _For further information on difficulty modes check out the [wiki page](https://bg3.wiki/wiki/Difficulty)._
 
 > [!warning]
 >
