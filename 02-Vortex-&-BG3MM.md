@@ -300,7 +300,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 > [!caution]
 >
-> This was previously step #3, but it's not really relevant as with Reivison 151+ and Vortex 2.8+ the configs are natively included in Vortex. There's some things to document around that, but until then just take note of the following list to know if they're not working.
+> This was previously step #3, but it's not really relevant as with Reivison 151+ and [Vortex](https://www.nexusmods.com/about/vortex) 2.8+ the configs are natively included in Vortex. There's some things to document around that, but until then just take note of the following list to know if they're not working.
 
 > [!warning]
 >
