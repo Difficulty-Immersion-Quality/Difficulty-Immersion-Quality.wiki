@@ -145,6 +145,14 @@ title: '🟠 Install: Vortex & BG3MM'
    >
    > **_Deploy_** means to send the mods (or symlinks for the mods) to the game files from [Vortex](https://www.nexusmods.com/about/vortex)'s staging folders.
 
+   > [!warning]
+   >
+   > As of 2.8+ of Vortex, deployment is broken due to `%LocalAppData%\Larian Studios\Baldur's Gate 3\Script Extender` not existing as a native folder. You can create it manually and deploy/purge operations will immediately be fixed.
+   >
+   > It should look like the following:
+   >
+   > `Local Disk C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
+
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
 3. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex) ([[:inbox_tray: Updating|04-Updating]] etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
 
