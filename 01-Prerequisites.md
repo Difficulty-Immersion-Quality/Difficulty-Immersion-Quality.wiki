@@ -287,7 +287,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > I've even seen fresh installs get fixed from doing this, you are not above this step!
 
-   ![](https://user-content.gitlab-static.net/5440bbab8328527920122a2e6e469d08c7fd6183/68747470733a2f2f692e706f7374696d672e63632f676b6a714a3764662f696d61676531313131313131313131313131313131313131312e706e67){width="803" height="357"}
+   ![image_2026-11-17_054348745.png](uploads/c6bfcd8b04e15ee7024211dae76a8d72/image_2026-11-17_054348745.png){width=837 height=432}
 
    > [!caution]
    >
@@ -299,7 +299,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ### Launcher and Game Settings
 
-1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Only update the game when I launch it_**.
+1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Wait until I launch the game_**.
 
    > [!caution]
    >
@@ -307,7 +307,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > For more information on updates you can view [[:inbox_tray: Updating|04-Updating]].
 
-   ![](https://i.postimg.cc/zGWhHZQP/image2222222222222222222222222222.png){width="807" height="328"}
+   ![image_2026-11-17_054416730.png](uploads/31221148d219646e5bc5c9086fdeb75d/image_2026-11-17_054416730.png){width=840 height=445}
 2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
 
    > [!caution]
