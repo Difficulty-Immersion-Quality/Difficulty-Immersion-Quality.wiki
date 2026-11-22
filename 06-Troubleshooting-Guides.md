@@ -170,9 +170,8 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 12. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
     ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
-13. Make sure your configuration files and load order are handled properly, refer to:
-    - [:floppy_disk: Manual Installation: Configuration Files - Step #5](#floppy_disk-manual-installation-configuration-files---step-5)
-    - [:clipboard: BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6)
+13. Make sure your load order is handled properly, refer to:
+    - [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]]
 
 ---
 
