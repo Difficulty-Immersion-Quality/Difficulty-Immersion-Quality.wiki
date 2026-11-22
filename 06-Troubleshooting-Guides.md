@@ -313,7 +313,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs_ and/or _BG3SE Configs - Advanced_.
 6. Right click and it and select **_Reinstall_**.
 7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
-8. Reinstall [BG3MM](https://github.com/LaughingLeader/BG3ModManager), redoing [:floppy_disk: Manual Installation: Configuration Files - Step #5](#floppy_disk-manual-installation-configuration-files---step-5).
+8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]].
 
 ---
 
