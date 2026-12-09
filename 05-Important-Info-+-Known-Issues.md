@@ -1,5 +1,5 @@
 ---
-title: "\U0001F4CC Important Info + Known Issues"
+title: 📌 Important Info + Known Issues
 ---
 ![Wiki_Banner_14.png](uploads/Banners/Wiki_Banner_14.png){width="1000" height="65"}
 
@@ -281,19 +281,12 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 </details>
 
 * If you're experiencing 93% load issues it's probably that your virtual memory/page file isn't configured properly. [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-* If you're crashing on launch when using the optional mod [Native Camera Tweaks with GUI](https://www.nexusmods.com/baldursgate3/mods/22892), there's a few factors:
-  * Using fullscreen instead of borderless (which is the opposite of the installation guide's recommendation)
-  * Using Vulkan instead of DX11
-  * Using other 3rd party software, such as overlays or upscalers. 
-* If you're seeing some bugged out feats, there's a patch you can easily add already:
-  * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) _Stackable ASI Feats - Essential Feats Patch_. Load it after (below) [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623).
-  * %%% Lance of Lethargy won't be fixed by adding the above, just don't take that selection.
 * The ledge you walk across after the first imp fight in [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007) can have a pretty wonky camera.
 * Gale can become unable to travel after the "Starry Night" camp scene. It's avoidable by not having him in the party when doing it, but a retroactive fix is to do the following:
   1. Use [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to recruit Gale into the party while you're _not_ at camp.
   2. Use [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to dismiss Gale from the party while you're _not_ at camp.
   3. Use [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to recruit Gale into the party while you're _not_ at camp, again.
-* Some of the lower city mausoleums have some issues with invisible walls, "Can't reach this". [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) can be used to exit them if you're using [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884).
+* Some of the lower city mausoleums and some other indiscriminate locations have some issues with invisible walls, "Can't reach this". [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) can be used to exit them if you're using [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884).
 * Lyrthindor can become almost unkillable and phase in and out of existence, a vanilla bug introduced in Patch #8. Just use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) to kill him.
 
 ---
