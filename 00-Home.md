@@ -1,5 +1,5 @@
 ---
-title: "\U0001F3D8️ Home"
+title: 🏘️ Home
 ---
 ![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png){width="1000" height="65"}
 
@@ -24,6 +24,10 @@ title: "\U0001F3D8️ Home"
 
 - [[:book: Changelogs|04-Changelogs]]
 - [[:dividers: Included Mods|06-Included-Mods]]
+
+> [!tip]
+>
+> If you don't have an account and run into issues with Gitlab rate limiting you, there is a [backup wiki on Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home) that's got mostly in tact formatting. Gitlab enforces 60 requests per hour, per IP address for "unathenticated" traffic. For more information: https://docs.gitlab.com/user/gitlab_com/rate_limits/#sustained-limits
 
 # :books: Table of Contents
 
@@ -98,7 +102,7 @@ DIQ has been built up over more than 2 years with thousands of hours spent on de
 
 [Discord](https://discord.gg/baldursgoonsacks)
 
-> **The best place to talk to me, report bugs, ask questions, etc. I will respond to **[**Comments**](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments)**, but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.**
+> **The best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.**
 
 > If you're in Australia or the UK you need to have a verified adult account to access the server.
 >
