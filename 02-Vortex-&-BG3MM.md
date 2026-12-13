@@ -59,8 +59,14 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ## :bulb: Step #1 - Vortex: Setup
 
-1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.\
-   \
+1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.
+
+   > [!warning]
+   >
+   > Please ensure you have the latest stable version of [Vortex](https://www.nexusmods.com/about/vortex) unless you're otherwise advised to use a beta version.
+   > * 2.8 introduced native [Script Extender](https://github.com/Norbyte/bg3se) config support
+   > * 2.12 resolved a critical issue with deployment that was introduced in 2.8
+
    ![](https://i.postimg.cc/nL1GD6zZ/image.png){width="856" height="214"}
 2. **DO NOT** install [LSLib/Divine Tool](https://github.com/Norbyte/lslib) when prompted by [Vortex](https://www.nexusmods.com/about/vortex), **_Uninstall_** it if need be and do not just **_Disable_** it. This tool is needed by [Vortex](https://www.nexusmods.com/about/vortex) to touch the load order, we do not want [Vortex](https://www.nexusmods.com/about/vortex) touching the load order and the application runs much faster without it overall.
 
@@ -148,14 +154,6 @@ title: '🟠 Install: Vortex & BG3MM'
    > [!note]
    >
    > **_Deploy_** means to send the mods (or symlinks for the mods) to the game files from [Vortex](https://www.nexusmods.com/about/vortex)'s staging folders.
-
-   > [!warning]
-   >
-   > As of 2.8+ of [Vortex](https://www.nexusmods.com/about/vortex), deployment is broken due to `%LocalAppData%\Larian Studios\Baldur's Gate 3\Script Extender` not existing as a native folder. You can create it manually and deploy/purge operations will immediately be fixed.
-   >
-   > It should look like the following:
-   >
-   > `Local Disk C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Script Extender`
 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
 3. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex) ([[:inbox_tray: Updating|04-Updating]] etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
