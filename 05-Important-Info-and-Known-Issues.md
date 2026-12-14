@@ -59,9 +59,11 @@ gitea:
 
 ---
 
+<!--TODO: new banner-->
+
 ## 📈 Experience Curve
 
-The experience curve is customised in a way that allows near-instant levelling up to level 3, allowing all player characters to access their subclasses, as well as making it a bit easier to reach level 5 and better face the increased challenge the collection provides; swing trading with more enemies, and more difficult enemies, is something to be avoided for most players.
+The experience curve is customised in a way that allows near-instant levelling up to level 3, allowing all player characters to access their subclasses, as well as making it a bit easier to reach level 5 and better face the increased challenge the collection provides; trading blows with more enemies, and more difficult ones, is something most players will want to avoid.
 
 By the end of the game, you'll probably be level 17-ish; you can edit the thresholds or otherwise set a different level cap of your choosing via [Expansion](https://www.nexusmods.com/baldursgate3/mods/279) in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
 

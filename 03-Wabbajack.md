@@ -274,6 +274,8 @@ Currently, I (vexorant) do "unofficially" support Linux users who wish to use th
 
 ---
 
+<!--TODO: new banner-->
+
 ## Step 2 - Wine Prefix Configuration
 
 Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, which was mentioned at the beginning of this guide. If you have followed all of the steps to this point properly, you will see Baldur's Gate 3 near the top of your Protontricks window.

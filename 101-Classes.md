@@ -28,11 +28,17 @@ gitea:
 
 ---
 
+<!--TODO: new banner-->
+
 # **Overhauls**
 
 * [Expansion Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Expansion`\
   Adds progressions for all vanilla classes up to level 20, and more.
 * [UA Fighting Styles](https://www.nexusmods.com/baldursgate3/mods/19693)
+
+---
+
+<!--TODO: new banner-->
 
 # **New Custom Classes**
 

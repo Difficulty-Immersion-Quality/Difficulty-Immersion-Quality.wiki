@@ -219,7 +219,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-Image
+<!--TODO: new banner-->
 
 # 📑 Main List Mods
 
@@ -1704,9 +1704,8 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 
 ### Essential utilities
 
-* [Script Extender](https://github.com/Norbyte/bg3se/releases) **Downloads from GitHub**!
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Bin Configs`; `BG3SE Appdata Configs`\
-  _ScriptExtenderUpdaterConfig.json_ & _scriptextendersettings.json_ both packaged. Previously they were packed directly into the collection but for some reason, even the `.zip` contents would inherit my local settings, e.g. I'd turn Lua debugging on for everyone.
+  _BG3SE Bin Configs_ packages `ScriptExtenderSettings.json` and `ScriptExtenderUpdaterConfig.json` for the game's `bin` folder, enabling achievements and turning off performance message spam. _BG3SE Appdata Configs_ packages DIQ's settings for [Script Extender](https://github.com/Norbyte/bg3se) mods, found in `%LocalAppData%\Larian Studios\Baldur's Gate 3\Script Extender`.
 * [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944)
 * [Goon's Dividers - Organise Your Load Order](https://www.nexusmods.com/baldursgate3/mods/17306) `Goon's Dividers`\
   ❗️ File replication: a couple of unused dividers are deleted.

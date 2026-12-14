@@ -22,9 +22,9 @@ gitea:
 - [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
-<!--TODO: new banner-->
-
 ---
+
+<!--TODO: new banner-->
 
 # ❗ Help and Bug Reports
 
