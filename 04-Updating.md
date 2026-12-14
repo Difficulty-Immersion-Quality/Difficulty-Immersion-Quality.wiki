@@ -1,5 +1,5 @@
 ---
-title: "\U0001F4E5 Updating"
+title: 📥 Updating
 ---
 ![Wiki_Banner_2.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
 
@@ -103,7 +103,11 @@ Prior to updating It is recommended that you do the following to maintain the he
     > [!tip]
     >
     > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
- 5. Go through the process of downloading updates, much the same as [:inbox_tray: Vortex: Download & Installation - Step #4](#inbox_tray-vortex-download--installation---step-4).
+ 5. Go through the process of downloading updates, much the same as you did previously in [:inbox_tray: Step #2 - Vortex: Download & Installation](#inbox_tray-step-2---vortex-download--installation).
+
+    > [!note]
+    >
+    > You don't need to go and view the installation guide unless you for whatever reason need a reminder of what that looks like.
  6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
 
     > [!important]
@@ -113,7 +117,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
     > [!note]
     >
-    > You'll have mods grouped by **_Collection_** per the 6th step in [:inbox_tray: Vortex: Download & Installation - Step #4](#inbox_tray-vortex-download--installation---step-4).
+    > You'll have mods grouped by **_Collection_** per the 5th step in [:inbox_tray: Step #2 - Vortex: Download & Installation](#inbox_tray-step-2---vortex-download--installation).
 
     > [!warning]
     >
