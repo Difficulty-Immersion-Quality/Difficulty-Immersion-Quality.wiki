@@ -133,7 +133,6 @@ Saves are often the quickest way for me to diagnose a problem.
 Also provide:
 
 * Full system specifications, both hardware and operating system. Especially important is RAM and CPU.
-
   > [!tip]
   >
   > Press **_Win_**+**_R_**, run `dxdiag`, then select **_Save All Information..._** to create a text file with your specs that you can upload.

@@ -176,31 +176,30 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 
 - If [Steam](https://store.steampowered.com/about/) is not open, you don't use a [Steam](https://store.steampowered.com/about/) shortcut for the game executable, and you don't have **_Launch Through Steam_** enabled in [BG3MM](https://github.com/LaughingLeader/BG3ModManager), [Steam](https://store.steampowered.com/about/) will not open and no updates will be downloaded.
 - If [Steam](https://store.steampowered.com/about/) is open it **HAS** to be in **_Offline Mode_** prior to launching the game, in addition to **_Automatic Updates_** being set to **_Only update this game when I launch it_** per the setup instructions for this collection.
+- If your copy of BG3 is from [GOG](https://www.gog.com/galaxy) it's much easier to avoid updating. From the game's page in your [GOG Galaxy](https://www.gog.com/galaxy) library select **_Manage Installation_** then **_Configure..._**, underneath **_Installation_** untick the box for **_Automatically update to newest version_**.
 - **_Verifying integrity of game files_** will fetch files from the latest release, don't do it. If your install is cooked you'll have to use the [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) guide to get previous patch/hotfix data.
 
-  <details>
-  <summary>
+<details>
+<summary>
 
-  ❓ Example of download commands for an older version
+❓ Example of download commands for an older version
 
-  </summary>
+</summary>
 
-  **Patch 7/Hotfix 26 files:** **Game ID:** 1086940
+**Patch 7/Hotfix 26 files:** **Game ID:** 1086940
 
-  1. (Game files) Gustav Content: **Package ID:** 1086941 **ManifestID:** 6483822355797047945\
-     **Command:** `download_depot 1086940 1086941 6483822355797047945`
-  2. (Executables) Gustav Content - Bin: **Package ID:** 1419652 **ManifestID:** 2842160510861147200\
-     **Command:** `download_depot 1086940 1419652 2842160510861147200`
-  3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 1768323781032205484\
-     **Command:** `download_depot 1086940 1419653 1768323781032205484`
+1. (Game files) Gustav Content: **Package ID:** 1086941 **ManifestID:** 6483822355797047945\
+   **Command:** `download_depot 1086940 1086941 6483822355797047945`
+2. (Executables) Gustav Content - Bin: **Package ID:** 1419652 **ManifestID:** 2842160510861147200\
+   **Command:** `download_depot 1086940 1419652 2842160510861147200`
+3. (Launcher) Gustav Content - Launcher: **Package ID:** 1419653 **ManifestID:** 1768323781032205484\
+   **Command:** `download_depot 1086940 1419653 1768323781032205484`
 
-     > [!note]
-     >
-     > The folder location of the download will be shown in the console window, open it in your file explorer. Overwrite the game install with the downloaded packages, **_purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior.
+   > [!note]
+   >
+   > The folder location of the download will be shown in the console window, open it in your file explorer. Overwrite the game install with the downloaded packages, **_purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior.
 
-  </details>
-
-- If your copy of BG3 is from [GOG](https://www.gog.com/galaxy) it's much easier to avoid updating. From the game's page in your [GOG Galaxy](https://www.gog.com/galaxy) library select **_Manage Installation_** then **_Configure..._**, underneath **_Installation_** untick the box for **_Automatically update to newest version_**.
+</details>
 
 > [!tip]
 >

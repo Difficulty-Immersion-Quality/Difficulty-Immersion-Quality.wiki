@@ -1389,7 +1389,6 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Barcus Wroot - Dynamic Appearances](https://www.nexusmods.com/baldursgate3/mods/21518)
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) `All in One Version (seperate paks)`\
   ❗️ File replication, delete everything except:
-
   - `Anti-Hag_Support_Group_Restyled_809405a7-b1f5-efb3-3378-b3d72e598d8a.pak`
   - `Fountainhead_Restyled_8dbd1192-8f67-700d-6e06-970200198edc.pak`
   - `Grisly_Restyled_2b5785d2-fe6e-4753-af6e-880d0bc97297.pak`

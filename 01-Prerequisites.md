@@ -205,7 +205,6 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 - There have been cases of 3rd party software interfering with DIQ's ability to function. E.g. an outdated [RivaTuner Statistics Server](https://www.rivatuner.org) install. Be aware of what's on your system and running in the background.
 - Overlays are generally bad news, avoid all but the ones you cannot live without.
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org), there's been a few occurrences of save instability and other serious bugs correlated with use of these programs; especially [Cheat Engine](https://www.cheatengine.org).
-
   > [!tip]
   >
   > For cheating and debug needs, use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.

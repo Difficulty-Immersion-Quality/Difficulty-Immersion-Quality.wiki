@@ -313,17 +313,19 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ### **Gameplay Issues**
 
-* "Someone in your party is not ready", inability to travel to a new region.
-
-  > [!caution]
-  >
-  > This might mean you actually just need to talk to companions and stuff, exhaust all other normal gameplay options before doing the following.
-  1. Trade with Withers, inside his Important Objects container locate and purchase the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) if you do not have one.
-  2. Use the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to travel to the next chronological section of the game.
 * Items looted from containers won't be auto-sorted into bags from [Simple Sorting Bags](https://www.nexusmods.com/baldursgate3/mods/7891). If items don't get auto-sorted into containers drag the bag to another character's inventory, then back again. It should suck the items up.
 * Loading a save which is mid-combat will result in [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) health boosts not being properly applied.
 * Scrolls with spell containers (multiple different versions you can cast) need to be added to and cast from your hotbar to function.
 * The mini Grym pet reward for beating Grym 2.0 in [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) is very loud.
+
+**"Someone in your party is not ready", inability to travel to a new region:**
+
+> [!caution]
+>
+> This might mean you actually just need to talk to companions and stuff, exhaust all other normal gameplay options before doing the following.
+
+1. Trade with Withers, inside his Important Objects container locate and purchase the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) if you do not have one.
+2. Use the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to travel to the next chronological section of the game.
 
 ---
 
