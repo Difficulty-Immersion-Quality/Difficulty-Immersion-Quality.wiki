@@ -37,7 +37,7 @@ gitea:
 ### **Configuration**
 
 * [More Spell Choices and Slots - MCM](https://www.nexusmods.com/baldursgate3/mods/13472) `More Spell Choices and Slots`\
-  Configure your spellslots!
+  Configure your spell slots!
 
 ### **Spell Overhauls**
 

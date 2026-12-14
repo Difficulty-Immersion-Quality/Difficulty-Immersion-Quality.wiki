@@ -30,11 +30,11 @@ gitea:
 
 > [!note]
 >
-> In addition to the following requirements a [Nexus Premium subscription](https://www.nexusmods.com/premium) is heavily recommended for a smooth downloading experience, otherwise your installation will require many manual clicks and take multiple hours.
+> In addition to the following requirements, a [Nexus Premium subscription](https://www.nexusmods.com/premium) is heavily recommended for a smooth downloading experience; otherwise, your installation will require many manual clicks and take multiple hours.
 
 > [!tip]
 >
-> Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance, a clean PC is a happy PC! [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
+> Here's a [Steam](https://store.steampowered.com/about/) guide going over a bunch of stuff to potentially increase performance; a clean PC is a happy PC! [Essential PC Tweaks to Improve Game Performance and Stability](https://steamcommunity.com/sharedfiles/filedetails/?id=3016159305)
 
 ---
 
@@ -48,7 +48,7 @@ gitea:
 
 > [!important]
 >
-> As a general guideline for appropriate hardware you should consider Larian's **recommended** specs as this collection's **minimum** specs, however, you will absolutely need additional storage for the mods.
+> As a general guideline for appropriate hardware, you should consider Larian's **recommended** specs as this collection's **minimum** specs; however, you will absolutely need additional storage for the mods.
 
 <table>
 <tr>
@@ -58,7 +58,7 @@ MINIMUM:
 
 - Requires a 64-bit processor and operating system
 - OS: Windows 10 64-bit
-- PROCESSOR: Intel I5 4690 / AMD FX 8350 / Snapdragon X Elite
+- PROCESSOR: Intel i5 4690 / AMD FX 8350 / Snapdragon X Elite
 - MEMORY: 8 GB RAM
 - GRAPHICS: Nvidia GTX 970 / RX 480 / Intel Arc A380 / Qualcomm Adreno X1 (4GB+ of VRAM)
 - DIRECTX: Version 11
@@ -71,7 +71,7 @@ RECOMMENDED:
 
 - Requires a 64-bit processor and operating system
 - OS: Windows 10 64-bit
-- PROCESSOR: Intel i7 8700K / AMD r5 3600
+- PROCESSOR: Intel i7 8700K / AMD Ryzen 5 3600
 - MEMORY: 16 GB RAM
 - GRAPHICS: Nvidia 2060 Super / RX 5700 XT / Intel Arc A580 (8GB+ of VRAM)
 - DIRECTX: Version 11
@@ -87,17 +87,17 @@ RECOMMENDED:
 
 > [!important]
 >
-> * Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSD) as the storage device(s) for your modded install.
-> * If the drives you're using for this installation are formatted to FAT32, exFAT, etc. it will likely result in dysfunction.
+> * Make sure you're prepared to only use [NTFS](https://learn.microsoft.com/en-us/windows-server/storage/file-server/ntfs-overview) formatted Solid State Drives (SSDs) as the storage device(s) for your modded install.
+> * If the drives you're using for this installation are formatted to FAT32, exFAT, etc., it will likely result in dysfunction.
 
 > [!tip]
 >
 > * Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
 > * [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
 
-The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) and [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) is about **\~171.8 GB**; which is comprised of **\~70.5 GB** downloaded as `.zip` archives, and **\~101.3 GB** extracted (installed) from them.
+The download and installation uses a substantial amount of storage space. As of Revision 147, the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) and [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) is about **\~171.8 GB**, which is made up of **\~70.5 GB** downloaded as `.zip` archives, and **\~101.3 GB** extracted (installed) from them.
 
-Additionally, optional mods (large texture packs and such) make up a very large portion of the estimated **\~127.7 GB** for the main collection. The four largest optional mods as of Revision 147 are probably **\~71GB**, so the total for the main collection is quite a bit smaller than advertised, for a user just using required mods or smaller optional mods.
+Additionally, optional mods (large texture packs and such) make up a very large portion of the estimated **\~127.7 GB** for the main collection. The four largest optional mods as of Revision 147 are probably **\~71 GB**, so the total for the main collection is quite a bit smaller than advertised for a user just using required mods or smaller optional mods.
 
 |              | [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) | [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) | Total      |
 | ------------ | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ---------- |
@@ -107,8 +107,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 > [!note]
 >
-> * Unlike the [[🟣 Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] download, making it the most friendly for a user restricted on storage space.
-> * The [Vortex](https://www.nexusmods.com/about/vortex) or [Wabbajack](https://www.wabbajack.org/) downloads folder can be deleted after installation in an effort to save space, but the above values must be available to begin with otherwise you cannot properly install DIQ.
+> * Unlike the [[🟣 Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] download, making it the friendliest option for users with limited storage space.
+> * The [Vortex](https://www.nexusmods.com/about/vortex) or [Wabbajack](https://www.wabbajack.org/) downloads folder can be deleted after installation in an effort to save space, but the above values must be available to begin with; otherwise, you cannot properly install DIQ.
 
 ---
 
@@ -116,14 +116,14 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 > [!note]
 >
-> Your PC likely comes with the page file enabled for the C: drive by default, with Windows managing the size dynamically. In most cases this is preferred and it's unlikely you will have to change anything.
+> Your PC likely comes with the page file enabled for the C: drive by default, with Windows managing the size dynamically. In most cases, this is preferred, and it's unlikely you will have to change anything.
 
-- To play the collection with 16GB of Random Access Memory (RAM) you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself, otherwise you'll likely end up relying on your page file (virtual memory) which will hinder performance, and is not necessarily healthy for Solid State Drives (SSDs) when relied upon long-term.
+- To play the collection with 16 GB of Random Access Memory (RAM), you'll want to be getting the most out of your hardware by having your system only running required processes and the game itself; otherwise, you'll likely end up relying on your page file (virtual memory), which will hinder performance and is not necessarily healthy for Solid State Drives (SSDs) when relied upon long-term.
 - A functional page file may be required even if you have a large quantity of RAM, but it's 100% non-negotiable if you don't have adequate RAM; you will experience crashes, and you may not even be able to reach the main menu.
 
 > [!important]
 >
-> Your page file should be on the same storage device as your operating system e.g.: drive (C:) if you're using Windows, as for an unknown reason it will not allocate the page file from other drives to the game's process. If you have more information on this conundrum please share it with me!
+> Your page file should be on the same storage device as your operating system (e.g. the C: drive), as for an unknown reason it will not allocate the page file from other drives to the game's process. If you have more information on this conundrum, please share it with me!
 
 > [!tip]
 >
@@ -142,8 +142,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 > [!important]
 >
-> * These common redistributables are required for many applications to function, you cannot skip having these.
-> * The versions provided here are for Windows x64-bit systems, as it's the standard for most users.
+> * These common redistributables are required for many applications to function; you cannot skip having these.
+> * The versions provided here are for 64-bit (x64) Windows systems, as that's the standard for most users.
 
 <table>
 <tr>
@@ -187,12 +187,12 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ---
 
-### **Supported operating systems**
+### Supported Operating Systems
 
 * [x] Windows 10 and 11 just work.
-* [x] Linux is "unofficially" supported for the [[🟣 Wabbajack|03-Wabbajack]] install. - [Discord](https://discord.gg/baldursgoonsacks) thread [# 🐧 unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
+* [x] Linux is "unofficially" supported for the [[🟣 Wabbajack|03-Wabbajack]] install; see the [Discord](https://discord.gg/baldursgoonsacks) thread [# 🐧 unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
 * [ ] Linux isn't supported at all for the [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] install.
-* [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
+* [ ] Mac operating systems are not supported at all, due to a lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
 
 > [!tip]
 >
@@ -202,14 +202,14 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ### 3rd Party Applications
 
-- There have been cases of 3rd party software interfering with DIQ's ability to function. E.g. an outdated [RivaTuner Statistics Server](https://www.rivatuner.org) install. Be aware of what's on your system and running in the background.
-- Overlays are generally bad news, avoid all but the ones you cannot live without.
-- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org), there's been a few occurrences of save instability and other serious bugs correlated with use of these programs; especially [Cheat Engine](https://www.cheatengine.org).
+- There have been cases of third-party software interfering with DIQ's ability to function. E.g. an outdated [RivaTuner Statistics Server](https://www.rivatuner.org) install. Be aware of what's on your system and running in the background.
+- Overlays are generally bad news; avoid all but the ones you cannot live without.
+- Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org); there have been a few occurrences of save instability and other serious bugs correlated with use of these programs, especially [Cheat Engine](https://www.cheatengine.org).
   > [!tip]
   >
   > For cheating and debug needs, use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) and [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119), both included in the collection.
   >
-  > The above mods are not foolproof and can also damage saves depending on how they're used, always use utility mods responsibly and save prior.
+  > The above mods are not foolproof and can also damage saves depending on how they're used; always use utility mods responsibly and save beforehand.
 
 ---
 
@@ -226,7 +226,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
    > [!tip]
    >
-   > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
+   > Seeing file extensions is very handy as well; if you don't have it enabled, you can do it now.
 
    ![Show_File_Extensions.png](uploads/Other/Show_File_Extensions.png)
 
@@ -251,8 +251,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 1. Uninstall the game via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en), whichever you have.
 2. Delete your installation folder for Baldur's Gate 3 from [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
    * [Steam](https://store.steampowered.com/about) path: `SteamLibrary\steamapps\common\Baldurs Gate 3`
-3. Delete the `Baldur's Gate 3` folder inside `%localappdata%\Larian Studios`.
-   * `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
+3. Delete the `Baldur's Gate 3` folder inside `%LocalAppData%\Larian Studios`.
+   * `C:\Users\<Your account>\AppData\Local\Larian Studios\Baldur's Gate 3`
 
      > [!caution]
      >
@@ -260,47 +260,47 @@ Additionally, optional mods (large texture packs and such) make up a very large 
      > * `Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story`
      > * `Larian Studios\Baldur's Gate 3\Mods`
      > * `Larian Studios\Baldur's Gate 3\Script Extender`
-4. If you have previously modded Baldur's Gate 3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
-   * `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
-5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) into a root folder. Installing to a root folder and outside of `ProgramFiles` or other system managed folders ensures there won't be permission issues during your modding process.
+4. If you have previously modded Baldur's Gate 3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside the `%LocalAppData%` folder.
+   * `C:\Users\<Your account>\AppData\Local\BG3ScriptExtender`
+5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) into a root folder. Installing to a root folder and outside of `Program Files` or other system-managed folders ensures there won't be permission issues during your modding process.
 
    > [!tip]
-   > * If you have only one drive, you can utilize the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) or [steam-library-setup-tool](https://github.com/LostDragonist/steam-library-setup-tool) to create a new library for your games that is not contained within Program Files.
+   > * If you have only one drive, you can utilise the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) or [steam-library-setup-tool](https://github.com/LostDragonist/steam-library-setup-tool) to create a new library for your games that is not contained within Program Files.
    > * Examples of root folder installation:
    >   * `C:\SteamLibrary\steamapps\common\BaldursGate3`
    >   * `D:\Steam\steamapps\common\BaldursGate3`
 
    > [!warning]
    >
-   > **Turkish players:** For some reason the Turkish language does not really work with DIQ. One option is allegedly disabling [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037), swapping the game to English and starting a new game, then once it's saved you can swap your game to Turkish and load the save.
-6. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
+   > **Turkish players:** For some reason the Turkish language does not really work with DIQ. One option is allegedly disabling [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037), swapping the game to English, and starting a new game; once it's saved, you can swap your game to Turkish and load the save.
+6. In [Steam](https://store.steampowered.com/about/), go to **_Library_**, right-click **_Baldur's Gate 3_** and select **_Properties_** -\> **_Installed Files_**, then select **_Verify integrity of game files_**. You'll need to wait for this process to complete before continuing.
 
    > [!important]
    >
-   > I've even seen fresh installs get fixed from doing this, you are not above this step!
+   > I've even seen fresh installs get fixed from doing this; you are not above this step!
 
    ![image_2026-11-17_054348745.png](uploads/c6bfcd8b04e15ee7024211dae76a8d72/image_2026-11-17_054348745.png)
 
    > [!caution]
    >
-   > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step.
+   > If you're playing on a downgraded install, you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step.
    >
-   > For more information on updates you can view [[📥 Updating|04-Updating]].
+   > For more information on updates, you can view [[📥 Updating|04-Updating]].
 
 ---
 
 ### Launcher and Game Settings
 
-1. In [Steam](https://store.steampowered.com/about/), go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_** set it to **_Wait until I launch the game_**.
+1. In [Steam](https://store.steampowered.com/about/), go to **_Library_**, right-click **_Baldur's Gate 3_** and select **_Properties_** -\> **_Updates_** -\> **_Automatic Updates_**, then set it to **_Wait until I launch the game_**.
 
    > [!caution]
    >
-   > There's a good reason for this, you don't want to update the game prior to collection revisions coming out.
+   > There's a good reason for this; you don't want to update the game prior to collection revisions coming out.
    >
-   > For more information on updates you can view [[📥 Updating|04-Updating]].
+   > For more information on updates, you can view [[📥 Updating|04-Updating]].
 
    ![image_2026-11-17_054416730.png](uploads/31221148d219646e5bc5c9086fdeb75d/image_2026-11-17_054416730.png)
-2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
+2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon and, under **_General_**, untick the box for **_Enable stats tracking_**.
 
    > [!caution]
    >
@@ -312,11 +312,11 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    ![](https://i.postimg.cc/MpFWwv5C/image.png)
 
    ![](https://i.postimg.cc/cChSbH65/image.png)
-3. Make sure you're not signed in to **ANY** in game accounts, including the launcher!
+3. Make sure you're not signed in to **ANY** in-game accounts, including the launcher!
 
    > [!note]
    >
-   > For more information see [Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager](#staying-signed-out-of-in-game-accounts-not-using-the-in-game-mod-manager).
+   > For more information, see [Staying Signed Out of In-Game Accounts + Not Using the In-Game Mod Manager](#staying-signed-out-of-in-game-accounts-not-using-the-in-game-mod-manager).
 4. Launch into the game and create a new game on a clean install to generate files.
 
    > [!important]
@@ -326,7 +326,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
    > [!tip]
    >
-   > Unless you're constantly tabbing out of the game it's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
+   > Unless you're constantly tabbing out of the game, it's generally better for performance and stability. If you tab out a lot, however, it could lead to the opposite, causing occasional crashes or noticeable performance loss over the course of a long play session.
 
    ![](https://i.postimg.cc/FFBGjvP9/image.png)
 6. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
@@ -336,12 +336,12 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > [!important]
    >
    > Quit the game properly instead of ending the process by hitting Alt+F4 or Task Manager, otherwise your settings might not save.
-7. Some settings don't properly work in game and have to be forced externally. Force appropriate settings for the game through your GPU's software; such as Nvidia control panel, or equivalent apps for Intel and AMD.
+7. Some settings don't properly work in-game and have to be forced externally. Force appropriate settings for the game through your GPU's software, such as Nvidia Control Panel, or equivalent apps for Intel and AMD.
    * `Anisotropic Filtering` to "x16"
    * `Texture filtering - Negative LOD Bias` to "Allow"
    * `Texture Filtering Quality` to "Quality" (NOT HIGH QUALITY).
 
-     If you don't do this hair, beard, and scalp textures will just look awful.
+     If you don't do this, hair, beard, and scalp textures will just look awful.
 
    > [!tip]
    >
@@ -349,31 +349,31 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ---
 
-### Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager
+### Staying Signed Out of In-Game Accounts + Not Using the In-Game Mod Manager
 
 > [!important]
 >
-> Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
+> Make sure you're not signed in to **ANY** in-game accounts, including the launcher! If you're signed in to accounts, the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
 
 ![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png)
 
 > [!warning]
 >
-> The mods from the in-game mod manager will always download to `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3\Mods`. If that happens because you're signed in you can delete them from there after signing out to ensure your install is still clean.
+> The mods from the in-game mod manager will always download to `C:\Users\<Your account>\AppData\Local\Larian Studios\Baldur's Gate 3\Mods`. If that happens because you're signed in, you can delete them from there after signing out to ensure your install is still clean.
 
 > [!tip]
 >
 > * Being signed out of in-game accounts is not harmful for multiplayer functionality, as you should be using **_direct connect_** as your method of connection anyway.
-> * If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in game mod manager.
+> * If you wish to customise your installation with mods from [mod.io](https://mod.io/g/baldursgate3) (not something to be done lightly), you can download the `.zip` files from the website itself and import them into [Vortex](https://www.nexusmods.com/about/vortex); DO NOT subscribe to them via the in-game mod manager.
 
 ---
 
 ### Maintenance and Removal of Temp Files
 
-[Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is a script you can add to your startup applications, so each time Windows starts the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time were it otherwise not cleaned out.
+[Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) is a script you can add to your startup applications, so that each time Windows starts, the game's `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache` and other temp files are cleared. This is highly beneficial for avoiding issues that may arise over time if it isn't cleaned out.
 
 > [!tip]
 >
-> Alternatively, you can just run the script manually before playing the game, keep it on your desktop or wherever you want!
+> Alternatively, you can just run the script manually before playing the game; keep it on your desktop or wherever you want!
 
 ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)

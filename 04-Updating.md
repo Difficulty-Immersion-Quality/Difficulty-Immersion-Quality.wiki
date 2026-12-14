@@ -36,31 +36,31 @@ gitea:
 
 > [!note]
 >
-> If you are not updating mid-playthrough you can just view [🟠 Updating: Vortex & BG3MM](#updating-vortex-bg3mm) or [🟣 Updating: Wabbajack](#updating-wabbajack) respectively.
+> If you are not updating mid-playthrough, you can just view [🟠 Updating: Vortex & BG3MM](#updating-vortex-bg3mm) or [🟣 Updating: Wabbajack](#updating-wabbajack) respectively.
 
 > [!warning]
 >
-> Not every update will be save safe, so make sure to read, read, read!
+> Not every update will be save-safe, so make sure to read, read, read!
 
-Prior to updating it is recommended that you do the following to maintain the health of an ongoing save:
+Prior to updating, it is recommended that you do the following to maintain the health of an ongoing save:
 
 * [x] Deactivate ALL toggle passives on your hotbars.
-* [x] Respec all characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating. This includes companions, hirelings, Tavs and Durges, both actively in the party and at camp.
-* [x] Long rest to remove other temporary statuses and just for the sake of ruling weirdness out.
+* [x] Respec all characters to level 1 Barbarians, unless the character is already a Barbarian, in which case you should select Fighter; you will have to redo your builds after successfully updating. This includes companions, hirelings, Tavs and Durges, both in the active party and at camp.
+* [x] Long rest to remove other temporary statuses, and just for the sake of ruling weirdness out.
 
 > [!caution]
 >
-> Failure to do the above can result in issues for that save moving forward, though, usually the same process as above can be followed retroactively if issues arise, so long as the said issue isn't a save failing to load.
+> Failure to do the above can result in issues for that save moving forward, though usually the same process as above can be followed retroactively if issues arise, so long as the issue isn't a save failing to load.
 
 > [!important]
 >
-> Read the [[📖 Changelogs|98-Changelogs]], not just the most recent, but all [[📖 Changelogs|98-Changelogs]] from the revision you are currently on, up to the most recent.
+> Read the [[📖 Changelogs|98-Changelogs]]; not just the most recent, but all [[📖 Changelogs|98-Changelogs]] from the revision you are currently on up to the most recent.
 >
-> For mid-playthrough updating you must follow any specific instructions found on the [[📖 Changelogs|98-Changelogs]]. This may consist of things such as: Respeccing character classes, unequipping items, etc.
+> For mid-playthrough updating, you must follow any specific instructions found on the [[📖 Changelogs|98-Changelogs]]. This may consist of things such as respeccing character classes, unequipping items, etc.
 
 > [!note]
 >
-> Previously [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) would be used on select mods, but it's largely unneeded since late 2025 when [Script Extender](https://github.com/Norbyte/bg3se) received an update that fixed mod validation or whatever blah blah with its achievement enabling functionality.
+> Previously [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) would be used on select mods, but it's largely unneeded since late 2025, when [Script Extender](https://github.com/Norbyte/bg3se) received an update that fixed mod validation or whatever blah blah with its achievement-enabling functionality.
 
 ---
 
@@ -71,23 +71,23 @@ Prior to updating it is recommended that you do the following to maintain the he
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab.
 
    ![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png)
-2. When prompted with **_Remove mods from old revision?_** select **_Remove All_**.
+2. When prompted with **_Remove mods from old revision?_**, select **_Remove All_**.
 
    \
    ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png)
-3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you.
+3. Additionally, you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, as it will create more work for you.
 
    > [!note]
    >
-   > Creating a new profile is completely optional, and can be skipped assuming all other instructions are followed.\
-   > The primary benefit is the ability to swap between the **_Revision_** you've updated to, and the **_Revision_** you were on via **_Profiles_**; helpful if you run into any issues, e.g.: you didn't respec a character using an updated class mod.
+   > Creating a new profile is completely optional and can be skipped assuming all other instructions are followed.\
+   > The primary benefit is the ability to swap between the **_Revision_** you've updated to and the **_Revision_** you were on via **_Profiles_**, which is helpful if you run into any issues, e.g. you didn't respec a character using an updated class mod.
 
    > [!important]
    >
-   > Always put your addon collections into the same profile as the main collection, just like original installation.
+   > Always put your addon collections into the same profile as the main collection, just like the original installation.
 
    ![](https://i.postimg.cc/Px1YTkYP/image-11.webp)
-4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex) has just removed many mod files. You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
+4. If you're prompted with external changes, it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex) has just removed many mod files. You can go ahead and save these changes; **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
 
    ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png)
 
@@ -95,17 +95,17 @@ Prior to updating it is recommended that you do the following to maintain the he
 
    > [!tip]
    >
-   > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts it's likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through [Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
+   > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts, it's likely a harmful change that's taken place, e.g. you just verified the integrity of your game files through [Steam](https://store.steampowered.com/about/) without **_Purging_** mods beforehand.
 5. Go through the process of downloading updates, much the same as you did previously in [📥 Step 2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#step-2-vortex-download-installation).
 
    > [!note]
    >
-   > You don't need to go and view the installation guide unless you for whatever reason need a reminder of what that looks like.
+   > You don't need to go and view the installation guide unless, for whatever reason, you need a reminder of what that looks like.
 6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
 
    > [!important]
    >
-   > In many cases when updating the mods it will not grab the new file for an optional mod, it will just delete it. This is due to signature changes with the mod and/or just [Vortex](https://www.nexusmods.com/about/vortex) not understanding that it's a new iteration of the same mod, for whatever reason.
+   > In many cases, when updating the mods, it will not grab the new file for an optional mod; it will just delete it. This is due to signature changes with the mod and/or just [Vortex](https://www.nexusmods.com/about/vortex) not understanding that it's a new iteration of the same mod, for whatever reason.
 7. On the [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
 
    > [!note]
@@ -114,23 +114,23 @@ Prior to updating it is recommended that you do the following to maintain the he
 
    > [!warning]
    >
-   > The only exception is the **_Enabled_** collection itself, don't remove that! While you're there smash the **_Endorse_** button!
+   > The only exception is the **_Enabled_** collection itself; don't remove that! While you're there, smash the **_Endorse_** button!
    >
    > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png)
-8. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.
+8. Under the **_Version_** column, you will see some mods in the collection displaying that they have additional archives (orange boxes); these can be deleted too. These are just leftovers from updating mod files.
 
    \
-   Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. When prompted, toggle the box in the bottom corner to delete archives.
+   Click on it to display the dropdown; the version at the top is the one currently installed. Select the **_minus -_** icon for the versions below to remove them. When prompted, toggle the box in the bottom corner to delete archives.
 
    \
    ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png)
 
    > [!note]
    >
-   > If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.
+   > If you're using some of the optional mods, the **_Some mods are redundant_** warning will be present and not a problem; otherwise, both of these warnings will go away once leftover mod files are all removed.
    >
    > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)
-9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex).
+9. Once you've cleaned out the leftover mod files, **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex).
 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
@@ -138,7 +138,7 @@ Prior to updating it is recommended that you do the following to maintain the he
 
 > [!tip]
 >
-> If you need a refresher on the load order please view [📋 Step 3 - BG3MM: Load Order Management](02-Vortex-and-BG3MM#step-3-bg3mm-load-order-management).
+> If you need a refresher on the load order, please view [📋 Step 3 - BG3MM: Load Order Management](02-Vortex-and-BG3MM#step-3-bg3mm-load-order-management).
 
 ---
 
@@ -146,13 +146,13 @@ Prior to updating it is recommended that you do the following to maintain the he
 
 ## 🟣 Updating: Wabbajack
 
-To update DIQ, follow [[🟣 Wabbajack - Step 2 - Downloading Wabbajack Into its Own Directory and Installing DIQ|03-Wabbajack#step-2-downloading-wabbajack-into-its-own-directory-and-installing-diq]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
+To update DIQ, follow [[🟣 Wabbajack - Step 2 - Downloading Wabbajack Into its Own Directory and Installing DIQ|03-Wabbajack#step-2-downloading-wabbajack-into-its-own-directory-and-installing-diq]] again. Any mods that have not been updated will not be re-downloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run [Wabbajack](https://www.wabbajack.org/) again.
 
 > [!tip]
 >
-> If you've customised your install with additional mods and do not wish for them to be removed in the updating process, edit the mod names with `[NODELETE]` prefixed at the front.
+> If you've customised your install with additional mods and do not wish for them to be removed in the updating process, edit the mod names to have `[NODELETE]` at the front.
 
-After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495). Alternatively, delete the `LevelCache` folder inside `%LocalAppData%\Larian Studios\Baldur's Gate 3`; though this won't clear out old shaders and other temp files.
+After you update, use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495). Alternatively, delete the `LevelCache` folder inside `%LocalAppData%\Larian Studios\Baldur's Gate 3`, though this won't clear out old shaders and other temp files.
 
 ---
 
@@ -172,12 +172,12 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 
 > [!important]
 >
-> At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue. However, it's best to get confirmation from my posts or in the [Discord](https://discord.gg/baldursgoonsacks) prior to committing to updating the game to a version that the collection was not explicitly made for.
+> At this stage, most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue. However, it's best to get confirmation from my posts or in the [Discord](https://discord.gg/baldursgoonsacks) prior to committing to updating the game to a version that the collection was not explicitly made for.
 
 - If [Steam](https://store.steampowered.com/about/) is not open, you don't use a [Steam](https://store.steampowered.com/about/) shortcut for the game executable, and you don't have **_Launch Through Steam_** enabled in [BG3MM](https://github.com/LaughingLeader/BG3ModManager), [Steam](https://store.steampowered.com/about/) will not open and no updates will be downloaded.
-- If [Steam](https://store.steampowered.com/about/) is open it **HAS** to be in **_Offline Mode_** prior to launching the game, in addition to **_Automatic Updates_** being set to **_Only update this game when I launch it_** per the setup instructions for this collection.
-- If your copy of BG3 is from [GOG](https://www.gog.com/galaxy) it's much easier to avoid updating. From the game's page in your [GOG Galaxy](https://www.gog.com/galaxy) library select **_Manage Installation_** then **_Configure..._**, underneath **_Installation_** untick the box for **_Automatically update to newest version_**.
-- **_Verifying integrity of game files_** will fetch files from the latest release, don't do it. If your install is cooked you'll have to use the [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) guide to get previous patch/hotfix data.
+- If [Steam](https://store.steampowered.com/about/) is open, it **HAS** to be in **_Offline Mode_** prior to launching the game, in addition to **_Automatic Updates_** being set to **_Only update this game when I launch it_** per the setup instructions for this collection.
+- If your copy of BG3 is from [GOG](https://www.gog.com/galaxy), it's much easier to avoid updating. From the game's page in your [GOG Galaxy](https://www.gog.com/galaxy) library, select **_Manage Installation_**, then **_Configure..._**, and under **_Installation_**, untick the box for **_Automatically update to newest version_**.
+- **_Verifying integrity of game files_** will fetch files from the latest release; don't do it. If your install is cooked, you'll have to use the [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) guide to get previous patch/hotfix data.
 
 <details>
 <summary>
@@ -197,7 +197,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 
    > [!note]
    >
-   > The folder location of the download will be shown in the console window, open it in your file explorer. Overwrite the game install with the downloaded packages, **_purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex) prior.
+   > The folder location of the download will be shown in the console window; open it in File Explorer. Overwrite the game install with the downloaded packages, **_Purging_** mods in [Vortex](https://www.nexusmods.com/about/vortex) beforehand.
 
 </details>
 
@@ -205,18 +205,18 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 >
 > To double down on removing [Steam's](https://store.steampowered.com/about/) ability to update the game:
 >
-> 1. Inside your `Steam\steamapps` folder find `appmanifest_1086940.acf`.
-> 2. Right click on `appmanifest_1086940.acf` and select **_Properties_** (or press **_Alt+Enter_**).
-> 3. In the **_Properties_** window underneath **_Attributes_** tick the box for **_Read-only_**.
+> 1. Inside your `Steam\steamapps` folder, find `appmanifest_1086940.acf`.
+> 2. Right-click on `appmanifest_1086940.acf` and select **_Properties_** (or press **_Alt+Enter_**).
+> 3. In the **_Properties_** window, under **_Attributes_**, tick the box for **_Read-only_**.
 > 4. Select **_Apply_** before exiting to save the changes.
 >
-> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer; but that's already the best practice provided in [[✅ Staying Signed Out of In-Game Accounts|01-Prerequisites#staying-signed-out-of-in-game-accounts-not-using-the-in-game-mod-manager]].
+> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer, but that's already the best practice provided in [[✅ Staying Signed Out of In-Game Accounts|01-Prerequisites#staying-signed-out-of-in-game-accounts-not-using-the-in-game-mod-manager]].
 
 > [!caution]
 >
-> If you update your game before there's a matching collection revision available it's out of my scope, and any issues which arise from playing the scrambled install are not my fault or responsibility. If the update is not benign for the functionality of the collection you will have to wait or downgrade.
+> If you update your game before there's a matching collection revision available, it's out of my scope, and any issues which arise from playing the scrambled install are not my fault or responsibility. If the update is not benign for the functionality of the collection, you will have to wait or downgrade.
 >
-> For example **_Patch 7/Hotfix 27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix 28_** came out.
+> For example, **_Patch 7/Hotfix 27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long, with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix 28_** came out.
 
 ---
 
@@ -242,16 +242,16 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 
 [BG3MM](https://github.com/LaughingLeader/BG3ModManager) rollback for Patch 6/Hotfix 25 [Script Extender](https://github.com/Norbyte/bg3se) compatibility:
 
-1. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager) under **_Settings_** select **_Open Preferences_**.\
+1. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager), under **_Settings_**, select **_Open Preferences_**.\
    ![](https://i.postimg.cc/FRRfV0WJ/Screenshot-2024-09-06-132322.png)
-2. In the **_Preferences_** window head to **_Advanced_** and check the box for **_Mod Developer Mode_**.\
+2. In the **_Preferences_** window, head to **_Advanced_** and check the box for **_Mod Developer Mode_**.\
    ![](https://i.postimg.cc/Y9pPnCYF/Screenshot-2024-09-06-132402.png)
-3. Now you'll see a new tab in the **_Preferences_** window called **_Updater_**. To the right of **_Select Version_** click the drop down menu where it says **_Latest_** then select the last release of version **_19.0.0.0_**. That's it!\
+3. Now you'll see a new tab in the **_Preferences_** window called **_Updater_**. To the right of **_Select Version_**, click the dropdown menu where it says **_Latest_**, then select the last release of version **_19.0.0.0_**. That's it!\
    ![](https://i.postimg.cc/MpqrKG3F/Screenshot-2024-09-06-132443.png)
-4. When updating to **_Patch 7_** just set it to **_Latest_**. This doesn't download the update itself, it just allows the **_Dwrite.dll_** installed with the collection to fetch the update on game launch.
+4. When updating to **_Patch 7_**, just set it to **_Latest_**. This doesn't download the update itself; it just allows the **_Dwrite.dll_** installed with the collection to fetch the update on game launch.
 
 **Ghetto Rollback:**
 
-- After launching into the game exit out and head to **_AppData \> Local \> BG3ScriptExtender \> ScriptExtender_** put the contents of the **_19.0.0.0_** folder into the **_20.0.0.0_** folder and overwrite.
-- Whenever you actually want to update [Script Extender](https://github.com/Norbyte/bg3se) just delete the **_19.0.0.0_** folder, the real one will be fetched on launch.
-- If another version comes out you will have to do this again, just overwrite the latest folder with the desired version of [Script Extender](https://github.com/Norbyte/bg3se).
+- After launching into the game, exit out and head to **_AppData \> Local \> BG3ScriptExtender \> ScriptExtender_**, then put the contents of the **_19.0.0.0_** folder into the **_20.0.0.0_** folder and overwrite.
+- Whenever you actually want to update [Script Extender](https://github.com/Norbyte/bg3se), just delete the **_19.0.0.0_** folder; the real one will be fetched on launch.
+- If another version comes out, you will have to do this again; just overwrite the latest folder with the desired version of [Script Extender](https://github.com/Norbyte/bg3se).

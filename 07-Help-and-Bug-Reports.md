@@ -30,9 +30,9 @@ gitea:
 
 > [!caution]
 >
-> * No support will be offered for pirated copies of the game
-> * No support will be offered if you're using a 3rd party script to download mods
-> * Less support will be offered to customised collections, consider it voiding warranty.
+> * No support will be offered for pirated copies of the game.
+> * No support will be offered if you're using a third-party script to download mods.
+> * Less support will be offered for customised collections; consider it voiding the warranty.
 
 ---
 
@@ -111,7 +111,7 @@ When did it start? (after an update, a specific area, a specific action, etc.):
 
 **Finding the information:**
 
-* **Game version:** shown on the main menu. Match it against [the patch notes](https://bg3.wiki/wiki/Patch_Notes) to get the patch and hotfix numbers, don't just say "latest".
+* **Game version:** shown on the main menu. Match it against [the patch notes](https://bg3.wiki/wiki/Patch_Notes) to get the patch and hotfix numbers; don't just say "latest".
 * **Collection revision:** shown on the **_Collections_** tab in [Vortex](https://www.nexusmods.com/about/vortex), or in the modlist gallery in [Wabbajack](https://www.wabbajack.org/).
 * **Screenshots and video:** use actual screenshots (**_Win_**+**_Shift_**+**_S_**) instead of photos of your monitor. Include any error messages in full, and the [Script Extender](https://github.com/Norbyte/bg3se) debug console (**_Ctrl_**+**_F12_**) if it's showing red errors.
 

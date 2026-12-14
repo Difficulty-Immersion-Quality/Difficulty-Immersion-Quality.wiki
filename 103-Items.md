@@ -55,7 +55,7 @@ gitea:
 
 ### **Special**
 
-* [JWL Deck of Many Things](https://www.nexusmods.com/baldursgate3/mods/7820) Brings the Deck of Many Things from tabletop to BG3 in a faithful as can be manner.
+* [JWL Deck of Many Things](https://www.nexusmods.com/baldursgate3/mods/7820) Brings the Deck of Many Things from tabletop to BG3 in as faithful a manner as can be.
 * [Companions' Packs](https://www.nexusmods.com/baldursgate3/mods/5997) Each companion has a custom personalised bag.
 * [Simple Sorting Bags](https://www.nexusmods.com/baldursgate3/mods/7891)
 * [Psychic Armory](https://www.nexusmods.com/baldursgate3/mods/14476)

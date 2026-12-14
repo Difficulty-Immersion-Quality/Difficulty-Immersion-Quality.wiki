@@ -37,8 +37,8 @@ gitea:
 ### **Common Actions**
 
 * [Custom Common Action Patch](https://www.nexusmods.com/baldursgate3/mods/5403) Makes all of the below not conflict.
-* [Get Ready](https://www.nexusmods.com/baldursgate3/mods/3063) Trade an action for reaction.
-* [Brunotavm - Hurry Up - Bonus action QOL](https://www.nexusmods.com/baldursgate3/mods/3216) `main`. Trade an action for bonus action.
+* [Get Ready](https://www.nexusmods.com/baldursgate3/mods/3063) Trade an action for a reaction.
+* [Brunotavm - Hurry Up - Bonus action QOL](https://www.nexusmods.com/baldursgate3/mods/3216) `main`. Trade an action for a bonus action.
 * [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345) Attack with fists while a weapon is equipped.
 * [Dr. Kekyll's Grappling Framework](https://www.nexusmods.com/baldursgate3/mods/3382) `Grappling Framework`. Adds the grapple ability, which a handful of mods depend on.
 * [5e Dodge Action](https://www.nexusmods.com/baldursgate3/mods/1513) `DodgeAction`. Adds the dodge action.

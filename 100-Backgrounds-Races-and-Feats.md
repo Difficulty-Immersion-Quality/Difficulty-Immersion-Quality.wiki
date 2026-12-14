@@ -40,9 +40,9 @@ gitea:
 >
 > [**Impactful Backgrounds**](https://www.nexusmods.com/baldursgate3/mods/8941)
 
-* All [**_Backgrounds_**](https://bg3.wiki/wiki/Backgrounds) have visible passives on the character sheet with proper icons and information about what skill they provide
-* The 2 [**_Proficiencies_**](https://bg3.wiki/wiki/Proficiency) have been exchanged for 1 Proficiency & Expertise in the same skill
-* Each background now has a unique extra ability
+* All [**_Backgrounds_**](https://bg3.wiki/wiki/Backgrounds) have visible passives on the character sheet with proper icons and information about what skill they provide.
+* The 2 [**_Proficiencies_**](https://bg3.wiki/wiki/Proficiency) have been exchanged for 1 Proficiency & Expertise in the same skill.
+* Each background now has a unique extra ability.
 * The Haunted One background is unlocked for anyone to choose.
 
 [**_Acolyte_**](https://bg3.wiki/wiki/Acolyte)**:**
@@ -53,7 +53,7 @@ gitea:
 [**_Charlatan_**](https://bg3.wiki/wiki/Charlatan)**:**
 
 * Proficiency & Expertise in [**_Deception_**](https://bg3.wiki/wiki/Deception)
-* You know the [**_Minor Illusion_**](https://bg3.wiki/wiki/Minor_Illusion) cantrip, [**_Disguise Self_**](https://bg3.wiki/wiki/Disguise_Self), can cast the [**_Fog Cloud_**](https://bg3.wiki/wiki/Fog_Cloud) spell once per Long Rest.
+* You know the [**_Minor Illusion_**](https://bg3.wiki/wiki/Minor_Illusion) cantrip and [**_Disguise Self_**](https://bg3.wiki/wiki/Disguise_Self), and can cast the [**_Fog Cloud_**](https://bg3.wiki/wiki/Fog_Cloud) spell once per Long Rest.
 
 [**_Criminal_**](https://bg3.wiki/wiki/Criminal)**:**
 
@@ -96,10 +96,10 @@ gitea:
 * Proficiency & Expertise in [**_Athletics_**](https://bg3.wiki/wiki/Athletics)
 * The number you need to roll a [**_Critical Hit_**](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1.
 
-[**_Urchin_**](https://bg3.wiki/wiki/Urchin)**:** 
+[**_Urchin_**](https://bg3.wiki/wiki/Urchin)**:**
 
 * Proficiency & Expertise in [**_Stealth_**](https://bg3.wiki/wiki/Stealth)
-* 1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\)) 
+* 1.5 metres (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\)).
 
 [**_Haunted One_**](https://bg3.wiki/wiki/Haunted_One)**:**
 
@@ -301,7 +301,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 >
 > [**Goon's Short Legs Overhaul - Full Movement for Short Races**](https://www.nexusmods.com/baldursgate3/mods/17616)
 
-* Now move 9m / 30f instead of 7.5 m / 25 ft.
+* Now move 9 m / 30 ft instead of 7.5 m / 25 ft.
 
 ---
 
@@ -311,19 +311,19 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 ---
 
-### Where's the Custom Race Mods?
+### Where Are the Custom Race Mods?
 
 > [!note]
 >
-> It's older information, but at time of writing (Revision 144) it still holds true enough as reasoning for not including custom races.
+> It's older information, but at the time of writing (Revision 144), it still holds true enough as reasoning for not including custom races.
 
-* **A lack of all in one patches for mods adding CC options:** Many mods have proprietary patches for X, Y, Z race mods. This is a problem when it comes to bloat, more pak files means longer loading times, and having potentially dozens of individual pak files so a single custom race can have more options doesn't feel like good bang for my buck. Many authors are against AIO patching and only offer individual patches, so I'm unsure if this is a resolvable problem.
-* **Unbalanced and overpowered racial stats:** This speaks for itself really, vanilla races are reasonably well balanced, many custom races are not.
+* **A lack of all-in-one patches for mods adding CC options:** Many mods have proprietary patches for X, Y, Z race mods. This is a problem when it comes to bloat; more `.pak` files mean longer loading times, and having potentially dozens of individual `.pak` files so a single custom race can have more options doesn't feel like good bang for my buck. Many authors are against AIO patching and only offer individual patches, so I'm unsure if this is a resolvable problem.
+* **Unbalanced and overpowered racial stats:** This speaks for itself, really; vanilla races are reasonably well balanced, but many custom races are not.
 * **A lack of custom tags and dialogue:** Walking around as an Angel, Bugbear or Goblin might be cool, but it's made a lot less cool when the world doesn't react to you as such.
-* **Bugs:** Some race mods have issues, most seem just fine but I've had quite a few users of DIQ come into the [Discord](https://discord.gg/baldursgoonsacks) with problems caused by a custom races they added. If you're intent on adding them make sure to read all available information, make sure it's not long since abandoned.
-* **The inability to remove the mods:** Over the course of curating DIQ I have rarely had a save with issues I could not fix for someone, unless they had a bugged out honour save with no backups (don't do that).\
+* **Bugs:** Some race mods have issues. Most seem just fine, but I've had quite a few users of DIQ come into the [Discord](https://discord.gg/baldursgoonsacks) with problems caused by a custom race they added. If you're intent on adding them, make sure to read all available information, and make sure the mod isn't long since abandoned.
+* **The inability to remove the mods:** Over the course of curating DIQ, I have rarely had a save with issues I could not fix for someone, unless they had a bugged-out Honour save with no backups (don't do that).\
   \
-  Throughout my updates I always keep in mind users with ongoing playthroughs, were a custom race to be a pain point and need removing it would be a bit of a predicament. Custom items can now be rather easily removed through Mod Uninstaller. Class mods are usually not a problem at all to remove, it's just not the same if a custom race is in use. Resculpt could be used through Appearance Edit Enhanced, but that's a last resort. I don't really trust that feature, even though some of its most glaring issues only appear to come up when it's used on Origin characters.
+  Throughout my updates, I always keep in mind users with ongoing playthroughs; were a custom race to be a pain point and need removing, it would be a bit of a predicament. Custom items can now be rather easily removed through Mod Uninstaller. Class mods are usually not a problem at all to remove; it's just not the same if a custom race is in use. Resculpt could be used through Appearance Edit Enhanced, but that's a last resort. I don't really trust that feature, even though some of its most glaring issues only appear to come up when it's used on Origin characters.
 
 ---
 
@@ -899,3 +899,4 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 <td>Gain prof with Firearms. When you make firearm attacks within melee range, the attack rolls do not have disadvantage.</td>
 </tr>
 </table>
+
