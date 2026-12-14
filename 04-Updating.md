@@ -1,11 +1,11 @@
 ---
 title: 📥 Updating
 ---
-![Wiki_Banner_2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
+![Wiki_Banner_2.png](uploads/Banners/Wiki_Banner_2.png)
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -23,21 +23,17 @@ title: 📥 Updating
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
-![Wiki_Banner_18.png](uploads/Banners/Wiki_Banner_18.png){width="1000" height="65"}
+![Wiki_Banner_18.png](uploads/Banners/Wiki_Banner_18.png)
 
 # :inbox_tray: DIQ Updates
 
 ---
 
-![Wiki_Banner_7.png](uploads/Banners/Wiki_Banner_7.png){width="1000" height="65"}
+![Wiki_Banner_7.png](uploads/Banners/Wiki_Banner_7.png)
 
 ## :white_check_mark: Pre-Update: Mid-Playthrough Updating
 
@@ -71,17 +67,17 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ---
 
-![Wiki_Banner_10.png](uploads/Banners/Wiki_Banner_10.png){width="1000" height="65"}
+![Wiki_Banner_10.png](uploads/Banners/Wiki_Banner_10.png)
 
 ## :orange_circle: Updating: Vortex & BG3MM
 
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab.
 
-   ![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png){width="488" height="371"}
+   ![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png)
 2. When prompted with **_Remove mods from old revision?_** select **_Remove All_**.
 
    \
-   ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png){width="705" height="397"}
+   ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png)
 3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you.
 
    > [!note]
@@ -93,12 +89,12 @@ Prior to updating It is recommended that you do the following to maintain the he
    >
    > Always put your addon collections into the same profile as the main collection, just like original installation.
 
-   ![](https://i.postimg.cc/Px1YTkYP/image-11.webp){width="733" height="572"}
+   ![](https://i.postimg.cc/Px1YTkYP/image-11.webp)
 4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex) has just removed many mod files. You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
 
-   ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png){width="568" height="120"}
+   ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png)
 
-   ![](https://i.postimg.cc/hGKYzFnb/Screenshot-2024-03-08-184000.png){width="289" height="117"}
+   ![](https://i.postimg.cc/hGKYzFnb/Screenshot-2024-03-08-184000.png)
 
    > [!tip]
    >
@@ -123,23 +119,23 @@ Prior to updating It is recommended that you do the following to maintain the he
    >
    > The only exception is the **_Enabled_** collection itself, don't remove that! While you're there smash the **_Endorse_** button!
    >
-   > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png){width="875" height="143"}
+   > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png)
 8. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.
 
    \
    Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. When prompted, toggle the box in the bottom corner to delete archives.
 
    \
-   ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png){width="169" height="94"}
+   ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png)
 
    > [!note]
    >
    > If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.
    >
-   > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png){width="352" height="71"}
+   > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png)
 9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex).
 
-   ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
+   ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 
 10. Download and export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
@@ -149,7 +145,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ---
 
-![Wiki_Banner_34.png](uploads/Banners/Wiki_Banner_34.png){width="1000" height="65"}
+![Wiki_Banner_34.png](uploads/Banners/Wiki_Banner_34.png)
 
 ## :purple_circle: Updating: Wabbajack
 
@@ -163,7 +159,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 
 ---
 
-![Wiki_Banner_15.png](uploads/Banners/Wiki_Banner_15.png){width="1000" height="65"}
+![Wiki_Banner_15.png](uploads/Banners/Wiki_Banner_15.png)
 
 # :warning: Game & Script Extender Updates
 
@@ -240,7 +236,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 >
 > **Everything below, including the following image, is simply for your reference, not a reflection of currently used versions, and in no way a recommendation of what should be used.**
 
-![](https://i.postimg.cc/YqwKrcDM/image-26.png){width="463" height="406"}
+![](https://i.postimg.cc/YqwKrcDM/image-26.png)
 
 - [Script Extender](https://github.com/Norbyte/bg3se) will attempt to automatically update when launching the game.
 - Updates are usually released when the game gets a new patch, and I do not update the collection until mods such as [Script Extender](https://github.com/Norbyte/bg3se) are functional.
@@ -251,11 +247,11 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 [BG3MM](https://github.com/LaughingLeader/BG3ModManager) rollback for Patch #6/Hotfix #25 [Script Extender](https://github.com/Norbyte/bg3se) compatibility:
 
 1. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager) under **_Settings_** select **_Open Preferences_**.\
-   ![](https://i.postimg.cc/FRRfV0WJ/Screenshot-2024-09-06-132322.png){width="276" height="135"}
+   ![](https://i.postimg.cc/FRRfV0WJ/Screenshot-2024-09-06-132322.png)
 2. In the **_Preferences_** window head to **_Advanced_** and check the box for **_Mod Developer Mode_**.\
-   ![](https://i.postimg.cc/Y9pPnCYF/Screenshot-2024-09-06-132402.png){width="664" height="192"}
+   ![](https://i.postimg.cc/Y9pPnCYF/Screenshot-2024-09-06-132402.png)
 3. Now you'll see a new tab in the **_Preferences_** window called **_Updater_**. To the right of **_Select Version_** click the drop down menu where it says **_Latest_** then select the last release of version **_19.0.0.0_**. That's it!\
-   ![](https://i.postimg.cc/MpqrKG3F/Screenshot-2024-09-06-132443.png){width="662" height="241"}
+   ![](https://i.postimg.cc/MpqrKG3F/Screenshot-2024-09-06-132443.png)
 4. When updating to **_Patch #7_** just set it to **_Latest_**. This doesn't download the update itself, it just allows the **_Dwrite.dll_** installed with the collection to fetch the update on game launch.
 
 **Ghetto Rollback:**

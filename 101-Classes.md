@@ -1,7 +1,7 @@
 ---
 title: "\U0001F9D9‍♂️ Classes"
 ---
-![Wiki_Banner_46.png](uploads/Banners/Wiki_Banner_46.png){width="1000" height="65"}
+![Wiki_Banner_46.png](uploads/Banners/Wiki_Banner_46.png)
 
 > [!note]
 >
@@ -9,7 +9,7 @@ title: "\U0001F9D9‍♂️ Classes"
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -27,11 +27,7 @@ title: "\U0001F9D9‍♂️ Classes"
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 

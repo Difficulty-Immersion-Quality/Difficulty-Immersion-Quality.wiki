@@ -1,11 +1,11 @@
 ---
 title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 ---
-![Wiki_Banner_52.png](uploads/Banners/Wiki_Banner_52.png){width="1000" height="65"}
+![Wiki_Banner_52.png](uploads/Banners/Wiki_Banner_52.png)
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -23,15 +23,11 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
-![Wiki_Banner_57.png](uploads/Banners/Wiki_Banner_57.png){width="1000" height="65"}
+![Wiki_Banner_57.png](uploads/Banners/Wiki_Banner_57.png)
 
 # **:bookmark_tabs: Backgrounds**
 
@@ -256,7 +252,7 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 ---
 
-![Wiki_Banner_50.png](uploads/Banners/Wiki_Banner_50.png){width="1000" height="65"}
+![Wiki_Banner_50.png](uploads/Banners/Wiki_Banner_50.png)
 
 # :troll: Races
 
@@ -331,7 +327,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 ---
 
-![Wiki_Banner_45.png](uploads/Banners/Wiki_Banner_45.png){width="1000" height="65"}
+![Wiki_Banner_45.png](uploads/Banners/Wiki_Banner_45.png)
 
 # :muscle: Feats
 
@@ -904,4 +900,3 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 <td>Gain prof with Firearms. When you make firearm attacks within melee range, the attack rolls do not have disadvantage.</td>
 </tr>
 </table>
-

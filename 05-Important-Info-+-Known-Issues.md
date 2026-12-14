@@ -1,7 +1,7 @@
 ---
 title: 📌 Important Info + Known Issues
 ---
-![Wiki_Banner_14.png](uploads/Banners/Wiki_Banner_14.png){width="1000" height="65"}
+![Wiki_Banner_14.png](uploads/Banners/Wiki_Banner_14.png)
 
 > [!note]
 >
@@ -9,7 +9,7 @@ title: 📌 Important Info + Known Issues
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -27,15 +27,11 @@ title: 📌 Important Info + Known Issues
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
-![Wiki_Banner_49.png](uploads/Banners/Wiki_Banner_49.png){width="1000" height="65"}
+![Wiki_Banner_49.png](uploads/Banners/Wiki_Banner_49.png)
 
 # :video_game: Gameplay
 
@@ -45,7 +41,7 @@ title: 📌 Important Info + Known Issues
 
 ---
 
-![Wiki_Banner_36.png](uploads/Banners/Wiki_Banner_36.png){width="1000" height="65"}
+![Wiki_Banner_36.png](uploads/Banners/Wiki_Banner_36.png)
 
 ## :keyboard: Keybinds
 
@@ -97,7 +93,7 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 
 ---
 
-![Wiki_Banner_33.png](uploads/Banners/Wiki_Banner_33.png){width="1000" height="65"}
+![Wiki_Banner_33.png](uploads/Banners/Wiki_Banner_33.png)
 
 ## :face_with_symbols_on_mouth: Difficulty: To Customise or Overcome?
 
@@ -172,7 +168,7 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 
 ---
 
-![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png){width="1000" height="65"}
+![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png)
 
 ## :package: Custom Items and Where to Find Them
 
@@ -198,7 +194,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ---
 
-![Wiki_Banner_44.png](uploads/Banners/Wiki_Banner_44.png){width="1000" height="65"}
+![Wiki_Banner_44.png](uploads/Banners/Wiki_Banner_44.png)
 
 ## :tv: User Interface & Looting
 
@@ -241,13 +237,13 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png){width="1000" height="65"}
+![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png)
 
 # :beetle: Known Issues + Workarounds
 
 ---
 
-![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png){width="1000" height="65"}
+![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png)
 
 ## :warning: Current Issues
 
@@ -291,7 +287,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-![Wiki_Banner_51.png](uploads/Banners/Wiki_Banner_51.png){width="1000" height="65"}
+![Wiki_Banner_51.png](uploads/Banners/Wiki_Banner_51.png)
 
 ## :zap: General Issues
 
@@ -350,7 +346,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png){width="1000" height="65"}
+![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png)
 
 # :bookmark_tabs: Additional Information
 
@@ -404,7 +400,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) is not included with [Script Extender](https://github.com/Norbyte/bg3se), though [Script Extender](https://github.com/Norbyte/bg3se) does patch it, making sure save data doesn't get bugged out from game updates. (E.g.: new kissing scenes from a recent patch not working on a pre-existing save.)\
 Attempting to start a new game with [Script Extender](https://github.com/Norbyte/bg3se), a **_.PAK_** file which needs compiling, and no [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) to "recompile the story" results in the infamous image just below.
 
-![Mod_Fixer_Bad.png](uploads/Other/Mod_Fixer_Bad.png){width="1920" height="1080"}
+![Mod_Fixer_Bad.png](uploads/Other/Mod_Fixer_Bad.png)
 
 Below is the entirety of [Mod Fixer's](https://www.nexusmods.com/baldursgate3/mods/141) code, it has no need for updates and is included inside hundreds of mods on Nexus.
 

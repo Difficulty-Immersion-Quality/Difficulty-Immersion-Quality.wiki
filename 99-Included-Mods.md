@@ -1,7 +1,7 @@
 ---
 title: "\U0001F5C2 Included Mods"
 ---
-![Wiki_Banner_30.png](uploads/Banners/Wiki_Banner_30.png){width="1000" height="65"}
+![Wiki_Banner_30.png](uploads/Banners/Wiki_Banner_30.png)
 
 > [!caution]
 >
@@ -13,7 +13,7 @@ title: "\U0001F5C2 Included Mods"
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -31,15 +31,11 @@ title: "\U0001F5C2 Included Mods"
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
-![Wiki_Banner_38.png](uploads/Banners/Wiki_Banner_38.png){width="1000" height="65"}
+![Wiki_Banner_38.png](uploads/Banners/Wiki_Banner_38.png)
 
 # :bookmark_tabs: Optional Mods
 

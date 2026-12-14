@@ -1,11 +1,11 @@
 ---
 title: 🏘️ Home
 ---
-![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png){width="1000" height="65"}
+![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png)
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -23,19 +23,15 @@ title: 🏘️ Home
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 > [!tip]
 >
 > If you don't have an account and run into issues with Gitlab rate limiting you, there is a [backup wiki on Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home) that's got mostly intact formatting. Gitlab enforces 60 requests per hour, per IP address for "unauthenticated" traffic. For more information: https://docs.gitlab.com/user/gitlab_com/rate_limits/#sustained-limits
 
-# :books: Table of Contents
-
-[[_TOC_]]
-
 ---
 
-![Wiki_Banner_24.png](uploads/Banners/Wiki_Banner_24.png){width="1000" height="65"}
+![Wiki_Banner_24.png](uploads/Banners/Wiki_Banner_24.png)
 
 # :muscle: Welcome to Difficulty, Immersion, Quality!
 
@@ -125,7 +121,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-![Wiki_Banner_48.png](uploads/Banners/Wiki_Banner_48.png){width="1000" height="65"}
+![Wiki_Banner_48.png](uploads/Banners/Wiki_Banner_48.png)
 
 # :bookmark_tabs: All Of Goon's Nexus Collections
 
@@ -189,7 +185,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-![Wiki_Banner_11.png](uploads/Banners/Wiki_Banner_11.png){width="1000" height="65"}
+![Wiki_Banner_11.png](uploads/Banners/Wiki_Banner_11.png)
 
 # Attributions, Credits and Thanks
 

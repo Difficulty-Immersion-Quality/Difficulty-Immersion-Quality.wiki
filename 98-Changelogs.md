@@ -1,7 +1,7 @@
 ---
 title: "\U0001F4D6 Changelogs"
 ---
-![Wiki_Banner_1.png](uploads/Banners/Wiki_Banner_1.png){width="1000" height="65"}
+![Wiki_Banner_1.png](uploads/Banners/Wiki_Banner_1.png)
 
 > [!note]
 >
@@ -12,7 +12,7 @@ title: "\U0001F4D6 Changelogs"
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -30,7 +30,7 @@ title: "\U0001F4D6 Changelogs"
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 

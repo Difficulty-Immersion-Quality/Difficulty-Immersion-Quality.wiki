@@ -1,13 +1,13 @@
 ---
 title: ⚡ Troubleshooting Guides
 ---
-![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png){width="1000" height="65"}
+![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png)
 
 <!--TODO: new banner-->
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -25,15 +25,11 @@ title: ⚡ Troubleshooting Guides
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
-![Wiki_Banner_23.png](uploads/Banners/Wiki_Banner_23.png){width="1000" height="65"}
+![Wiki_Banner_23.png](uploads/Banners/Wiki_Banner_23.png)
 
 # :zap: Troubleshooting Guides
 
@@ -47,7 +43,7 @@ title: ⚡ Troubleshooting Guides
 
 ---
 
-![Wiki_Banner_39.png](uploads/Banners/Wiki_Banner_39.png){width="1000" height="65"}
+![Wiki_Banner_39.png](uploads/Banners/Wiki_Banner_39.png)
 
 ## :bookmark_tabs: The Basics
 
@@ -78,25 +74,25 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 2. Left click on any mod on the [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, then press **_CTRL + A_** to select all mods.
 3. You will see an options bar in the bottom left, select **_Remove_**.\
-   ![](https://i.postimg.cc/7h49BfCB/Screenshot-2024-08-03-215953.png){width="833" height="114"}
+   ![](https://i.postimg.cc/7h49BfCB/Screenshot-2024-08-03-215953.png)
 4. You will be greeted with a popup window with two boxes, tick the box for **_Remove Mods_** and leave it empty for **_Delete Archives_**.
 
    > [!important]
    >
    > Deleting archives means you will have to redownload the mods, and we don't want that.
 
-   ![](https://i.postimg.cc/zByYJ20m/Screenshot-2024-08-03-215800.png){width="684" height="393"}
+   ![](https://i.postimg.cc/zByYJ20m/Screenshot-2024-08-03-215800.png)
 5. Remove the collection from the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab, do not tick any of the boxes for removing mods with the collection.
 6. Close and re-open [Vortex](https://www.nexusmods.com/about/vortex).
 7. Add the collection to [Vortex](https://www.nexusmods.com/about/vortex) again, from [Nexus](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).\
-   ![](https://i.postimg.cc/d06Z0tS9/Screenshot-2025-09-14-095725.png){width="318" height="118"}
+   ![](https://i.postimg.cc/d06Z0tS9/Screenshot-2025-09-14-095725.png)
 8. Once the install has finished [Vortex](https://www.nexusmods.com/about/vortex) should automatically **_Deploy_**.
 9. **_Export_** the load order to the game from [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and try again.\
-   ![](https://i.postimg.cc/HxHhyqC9/image.png){width="923" height="40"}
+   ![](https://i.postimg.cc/HxHhyqC9/image.png)
 
 ---
 
-![Wiki_Banner_41.png](uploads/Banners/Wiki_Banner_41.png){width="1000" height="65"}
+![Wiki_Banner_41.png](uploads/Banners/Wiki_Banner_41.png)
 
 ## :broom: Cleaning Out Your BG3 Game Install, Appdata and Caches
 
@@ -106,23 +102,23 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
  1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).\
     \
-    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
+    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
  2. Go to your `%LocalAppData%` find the `BG3ScriptExtender` folder and delete it.\
     \
-    ![](https://i.postimg.cc/MK0QYYSQ/BG3-Script-Extender.png){width="557" height="153"}
+    ![](https://i.postimg.cc/MK0QYYSQ/BG3-Script-Extender.png)
  3. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3` and delete the:
     - Everything except the `PlayerProfiles` folder.\
       \
-      ![](https://i.postimg.cc/Pf6dmpLZ/Larian-appdata.png){width="682" height="159"}
+      ![](https://i.postimg.cc/Pf6dmpLZ/Larian-appdata.png)
  4. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles` and delete the:
     - Everything except the `Public` folder and `playerprofiles8.lsf` file.\
       \
-      ![](https://i.postimg.cc/9QqznFdd/playerprofiles.png){width="716" height="204"}
+      ![](https://i.postimg.cc/9QqznFdd/playerprofiles.png)
  5. Go to `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` and delete the:
     - `modsettings.lsx`
     - `modsettings.lsx.backup`.
 
-      ![](https://i.postimg.cc/mZzDDgn8/image-2025-10-10-123600121.png){width="704" height="256"}
+      ![](https://i.postimg.cc/mZzDDgn8/image-2025-10-10-123600121.png)
  6. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Bin` and delete the:
     - `NativeMods` folder
     - `SDL2.dll`
@@ -134,7 +130,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     - You might as well delete **_every_** `log` file too, and make sure there's no remnants from previously using **_Achievement Enabler_** if you ever had it installed
     - Any other non-vanilla files and folders not in the images below.
 
-      ![](https://i.postimg.cc/DwSMXRrk/bin.png){width="716" height="639"}
+      ![](https://i.postimg.cc/DwSMXRrk/bin.png)
  7. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data` and delete the:
     - `Cursors` folder
     - `Generated` folder
@@ -146,19 +142,19 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     >
     > If you mod with the toolkit do NOT delete the `Editor` and `Projects` folders! Also, do NOT delete the `mod` folders in `Mods` and `Public`! To be safe, backup/move both `Mods` and `Public` instead of deleting them.
 
-    ![](https://i.postimg.cc/vZyvQj0g/data-1.png){width="525" height="774"}
+    ![](https://i.postimg.cc/vZyvQj0g/data-1.png)
 
-    ![](https://i.postimg.cc/258FWWRL/data-2.png){width="529" height="499"}
+    ![](https://i.postimg.cc/258FWWRL/data-2.png)
  8. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data\Localization` and delete the:
     - Any non-vanilla files and folders not in the images below, assuming your install is in English.
 
-      ![](https://i.postimg.cc/YqfhKqjY/localisation.png){width="636" height="293"}
+      ![](https://i.postimg.cc/YqfhKqjY/localisation.png)
  9. In [Steam](https://store.steampowered.com/about/) go to **_Library_** and right click **_Baldur's Gate 3_** select **_Properties_** -\> **_Installed Files_** and select **_Verify integrity of game files_**. You'll need to wait for this process to complete, and download any files it needs.
 
-    ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png){width="778" height="346"}
+    ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)
 10. Run the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495) executable file.
 
-    ![](https://i.postimg.cc/qML7qJyM/cache-clean.png){width="780" height="370"}
+    ![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
 11. If you're getting errors about no deployment method being available:
     - Restart [Vortex](https://www.nexusmods.com/about/vortex), then, under **_Settings_** -\> **_Mods_** set **_Deployment Method_** to **_Symlink Deployment_**.
 
@@ -166,10 +162,10 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     >
     > The following errors don't matter, and can safely be ignored.
     >
-    > ![](https://i.postimg.cc/jqJbBsZH/failed-to-migrate.png){width="387" height="104"}
+    > ![](https://i.postimg.cc/jqJbBsZH/failed-to-migrate.png)
 12. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
-    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
+    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 13. Make sure your load order is handled properly, refer to:
     - [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]]
 
@@ -224,7 +220,7 @@ No u
 
 ---
 
-![Wiki_Banner_56.png](uploads/Banners/Wiki_Banner_56.png){width="1000" height="65"}
+![Wiki_Banner_56.png](uploads/Banners/Wiki_Banner_56.png)
 
 ## :hammer: Stuff Is Missing or Broken
 
@@ -242,12 +238,12 @@ Below are the multiple potential causes of this issue and their respective fixes
    \
    Go over [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]] again.\
    \
-   ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp){width="256" height="148"}
+   ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp)
 2. Dirty or modified installation with a bad egg mod:\
    \
    Patch #7 exposed many mods as having malformed UUIDs and such in their `meta.lsx` files and they simply will not work in the active load order, in addition, [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts are no longer relevant as of that patch and are destructive unless housed in a `ForceRecompile.txt` file specifically. If you've been intentionally customising your install you will have to go through a process of elimination, removing the potential causes.\
    \
-   ![](https://i.postimg.cc/fTNjxY1S/image-2025-09-25-173136376.png){width="788" height="373"}
+   ![](https://i.postimg.cc/fTNjxY1S/image-2025-09-25-173136376.png)
 3. You need to delete any **_Debug_** profiles found in `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles`:\
    \
    I don't believe these simply existing is harmful anymore, but the information is here anyway. \
@@ -256,7 +252,7 @@ Below are the multiple potential causes of this issue and their respective fixes
    - Having multiple instances of the game running (can include hidden background processes), check task manager and force close them or just restart your PC
    - Refresh [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and check the **_Profile_** drop down menu, it should just show **_Public_**.\
      \
-     ![](https://i.postimg.cc/fbrJBhLg/image-2025-09-25-172633134.png){width="384" height="178"}
+     ![](https://i.postimg.cc/fbrJBhLg/image-2025-09-25-172633134.png)
 4. You need to delete your `modsettings.lsx` found in `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public`:
 
 > [!tip]
@@ -279,7 +275,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 2. Go to your game install's `Bin` folder, e.g. `Steam\steamapps\common\Baldurs Gate 3\Bin` and **delete** the `NativeMods` folder.
 3. In Vortex find [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
    \
-   ![](https://i.postimg.cc/L8bNW1LV/image-2025-09-25-210714941.png){width="473" height="114"}
+   ![](https://i.postimg.cc/L8bNW1LV/image-2025-09-25-210714941.png)
 4. Right click on them and select **_Reinstall_**.
 5. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
@@ -290,7 +286,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 2. In Vortex find all the [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) files, _DVQR - Voice1_, _DVQR - Voice2_ & _DVQR - VoiceMeta_.\
    \
-   ![](https://i.postimg.cc/t4kHn204/erberbvqwevwqev.png){width="610" height="125"}
+   ![](https://i.postimg.cc/t4kHn204/erberbvqwevwqev.png)
 3. Right click on them and select **_Reinstall_**.
 4. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
@@ -317,7 +313,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-![Wiki_Banner_4.png](uploads/Banners/Wiki_Banner_4.png){width="1000" height="65"}
+![Wiki_Banner_4.png](uploads/Banners/Wiki_Banner_4.png)
 
 ## :zap: Texture Issues
 
@@ -346,7 +342,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 >
 > The issue has been observed sporadically among users, it may even be observed happening randomly in between play sessions. Ultimately the issue is a vanilla bug as you can see in this popular GIF below, but the game also has a tendancy to dislike higher resolution textures from mods.
 >
-> ![](https://i.postimg.cc/MGrbQP6Z/baldur-s-gate-baldur-s-gate-3.gif){width="335" height="335"}
+> ![](https://i.postimg.cc/MGrbQP6Z/baldur-s-gate-baldur-s-gate-3.gif)
 
 ---
 
@@ -354,7 +350,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827) _TEXTURES_ & _VTEX to TEX_ are the relevant mod files here, this is an optional mod.
 
-![](https://i.postimg.cc/cJs6kQ1N/upscale.png){width="948" height="128"}
+![](https://i.postimg.cc/cJs6kQ1N/upscale.png)
 
 1. Make sure that both files are installed for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827).
 2. If they are and you're experiencing the issue regardless, **_right click_** and select **_reinstall_** on the **_Textures_** file, then **_deploy_** mods.

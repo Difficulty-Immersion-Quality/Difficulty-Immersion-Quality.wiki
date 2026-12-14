@@ -1,11 +1,11 @@
 ---
 title: ⚔️ Items
 ---
-![Wiki_Banner_31.png](uploads/Banners/Wiki_Banner_31.png){width="1000" height="65"}
+![Wiki_Banner_31.png](uploads/Banners/Wiki_Banner_31.png)
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -23,15 +23,11 @@ title: ⚔️ Items
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
-![Wiki_Banner_60.png](uploads/Banners/Wiki_Banner_60.png){width="1000" height="65"}
+![Wiki_Banner_60.png](uploads/Banners/Wiki_Banner_60.png)
 
 ### **Treasure Tables and Withers as a Merchant for Custom Items**
 

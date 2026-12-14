@@ -1,11 +1,11 @@
 ---
 title: '✅ Pre-Install: System Requirements'
 ---
-![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png){width="1000" height="65"}
+![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png)
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -23,15 +23,11 @@ title: '✅ Pre-Install: System Requirements'
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
-![Wiki_Banner_19.png](uploads/Banners/Wiki_Banner_19.png){width="1000" height="65"}
+![Wiki_Banner_19.png](uploads/Banners/Wiki_Banner_19.png)
 
 # :white_check_mark: Pre-Install: System Requirements
 
@@ -45,7 +41,7 @@ title: '✅ Pre-Install: System Requirements'
 
 ---
 
-![Wiki_Banner_62.png](uploads/Banners/Wiki_Banner_62.png){width="1000" height="65"}
+![Wiki_Banner_62.png](uploads/Banners/Wiki_Banner_62.png)
 
 ## :computer: Hardware Requirements
 
@@ -139,7 +135,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ---
 
-![Wiki_Banner_22.png](uploads/Banners/Wiki_Banner_22.png){width="1000" height="65"}
+![Wiki_Banner_22.png](uploads/Banners/Wiki_Banner_22.png)
 
 ## :floppy_disk: Software Requirements
 
@@ -229,18 +225,18 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 1. Search "hidden files" and select the following.\
    \
-   ![Hidden_Files.png](uploads/Other/Hidden_Files.png){width="360" height="237"}
+   ![Hidden_Files.png](uploads/Other/Hidden_Files.png)
 2. **Enable "Show hidden and system files".**
 
    > [!tip]
    >
    > Seeing file extensions is very handy as well, if you don't have that enabled you can do it now.
 
-   ![Show_File_Extensions.png](uploads/Other/Show_File_Extensions.png){width="1004" height="192"}
+   ![Show_File_Extensions.png](uploads/Other/Show_File_Extensions.png)
 
 ---
 
-![Wiki_Banner_16.png](uploads/Banners/Wiki_Banner_16.png){width="1000" height="65"}
+![Wiki_Banner_16.png](uploads/Banners/Wiki_Banner_16.png)
 
 ## :sponge: Having and Maintaining a Clean Install
 
@@ -287,7 +283,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > I've even seen fresh installs get fixed from doing this, you are not above this step!
 
-   ![image_2026-11-17_054348745.png](uploads/c6bfcd8b04e15ee7024211dae76a8d72/image_2026-11-17_054348745.png){width=837 height=432}
+   ![image_2026-11-17_054348745.png](uploads/c6bfcd8b04e15ee7024211dae76a8d72/image_2026-11-17_054348745.png)
 
    > [!caution]
    >
@@ -307,7 +303,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > For more information on updates you can view [[:inbox_tray: Updating|04-Updating]].
 
-   ![image_2026-11-17_054416730.png](uploads/31221148d219646e5bc5c9086fdeb75d/image_2026-11-17_054416730.png){width=840 height=445}
+   ![image_2026-11-17_054416730.png](uploads/31221148d219646e5bc5c9086fdeb75d/image_2026-11-17_054416730.png)
 2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
 
    > [!caution]
@@ -315,11 +311,11 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > **_Vulkan_** bad.
 
    \
-   ![](https://i.postimg.cc/VLNQNzJm/image.png){width="559" height="102"}
+   ![](https://i.postimg.cc/VLNQNzJm/image.png)
 
-   ![](https://i.postimg.cc/MpFWwv5C/image.png){width="552" height="187"}
+   ![](https://i.postimg.cc/MpFWwv5C/image.png)
 
-   ![](https://i.postimg.cc/cChSbH65/image.png){width="546" height="182"}
+   ![](https://i.postimg.cc/cChSbH65/image.png)
 3. Make sure you're not signed in to **ANY** in game accounts, including the launcher!
 
    > [!note]
@@ -336,10 +332,10 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
 
-   ![](https://i.postimg.cc/FFBGjvP9/image.png){width="807" height="164"}
+   ![](https://i.postimg.cc/FFBGjvP9/image.png)
 6. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
    \
-   ![](https://i.postimg.cc/HnxZTsBN/image.png){width="807" height="154"}
+   ![](https://i.postimg.cc/HnxZTsBN/image.png)
 
    > [!important]
    >
@@ -363,7 +359,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > Make sure you're not signed in to **ANY** in game accounts, including the launcher! If you're signed in to accounts the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
 
-![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png){width="316" height="165"}
+![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png)
 
 > [!warning]
 >
@@ -384,4 +380,4 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > Alternatively, you can just run the script manually before playing the game, keep it on your desktop or wherever you want!
 
-![](https://i.postimg.cc/qML7qJyM/cache-clean.png){width="881" height="418"}
+![](https://i.postimg.cc/qML7qJyM/cache-clean.png)

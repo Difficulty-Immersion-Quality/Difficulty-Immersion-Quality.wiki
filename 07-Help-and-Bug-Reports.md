@@ -1,11 +1,11 @@
 ---
 title: ❗ Help and Bug Reports
 ---
-![Wiki_Banner_42.png](uploads/Banners/Wiki_Banner_42.png){width="1000" height="65"}
+![Wiki_Banner_42.png](uploads/Banners/Wiki_Banner_42.png)
 
 # :bookmark_tabs: Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏘️ Home|00-Home]]
 
 **Installation and updating:**
 
@@ -23,11 +23,7 @@ title: ❗ Help and Bug Reports
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
-
-# :books: Table of Contents
-
-[[_TOC_]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 <!--TODO: new banner-->
 
