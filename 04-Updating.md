@@ -75,82 +75,78 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ## :orange_circle: Updating: Vortex & BG3MM
 
- 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab.
+1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex). Select **_Update_** on the collection through the [Vortex](https://www.nexusmods.com/about/vortex) **_Collections_** tab.
 
-    ![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png){width="488" height="371"}
- 2. When prompted with **_Remove mods from old revision?_** select **_Remove All_**.
+   ![](https://i.postimg.cc/WzPVHWr9/Screenshot-2024-02-02-033034.png){width="488" height="371"}
+2. When prompted with **_Remove mods from old revision?_** select **_Remove All_**.
 
-    \
-    ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png){width="705" height="397"}
- 3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you.
+   \
+   ![](https://i.postimg.cc/nLKGDhtp/Screenshot-2024-02-02-033301.png){width="705" height="397"}
+3. Additionally you will be prompted to install the update into a new **_Profile_**. I do not recommend this if you've customised the collection in any way, it will create more work for you.
 
-    > [!note]
-    >
-    > Creating a new profile is completely optional, and can be skipped assuming all other instructions are followed.\
-    > The primary benefit is the ability to swap between the **_Revision_** you've updated to, and the **_Revision_** you were on via **_Profiles_**; helpful if you run into any issues, e.g.: you didn't respec a character using an updated class mod.
+   > [!note]
+   >
+   > Creating a new profile is completely optional, and can be skipped assuming all other instructions are followed.\
+   > The primary benefit is the ability to swap between the **_Revision_** you've updated to, and the **_Revision_** you were on via **_Profiles_**; helpful if you run into any issues, e.g.: you didn't respec a character using an updated class mod.
 
-    > [!important]
-    >
-    > Always put your addon collections into the same profile as the main collection, just like original installation.
+   > [!important]
+   >
+   > Always put your addon collections into the same profile as the main collection, just like original installation.
 
-    ![](https://i.postimg.cc/Px1YTkYP/image-11.webp){width="733" height="572"}
- 4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex) has just removed many mod files. You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
+   ![](https://i.postimg.cc/Px1YTkYP/image-11.webp){width="733" height="572"}
+4. If you're prompted with external changes it's likely because you didn't **_Purge_** mods prior to updating, and [Vortex](https://www.nexusmods.com/about/vortex) has just removed many mod files. You can go ahead and save these changes, **_Deploying_** mods after the update will restore any loose files in use by the new collection revision.
 
-    ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png){width="568" height="120"}
+   ![](https://i.postimg.cc/pLvvZ6xy/Screenshot-2024-03-08-183724.png){width="568" height="120"}
 
-    ![](https://i.postimg.cc/hGKYzFnb/Screenshot-2024-03-08-184000.png){width="289" height="117"}
+   ![](https://i.postimg.cc/hGKYzFnb/Screenshot-2024-03-08-184000.png){width="289" height="117"}
 
-    > [!tip]
-    >
-    > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
- 5. Go through the process of downloading updates, much the same as you did previously in [:inbox_tray: Step #2 - Vortex: Download & Installation](#inbox_tray-step-2---vortex-download--installation).
+   > [!tip]
+   >
+   > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
+5. Go through the process of downloading updates, much the same as you did previously in [:inbox_tray: Step #2 - Vortex: Download & Installation](#inbox_tray-step-2---vortex-download--installation).
 
-    > [!note]
-    >
-    > You don't need to go and view the installation guide unless you for whatever reason need a reminder of what that looks like.
- 6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
+   > [!note]
+   >
+   > You don't need to go and view the installation guide unless you for whatever reason need a reminder of what that looks like.
+6. Make sure to filter the mods by **_Recommended_** on the [Vortex](https://www.nexusmods.com/about/vortex) **_Collection_** page and download any new versions of optional mods you were using. If optional mods you were using (that have not been removed from the collection) have been **_Uninstalled_** or **_Disabled_**, please **_Install_** and/or **_Enable_** them.
 
-    > [!important]
-    >
-    > In many cases when updating the mods it will not grab the new file for an optional mod, it will just delete it. This is due to signature changes with the mod and/or just [Vortex](https://www.nexusmods.com/about/vortex) not understanding that it's a new iteration of the same mod, for whatever reason.
- 7. On the [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
+   > [!important]
+   >
+   > In many cases when updating the mods it will not grab the new file for an optional mod, it will just delete it. This is due to signature changes with the mod and/or just [Vortex](https://www.nexusmods.com/about/vortex) not understanding that it's a new iteration of the same mod, for whatever reason.
+7. On the [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, uninstall leftover mod files from the **_Collection_** group titled **_Unspecified_**.
 
-    > [!note]
-    >
-    > You'll have mods grouped by **_Collection_** per the 5th step in [:inbox_tray: Step #2 - Vortex: Download & Installation](#inbox_tray-step-2---vortex-download--installation).
+   > [!note]
+   >
+   > You'll have mods grouped by **_Collection_** per the 5th step in [:inbox_tray: Step #2 - Vortex: Download & Installation](#inbox_tray-step-2---vortex-download--installation).
 
-    > [!warning]
-    >
-    > The only exception is the **_Enabled_** collection itself, don't remove that! While you're there smash the **_Endorse_** button!
-    >
-    > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png){width="875" height="143"}
- 8. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.
+   > [!warning]
+   >
+   > The only exception is the **_Enabled_** collection itself, don't remove that! While you're there smash the **_Endorse_** button!
+   >
+   > ![](https://i.postimg.cc/5yyybnmD/imageeeeeeeeeeeeeee.png){width="875" height="143"}
+8. Under the **_Version_** column you will see some mods in the collection displaying that they have additional archives (orange boxes), these can be deleted too. These are just leftovers from updating mod files.
 
-    \
-    Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. When prompted, toggle the box in the bottom corner to delete archives.
+   \
+   Click on it to display the drop down, the version at the top is currently installed. Select the **_minus -_** icon for the version below to remove them. When prompted, toggle the box in the bottom corner to delete archives.
 
-    \
-    ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png){width="169" height="94"}
+   \
+   ![](https://i.postimg.cc/DzVXBF0L/Screenshot-2024-03-05-082217.png){width="169" height="94"}
 
-    > [!note]
-    >
-    > If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.
-    >
-    > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png){width="352" height="71"}
- 9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex).
+   > [!note]
+   >
+   > If you're using some of the optional mods the **_Some mods are redundant warning_** will be present and not a problem, otherwise both of these warnings will go away once leftover mod files are all removed.
+   >
+   > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png){width="352" height="71"}
+9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex).
 
-    ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
-10. Extract new configuration files if they've been updated.
+   ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
 
-> [!tip]
->
-> If you need a refresher on the configuration files please view [:floppy_disk: Manual Installation: Configuration Files - Step #5](#floppy_disk-manual-installation-configuration-files---step-5).
 
 11. Download and export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
 > [!tip]
 >
-> If you need a refresher on the load order please view [:clipboard: BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6).
+> If you need a refresher on the load order please view [📋 Step #3 - BG3MM: Load Order Management](#clipboard-step-3---bg3mm-load-order-management).
 
 ---
 
