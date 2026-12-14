@@ -22,12 +22,12 @@ title: 🏘️ Home
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 > [!tip]
 >
-> If you don't have an account and run into issues with Gitlab rate limiting you, there is a [backup wiki on Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home) that's got mostly in tact formatting. Gitlab enforces 60 requests per hour, per IP address for "unathenticated" traffic. For more information: https://docs.gitlab.com/user/gitlab_com/rate_limits/#sustained-limits
+> If you don't have an account and run into issues with Gitlab rate limiting you, there is a [backup wiki on Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home) that's got mostly intact formatting. Gitlab enforces 60 requests per hour, per IP address for "unauthenticated" traffic. For more information: https://docs.gitlab.com/user/gitlab_com/rate_limits/#sustained-limits
 
 # :books: Table of Contents
 

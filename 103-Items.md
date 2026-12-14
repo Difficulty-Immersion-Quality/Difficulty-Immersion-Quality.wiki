@@ -22,8 +22,8 @@ title: ⚔️ Items
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -127,7 +127,7 @@ title: ⚔️ Items
 
 ### **Dye**
 
-Additional dyes can be found inside some of[ havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368)'s subclass mods.
+Additional dyes can be found inside some of [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368)'s subclass mods.
 
 * [Extra Dyes for the Fashionable Folk of Faerun](https://www.nexusmods.com/baldursgate3/mods/1774) _AstralSprout's Extra Dyes - Bundle Version_.
 * [Boring Dyes](https://www.nexusmods.com/baldursgate3/mods/3444)

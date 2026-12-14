@@ -22,8 +22,8 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -51,23 +51,23 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 [**_Acolyte_**](https://bg3.wiki/wiki/Acolyte)**:**
 
 * Proficiency & Expertise in [**_Religion_**](https://bg3.wiki/wiki/Religion)
-* You know the [**_Guidance_**](https://bg3.wiki/wiki/Guidance) cantrip, and can cast the [**_Sanctuary_**](https://bg3.wiki/wiki/Sanctuary)﻿ and [**_Shield of Faith_**](https://bg3.wiki/wiki/Shield_of_Faith)_﻿ spells once each per Long Rest._
+* You know the [**_Guidance_**](https://bg3.wiki/wiki/Guidance) cantrip, and can cast the [**_Sanctuary_**](https://bg3.wiki/wiki/Sanctuary) and [**_Shield of Faith_**](https://bg3.wiki/wiki/Shield_of_Faith)_ spells once each per Long Rest._
 
 [**_Charlatan_**](https://bg3.wiki/wiki/Charlatan)**:**
 
 * Proficiency & Expertise in [**_Deception_**](https://bg3.wiki/wiki/Deception)
-* You know the [**_Minor Illusion_**](https://bg3.wiki/wiki/Minor_Illusion)﻿ cantrip, [**_Disguise Self_**](https://bg3.wiki/wiki/Disguise_Self)﻿, can cast the [**_Fog Cloud_**](https://bg3.wiki/wiki/Fog_Cloud)_﻿ spell once per Long Rest._
+* You know the [**_Minor Illusion_**](https://bg3.wiki/wiki/Minor_Illusion) cantrip, [**_Disguise Self_**](https://bg3.wiki/wiki/Disguise_Self), can cast the [**_Fog Cloud_**](https://bg3.wiki/wiki/Fog_Cloud)_ spell once per Long Rest._
 
 [**_Criminal_**](https://bg3.wiki/wiki/Criminal)**:**
 
 * Proficiency & Expertise in [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand)
-* You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_﻿ Rolls._
+* You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_ Rolls._
 
 [**_Entertainer_**](https://bg3.wiki/wiki/Entertainer)**:**
 
 * Proficiency & Expertise in [**_Performance_**](https://bg3.wiki/wiki/Performance)
 * [**_Musical Instrument Proficiency_**](https://bg3.wiki/wiki/Proficiency#Instrument_proficiency)
-* Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\))\*\*_._\*\*﻿
+* Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\)).
 
 [**_Folk Hero_**](https://bg3.wiki/wiki/Folk_Hero)**:**
 
@@ -77,32 +77,32 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 [**_Guild Artisan_**](https://bg3.wiki/wiki/Guild_Artisan)**:**
 
 * Proficiency & Expertise in [**_Medicine_**](https://bg3.wiki/wiki/Medicine)
-* Chance to brew 2 potions at once if you succeed a DC 15 Medicine﻿ Check.
+* Chance to brew 2 potions at once if you succeed a DC 15 Medicine Check.
 
 [**_Noble_**](https://bg3.wiki/wiki/Noble)**:**
 
 * Proficiency & Expertise in [**_Persuasion_**](https://bg3.wiki/wiki/Persuasion)
-* Proficiency in [**_History_**](https://bg3.wiki/wiki/History), [**_Insight_**](https://bg3.wiki/wiki/Insight), & [**_Investigation_**](https://bg3.wiki/wiki/Investigation)\*\*_._\*\*﻿
+* Proficiency in [**_History_**](https://bg3.wiki/wiki/History), [**_Insight_**](https://bg3.wiki/wiki/Insight), & [**_Investigation_**](https://bg3.wiki/wiki/Investigation).
 
 [**_Outlander_**](https://bg3.wiki/wiki/Outlander)**:**
 
 * Proficiency & Expertise in [**_Survival_**](https://bg3.wiki/wiki/Survival)
-* You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\))﻿ cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_﻿ spell once per Long Rest._
+* You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\)) cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_ spell once per Long Rest._
 
 [**_Sage_**](https://bg3.wiki/wiki/Sage)**:**
 
 * Proficiency & Expertise in [**_Arcana_**](https://bg3.wiki/wiki/Arcana)
-* You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand)﻿ cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_﻿ spell once per Long Rest._
+* You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand) cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_ spell once per Long Rest._
 
 [**_Soldier_**](https://bg3.wiki/wiki/Soldier)**:**
 
 * Proficiency & Expertise in [**_Athletics_**](https://bg3.wiki/wiki/Athletics)
 * The number you need to roll a [**_Critical Hit_**](https://bg3.wiki/wiki/Critical_Hit) while attacking is reduced by 1.
 
-[**_Urchin_**](https://bg3.wiki/wiki/Urchin)**:** 
+[**_Urchin_**](https://bg3.wiki/wiki/Urchin)**:** 
 
 * Proficiency & Expertise in [**_Stealth_**](https://bg3.wiki/wiki/Stealth)
-* 1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\))﻿ 
+* 1.5 meters (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\)) 
 
 [**_Haunted One_**](https://bg3.wiki/wiki/Haunted_One)**:**
 
@@ -126,133 +126,133 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 **Alchemist**
 
 * _You were schooled in the transmutational art of alchemy and became quite recognized for your talent. Your propensity for experimentation makes you adaptable to any challenge ahead._\
-  **Gain:** [**Experimental Alchemy**](https://bg3.wiki/wiki/Experimental_Alchemy)
+  **Gain:** [**Experimental Alchemy**](https://bg3.wiki/wiki/Experimental_Alchemy)
 
 **Animal Collective**
 
 * _At a very young age, you discovered your natural talent for speaking with animals. You’ve come to respect and appreciate all animal life and are one to strike up a conversation with any you see._\
-  **Gain:** Animal Handling proficiency; [**Speak with Animals**](https://bg3.wiki/wiki/Beast_Speech) ritual spell (self only)
+  **Gain:** Animal Handling proficiency; [**Speak with Animals**](https://bg3.wiki/wiki/Beast_Speech) ritual spell (self only)
 
 **Anthropologist**
 
 * _When you first ventured out from your homeland, you came to live among people different from your kin. They embraced you as one of their own after you learned the nuances of this foreign culture and understood the ways of its people._\
-  **Gain:** History proficiency; Religion proficiency
+  **Gain:** History proficiency; Religion proficiency
 
 **Archaeologist**
 
 * _As long as you can remember, you've been obsessed with the secrets of the past. Crawling around dusty crypts and ruins has led you to many a relic of questionable value, but also to a honed sense of discovering where greatness may lie._\
-  **Gain:** History proficiency; Perception proficiency
+  **Gain:** History proficiency; Perception proficiency
 
 **Archivist**
 
 * _You've spent countless days in the preferred seclusion of libraries and archives, poring over the tomes within. While you may be considered smart by your peers, they don't invite you to parties._\
-  **Gain:** Intelligence **+1**; Charisma **-1**
+  **Gain:** Intelligence **+1**; Charisma **-1**
 
 **Astral Drifter**
 
 * _No one but you knows just how old you are after spending much of your life in the timeless Astral Sea. You can transcend your corporeal form with ease, but returning to a material plane has left you mentally vulnerable._\
-  **Gain:** [**Misty Step**](https://bg3.wiki/wiki/Misty_Step) ritual spell (once per short rest); vulnerability to Psychic damage
+  **Gain:** [**Misty Step**](https://bg3.wiki/wiki/Misty_Step) ritual spell (once per short rest); vulnerability to Psychic damage
 
 **Bounty Hunter**
 
 * _You have a knack for finding people who would rather not be found, tracking wanted criminals and debtors in exchange for coin. Your renown has led to infamy among many criminal circles._\
-  **Gain:** Intimidation proficiency; [**Hunter’s Mark**](https://bg3.wiki/wiki/Hunter%27s_Mark) ritual spell (once per long rest)
+  **Gain:** Intimidation proficiency; [**Hunter’s Mark**](https://bg3.wiki/wiki/Hunter%27s_Mark) ritual spell (once per long rest)
 
 **Cartographer**
 
 * _You were trained and employed in the exacting art of cartography. With a keen eye and a sense for scale, your reputation is built upon the products of your labour._\
-  **Gain:** Wisdom **+1**; Dexterity **-1**
+  **Gain:** Wisdom **+1**; Dexterity **-1**
 
 **City Watch**
 
 * _You've served your community and acted as the first line of defense against criminality. Your corrective gaze is directed inward, toward stopping the cruelty your own neighbours inflict upon each other._\
-  **Gain:** Athletics proficiency; Insight proficiency
+  **Gain:** Athletics proficiency; Insight proficiency
 
 **Courier**
 
 * _Working for your local postal service has made you as reliable and diligent as the institution itself. Many of your skills were borne by traversing long, sometimes dangerous environments._\
-  **Gain:** Dexterity **+1**; Strength **-1**
+  **Gain:** Dexterity **+1**; Strength **-1**
 
 **Detective**
 
 * _You made your living as a private investigator, taking on missing person cases or recovering lost valuables. For your efforts, you've received recognition as someone quite skilled at reading people._\
-  **Gain:** Investigation proficiency; Insight proficiency
+  **Gain:** Investigation proficiency; Insight proficiency
 
 **Devil’s Bargain**
 
 * _You made a deal with a fiend from one of the Nine Hells. You've been granted superior ability in all skills, but a piece of your soul has been lost forever._\
-  **Gain:** Proficiency in all skills; all Abilities **-1**
+  **Gain:** Proficiency in all skills; all Abilities **-1**
 
 **Gambler**
 
 * _Your bread and butter are odds and probabilities. You look to take chances at every opportunity and twist them in your favour._\
-  **Gain:** [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)
+  **Gain:** [**Halfling Luck**](https://bg3.wiki/wiki/Halfling_Luck)
 
 **Gladiator**
 
 * _You had to kill to survive as a combatant in the Black Pits. Your time in the arena left you with many scars, some of which still linger._\
-  **Gain:** Constitution **+1**; Wisdom **-1**\
-  :arrow_right_hook: **No ASI Patch:** [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)
+  **Gain:** Constitution **+1**; Wisdom **-1**\
+  :arrow_right_hook: **No ASI Patch:** [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)
 
 **God-Touched**
 
 * _You had some form of direct interaction with a powerful deity in your past. The experience has gifted your mind with incredible fortitude but enfeebled your physical form._\
-  **Gain:** Intelligence **+1**, Wisdom **+1**, Charisma **+1**; vulnerability to all Physical and Force damage
+  **Gain:** Intelligence **+1**, Wisdom **+1**, Charisma **+1**; vulnerability to all Physical and Force damage
 
 **Highwayman**
 
 * _Carriage drivers still speak of your name in hushed tone. From robbing young maidens’ baubles to shedding the lifeblood of soldiers, your reputation is one carved in gleeful violence._\
-  **Gain:** [**Vicious Mockery**](https://bg3.wiki/wiki/Vicious_Mockery) cantrip
+  **Gain:** [**Vicious Mockery**](https://bg3.wiki/wiki/Vicious_Mockery) cantrip
 
 **Mercenary**
 
 * _You were part of a small band of mercenaries, killing in the name of whoever had the most coin. Whether unscrupulous or just practical, you benefit from your ability to quickly make and break allegiances._\
-  **Gain:** Athletics proficiency; Persuasion proficiency
+  **Gain:** Athletics proficiency; Persuasion proficiency
 
 **Merchant**
 
 * _You made your coin by selling goods to the fair folk who frequented your stall. While the experience has awarded you with a relatively comfortable lifestyle, the content life of a merchant has left you slightly squeamish around violence._\
-  **Gain:** Charisma **+1**; Constitution **-1**
+  **Gain:** Charisma **+1**; Constitution **-1**
 
 **Ninja**
 
 * _You were trained by an underground circle of thieves as a skilled practitioner of distraction techniques. You are seldom seen and rarely heard, but you make your presence known exactly when you want it to be._\
-  **Gain:** Stealth proficiency; [**Fog Cloud**](https://bg3.wiki/wiki/Fog_Cloud) ritual spell (once per long rest)
+  **Gain:** Stealth proficiency; [**Fog Cloud**](https://bg3.wiki/wiki/Fog_Cloud) ritual spell (once per long rest)
 
 **Pirate**
 
 * _You've sailed along the Sword Coast, looting small villages and relieving them of their valuables. The reputation of piracy precedes you as one of absolute ruthlessness to both civilian and criminal alike._\
-  **Gain:** Acrobatics proficiency; Intimidation proficiency
+  **Gain:** Acrobatics proficiency; Intimidation proficiency
 
 **Pugilist**
 
 * _Fighting is not just your life but your career, and always done professionally and legally. While your physical form may be hard to rival, a few too many blows to the head has left your mind a little scrambled._\
-  **Gain:** Strength **+1**; Intelligence **-1**
+  **Gain:** Strength **+1**; Intelligence **-1**
 
 **Rancher**
 
 * _You worked day in and day out on a ranch tending to livestock. It may not seem like it to city folk, but yours is a rough-and-tumble lifestyle._\
-  **Gain:** Animal Handling proficiency; Nature proficiency
+  **Gain:** Animal Handling proficiency; Nature proficiency
 
 **Sailor**
 
 * _You put your time in at sea working for the captain of a shipping vessel. You may be rough around the edges, but the responsibilities of life on a ship has made you generally reliable._\
-  **Gain:** Acrobatics proficiency; Perception proficiency
+  **Gain:** Acrobatics proficiency; Perception proficiency
 
 **School Teacher**
 
 * _You have shaped the minds of the next generation, earning the respect of local children and their families. As a trusted figure, you dispense advice and a comforting word as much as you do education._\
-  **Gain:** [**Guidance**](https://bg3.wiki/wiki/Guidance) cantrip
+  **Gain:** [**Guidance**](https://bg3.wiki/wiki/Guidance) cantrip
 
 **Secret Identity**
 
 * _You have kept your real identity secret for as long as you can remember: a non-humanoid race blending into normal society. You don’t know any other way of life, but still you remain ever vigilant of hiding your true self from the world._\
-  **Gain:** [**Disguise Self**](https://bg3.wiki/wiki/Disguise_Self) ritual spell (self only)
+  **Gain:** [**Disguise Self**](https://bg3.wiki/wiki/Disguise_Self) ritual spell (self only)
 
 **Spy**
 
 * _A mastery of projection and deception sets you apart from ordinary criminals. By gaining trust, you easily work your way into inner circles to the benefit of someone else._\
-  **Gain:** Deception proficiency; Performance proficiency
+  **Gain:** Deception proficiency; Performance proficiency
 
 ---
 
@@ -268,22 +268,22 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 >
 > [**Dragonborn and Breath Weapon Enhanced - inspired by Fizban's Treasury of Dragons**](https://www.nexusmods.com/baldursgate3/mods/12169)
 
-These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonborn fantasy by infusing your breath weapon with the might of dragons without becoming overpowered and add some quality of life changes as Dragonborn racials. Most changes are inspired by Fizban's Treasury of Dragons DnD book but there are also additional adjustments by me (a bit inspired by Divinity Original Sin 2) to further bring fun to the race and make it a worthwhile pick versus other races' racial features in Baldur's Gate 3's game balance.
+These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn fantasy by infusing your breath weapon with the might of dragons without becoming overpowered and add some quality of life changes as Dragonborn racials. Most changes are inspired by Fizban's Treasury of Dragons DnD book but there are also additional adjustments by me (a bit inspired by Divinity Original Sin 2) to further bring fun to the race and make it a worthwhile pick versus other races' racial features in Baldur's Gate 3's game balance.
 
 **List of Features**
 
-* All Dragonborn now have **Superior Darkvision.**
-* All Dragonborn now are **proficient at Intimidation**.
+* All Dragonborn now have **Superior Darkvision.**
+* All Dragonborn now are **proficient at Intimidation**.
 * **Base damage of Breath Weapon now is 2d6+Proficiency Bonus.**
-* **At level 5, the damage of Dragonborn Breath Weapon it increases to 3d6, at level 8 it increases to 4d6, at level 11 it increases to 5d6, at level 14 it increases to 6d6 and at level 17 it increase to 7d6.**
+* **At level 5, the damage of Dragonborn Breath Weapon increases to 3d6, at level 8 it increases to 4d6, at level 11 it increases to 5d6, at level 14 it increases to 6d6 and at level 17 it increases to 7d6.**
 * Save of the base Breath Weapons are all CON now.
 * **Dragonborn Breath Weapon now consumes a Breath Weapon Charge**. This new action resource (with its own custom icon) is restored on Long Rest. You get 2 Breath Weapon Charges at level 1.
-* At level 5 you gain another Breath Weapon Charge for a total of 3 per Long Rest. At level 9 you gain anoher charge, for a total of 4 per Long Rest. At level 13 you gain another charge, for a total 5 per Long Rest. At level 17 you gain another charge, for a total of 6 per Long Rest.
-* Now every **Elemental Dragonborn Breath Weapon's range can be a Long Line or a Short Wide Cone**.
-* Now every **Elemental Dragonborn Breath Weapon creates an ELEMENTAL SURFACE along its path and applies a status depending on the the type of Dragonborn** (ex. Red Dragonborn \> Fire Breath \> creates fire surface and applies Burning if targets fail a CON save). Only exception is Lightning, that doesn't create a Surface and only inflicts status).
-* At level 5, **all Dragonborn gain a new ability: Draconic Flight**. This ability temporarily grants you the ability to fly.
-* At level 5, **Chromatic Dragonborn (Black, Blue, Green, Red, White) gain a new ability: Chromatic Warding**. This ability gives you temporary immunity to the element of your draconic ancestry. This ability cost an action and can only be used once per long rest.
-* At level 5, **Metallic Dragonborn (Brass, Bronze, Copper, Gold, Silver) gain two new abilities: Enervating Breath and Repulsion Breath**. Enervating Breath allows you to incapcitate enemies in a short cone and does Force damage. Repulsion Breath allows you to push your enemies away while knocking them prone and does Thunder damage. Both abilities cost an action and can only be used once per long rest. You can only use one of the two per long rest.
+* At level 5 you gain another Breath Weapon Charge for a total of 3 per Long Rest. At level 9 you gain another charge, for a total of 4 per Long Rest. At level 13 you gain another charge, for a total 5 per Long Rest. At level 17 you gain another charge, for a total of 6 per Long Rest.
+* Now every **Elemental Dragonborn Breath Weapon's range can be a Long Line or a Short Wide Cone**.
+* Now every **Elemental Dragonborn Breath Weapon creates an ELEMENTAL SURFACE along its path and applies a status depending on the type of Dragonborn** (ex. Red Dragonborn \> Fire Breath \> creates fire surface and applies Burning if targets fail a CON save). Only exception is Lightning, that doesn't create a Surface and only inflicts status.
+* At level 5, **all Dragonborn gain a new ability: Draconic Flight**. This ability temporarily grants you the ability to fly.
+* At level 5, **Chromatic Dragonborn (Black, Blue, Green, Red, White) gain a new ability: Chromatic Warding**. This ability gives you temporary immunity to the element of your draconic ancestry. This ability cost an action and can only be used once per long rest.
+* At level 5, **Metallic Dragonborn (Brass, Bronze, Copper, Gold, Silver) gain two new abilities: Enervating Breath and Repulsion Breath**. Enervating Breath allows you to incapacitate enemies in a short cone and does Force damage. Repulsion Breath allows you to push your enemies away while knocking them prone and does Thunder damage. Both abilities cost an action and can only be used once per long rest. You can only use one of the two per long rest.
 * **All the new abilities and the new action resource (breath weapon charges) have custom-made icons!**
 * **Extra Attack Compatibility: You can use your Dragonborn Breath Weapon in the place of an Attack when using the Extra Attack feature**.
 
@@ -305,7 +305,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 >
 > [**Goon's Short Legs Overhaul - Full Movement for Short Races**](https://www.nexusmods.com/baldursgate3/mods/17616)
 
-* Now move 9m / 30f instead of 7.5 m / 25 ft.
+* Now move 9m / 30f instead of 7.5 m / 25 ft.
 
 ---
 
@@ -419,7 +419,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 **Bow Expert**
 </td>
 <td>DEX</td>
-<td>Gain Prof with all bow types. Melee attack rolls with bow don’t have Dis. Piercing and Hamstring Shot re harder to resist, and inflict the conditions for twice as long.</td>
+<td>Gain Prof with all bow types. Melee attack rolls with bow don’t have Dis. Piercing and Hamstring Shot are harder to resist, and inflict the conditions for twice as long.</td>
 </tr>
 <tr>
 <td>
@@ -427,7 +427,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dr﻿agonb
 **Duelist**
 </td>
 <td>DEX</td>
-<td>When attacking while wielding a Finese Weapon you’re proficient with, use Reaction to add PB to AC. When holding Finesse Weapon you’re prof with in one hand, and your off-hand is empty, your melee weapon attacks gain an Attack Roll bonus equal to PB. Crit -1.</td>
+<td>When attacking while wielding a Finesse Weapon you’re proficient with, use Reaction to add PB to AC. When holding Finesse Weapon you’re prof with in one hand, and your off-hand is empty, your melee weapon attacks gain an Attack Roll bonus equal to PB. Crit -1.</td>
 </tr>
 <tr>
 <td>
@@ -624,7 +624,7 @@ If you start your turn with \<60% HP, gain HP = PB + CON Mod. SR = Full HP
 
 \-
 </td>
-<td>When attacking with glaivem halbert, pike, quarterstaff, spear, javelin, or trident, you can use BA to attack with the butt of your weapon. You can also make OA when a target comes within range. When wielding said weapons in both hands that has the Versatilve property but not the Reach property, gains Reach property.</td>
+<td>When attacking with glaive, halberd, pike, quarterstaff, spear, javelin, or trident, you can use BA to attack with the butt of your weapon. You can also make OA when a target comes within range. When wielding said weapons in both hands that has the Versatile property but not the Reach property, gains Reach property.</td>
 </tr>
 <tr>
 <td>
@@ -640,7 +640,7 @@ If you start your turn with \<60% HP, gain HP = PB + CON Mod. SR = Full HP
 **Ritual Caster**
 </td>
 <td>INT, WIS, CHA</td>
-<td>Learn 3 ritual spells and 2 utlity cantrips of your choice. Once per SR, you can cast a ritual spell in combat without expending a spell slot. When you take a SR, you have 20% chance to regain a level 1 spell slot. At levels 5 and 12, you gain separate 20% chance to regain a level 2 and level 3 spell slot respectively. You only pay half the cost to learn spells from scrolls.</td>
+<td>Learn 3 ritual spells and 2 utility cantrips of your choice. Once per SR, you can cast a ritual spell in combat without expending a spell slot. When you take a SR, you have 20% chance to regain a level 1 spell slot. At levels 5 and 12, you gain separate 20% chance to regain a level 2 and level 3 spell slot respectively. You only pay half the cost to learn spells from scrolls.</td>
 </tr>
 <tr>
 <td>
@@ -681,7 +681,7 @@ Choose one:
 
 \-
 </td>
-<td>Ranged weapon attacks don't receive penalties from High Ground Rules. Ranged weapon attacks with weapons you are prof with can deal additional damage = 2x PB-1, at the cost of an Attck Roll penalty = PB (toggleable).</td>
+<td>Ranged weapon attacks don't receive penalties from High Ground Rules. Ranged weapon attacks with weapons you are prof with can deal additional damage = 2x PB-1, at the cost of an Attack Roll penalty = PB (toggleable).</td>
 </tr>
 <tr>
 <td>
@@ -711,7 +711,7 @@ Choose one:
 
 \-
 </td>
-<td>You learn a cantrip. Your ranged spell attacks do not receive penalties from High Ground Rules, and the number yo need to roll a crit with them is reduced by 1. When you deal damage with a cantrip or spell using an Attack Roll, you roll your damage dice twice and use the highest result. Cantrips and spells that have multiple attacks don't benefit from this for subsequent attacks after the first.</td>
+<td>You learn a cantrip. Your ranged spell attacks do not receive penalties from High Ground Rules, and the number you need to roll a crit with them is reduced by 1. When you deal damage with a cantrip or spell using an Attack Roll, you roll your damage dice twice and use the highest result. Cantrips and spells that have multiple attacks don't benefit from this for subsequent attacks after the first.</td>
 </tr>
 <tr>
 <td>
@@ -741,7 +741,7 @@ Choose one:
 
 \-
 </td>
-<td>Adv on Save to mantain Concentration. You can also use a Reaction to cast a spell when a hostile creature's movement provokes an OA from you.</td>
+<td>Adv on Save to maintain Concentration. You can also use a Reaction to cast a spell when a hostile creature's movement provokes an OA from you.</td>
 </tr>
 <tr>
 <td>
@@ -789,7 +789,7 @@ Choose one:
 
 \-
 </td>
-<td>When for fortune, fame, or femurs, you've thrown in your lot with the multiverse's most awkward necromancer, Valkrana. As one of her lieutenants, a random skeleton will join your side at the beginning of combat.</td>
+<td>Whether for fortune, fame, or femurs, you've thrown in your lot with the multiverse's most awkward necromancer, Valkrana. As one of her lieutenants, a random skeleton will join your side at the beginning of combat.</td>
 </tr>
 <tr>
 <td>
@@ -844,7 +844,7 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 **Arcanist**
 </td>
 <td>INT</td>
-<td>Gain Expertise in Arcana. Learn 1st level spell from any spell list, which you can cast once per SR. Your spellcasting ability for this spell in Intelligence.</td>
+<td>Gain Expertise in Arcana. Learn 1st level spell from any spell list, which you can cast once per SR. Your spellcasting ability for this spell is Intelligence.</td>
 </tr>
 <tr>
 <td>
@@ -866,7 +866,7 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 
 \-
 </td>
-<td>You have Adv on attack rolls against a creature you are grappling. In addition, you can use your action to try to pin a creature grapple by you. To do so, make another grapple check. If you succeed, you and the creature are both restrained until the grapple ends.</td>
+<td>You have Adv on attack rolls against a creature you are grappling. In addition, you can use your action to try to pin a creature grappled by you. To do so, make another grapple check. If you succeed, you and the creature are both restrained until the grapple ends.</td>
 </tr>
 <tr>
 <td>

@@ -5,7 +5,7 @@ title: "\U0001F5C2 Included Mods"
 
 > [!caution]
 >
-> Ported from the collection page, needs updating, cleaning up and refactoring.
+> Ported from the old collection page, needs updating, cleaning up and refactoring.
 
 > [!tip]
 >
@@ -30,8 +30,8 @@ title: "\U0001F5C2 Included Mods"
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -84,7 +84,8 @@ title: "\U0001F5C2 Included Mods"
 
 #### Party Size and Management
 
-* [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183) Lets you pick which party members participate in combat, recommend only if you're taking more than 4 companions with you via [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172). Each character will be given a toggleable passive and a spell, I recommend just using the toggle, it's a bit easier.
+* [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183) \
+  Lets you pick which party members participate in combat, recommend only if you're taking more than 4 companions with you via [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172). Each character will be given a toggleable passive and a spell, I recommend just using the toggle, it's a bit easier.
 
 ---
 
@@ -276,8 +277,8 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
   Enables logging and dev outputs.
 * [Inheritance Populator - Modders Resource](https://www.nexusmods.com/baldursgate3/mods/15147) \
   Logs stat entry inheritance trees to a file, not included in the load order by default.
-* [Mod Change Tracker - Modders Resource](https://www.nexusmods.com/baldursgate3/mods/15172)
-* Logs stat entry edits to a file, not included in the load order by default.
+* [Mod Change Tracker - Modders Resource](https://www.nexusmods.com/baldursgate3/mods/15172) \
+  Logs stat entry edits to a file, not included in the load order by default.
 
 ---
 
@@ -399,7 +400,7 @@ Image
 * [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) \
   By default the party limit is still 4, edit the limit through the [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) in-game.\
   **Note:** Increasing the party limit beyond 4 has its own set of bugs, educate yourself on the subject by reading the mod's page.
-* [Lodestones](https://www.nexusmods.com/baldursgate3/mods/7417?_gl=1*nuwheh*_ga*MTUzMDczNjAzMi4xNzA0NzM1OTI2*_ga_N0TELNQ37M*MTcwOTYxNzk2MC40NjcuMS4xNzA5NjMwMTQ2LjAuMC4w) \
+* [Lodestones](https://www.nexusmods.com/baldursgate3/mods/7417) \
   Summon and dismiss any companion from anywhere, instantly. All mod functionality is bundled into a pouch of lodestones that is added to every avatar's inventory when loading a campaign.
 * [Wifi potions](https://www.nexusmods.com/baldursgate3/mods/5080) \
   Magical healing potions that look for any available healing potion of the same type in the party's inventory for convenience. No digging through the inventory mid combat, or needing to add potions to the hotbar constantly.
@@ -702,7 +703,7 @@ Image
 
 ### New Custom Classes
 
-* [Artificer class and all subclasses](https://www.nexusmods.com/baldursgate3/mods/1779?_gl=1*1iph2ov*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTY5NzE3MzUzMC4xNzMuMS4xNjk3MTc1NDA2LjAuMC4w) + [Artificer Supports More Spells From More Mods](https://www.nexusmods.com/baldursgate3/mods/16652)
+* [Artificer class and all subclasses](https://www.nexusmods.com/baldursgate3/mods/1779) + [Artificer Supports More Spells From More Mods](https://www.nexusmods.com/baldursgate3/mods/16652)
 * [Commoner Class](https://www.nexusmods.com/baldursgate3/mods/12581)
 * [Mesmerist - Pathfinder 1e Class Conversion](https://www.nexusmods.com/baldursgate3/mods/11854)
 * [The Alchemist](https://www.nexusmods.com/baldursgate3/mods/14175)
@@ -729,7 +730,7 @@ Image
 * [Goon's Bard Overhaul](https://www.nexusmods.com/baldursgate3/mods/17658)
 * [Automatic Magical Secrets Extender](https://www.nexusmods.com/baldursgate3/mods/20247) \
   **Subclasses:**
-* [College of Spirits Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/4309?_gl=1*lho5vj*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTcwMDYwMTk3Mi40NDYuMS4xNzAwNjI0NjMxLjAuMC4w)
+* [College of Spirits Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/4309)
 * [College of Cantors - Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/11330)
 * [College of Command - A Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/13830)
 * [College of Tragedy Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/15166)
@@ -883,7 +884,7 @@ Image
 ### Common Actions
 
 * [Custom Common Action Patch](https://www.nexusmods.com/baldursgate3/mods/5403) Makes all of the below not conflict.
-* [Get Ready](https://www.nexusmods.com/baldursgate3/mods/3063?_gl=1*12nfa6p*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTY5ODY0MTI4NC4zMjAuMS4xNjk4NjQzNzcyLjAuMC4w) Trade an action for reaction.
+* [Get Ready](https://www.nexusmods.com/baldursgate3/mods/3063) Trade an action for reaction.
 * [Brunotavm - Hurry Up - Bonus action QOL](https://www.nexusmods.com/baldursgate3/mods/3216) Trade an action for bonus action.
 * [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345) Attack with fists while a weapon is equipped.
 * [Dr. Kekyll's Grappling Framework](https://www.nexusmods.com/baldursgate3/mods/3382) Adds the grapple ability, which a handful of mods depend on.
@@ -1060,10 +1061,10 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Lara Croft Hairstyle ( Ponytail )](https://www.nexusmods.com/baldursgate3/mods/2630) 2 hairstyles.
 * [Long Straight Hair](https://www.nexusmods.com/baldursgate3/mods/427) Single hairstyle.
 * [Half loose hairstyle](https://www.nexusmods.com/baldursgate3/mods/3855) Single hairstyle.
-* [Heir of thunder - Thrud's Hairstyle](https://www.nexusmods.com/baldursgate3/mods/4011?_gl=1*14pxi49*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTY5OTc5NTk1OC40MDIuMS4xNjk5ODAwMDI3LjAuMC4w) Single hairstyle.
+* [Heir of thunder - Thrud's Hairstyle](https://www.nexusmods.com/baldursgate3/mods/4011) Single hairstyle.
 * [Horned Hairstyles](https://www.nexusmods.com/baldursgate3/mods/3586) _"ALL IN ONE"_ 7 hairstyles.
 * [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163) 5 hairstyles.
-* [Bardic hairstyles](https://www.nexusmods.com/baldursgate3/mods/4206?_gl=1*1yqn80a*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTcwMDEyNDM3My40MjEuMS4xNzAwMTYyOTIwLjAuMC4w)
+* [Bardic hairstyles](https://www.nexusmods.com/baldursgate3/mods/4206)
 * [Mashed Up Hairs](https://www.nexusmods.com/baldursgate3/mods/3964) 5 hairstyles.
 * [more dreadlocs and curly hairstyles](https://www.nexusmods.com/baldursgate3/mods/4618)
 
@@ -1083,7 +1084,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Silver's Hair Pack](https://www.nexusmods.com/baldursgate3/mods/5743)
 * [Silver's Hair Pack 2](https://www.nexusmods.com/baldursgate3/mods/7160)
 * [Ghouls Simple Braid and Ponytail Hairstyle](https://www.nexusmods.com/baldursgate3/mods/6679)
-* [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194?_gl=1*1bzwmmi*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTcwNDcyMDI4Ny40NS4xLjE3MDQ3MjgyNDQuMC4wLjA.) _Labo's Custom Hairdo's_.
+* [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194) _Labo's Custom Hairdo's_.
 * [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549)
 * [Hairstyles of Faerun](https://www.nexusmods.com/baldursgate3/mods/6068)
 * [more dreadlocs and curly hairstyles Vol.02](https://www.nexusmods.com/baldursgate3/mods/6333)
@@ -1101,7 +1102,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 #### Hair Extensions and Accessories
 
 * [Kay's Hair Extensions](https://www.nexusmods.com/baldursgate3/mods/5006) Adds buns and stuff as separate pieces to mix and match with hairstyles, using an unused CC slot.
-* [P4 Bangs Bangs Everywhere](https://www.nexusmods.com/baldursgate3/mods/4681?_gl=1*aqzf7m*_ga*MTUzMDczNjAzMi4xNzA0NzM1OTI2*_ga_N0TELNQ37M*MTcwNTg5MjUwNy4xMDguMS4xNzA1ODkzMTIxLjAuMC4w)
+* [P4 Bangs Bangs Everywhere](https://www.nexusmods.com/baldursgate3/mods/4681)
 
 ### Head Presets
 
@@ -1191,7 +1192,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Saer's Horns - New Horn Options For Everyone](https://www.nexusmods.com/baldursgate3/mods/1833)
 * [Mizora's Horns](https://www.nexusmods.com/baldursgate3/mods/3589)
 * [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) _AIO_.
-* [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194?_gl=1*1bzwmmi*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTcwNDcyMDI4Ny40NS4xLjE3MDQ3MjgyNDQuMC4wLjA.) _"Labo's (Tiny) Collection of Horns"_.
+* [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194) _"Labo's (Tiny) Collection of Horns"_.
 * [Half-Tiefs (Tiefling Horns and Tail for All)](https://www.nexusmods.com/baldursgate3/mods/2538)
 * [Kylin's Horns](https://www.nexusmods.com/baldursgate3/mods/8681)
 * [Glizty Horns](https://www.nexusmods.com/baldursgate3/mods/8642)
@@ -1208,7 +1209,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 #### Piercings
 
-* [Percing Edits ](https://www.nexusmods.com/baldursgate3/mods/2001)_with Standalone - Piercing Edits, Standalone - Piercing Edits - Trips and Standalone - Piercings for Dragonborn WIP._
+* [Piercing Edits](https://www.nexusmods.com/baldursgate3/mods/2001) _with Standalone - Piercing Edits, Standalone - Piercing Edits - Trips and Standalone - Piercings for Dragonborn WIP._
 * [Trips' Accessory Collection](https://www.nexusmods.com/baldursgate3/mods/2067)
 * [Simple Piercing Sets](https://www.nexusmods.com/baldursgate3/mods/4633)
 * [Ghouls Custom Piercings](https://www.nexusmods.com/baldursgate3/mods/5317)
@@ -1349,7 +1350,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Barcus Wroot - Dynamic Appearances](https://www.nexusmods.com/baldursgate3/mods/21518)
 * [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) _NPC_Visual_Overhaul_, _NPC_Visual_Overhaul_Update_ & _NPC (all NPCs are separated)_.\
   ![](https://i.postimg.cc/QMmBSnBD/Screenshot-2025-08-31-011645.png)
-* [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) _All in One Version (seperate paks)_.\
+* [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) _All in One Version (separate paks)_.\
   ![](https://i.postimg.cc/RZWXYW28/image-2026-02-11-015913797.png)
 
 ---
@@ -1548,7 +1549,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Action Resource Passives](https://www.nexusmods.com/baldursgate3/mods/8913)
 * [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
 * [AahzLib](https://www.nexusmods.com/baldursgate3/mods/9832)
-* [Focus Core](https://www.nexusmods.com/baldursgate3/mods/7417?_gl=1*nuwheh*_ga*MTUzMDczNjAzMi4xNzA0NzM1OTI2*_ga_N0TELNQ37M*MTcwOTYxNzk2MC40NjcuMS4xNzA5NjMwMTQ2LjAuMC4w)
+* [Focus Core](https://www.nexusmods.com/baldursgate3/mods/7417)
 * [Object Character Support](https://www.nexusmods.com/baldursgate3/mods/3940)
 * [Cat's Library](https://www.nexusmods.com/baldursgate3/mods/17245)
 * [AnimationUnlocker](https://www.nexusmods.com/baldursgate3/mods/16058)

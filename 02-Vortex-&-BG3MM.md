@@ -22,8 +22,8 @@ title: '🟠 Install: Vortex & BG3MM'
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -115,13 +115,13 @@ title: '🟠 Install: Vortex & BG3MM'
 
    > [!warning]
    >
-   > As of some version of [Vortex](https://www.nexusmods.com/about/vortex) past 2.0, this feature is seemingly broken for some people. It's just for quality of life, so if the setting won't save after restarting your PC later it just it was it is.
+   > As of some version of [Vortex](https://www.nexusmods.com/about/vortex) past 2.0, this feature is seemingly broken for some people. It's just for quality of life, so if the setting won't save after restarting your PC later it is what it is.
 
    ![](https://i.postimg.cc/G28n2JLF/image.png){width="440" height="79"}
 8. In [Vortex](https://www.nexusmods.com/about/vortex) under **_Settings_** -\> **_Interface_** -\> **_Automation_** -\> disable **_Run Vortex when my computer starts_** and **_Deploy Mods when Enabled_**.\
    \
    ![](https://i.postimg.cc/wTbYYGcW/image.png){width="313" height="138"}
-9. **Restart your PC for changes to take affect.**\
+9. **Restart your PC for changes to take effect.**\
    \
    ![](https://i.postimg.cc/3JWJGptc/image.png){width="145" height="31"}
 
@@ -144,7 +144,7 @@ title: '🟠 Install: Vortex & BG3MM'
    > Hot fixes Larian pushes typically don't break anything, if native mods or Script Extender get broken they're pretty quick to be updated. All in all, just don't assume the worst and jump the gun into downgrading when it's very likely to just be a complete waste of time.
 
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png){width="333" height="133"}
-2. Read over [:bookmark_tabs: Optional Mods](06-Included-Mods#bookmark_tabs-optional-mods) for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
+2. Read over [:bookmark_tabs: Optional Mods](99-Included-Mods#bookmark_tabs-optional-mods) for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
    This step ensures you won't have question such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"
 
    > [!tip]
@@ -162,7 +162,7 @@ title: '🟠 Install: Vortex & BG3MM'
    >
    > **_Purging_** removes mods from the game files, it doesn't delete them permanently or harm your install. It increases the efficiency of [Vortex](https://www.nexusmods.com/about/vortex), and reduces the potential for issues to occur.
 
-   ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
+   ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
 4. It's at this point you may also wish to install [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and/or [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) alongside [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv).
 
    > [!note]
@@ -182,7 +182,7 @@ title: '🟠 Install: Vortex & BG3MM'
    ![](https://i.postimg.cc/rmF30Gqn/Screenshot-2024-02-29-115337.png){width="843" height="378"}
 6. Make sure to **_Deploy_** mods before moving on from [Vortex](https://www.nexusmods.com/about/vortex).\
    \
-   ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
+   ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
 7. Once all of the above looks good, you are ready to begin managing the load order with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager/releases) ([BG3MM](https://github.com/LaughingLeader/BG3ModManager)).
 
    > [!warning]
@@ -298,7 +298,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you really enjoy and want to support the continued DIQ growth I have a [Ko-fi](https://ko-fi.com/baldursgoonsack) you can donate to!
 
 - Don't sleep on further information provided on this wiki, such as [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]] and [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]] if something goes wrong or you end up with questions.
-- Don't update mid-playthrough without reading [[:inbox_tray: Updating|04-Updating]] and [[:book: Changelogs|04-Changelogs]]!
+- Don't update mid-playthrough without reading [[:inbox_tray: Updating|04-Updating]] and [[:book: Changelogs|98-Changelogs]]!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
@@ -314,7 +314,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 > [!caution]
 >
-> This was previously step #3, but it's not really relevant as with Reivison 151+ and [Vortex](https://www.nexusmods.com/about/vortex) 2.8+ the configs are natively included in Vortex. There's some things to document around that, but until then just take note of the following list to know if they're not working.
+> This was previously step #3, but it's not really relevant as with Revision 151+ and [Vortex](https://www.nexusmods.com/about/vortex) 2.8+ the configs are natively included in Vortex. There's some things to document around that, but until then just take note of the following list to know if they're not working.
 
 > [!warning]
 >

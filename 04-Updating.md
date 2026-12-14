@@ -1,7 +1,7 @@
 ---
 title: 📥 Updating
 ---
-![Wiki_Banner_2.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
+![Wiki_Banner_2.png](uploads/Banners/Wiki_Banner_2.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
 
@@ -22,8 +22,8 @@ title: 📥 Updating
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -61,9 +61,9 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 > [!important]
 >
-> Read the [[:book: Changelogs|04-Changelogs]], not just the most recent, but all [[:book: Changelogs|04-Changelogs]] from the revision you are currently on, up to the most recent.
+> Read the [[:book: Changelogs|98-Changelogs]], not just the most recent, but all [[:book: Changelogs|98-Changelogs]] from the revision you are currently on, up to the most recent.
 >
-> For mid-playthrough updating you must follow any specific instructions found on the [[:book: Changelogs|04-Changelogs]]. This may consist of things such as: Respeccing character classes, unequipping items, etc.
+> For mid-playthrough updating you must follow any specific instructions found on the [[:book: Changelogs|98-Changelogs]]. This may consist of things such as: Respeccing character classes, unequipping items, etc.
 
 > [!note]
 >
@@ -102,8 +102,8 @@ Prior to updating It is recommended that you do the following to maintain the he
 
    > [!tip]
    >
-   > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through[ Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
-5. Go through the process of downloading updates, much the same as you did previously in [:inbox_tray: Step #2 - Vortex: Download & Installation](#inbox_tray-step-2---vortex-download--installation).
+   > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through [Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
+5. Go through the process of downloading updates, much the same as you did previously in [:inbox_tray: Step #2 - Vortex: Download & Installation](02-Vortex-&-BG3MM#inbox_tray-step-2---vortex-download--installation).
 
    > [!note]
    >
@@ -117,7 +117,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
    > [!note]
    >
-   > You'll have mods grouped by **_Collection_** per the 5th step in [:inbox_tray: Step #2 - Vortex: Download & Installation](#inbox_tray-step-2---vortex-download--installation).
+   > You'll have mods grouped by **_Collection_** per the 5th step in [:inbox_tray: Step #2 - Vortex: Download & Installation](02-Vortex-&-BG3MM#inbox_tray-step-2---vortex-download--installation).
 
    > [!warning]
    >
@@ -139,13 +139,13 @@ Prior to updating It is recommended that you do the following to maintain the he
    > ![](https://i.postimg.cc/R0XvqQkh/Screenshot-2024-02-02-032627.png){width="352" height="71"}
 9. Once you've cleaned out the leftover mod files **_Deploy_** in [Vortex](https://www.nexusmods.com/about/vortex).
 
-   ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
+   ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
 
 10. Download and export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
 > [!tip]
 >
-> If you need a refresher on the load order please view [📋 Step #3 - BG3MM: Load Order Management](#clipboard-step-3---bg3mm-load-order-management).
+> If you need a refresher on the load order please view [📋 Step #3 - BG3MM: Load Order Management](02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management).
 
 ---
 
@@ -153,13 +153,13 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ## :purple_circle: Updating: Wabbajack
 
-To update DIQ, follow [[:purple_circle: Wabbajack - Section 3: Downloading and installing Difficulty, Immersion, Quality via Wabbajack|03-Wabbajack#section-3-downloading-and-installing-difficulty-immersion-quality-via-wabbajack]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
+To update DIQ, follow [[:purple_circle: Wabbajack - Step #2 - Downloading Wabbajack Into its Own Directory and Installing DIQ|03-Wabbajack#step-2---downloading-wabbajack-into-its-own-directory-and-installing-diq]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
 
 > [!tip]
 >
 > If you've customised your install with additional mods and do not wish for them to be removed in the updating process, edit the mod names with `[NODELETE]` prefixed at the front.
 
-After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495). Alternatively, go to `%appdata%` and delete the `LevelCache` folder inside of the `Local/LarianStudios/Baldur's Gate 3` folder; though this won't clear out old shaders and other temp files.
+After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495). Alternatively, delete the `LevelCache` folder inside `%LocalAppData%\Larian Studios\Baldur's Gate 3`; though this won't clear out old shaders and other temp files.
 
 ---
 
@@ -218,7 +218,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 > 3. In the **_Properties_** window underneath **_Attributes_** tick the box for **_Read-only_**.
 > 4. Select **_Apply_** before exiting to save the changes.
 >
-> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer; but that's already the best practice provided in [:clipboard: BG3MM: Load Order Management - Step #6](#clipboard-bg3mm-load-order-management---step-6).
+> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer; but that's already the best practice provided in [[:white_check_mark: Staying Signed Out of In-Game Accounts|01-Prerequisites#staying-signed-out-of-in-game-accounts--not-using-the-in-game-mod-manager]].
 
 > [!caution]
 >

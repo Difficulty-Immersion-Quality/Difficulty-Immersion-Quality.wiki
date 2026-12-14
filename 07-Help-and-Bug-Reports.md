@@ -1,7 +1,7 @@
 ---
 title: ❗ Help and Bug Reports
 ---
-![Wiki_Banner_42.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_42.png){width="1000" height="65"}
+![Wiki_Banner_42.png](uploads/Banners/Wiki_Banner_42.png){width="1000" height="65"}
 
 # :bookmark_tabs: Wiki Pages
 
@@ -22,8 +22,8 @@ title: ❗ Help and Bug Reports
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -43,7 +43,7 @@ title: ❗ Help and Bug Reports
 
 > [!warning]
 >
-> Before seeking assistance in [comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments), [bug reports](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), ⁠:exclamation: [bg3-troubleshooting ](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840)or ⁠:beetle: [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657) threads please make sure you understand the following:
+> Before seeking assistance in [comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments), [bug reports](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), ⁠:exclamation: [bg3-troubleshooting](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840) or ⁠:beetle: [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657) threads please make sure you understand the following:
 >
 > - You have a system that meets every requirement in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]], and followed the wiki up to this point.
 > - Your issue isn't accounted for in [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]].

@@ -5,7 +5,7 @@ title: 📌 Important Info + Known Issues
 
 > [!note]
 >
-> Under constructions, not everything brought over from the collection page just yet.
+> Under construction, not everything brought over from the collection page just yet.
 
 # :bookmark_tabs: Wiki Pages
 
@@ -26,8 +26,8 @@ title: 📌 Important Info + Known Issues
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -122,8 +122,8 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 >
 > The following are primarily for [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863).
 
-* [Temporary hit points](https://bg3.wiki/wiki/Hit_points#Temporary_hit_points) are really good for avoiding injuries as taking damage to your actual [hit points](http://bg3.wiki/wiki/Hit_points) is what contributes to meeting thresholds.
-* The lower your [hit points](http://bg3.wiki/wiki/Hit_points) is the higher your chances of receiving bad injuries from taking damage, stay healed up!
+* [Temporary hit points](https://bg3.wiki/wiki/Hit_points#Temporary_hit_points) are really good for avoiding injuries as taking damage to your actual [hit points](https://bg3.wiki/wiki/Hit_points) is what contributes to meeting thresholds.
+* The lower your [hit points](https://bg3.wiki/wiki/Hit_points) is the higher your chances of receiving bad injuries from taking damage, stay healed up!
 * Have a character with a high [Medicine](https://bg3.wiki/wiki/Medicine) skill, give them the Triage Kit trinket from Arron that acts as a 1/day per character injury kit.
 * Getting a boatload of injuries is worse than burning through some supplies, don't push yourself too hard by taking on encounters without adequate means or you'll get punished; plan things out, don't zug zug!
 * Avoid going [down](https://bg3.wiki/wiki/Downed_\(Condition\)). It kind of goes without saying but it's not entirely benign like it is in vanilla, and will basically guarantees an injury.
@@ -135,15 +135,15 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 
    > [!warning]
    >
-   > There's some issues with increasing the party limit beyond 4 party members, please take not of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
+   > There's some issues with increasing the party limit beyond 4 party members, please take note of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
 2. [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is the primary mod controlling the increased difficulty in this collection, for some users my [configuration file](https://www.nexusmods.com/baldursgate3/mods/9784) for [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is too much.
    * I encourage everyone to customise this config to their liking, I highly recommend you use [Visual Studio Code](https://code.visualstudio.com) as it will let you know if you've made errors, or at least [Notepad ++](https://notepad-plus-plus.org) instead of [Notepad](https://apps.microsoft.com/detail/9msmlrh6lzf3?hl=en-US&gl=US).
    * [Configuration Explained](https://github.com/Zehtukae/combat-extender/blob/main/Source/ConfigurationExplained.json#L281) is an overview of how the config works.
    * If your [Script Extender](https://github.com/Norbyte/bg3se) console is filling up with red texts usually referring to boosts not being applied then you've made errors.
-   * You can make edits to your **_CombatExtender.json_** in `%AppData%\Local\Larian Studios\Baldur's Gate 3\Script Extender` while the game is running, and load a save to apply changes. Great for testing!
+   * You can make edits to your **_CombatExtender.json_** in `%LocalAppData%\Larian Studios\Baldur's Gate 3\Script Extender` while the game is running, and load a save to apply changes. Great for testing!
    * While you can just remove the mod you will be missing out on some interesting gameplay changes, such as enemies using many more spells and abilities, keeping combat fresh and interesting.
-   * [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) uses [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) stats as a base for its values, decreasing the in-game difficulty has little to no impact on the buffs provided to enemies through [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207)'s configuration file. [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) increases the base [hit points](http://bg3.wiki/wiki/Hit_points) of many NPCs by 30%, as well as giving them a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) and [Spell Save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC).
-   * Just bellow is the related lined for health, the `StaticBoost` `0.125` means all NPCs of that type have their health increased by a flat 12.5%, and the `HealthPerLevel` of `0.090` is giving another 9% per level of the creature.
+   * [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) uses [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) stats as a base for its values, decreasing the in-game difficulty has little to no impact on the buffs provided to enemies through [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207)'s configuration file. [Tactician difficulty](https://bg3.wiki/wiki/Difficulty#Tactician_mode) increases the base [hit points](https://bg3.wiki/wiki/Hit_points) of many NPCs by 30%, as well as giving them a +2 bonus to [Attack Rolls](https://bg3.wiki/wiki/Attacks#Attack_rolls) and [Spell Save DC](https://bg3.wiki/wiki/Dice_rolls#Spell_save_DC).
+   * Just below are the related lines for health, the `StaticBoost` `0.125` means all NPCs of that type have their health increased by a flat 12.5%, and the `HealthPerLevel` of `0.090` is giving another 9% per level of the creature.
    * **Note:** `Allies` does not apply to player characters.
 
      ```
@@ -192,7 +192,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 > [!tip]
 >
-> Wither's doesn't have a dialogue option for trading, you have to use the button shown below.
+> Withers doesn't have a dialogue option for trading, you have to use the button shown below.
 >
 > ![](https://i.postimg.cc/BvnHJ0BD/Screenshot-2024-05-19-062307.png)
 
@@ -323,7 +323,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
   > This might mean you actually just need to talk to companions and stuff, exhaust all other normal gameplay options before doing the following.
   1. Trade with Withers, inside his Important Objects container locate and purchase the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) if you do not have one.
   2. Use the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to travel to the next chronological section of the game.
-* There's some issues with increasing the party limit beyond 4 party members, please take not of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
+* There's some issues with increasing the party limit beyond 4 party members, please take note of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
 * Items looted from containers won't be auto-sorted into bags from [Simple Sorting Bags](https://www.nexusmods.com/baldursgate3/mods/7891). If items don't get auto-sorted into containers drag the bag to another character's inventory, then back again. It should suck the items up.
 * Loading a save which is mid-combat will result in [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) health boosts not being properly applied.
 * Scrolls with spell containers (multiple different version you can cast) need to be added to and cast from your hotbar to function.
@@ -339,7 +339,8 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
   \
   Note: They may not look as cooked as they do below depending on other factors, such as optional mods that alter their default appearance somewhat fixing things.\
   \
-  **WARNING:** Wyll is a special case when it comes to Origin character editing, if he undergoes a certain transformation in Act I it will likely remove customisations made to him. He will not be further editable without resetting his appearance to his human form, which can be done via [Script Extender](https://github.com/Norbyte/bg3se). Be aware, that this will break any race/body type changing you have done and remove his devil form permanently: `Osi.RemoveTransforms("S_Player_Wyll_c774d764-4a17-48dc-b470-32ace9ce447d"`![](https://i.postimg.cc/CKGsmgsf/origin-characters-at-home.png)
+  **WARNING:** Wyll is a special case when it comes to Origin character editing, if he undergoes a certain transformation in Act I it will likely remove customisations made to him. He will not be further editable without resetting his appearance to his human form, which can be done via [Script Extender](https://github.com/Norbyte/bg3se). Be aware, that this will break any race/body type changing you have done and remove his devil form permanently: `Osi.RemoveTransforms("S_Player_Wyll_c774d764-4a17-48dc-b470-32ace9ce447d")`\
+  ![](https://i.postimg.cc/CKGsmgsf/origin-characters-at-home.png)
 * Selecting **_Randomise Appearance_** in character creation will likely lead to some less than desirable outcomes. For example, slots such as the Dragonborn Jaw, or Horns can be used for layering hairstyles if you wish (layering hairstyles etc. may cause physics to negatively interact with each other). There's a great number of options, and you're best to build your character piece by piece. \
   Unless you're looking for some inspiration, like I have below.![](https://i.postimg.cc/WbpYzXPP/Screenshot-2024-05-19-075923.png)
 * :underage: **In Game Nudity Toggles Not Working Properly:**\

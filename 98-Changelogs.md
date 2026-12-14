@@ -29,8 +29,8 @@ title: "\U0001F4D6 Changelogs"
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 ---
 
@@ -2015,7 +2015,7 @@ g
 
 * If you've updated to Patch #8/Hotfix #34 you can probably just update the following mods in [Vortex](https://www.nexusmods.com/about/vortex/) (or MO2 is using the Wabbajack) and be fine.\
   ❓Hit **_Check for Updates_**, let it do its thing, click the orange cloud icons to update the mods (the specific ones below, not everything), ignore dependency warning (you won't break the list), deploy mods, W![](https://i.postimg.cc/9fmcXJ1C/image-33.png)
-* If you have any issues related to [Script Extender](https://github.com/Norbyte/bg3se) please view **_3: Troubleshooting Guides_**⚡️-\>⚡️\*\*_Script Extender Won't Update + Missing Console Window and/or Achievements_\*\*.
+* If you have any issues related to [Script Extender](https://github.com/Norbyte/bg3se) please view **_3: Troubleshooting Guides_**⚡️-\>⚡️**_Script Extender Won't Update + Missing Console Window and/or Achievements_**.
 * [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) is under moderation review and cannot be downloaded. The reason for that is due to code that's not present in the current collection version of the mod, so I have no qualms in saying you can download the correct version [here from mod.io](https://g-6715.modapi.io/v1/games/6715/mods/4979078/files/6515254/download) (direct download link for 2.0.2.6), and import that into [Vortex](https://www.nexusmods.com/about/vortex/) instead. This will not complete the collection install technically, but it does practically.\
   ❓You can either ignore the unfinished collection install, or set the Nexus file for [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) to "Ignore" in the collections tab of [Vortex](https://www.nexusmods.com/about/vortex/).
 * [Halsin Minthara Confrontation CFM Workaround](https://www.nexusmods.com/baldursgate3/mods/14090) breaks the game over screen, you can just remove it.
@@ -8205,13 +8205,13 @@ And while I've got the opportunity lemme just say that having character limits o
 [Vessnelle's Hair Collection](https://www.nexusmods.com/baldursgate3/mods/1420) \
 [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) \
 [Loiru - Custom Heads for Males](https://www.nexusmods.com/baldursgate3/mods/4161) \
-[Dissidia's Hair ](https://www.nexusmods.com/baldursgate3/mods/4021)\
+[Dissidia's Hair](https://www.nexusmods.com/baldursgate3/mods/4021)\
 [Distinctive Dyes](https://www.nexusmods.com/baldursgate3/mods/4003)\
 [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) \
 [Universal Armour Fixer](https://www.nexusmods.com/baldursgate3/mods/2092) \
 [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) \
 [Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/443) \
-[Yogurt Heads ](https://www.nexusmods.com/baldursgate3/mods/4213)\
+[Yogurt Heads](https://www.nexusmods.com/baldursgate3/mods/4213)\
 [Icons for Modded Subclasses](https://www.nexusmods.com/baldursgate3/mods/4216) \
 [Neon's Assorted Hairs](https://www.nexusmods.com/baldursgate3/mods/4507) \
 [Raphael Heads](https://www.nexusmods.com/baldursgate3/mods/4650) \
@@ -8515,7 +8515,7 @@ Characters with a modded Eldritch Blast from [Scarlet Warlock - Eldritch Blast O
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
 **WARNING: Moved to optional mods:**\
-[Bag of Campers' Inventories - DELETED](https://www.nexusmods.com/baldursgate3/mods/3032?_gl=1*kzhdjz*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTcwMDgyMzYzNS40NjMuMS4xNzAwODMxNDI3LjAuMC4w "Bag of Campers' Inventories - DELETED") ah yeah this mod has been deleted (archived) on Nexus, for some reason. You must have it for your existing saves, you will CTD without it. DO NOT USE THIS FOR NEW SAVES!\
+[Bag of Campers' Inventories - DELETED](https://www.nexusmods.com/baldursgate3/mods/3032 "Bag of Campers' Inventories - DELETED") ah yeah this mod has been deleted (archived) on Nexus, for some reason. You must have it for your existing saves, you will CTD without it. DO NOT USE THIS FOR NEW SAVES!\
 \
 **Note:** As a precaution I advise respeccing your character(s) to another non-caster class (Barbarian/Rogue/Fighter) whenever your class/subclass gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod changelog/instructions, follow the precaution, or wing it?)\
 \
@@ -8530,7 +8530,7 @@ Updated:\
 
 # Revision 40
 
-[Bag of Campers' Inventories - DELETED](https://www.nexusmods.com/baldursgate3/mods/3032?_gl=1*kzhdjz*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTcwMDgyMzYzNS40NjMuMS4xNzAwODMxNDI3LjAuMC4w "Bag of Campers' Inventories - DELETED") ah yeah this mod has been deleted on Nexus, for some reason. You must have it for your existing saves, you will CTD without it. DO NOT USE THIS FOR NEW SAVES!\
+[Bag of Campers' Inventories - DELETED](https://www.nexusmods.com/baldursgate3/mods/3032 "Bag of Campers' Inventories - DELETED") ah yeah this mod has been deleted on Nexus, for some reason. You must have it for your existing saves, you will CTD without it. DO NOT USE THIS FOR NEW SAVES!\
 \
 [Mark books as read](https://www.nexusmods.com/baldursgate3/mods/3682) will give out some benign Script Extender errors, these should go away upon Script Extender V10's release.\
 \
@@ -9197,8 +9197,8 @@ Whenever classes/subclasses you're using get updated I recommend respeccing out 
 Added:\
 [Cazador's Beard](https://www.nexusmods.com/baldursgate3/mods/3418) \
 [Customizable Auto Loot Aura - Item Pickup AoE for Obsessive Hoarders](https://www.nexusmods.com/baldursgate3/mods/2342) with "_AoE Reduced 5_".\
-[Krayn Head ](https://www.nexusmods.com/baldursgate3/mods/3432)\
-[Boring Dyes ](https://www.nexusmods.com/baldursgate3/mods/3444)\
+[Krayn Head](https://www.nexusmods.com/baldursgate3/mods/3432)\
+[Boring Dyes](https://www.nexusmods.com/baldursgate3/mods/3444)\
 [P4 NPC and Outfit Inspired Dyes](https://www.nexusmods.com/baldursgate3/mods/1318)
 
 Updated:\
@@ -9374,7 +9374,7 @@ Don't update [Path of the Storm Herald - Barbarian Subclass](https://www.nexusmo
 Don't update [Norbyte's Baldur's Gate 3 Script Extender](https://www.nexusmods.com/baldursgate3/mods/2172?tab=description), it was causing a launch issue. 3.0 is fine, [Roku95](https://www.nexusmods.com/baldursgate3/users/16051634) simply added a achievement enabling to the .json file file. But I've already got [Achievement Enabler](https://www.nexusmods.com/baldursgate3/mods/668).\
 \
 Added:\
-[Artificer 5e Spells Addon - for 5e spells mod ](https://www.nexusmods.com/baldursgate3/mods/1779?tab=description)I should have already had this in the list, sorry. If you're playing an Artificer you might want to respec for different spell options.
+[Artificer 5e Spells Addon - for 5e spells mod](https://www.nexusmods.com/baldursgate3/mods/1779?tab=description) I should have already had this in the list, sorry. If you're playing an Artificer you might want to respec for different spell options.
 
 Updated:\
 [Psi Warrior](https://www.nexusmods.com/baldursgate3/mods/2859?tab=description)\

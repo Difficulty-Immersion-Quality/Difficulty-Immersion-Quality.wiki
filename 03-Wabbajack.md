@@ -22,8 +22,8 @@ title: "\U0001F7E3 Install: Wabbajack"
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -106,7 +106,7 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
    > Please ensure you are downloading the correct modlist!
    >
    > ![Screenshot 2026-05-29 134937.png](uploads/48d7cd1414b89aa71f211e9bd827e885/Screenshot_2026-05-29_134937.png){width="900" height="432"}
-6. You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Section 2: Creating a Difficulty, Immersion, Quality Folder](#section-2-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have your downloads folder elsewhere, but inside of the instance folder is recommended.
+6. You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Step #1 - Creating a Difficulty, Immersion, Quality Folder](#step-1---creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have your downloads folder elsewhere, but inside of the instance folder is recommended.
 
    ![Screenshot 2026-05-29 135004.png](uploads/889456b5b6ad27e992316a9167a3e7b8/Screenshot_2026-05-29_135004.png){width="900" height="432"}
 
@@ -123,7 +123,7 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
 
 ---
 
-![Wiki_Banner_32.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_32.png){width="1000" height="65"}
+![Wiki_Banner_32.png](uploads/Banners/Wiki_Banner_32.png){width="1000" height="65"}
 
 ## Step #3 - Opening MO2, Creating a Custom Profile, and Selecting Optional Mods
 
@@ -193,7 +193,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 > Double check once you're in the game that **_honour ruleset_** is active.
 
 - Don't sleep on further information provided on this wiki, such as [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]] and [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]] if something goes wrong or you end up with questions.
-- Don't update mid-playthrough without reading [[:inbox_tray: Updating|04-Updating]] and [[:book: Changelogs|04-Changelogs]]!
+- Don't update mid-playthrough without reading [[:inbox_tray: Updating|04-Updating]] and [[:book: Changelogs|98-Changelogs]]!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
@@ -222,7 +222,7 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
 
 ---
 
-![Wiki_Banner_55.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/Banners/Wiki_Banner_55.png){width="1000" height="65"}
+![Wiki_Banner_55.png](uploads/Banners/Wiki_Banner_55.png){width="1000" height="65"}
 
 ## Step #1 - Time to Pull Up Your Programmer Socks
 
@@ -275,7 +275,7 @@ Currently, I (vexorant) do "unofficially" support Linux users that wish to utili
 
    Allow Jackify to download and install the DIQ MO2 instance for you. Upon completion, Jackify will now pop up with a configuration message. We want to press "No" on this message, as we will be doing manual configuration to ensure that everything works properly.
 
-   ![image.png](/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/uploads/cda9cf708c28a0699891b56d89636990/image.png){width="814" height="600"}
+   ![image.png](uploads/cda9cf708c28a0699891b56d89636990/image.png){width="814" height="600"}
 7. Finally, you can now close Jackify. Once closed, verify that your MO2 install directory for DIQ looks like this.
 
    ![image.png](uploads/af0aa44b514385c767d47d7be7c5b794/image.png){width="900" height="532"}

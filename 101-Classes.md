@@ -5,7 +5,7 @@ title: "\U0001F9D9‍♂️ Classes"
 
 > [!note]
 >
-> Under constructions, not everything brought over from the collection page just yet.
+> Under construction, not everything brought over from the collection page just yet.
 
 # :bookmark_tabs: Wiki Pages
 
@@ -26,8 +26,8 @@ title: "\U0001F9D9‍♂️ Classes"
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -43,7 +43,7 @@ title: "\U0001F9D9‍♂️ Classes"
 
 # **New Custom Classes**
 
-* [Artificer class and all subclasses](https://www.nexusmods.com/baldursgate3/mods/1779?_gl=1*1iph2ov*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTY5NzE3MzUzMC4xNzMuMS4xNjk3MTc1NDA2LjAuMC4w) + [Artificer Supports More Spells From More Mods](https://www.nexusmods.com/baldursgate3/mods/16652)
+* [Artificer class and all subclasses](https://www.nexusmods.com/baldursgate3/mods/1779) + [Artificer Supports More Spells From More Mods](https://www.nexusmods.com/baldursgate3/mods/16652)
 * [Commoner Class](https://www.nexusmods.com/baldursgate3/mods/12581)
 * [Mesmerist - Pathfinder 1e Class Conversion](https://www.nexusmods.com/baldursgate3/mods/11854)
 * [The Alchemist](https://www.nexusmods.com/baldursgate3/mods/14175)
@@ -69,7 +69,7 @@ title: "\U0001F9D9‍♂️ Classes"
 * [Goon's Bard Overhaul](https://www.nexusmods.com/baldursgate3/mods/17658)
 * [Automatic Magical Secrets Extender](https://www.nexusmods.com/baldursgate3/mods/20247) \
   **Subclasses:**
-* [College of Spirits Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/4309?_gl=1*lho5vj*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTcwMDYwMTk3Mi40NDYuMS4xNzAwNjI0NjMxLjAuMC4w)
+* [College of Spirits Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/4309)
 * [College of Cantors - Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/11330)
 * [College of Command - A Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/13830)
 * [College of Tragedy Bard Subclass](https://www.nexusmods.com/baldursgate3/mods/15166)

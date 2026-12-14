@@ -22,8 +22,8 @@ title: Misc Abilities
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -40,7 +40,7 @@ title: Misc Abilities
 ### **Common Actions**
 
 * [Custom Common Action Patch](https://www.nexusmods.com/baldursgate3/mods/5403) Makes all of the below not conflict.
-* [Get Ready](https://www.nexusmods.com/baldursgate3/mods/3063?_gl=1*12nfa6p*_ga*MTg1MjQ1NzM5LjE2ODY5MTYzMzU.*_ga_N0TELNQ37M*MTY5ODY0MTI4NC4zMjAuMS4xNjk4NjQzNzcyLjAuMC4w) Trade an action for reaction.
+* [Get Ready](https://www.nexusmods.com/baldursgate3/mods/3063) Trade an action for reaction.
 * [Brunotavm - Hurry Up - Bonus action QOL](https://www.nexusmods.com/baldursgate3/mods/3216) Trade an action for bonus action.
 * [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345) Attack with fists while a weapon is equipped.
 * [Dr. Kekyll's Grappling Framework](https://www.nexusmods.com/baldursgate3/mods/3382) Adds the grapple ability, which a handful of mods depend on.

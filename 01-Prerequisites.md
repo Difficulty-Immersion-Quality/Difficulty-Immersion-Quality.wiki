@@ -22,8 +22,8 @@ title: '✅ Pre-Install: System Requirements'
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -256,10 +256,10 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > Using an application such as [Revo Uninstaller](https://www.revouninstaller.com) is not sufficient for ensuring a clean installation, especially in the context of mods. Use your own eyes to determine that the relevant folders are empty or non-existent.
 
-1. Uninstall the game via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en), whichever you have.
-2. Delete your installation folder for Baldur's Gate 3 from [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
+1. Uninstall the game via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en), whichever you have.
+2. Delete your installation folder for Baldur's Gate 3 from [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en).
    * [Steam](https://store.steampowered.com/about) path: `SteamLibrary\steamapps\common\Baldurs Gate 3`
-3. Delete the `LarianStudios` `%localappdata%` folder.
+3. Delete the `Baldur's Gate 3` folder inside `%localappdata%\Larian Studios`.
    * `C:\Users\<Your account>\Appdata\Local\Larian Studios\Baldur's Gate 3`
 
      > [!caution]
@@ -270,7 +270,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
      > * `Larian Studios\Baldur's Gate 3\Script Extender`
 4. If you have previously modded Baldur's Gate 3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside of the `%localappdata%` folder.
    * `C:\Users\<Your account>\Appdata\Local\BG3ScriptExtender`
-5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) into a root folder. Installing to a root folder and outside of `ProgramFiles` or other system managed folders ensures there won't be permission issues during your modding process.
+5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) into a root folder. Installing to a root folder and outside of `ProgramFiles` or other system managed folders ensures there won't be permission issues during your modding process.
 
    > [!tip]
    > * If you have only one drive, you can utilize the [Steam Library Manager](https://github.com/mertcreates/Steam-Library-Manager) or [steam-library-setup-tool](https://github.com/LostDragonist/steam-library-setup-tool) to create a new library for your games that is not contained within Program Files.
@@ -308,7 +308,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > For more information on updates you can view [[:inbox_tray: Updating|04-Updating]].
 
    ![image_2026-11-17_054416730.png](uploads/31221148d219646e5bc5c9086fdeb75d/image_2026-11-17_054416730.png){width=840 height=445}
-2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
+2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.
 
    > [!caution]
    >

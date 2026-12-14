@@ -24,8 +24,8 @@ title: ⚡ Troubleshooting Guides
 
 **Further information:**
 
-- [[:book: Changelogs|04-Changelogs]]
-- [[:dividers: Included Mods|06-Included-Mods]]
+- [[:book: Changelogs|98-Changelogs]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 # :books: Table of Contents
 
@@ -106,7 +106,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
  1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).\
     \
-    ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
+    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
  2. Go to your `%LocalAppData%` find the `BG3ScriptExtender` folder and delete it.\
     \
     ![](https://i.postimg.cc/MK0QYYSQ/BG3-Script-Extender.png){width="557" height="153"}
@@ -169,7 +169,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
     > ![](https://i.postimg.cc/jqJbBsZH/failed-to-migrate.png){width="387" height="104"}
 12. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 
-    ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
+    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png){width="119" height="64"}
 13. Make sure your load order is handled properly, refer to:
     - [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]]
 
@@ -248,7 +248,7 @@ Below are the multiple potential causes of this issue and their respective fixes
    Patch #7 exposed many mods as having malformed UUIDs and such in their `meta.lsx` files and they simply will not work in the active load order, in addition, [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts are no longer relevant as of that patch and are destructive unless housed in a `ForceRecompile.txt` file specifically. If you've been intentionally customising your install you will have to go through a process of elimination, removing the potential causes.\
    \
    ![](https://i.postimg.cc/fTNjxY1S/image-2025-09-25-173136376.png){width="788" height="373"}
-3. You need to delete any **_Debug_** profiles found in `%AppData%\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles`:\
+3. You need to delete any **_Debug_** profiles found in `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles`:\
    \
    I don't believe these simply existing is harmful anymore, but the information is here anyway. \
    They can be created from a few things, such as:
@@ -257,7 +257,7 @@ Below are the multiple potential causes of this issue and their respective fixes
    - Refresh [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and check the **_Profile_** drop down menu, it should just show **_Public_**.\
      \
      ![](https://i.postimg.cc/fbrJBhLg/image-2025-09-25-172633134.png){width="384" height="178"}
-4. You need to delete your `modsettings.lsx` found in `%AppData%\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public`:
+4. You need to delete your `modsettings.lsx` found in `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public`:
 
 > [!tip]
 >
@@ -339,7 +339,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 1. Update display drivers/clean reinstall display drivers
 2. Disable both files for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827)
-3. Disable other 4k texture mods (optional mods, view section 5)
+3. Disable other 4k texture mods (see [:bookmark_tabs: Optional Mods](99-Included-Mods#bookmark_tabs-optional-mods))
 4. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high resolution textures.
 
 > [!note]
