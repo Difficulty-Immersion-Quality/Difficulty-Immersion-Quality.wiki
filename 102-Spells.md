@@ -63,7 +63,7 @@ gitea:
 * [Homebrew Spells](https://www.nexusmods.com/baldursgate3/mods/473)
 * [AdvancedTabletopSpells](https://www.nexusmods.com/baldursgate3/mods/14429) `AdvancedTTSpells.7z 14429 1.1.9.2`
 * [Spells of Exandria](https://www.nexusmods.com/baldursgate3/mods/18441) `SpellsOfExandria.7z`
-* [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Impart Undeath Feat`; `Valkrana's Spellbook Limited Lists`; `Valkrana's Spellbook` +_Valkrana's Spellbook Limited Lists_.
+* [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Spellbook`; `Valkrana's Spellbook Limited Lists`
 * [Spells Extra - DND 5E Library](https://www.nexusmods.com/baldursgate3/mods/11291) `Spells Extra - Library 1.5.0`
 
 ### **Individual spells**

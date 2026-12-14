@@ -230,6 +230,8 @@ Image
 > [!note]
 >
 > Every (non-optional) mod in the collection is listed below, the only exception is when I'm delayed in adding all of the changes which can otherwise be found on the [Changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog).
+>
+> Mods from the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) addon collection are listed alongside them, prefixed with **[DIQ Extras]**.
 
 ---
 
@@ -345,7 +347,7 @@ Image
 * [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) \
   By default the party limit is still 4, edit the limit through the [MCM](https://www.nexusmods.com/baldursgate3/mods/9162) in-game.\
   **Note:** Increasing the party limit beyond 4 has its own set of bugs, educate yourself on the subject by reading the mod's page.
-* [Lodestones](https://www.nexusmods.com/baldursgate3/mods/7417) `FocusCore`\
+* [Lodestones](https://www.nexusmods.com/baldursgate3/mods/7417) `Lodestones`\
   Summon and dismiss any companion from anywhere, instantly. All mod functionality is bundled into a pouch of lodestones that is added to every avatar's inventory when loading a campaign.
 * [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) `Pickup and Send Heavy Objects - V3` \
   This will let you pick up objects regardless of weight and send them to camp, it will not allow you to throw items though Strength thresholds still apply for that.
@@ -632,6 +634,7 @@ Image
 * [Faerun Fashionistas Mega Pose Patch](https://www.nexusmods.com/baldursgate3/mods/20159) `FF Mega Patch`
 * [ZillionZ of Animations by Echo](https://www.nexusmods.com/baldursgate3/mods/26698) `ZillionZ_Of_Animations_By_Echo`
 * [ZillionZ of Expressions by Echo](https://www.nexusmods.com/baldursgate3/mods/21610)
+* [DIQ Extras] [Alida's BT1 Solo Poses](https://www.nexusmods.com/baldursgate3/mods/22777) `Alida Solo BT1`
 
 ### Other
 
@@ -878,7 +881,7 @@ Image
 * [Lone Wolf Feat - SE](https://www.nexusmods.com/baldursgate3/mods/14351)
 * [Cannibal's Vitality](https://www.nexusmods.com/baldursgate3/mods/14341) `CannibalismFeat`
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`; `VSCrew XP Enabled`
-* [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Impart Undeath Feat`; `Valkrana's Spellbook Limited Lists`; `Valkrana's Spellbook`
+* [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Impart Undeath Feat`
 * [Gunner Feat - Immersive Firearms Series](https://www.nexusmods.com/baldursgate3/mods/20566) `Gunner Feat`
 * [Forbidden Arcana - Dunamancy Feats](https://www.nexusmods.com/baldursgate3/mods/20756) `Forbidden Arcana 1.0.0`
 * [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623)
@@ -923,7 +926,7 @@ Image
 * [Homebrew Spells](https://www.nexusmods.com/baldursgate3/mods/473)
 * [AdvancedTabletopSpells](https://www.nexusmods.com/baldursgate3/mods/14429) `AdvancedTTSpells.7z 14429 1.1.9.2`
 * [Spells of Exandria](https://www.nexusmods.com/baldursgate3/mods/18441) `SpellsOfExandria.7z`
-* [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) +_Valkrana's Spellbook Limited Lists_.
+* [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Spellbook`; `Valkrana's Spellbook Limited Lists`
 * [Spells Extra - DND 5E Library](https://www.nexusmods.com/baldursgate3/mods/11291) `Spells Extra - Library 1.5.0`
 
 ### Individual spells
@@ -980,6 +983,12 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Astralities' Sublime Skintones](https://www.nexusmods.com/baldursgate3/mods/8534)
 * [P4 Dragonborn Scale Colours](https://www.nexusmods.com/baldursgate3/mods/2981) `P4 DGB Scale Colours Enhanced`
 * [Sparrow's Gilded Dragonscales (New Dragonborn Scale Colours)](https://www.nexusmods.com/baldursgate3/mods/2999) `Sparrow's Gilded Dragonscales`
+* [DIQ Extras] [Astralities' Wondrous Skintones](https://www.nexusmods.com/baldursgate3/mods/8538)
+* [DIQ Extras] [Changeling and Undead skintones](https://www.nexusmods.com/baldursgate3/mods/4843)
+* [DIQ Extras] [Dragonborn Unlocked Scale Colors](https://www.nexusmods.com/baldursgate3/mods/13711) `Unlocked Dragonborn Scale Colors`
+* [DIQ Extras] [Funky Froge Skintones](https://www.nexusmods.com/baldursgate3/mods/12670)
+* [DIQ Extras] [Poesielibre's Dark Urge Scale Collection](https://www.nexusmods.com/baldursgate3/mods/15036) `PL Dark Urge Scale Collection`
+* [DIQ Extras] [Yet More Scales](https://www.nexusmods.com/baldursgate3/mods/12445) `Yet More Scales 1.1`
 
 #### Hair
 
@@ -991,14 +1000,19 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 #### Eyes
 
 * [New eye colours (and blindness for all eyes)](https://www.nexusmods.com/baldursgate3/mods/2072) `CORE`; `HUMANISED`\
-  Brilliant eye mod, if you want all the blindness options and stuff you'll have to do a manual install and keep whichever `.pak` files you want. I've only included the colour and full blindness options from each download.
+  Brilliant eye mod, if you want all the blindness options and stuff you'll have to do a manual install and keep whichever `.pak` files you want. I've only included the colour and full blindness options from each download.\
+  ❗️ File replication, `CORE` is just `AureBuenEyeMod_Core.pak` & `AureBuenEyeMod_Core_B100.pak`, and `HUMANISED` is just `AureBuenEyeMod_Humanised.pak` & `AureBuenEyeMod_Humanised_B100.pak`.
 * [Feywild Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/9097)
 * [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)
+* [DIQ Extras] [New eye colours (and blindness for all eyes)](https://www.nexusmods.com/baldursgate3/mods/2072) `BLOODSHOT`
+* [DIQ Extras] [NPC (And Origins) Eye Skin and Hair Colours for Tav](https://www.nexusmods.com/baldursgate3/mods/362) `NPC_CCEyes_Skin_Hair`
+* [DIQ Extras] [Understated Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/10573)
 
 #### Makeup & Tattoo
 
 * [VIVIDS - Makeup Lip and Tattoo Color Collection](https://www.nexusmods.com/baldursgate3/mods/5946) `Astralities' Vivid Tones`
 * [LVNDR's makeup and tattoo colours](https://www.nexusmods.com/baldursgate3/mods/5292) `LVNDRs Makeup Colours`
+* [DIQ Extras] [Glow Ink - Body Tattoo - Vanilla - Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/17267)
 
 #### Other
 
@@ -1018,14 +1032,14 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 #### **All Races & Bodies**
 
-* [De-Accessorized NPC Hairstyles](https://www.nexusmods.com/baldursgate3/mods/1017) + `De-Acc Alternative Hairband Color` 3 hairstyles.
+* [De-Accessorized NPC Hairstyles](https://www.nexusmods.com/baldursgate3/mods/1017) + `De-Acc Alternative Hairband Color`. 3 hairstyles.
 * [Shibariwaluigi's NPC Hair Edits](https://www.nexusmods.com/baldursgate3/mods/1435) 23 hairstyles, including 18 variations of Orin's hair.
-* [Lara Croft Hairstyle ( Ponytail )](https://www.nexusmods.com/baldursgate3/mods/2630) `AR_LCH_Ponytail` 2 hairstyles.
+* [Lara Croft Hairstyle ( Ponytail )](https://www.nexusmods.com/baldursgate3/mods/2630) `AR_LCH_Ponytail`. 2 hairstyles.
 * [Long Straight Hair](https://www.nexusmods.com/baldursgate3/mods/427) Single hairstyle.
 * [Half loose hairstyle](https://www.nexusmods.com/baldursgate3/mods/3855) Single hairstyle.
 * [Heir of thunder - Thrud's Hairstyle](https://www.nexusmods.com/baldursgate3/mods/4011) Single hairstyle.
-* [Horned Hairstyles](https://www.nexusmods.com/baldursgate3/mods/3586) `horned hairstyles pack` 7 hairstyles.
-* [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163) `Alt Hairs` 5 hairstyles.
+* [Horned Hairstyles](https://www.nexusmods.com/baldursgate3/mods/3586) `horned hairstyles pack`. 7 hairstyles.
+* [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163) `Alt Hairs`. 5 hairstyles.
 * [Bardic hairstyles](https://www.nexusmods.com/baldursgate3/mods/4206)
 * [Mashed Up Hairs](https://www.nexusmods.com/baldursgate3/mods/3964) 5 hairstyles.
 * [more dreadlocs and curly hairstyles](https://www.nexusmods.com/baldursgate3/mods/4618)
@@ -1036,8 +1050,8 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213) `Tav's Hair Salon - Tav's Hairpack`. Loads of hairs. Mostly body 1.
 * [Icon Patches for Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/3346) `THS Icon Patch`
 * [Honey's Hair Kitchen (WIP)](https://www.nexusmods.com/baldursgate3/mods/293) `Honey's Hair Kitchen - WIP`; `Honey's Hair Kitchen - Missing Hair Fix`. Mix of alternative looking hairs, mostly for body 1.
-* [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `"Gale's Wizardly Updo - Tav Edition."` 2 hairstyles. All bodies for Humans/Elves/Drow/Half-Elves/Tieflings.
-* [Mizora and Neres Hairstyle](https://www.nexusmods.com/baldursgate3/mods/4057) `HW_NeresHair` 1 hairstyle. Regular female & male body for Humans/Elves/Drow/Half-Elves/Tieflings.
+* [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `Gale's Wizardly Updo - Default (PAK)`; `Gale's Wizardly Updo - Tav Edition`. 2 hairstyles. All bodies for Humans/Elves/Drow/Half-Elves/Tieflings.
+* [Mizora and Neres Hairstyle](https://www.nexusmods.com/baldursgate3/mods/4057) `HW_NeresHair`. 1 hairstyle. Regular female & male body for Humans/Elves/Drow/Half-Elves/Tieflings.
 * [Messy Hair](https://www.nexusmods.com/baldursgate3/mods/4120) 1 hairstyle. Regular female for Humans/Elves/Drow/Half-Elves/Tieflings.
 * [Lae'zel Alt Hair for Tav](https://www.nexusmods.com/baldursgate3/mods/5431)
 * [Straight Pigtails for Virtual Divas](https://www.nexusmods.com/baldursgate3/mods/5492) `Straight Pigtails`
@@ -1053,7 +1067,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Bububull's hair pack 02](https://www.nexusmods.com/baldursgate3/mods/10835) `Hair pack 02`
 * [Bububull's hair pack 03](https://www.nexusmods.com/baldursgate3/mods/16240)
 * [Bububull's Hairnet pack 01](https://www.nexusmods.com/baldursgate3/mods/17141)
-* [Arcane Jinx Hairstyle](https://www.nexusmods.com/baldursgate3/mods/13402)
+* [Arcane Jinx Hairstyle](https://www.nexusmods.com/baldursgate3/mods/13402) `ArcaneJinxHairstyle`
 * [hijimare hairs](https://www.nexusmods.com/baldursgate3/mods/13881)
 * [more dreadlocs and curly hairstyles Vol.03](https://www.nexusmods.com/baldursgate3/mods/15196)
 * [Myky's Hairstyles](https://www.nexusmods.com/baldursgate3/mods/16198)
@@ -1064,17 +1078,48 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Crimson Hair Catalog Part 2](https://www.nexusmods.com/baldursgate3/mods/22589) `Hair Catalog Vol2`
 * [Crimson Hair Catalog Part 3](https://www.nexusmods.com/baldursgate3/mods/23257) `Hair Catalog Part 3`
 * [Elledwyn Hairstyles (Reupload)](https://www.nexusmods.com/baldursgate3/mods/23172) `Elledwyn Hairstyles`
+* [DIQ Extras] [Arcane Jinx Hairstyle](https://www.nexusmods.com/baldursgate3/mods/13402) `ArcaneJinxHairstyle - Double Bangs`; `ArcaneJinxHairstyle - No Accessories`; `ArcaneJinxHairstyle - No Bangs`
+* [DIQ Extras] [Arcane Vi Hairstyle](https://www.nexusmods.com/baldursgate3/mods/14603) `ArcaneViHairstyle`
+* [DIQ Extras] [Babymetal Hair Pack](https://www.nexusmods.com/baldursgate3/mods/18815) `Babymetal Hairs`
+* [DIQ Extras] [Boho Braids - DELETED](https://www.nexusmods.com/baldursgate3/mods/13075) `BW_Boho_Braids`
+* [DIQ Extras] [Dint999's Hairstyles - DELETED](https://www.nexusmods.com/baldursgate3/mods/17223) `Dint999's Hairstyles`
+* [DIQ Extras] [Early access (datamined) nightsong-umberlee hairstyle](https://www.nexusmods.com/baldursgate3/mods/11243) `EA nightsong hair`
+* [DIQ Extras] [Ellian's Hair](https://www.nexusmods.com/baldursgate3/mods/1394)
+* [DIQ Extras] [EngelsXIII Hairs](https://www.nexusmods.com/baldursgate3/mods/4214) `Engels Hairs`
+* [DIQ Extras] [Fairy Hairstyle](https://www.nexusmods.com/baldursgate3/mods/12022) `Fairy Hairstyle by Lee Yiplee`; `Fairy Hairstyle No Bangs by Lee Yiplee`
+* [DIQ Extras] [FL Hair Without Bang](https://www.nexusmods.com/baldursgate3/mods/2614)
+* [DIQ Extras] [Galactic Styles (Leia Hair)](https://www.nexusmods.com/baldursgate3/mods/12333) `Galactic Styles`
+* [DIQ Extras] [Hairtrix - Kpop Huntrix inspired Hair Pack](https://www.nexusmods.com/baldursgate3/mods/17836) `Hairtrix`
+* [DIQ Extras] [Heroic Hairstyles](https://www.nexusmods.com/baldursgate3/mods/12898)
+* [DIQ Extras] [keysuspect's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/5825) `Hair Edits`
+* [DIQ Extras] [Kylin's Hair Edits](https://www.nexusmods.com/baldursgate3/mods/11206)
+* [DIQ Extras] [Kylin's Selunite Hairstyles](https://www.nexusmods.com/baldursgate3/mods/10222)
+* [DIQ Extras] [Kylin's Sharran Hairstyles](https://www.nexusmods.com/baldursgate3/mods/11822)
+* [DIQ Extras] [LeBlanc - Hair and Makeup (League of Legends)](https://www.nexusmods.com/baldursgate3/mods/21158) `LeBlanc Hairs`
+* [DIQ Extras] [lokelani's hair (BT2)](https://www.nexusmods.com/baldursgate3/mods/11880) `lokelani's hair`
+* [DIQ Extras] [Long Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5705)
+* [DIQ Extras] [Long Ponytail - DELETED](https://www.nexusmods.com/baldursgate3/mods/12292) `BW_Long_Pony`
+* [DIQ Extras] [Luminous Coiffure - Glowing Hairstyles](https://www.nexusmods.com/baldursgate3/mods/19401)
+* [DIQ Extras] [Mizora and Neres Hairstyle (plus Accessoires)](https://www.nexusmods.com/baldursgate3/mods/4057) `HW_HeadpieceAddons`; `HW_NeresHair_ColourAddons`
+* [DIQ Extras] [PK Hair Collection](https://www.nexusmods.com/baldursgate3/mods/12639)
+* [DIQ Extras] [Planewalker's Barbershop - Undercut Hair](https://www.nexusmods.com/baldursgate3/mods/10684) `Planewalker's Barbershop`
+* [DIQ Extras] [Poesielibre's Fantastical Hairstyles](https://www.nexusmods.com/baldursgate3/mods/19556)
+* [DIQ Extras] [Short Flowery Hairs](https://www.nexusmods.com/baldursgate3/mods/5926)
+* [DIQ Extras] [Silver's Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/7731) `Silver's Hair Mixer - Horns Slot`
+* [DIQ Extras] [Silver's Modular Hair Pack](https://www.nexusmods.com/baldursgate3/mods/10170) `Silver's Modular Bangs Pack`; `Silver's Modular Base Pack`
+* [DIQ Extras] [Tasha's Cauldron of Hairstyles 2 (Silver and Gold)](https://www.nexusmods.com/baldursgate3/mods/7274)
+* [DIQ Extras] [Tim Henson - T2 Head and Hair - - DELETED](https://www.nexusmods.com/baldursgate3/mods/10145) `- Polyphia Hair - T2`
+* [DIQ Extras] [Vanilla (and NPCs) Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/5027) `NPC Hair Mixer (No Beards for Elves)`; `Vanilla Hair Mixer (No Beards for Elves)`
+* [DIQ Extras] [Viking Hairstyle - DELETED](https://www.nexusmods.com/baldursgate3/mods/11427) `BW_Viking_Hairstyle`
+* [DIQ Extras] [Yves Hair Gallery](https://www.nexusmods.com/baldursgate3/mods/4239)
 
 #### Hair Extensions and Accessories
 
 * [Kay's Hair Extensions](https://www.nexusmods.com/baldursgate3/mods/5006) Adds buns and stuff as separate pieces to mix and match with hairstyles, using an unused CC slot.
 * [P4 Bangs Bangs Everywhere](https://www.nexusmods.com/baldursgate3/mods/4681) `Patch 8 - P4 Bangs Bangs Everywhere`
+* [DIQ Extras] [Tav's Hairpins Box](https://www.nexusmods.com/baldursgate3/mods/5662) `Tav's Hairpin Box (head version)`
 
 ### Head Presets
-
-> [!note]
->
-> Information regarding VFX here is outdated.
 
 #### Head Patches
 
@@ -1094,7 +1139,6 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Jerinski's BT1 - BT3 Heads](https://www.nexusmods.com/baldursgate3/mods/16985) `BT1 - BT3 Heads`
 * [Strong Female Heads](https://www.nexusmods.com/baldursgate3/mods/2657) `Strong Female Heads (Body Type 3)`
 * [Vemperen's Other Heads](https://www.nexusmods.com/baldursgate3/mods/2226)
-* [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194)
 * [Dagur and Guts - T2 and T4 Human Half-Elf Elf and Drow Head](https://www.nexusmods.com/baldursgate3/mods/6029) `Dagur and Guts Head`
 * [Saga - T1 Head](https://www.nexusmods.com/baldursgate3/mods/6569) `Saga Head`
 * [Tyr - T2 Head](https://www.nexusmods.com/baldursgate3/mods/7062) `Tyr Head`
@@ -1127,6 +1171,43 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Seadragon Assets - Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13324)
 * [Slayer Assets - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13525)
 * [Vexa - Dark Urge Slayer Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/11622)
+* [DIQ Extras] [ATEEZ Comeback - Head Presets](https://www.nexusmods.com/baldursgate3/mods/21023) `ATEEZ Comeback - Regular Version`
+* [DIQ Extras] [Babymetal Head Presets](https://www.nexusmods.com/baldursgate3/mods/18322) `Babymetal`
+* [DIQ Extras] [Bambi's Alma](https://www.nexusmods.com/baldursgate3/mods/16882) `Bambi's Alma VAMP`
+* [DIQ Extras] [Bambi's Antonella](https://www.nexusmods.com/baldursgate3/mods/20905) `Bambi' Antonella`; `Bambi's Antonella VAMP`
+* [DIQ Extras] [Bambi's Liz](https://www.nexusmods.com/baldursgate3/mods/17036) `Bambi's Liz VAMP`
+* [DIQ Extras] [Bambi's Rosalie](https://www.nexusmods.com/baldursgate3/mods/15657) `Bambi's Rosalie VAMP`
+* [DIQ Extras] [Bambi's Zafira](https://www.nexusmods.com/baldursgate3/mods/20352) `Bambi's Zafira VAMP`
+* [DIQ Extras] [Blaze Elin and Mizora Heads](https://www.nexusmods.com/baldursgate3/mods/6431)
+* [DIQ Extras] [Dark Urges - Male T2 and T4 Head Presets -](https://www.nexusmods.com/baldursgate3/mods/10551) `- DARK URGES - STANDALONE`; `- DU - VAMPIRE PATCH`
+* [DIQ Extras] [Ellian's heads](https://www.nexusmods.com/baldursgate3/mods/2939) `Ellian's Heads (no requirements)`
+* [DIQ Extras] [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429)
+* [DIQ Extras] [Female Drider Head](https://www.nexusmods.com/baldursgate3/mods/17275)
+* [DIQ Extras] [Feytouched - Male Gnome Head Presets -](https://www.nexusmods.com/baldursgate3/mods/10797) `- Feytouched - STANDALONE -`
+* [DIQ Extras] [Geralt - Henry Cavill T2 and T4:- Standalone -](https://www.nexusmods.com/baldursgate3/mods/16386)
+* [DIQ Extras] [HUNTRIX Head presets](https://www.nexusmods.com/baldursgate3/mods/18199) `Huntrix - Regular version`
+* [DIQ Extras] [Kar'niss](https://www.nexusmods.com/baldursgate3/mods/7853)
+* [DIQ Extras] [Loulette Heads](https://www.nexusmods.com/baldursgate3/mods/470) `Loulette New Head`
+* [DIQ Extras] [Lucy - A Unique Tiefling Head](https://www.nexusmods.com/baldursgate3/mods/17179) `Lucy - a unique Tiefling head`
+* [DIQ Extras] [Lydia's Heads - Dark Seldarine](https://www.nexusmods.com/baldursgate3/mods/10692) `LH - Dark Seldarine`
+* [DIQ Extras] [Lydia's Heads - Serafina](https://www.nexusmods.com/baldursgate3/mods/11364) `LH - Serafina`; `LH - Serafina - Vampire Version`
+* [DIQ Extras] [Lydia's Heads - Servants of the Raven Queen (Shadar-kai)](https://www.nexusmods.com/baldursgate3/mods/11450) `LH - Servants of the Raven Queen`
+* [DIQ Extras] [Lydia's Heads - Stitches](https://www.nexusmods.com/baldursgate3/mods/13427) `LH - Stitches`
+* [DIQ Extras] [Lydia's Heads - We Have Frieren At Home](https://www.nexusmods.com/baldursgate3/mods/15527) `LH - Frieren`
+* [DIQ Extras] [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706) `Lydia's Heads for Shorties`
+* [DIQ Extras] [Lydia's Other Heads](https://www.nexusmods.com/baldursgate3/mods/19040)
+* [DIQ Extras] [Meet Mythral (male gith head)](https://www.nexusmods.com/baldursgate3/mods/9023) `Meet Mythral (Githyanki Ridged Spots)`; `Meet Mythral`
+* [DIQ Extras] [Meet Naelyn (female gith head)](https://www.nexusmods.com/baldursgate3/mods/13477) `Meet Naelyn`
+* [DIQ Extras] [New CC Head Presets vol.2](https://www.nexusmods.com/baldursgate3/mods/7370)
+* [DIQ Extras] [Padmes Vanilla Masc Heads to Other Races](https://www.nexusmods.com/baldursgate3/mods/287) `M_HEL_Head_E_TIF_Tex_A`; `Masc Half Elf Head E to Other Races`
+* [DIQ Extras] [PK Elven Squad](https://www.nexusmods.com/baldursgate3/mods/13641)
+* [DIQ Extras] [Poesielibre's Head Experiment](https://www.nexusmods.com/baldursgate3/mods/11962) `Head Experiment Clean Version`; `Head Experiment Scar Version`
+* [DIQ Extras] [Poesielibre's Strange Tieflings](https://www.nexusmods.com/baldursgate3/mods/17449) `Strange Tieflings`
+* [DIQ Extras] [Starbound - LADS Reimagined Head Presets](https://www.nexusmods.com/baldursgate3/mods/19289) `Starbound - LADS Reimagined`
+* [DIQ Extras] [Stray Kids Comeback - Head Presets](https://www.nexusmods.com/baldursgate3/mods/20158) `Stray Kids - Regular Version`
+* [DIQ Extras] [Tales of the Dragonborn - Character Creation Pack](https://www.nexusmods.com/baldursgate3/mods/12673) `Tales of the Dragonborn - Main File`
+* [DIQ Extras] [Yir'eh Head Preset](https://www.nexusmods.com/baldursgate3/mods/21900)
+* [DIQ Extras] [Yogurt Heads - Half Orc and Elf Presets](https://www.nexusmods.com/baldursgate3/mods/4213) `Yogurt Heads - PAK`
 
 ### Horns, Beards, Piercings, Tattoos, Makeup, Scars, etc.
 
@@ -1142,6 +1223,14 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Tail-less Tieflings](https://www.nexusmods.com/baldursgate3/mods/11761) `Tailless_Tieflings`
 * [Wings Character Customisation - WCC](https://www.nexusmods.com/baldursgate3/mods/15257)
 * [Dragonborn Safety Net - Asset Catcher](https://www.nexusmods.com/baldursgate3/mods/26351)
+* [DIQ Extras] [Accursed Spectre Tails For Tieflings (and other races)](https://www.nexusmods.com/baldursgate3/mods/17759) `Spectre_Tails_For_Tieflings (and other races)`
+* [DIQ Extras] [Astralities Fluffy Ears](https://www.nexusmods.com/baldursgate3/mods/10398)
+* [DIQ Extras] [Baldur's Baddies (Nails - Dyeable Nails)](https://www.nexusmods.com/baldursgate3/mods/11548) `Baldur's Baddies`
+* [DIQ Extras] [BunnyEars By Ren](https://www.nexusmods.com/baldursgate3/mods/3731)
+* [DIQ Extras] [Eye Bandage](https://www.nexusmods.com/baldursgate3/mods/6965) `Tail Slot`
+* [DIQ Extras] [Feline Starter Pack - Colourable Cat Tails and Ears](https://www.nexusmods.com/baldursgate3/mods/11931) `FelineStarterPack`
+* [DIQ Extras] [FurryTails - Fluffy Animal Tail Collection](https://www.nexusmods.com/baldursgate3/mods/12083)
+* [DIQ Extras] [Vulpine Starter Pack - Colourable Fox Tails and Ears](https://www.nexusmods.com/baldursgate3/mods/11924) `VulpineStarterPack`
 
 #### Horns
 
@@ -1150,11 +1239,24 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Saer's Horns - New Horn Options For Everyone](https://www.nexusmods.com/baldursgate3/mods/1833) `Saers_Horns_V3.2`
 * [Mizora's Horns](https://www.nexusmods.com/baldursgate3/mods/3589)
 * [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) `AIO`
-* [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194) `"Labo's (Tiny) Collection of Horns"`
+* [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194) `Labo's (Tiny) Collection of Horns`
 * [Half-Tiefs (Tiefling Horns and Tail for All)](https://www.nexusmods.com/baldursgate3/mods/2538) `Half-Tiefs`
 * [Kylin's Horns](https://www.nexusmods.com/baldursgate3/mods/8681)
 * [Glizty Horns](https://www.nexusmods.com/baldursgate3/mods/8642) `Glitzy Horns 2.0`
 * [Durge's Horns - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13315)
+* [DIQ Extras] [Alternate Horns for All](https://www.nexusmods.com/baldursgate3/mods/5905)
+* [DIQ Extras] [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) `Horns of Thedas`
+* [DIQ Extras] [Crystal Horns](https://www.nexusmods.com/baldursgate3/mods/10194)
+* [DIQ Extras] [Ezuneo's Face Horns and Feathers](https://www.nexusmods.com/baldursgate3/mods/18990) `Main File`
+* [DIQ Extras] [Ghouls Haunting Horns](https://www.nexusmods.com/baldursgate3/mods/15920)
+* [DIQ Extras] [Grafted and Studded Tiefling Horns](https://www.nexusmods.com/baldursgate3/mods/18210) `GoldSilverGraftedHorns`
+* [DIQ Extras] [Half-Tiefs - Flora and Fauna (Custom Horn Pack)](https://www.nexusmods.com/baldursgate3/mods/8871)
+* [DIQ Extras] [Luneo's Horns](https://www.nexusmods.com/baldursgate3/mods/8084)
+* [DIQ Extras] [Moonlight Horn Collection - DELETED](https://www.nexusmods.com/baldursgate3/mods/18524)
+* [DIQ Extras] [Neon's Assorted Horns](https://www.nexusmods.com/baldursgate3/mods/14002)
+* [DIQ Extras] [PK Horns 2](https://www.nexusmods.com/baldursgate3/mods/14851)
+* [DIQ Extras] [RS Tiefling Horns](https://www.nexusmods.com/baldursgate3/mods/11716)
+* [DIQ Extras] [Some New Horns](https://www.nexusmods.com/baldursgate3/mods/6589)
 
 #### Beards
 
@@ -1174,6 +1276,14 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Ghouls Custom Piercings](https://www.nexusmods.com/baldursgate3/mods/5317)
 * [Indoct's Subtler Piercing Edits](https://www.nexusmods.com/baldursgate3/mods/5907) `Indoct's Subtler Piercings - REGULAR`. More!
 * [Serpentine Piercing Edits](https://www.nexusmods.com/baldursgate3/mods/6969)
+* [DIQ Extras] [Astromancer Piercings](https://www.nexusmods.com/baldursgate3/mods/14063) `Astromancer piercing sets`
+* [DIQ Extras] [Deepspace Piercings](https://www.nexusmods.com/baldursgate3/mods/16760)
+* [DIQ Extras] [Ezuneo's Piercings - Eye-coloured Potions](https://www.nexusmods.com/baldursgate3/mods/17042)
+* [DIQ Extras] [Kylin's Piercings](https://www.nexusmods.com/baldursgate3/mods/9607)
+* [DIQ Extras] [Leyline Leila's Loops And Swirls Piercing Mod](https://www.nexusmods.com/baldursgate3/mods/5934) `Leyline Leila's Loops and Swirls`
+* [DIQ Extras] [Myky's Tintable Piercings](https://www.nexusmods.com/baldursgate3/mods/11941) `Myky's Tintable Piercings - AIO`
+* [DIQ Extras] [Sanguine Ornaments - Amulet of Bhaal Earrings](https://www.nexusmods.com/baldursgate3/mods/16706) `Amulet of Bhaal Earrings`
+* [DIQ Extras] [Weapon Earrings](https://www.nexusmods.com/baldursgate3/mods/18691)
 
 #### Replacers
 
@@ -1202,7 +1312,8 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Shadowheart Act 3 Hair Accessory Restored](https://www.nexusmods.com/baldursgate3/mods/2453) \
   ^ Spoiler warning.
 * [Shadowheart Hair Tweak](https://www.nexusmods.com/baldursgate3/mods/5885) `Shadowheart Hair Tweak - De-creased`\
-  All my homies hate Shadowheart's bangs being hair sprayed to her cheeks.
+  All my homies hate Shadowheart's bangs being hair sprayed to her cheeks.\
+  ❗️ File replication, the `Resources` folder with the circlet mesh adjustment is deleted.
 * [More Detailed Shadowheart](https://www.nexusmods.com/baldursgate3/mods/3613)
 * [Shadowheart Hair Physics](https://www.nexusmods.com/baldursgate3/mods/25795)
 
@@ -1281,7 +1392,19 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Aylin Takes off Her Helmet in Camp](https://www.nexusmods.com/baldursgate3/mods/16628)
 * [Barcus Wroot - Dynamic Appearances](https://www.nexusmods.com/baldursgate3/mods/21518)
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) `All in One Version (seperate paks)`\
-  ![](https://i.postimg.cc/RZWXYW28/image-2026-02-11-015913797.png)
+  ❗️ File replication, delete everything except:
+
+  - `Anti-Hag_Support_Group_Restyled_809405a7-b1f5-efb3-3378-b3d72e598d8a.pak`
+  - `Fountainhead_Restyled_8dbd1192-8f67-700d-6e06-970200198edc.pak`
+  - `Grisly_Restyled_2b5785d2-fe6e-4753-af6e-880d0bc97297.pak`
+  - `Hope_Restyled_f7dd2b32-f1d0-d528-3d0c-831325e7db35.pak`
+  - `House_of_Hope_Couture.pak`
+  - `House_of_Hope_Restyled_7cfefef6-377b-28de-cae1-b71762499ceb.pak`
+  - `Isobel_Restyled_CampClothes_AtNight_aeebeaff-d458-685c-faf3-57ab637908a5.pak`
+  - `Mirie_Restyled_6d5198ef-b225-74dd-1fa2-0a21a76be516.pak`
+  - `Mol_Restyled_0f9677f5-113e-c706-7f5a-3a7d6175bb89.pak`
+  - `Nesha_Leesha_Restyled_de2d3bcb-1c39-fb5c-a738-2becbd9dc8e8.pak`
+  - `Volo_Restyled_b0156eca-8aec-6436-4283-906d9632c700.pak`
 * [Auntie Ethel Redux - The Caretaker](https://www.nexusmods.com/baldursgate3/mods/24004)
 * [Bambi's bits n bobs](https://www.nexusmods.com/baldursgate3/mods/16060) `Cazador Replacer`
 * [Cazador Redone - Vampire Lord of the Gate](https://www.nexusmods.com/baldursgate3/mods/16644) `Cazador Redone - True Vampire Lord of the Gate`
@@ -1438,6 +1561,94 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Lovely Dresses](https://www.nexusmods.com/baldursgate3/mods/16161) `BW_Lovely_Dresses`
 * [SanSpidersilk Armour](https://www.nexusmods.com/baldursgate3/mods/12873) `SanSpidersilkArmor`
 * [Worn Traveler's Attire](https://www.nexusmods.com/baldursgate3/mods/20762) `Elle Worn Traveler's Attire`
+* [DIQ Extras] [Aphrodite Outfit](https://www.nexusmods.com/baldursgate3/mods/8239) `Aphrodite`
+* [DIQ Extras] [Basket Full of Equipment - Barefoot Sound Fix](https://www.nexusmods.com/baldursgate3/mods/12067) `Basket Sound Patch`
+* [DIQ Extras] [Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97) `BasketEquipmentNSFW`
+* [DIQ Extras] [Bloodmoon Armour Set](https://www.nexusmods.com/baldursgate3/mods/11493) `HW_BloodmoonArmour (no vendors)`
+* [DIQ Extras] [Blossom's Shunned and Forgotten Collection - DELETED](https://www.nexusmods.com/baldursgate3/mods/8880) `Shunned and Forgotten Collection Vol. 1`; `Shunned and Forgotten Collection Vol. 2`
+* [DIQ Extras] [Box of necklaces](https://www.nexusmods.com/baldursgate3/mods/7748) `box of necklaces`
+* [DIQ Extras] [Bububull's Astromancer robes - DELETED](https://www.nexusmods.com/baldursgate3/mods/5468) `bububull's Astromancer robes`
+* [DIQ Extras] [Bububull's Lolth dress - DELETED](https://www.nexusmods.com/baldursgate3/mods/10387) `Bububull's Lolth dress`
+* [DIQ Extras] [Bububull's peacock gown - DELETED](https://www.nexusmods.com/baldursgate3/mods/13775) `bububull's Iridescent silk gown`
+* [DIQ Extras] [Calimshan Pirate Outfit](https://www.nexusmods.com/baldursgate3/mods/8298)
+* [DIQ Extras] [Camp Pants - Item Shipment Framework](https://www.nexusmods.com/baldursgate3/mods/4437) `Camp Pants`
+* [DIQ Extras] [Camp Robes](https://www.nexusmods.com/baldursgate3/mods/5734) `CampRobes.zip`
+* [DIQ Extras] [Celestial Threads](https://www.nexusmods.com/baldursgate3/mods/12122) `Asuras Allure (No Skirt or Straps)`; `Bhaal's Bride Gown - No Armour`; `Celestial Threads AIO`
+* [DIQ Extras] [Ciri DLC outfit by Ren](https://www.nexusmods.com/baldursgate3/mods/6507) `Ciri Alt Armor By Ren`
+* [DIQ Extras] [Ciri's Clothes](https://www.nexusmods.com/baldursgate3/mods/519)
+* [DIQ Extras] [Clothing Physics Repair Patch For Mix armour(patch 7)](https://www.nexusmods.com/baldursgate3/mods/12141) `Clothing Physics Repair Patch For Mix armour`; `Clothing Physics Repair Patch For Mix armour II`
+* [DIQ Extras] [Corset Outfit Variations](https://www.nexusmods.com/baldursgate3/mods/5889) `HW_RandomCorset`
+* [DIQ Extras] [Daemon Targaryen Armour](https://www.nexusmods.com/baldursgate3/mods/12664)
+* [DIQ Extras] [Daenerys' Outfit](https://www.nexusmods.com/baldursgate3/mods/11903)
+* [DIQ Extras] [Dark Consort Outfit](https://www.nexusmods.com/baldursgate3/mods/6329)
+* [DIQ Extras] [Dark Wizard - Sorceress outfit](https://www.nexusmods.com/baldursgate3/mods/25605) `Dark Wizard`
+* [DIQ Extras] [Dead or alive - Kasumi and Ayane's wardrobe](https://www.nexusmods.com/baldursgate3/mods/13185) `DoA armor ports`
+* [DIQ Extras] [Dragon Age Gear (Veilguard-Inquisition)](https://www.nexusmods.com/baldursgate3/mods/14273) `DAI Ancient Elven Armour`; `DAV Crow Outfit`
+* [DIQ Extras] [Elden Ring and Dark Souls Gear](https://www.nexusmods.com/baldursgate3/mods/11028)
+* [DIQ Extras] [Ellian's trinkets (camp version)](https://www.nexusmods.com/baldursgate3/mods/1209)
+* [DIQ Extras] [Ellian's trinkets](https://www.nexusmods.com/baldursgate3/mods/813) `Ellian's trinkets no buffs`
+* [DIQ Extras] [Empress of the Isles - Emily Kaldwin's outfit](https://www.nexusmods.com/baldursgate3/mods/22912) `Empress Of The Isles - Dyeable`
+* [DIQ Extras] [Enchanted Threads](https://www.nexusmods.com/baldursgate3/mods/10580) `Enchanted Threads AIO`; `Infernal Sorceress (Wingless)`; `Robes of the TigerLily`
+* [DIQ Extras] [Ethereal Threads](https://www.nexusmods.com/baldursgate3/mods/17775) `Ethereal Threads AIO`
+* [DIQ Extras] [Everdawn dress (clothes)](https://www.nexusmods.com/baldursgate3/mods/8798) `Everdawn dress`
+* [DIQ Extras] [Fancy noble gear](https://www.nexusmods.com/baldursgate3/mods/5397) `fancy noble gear`
+* [DIQ Extras] [FANG's Dress](https://www.nexusmods.com/baldursgate3/mods/14858)
+* [DIQ Extras] [Fashion in the streets - Dishonored 2 outfits](https://www.nexusmods.com/baldursgate3/mods/23189) `Fashion in the streets`
+* [DIQ Extras] [Final Fantasy XIV Gear](https://www.nexusmods.com/baldursgate3/mods/10633) `Final Fantasy XIV Gear Pack 2`; `Final Fantasy XIV Gear Pack 3`; `Final Fantasy XIV Gear Pack 4`; `Final Fantasy XIV Gear Pack 5`
+* [DIQ Extras] [Fourteenth of the Hill - Triss Merigold's outfit](https://www.nexusmods.com/baldursgate3/mods/24318) `Fourteenth of the Hill`
+* [DIQ Extras] [Frost Knight Armor By REN - Female Refit - Cape Physics - by zomdex](https://www.nexusmods.com/baldursgate3/mods/22854) `FrostKnight Set By Ren - Zomdex Refit`
+* [DIQ Extras] [Frost Knight Armor By REN](https://www.nexusmods.com/baldursgate3/mods/13423) `Frost Knight armor by ren`
+* [DIQ Extras] [Guts Armor Sets - Lokelani Refit (clothes- outfits- berserk)](https://www.nexusmods.com/baldursgate3/mods/13099) `Guts Armor Sets - Lokelani Refit`
+* [DIQ Extras] [Guts Armor Sets](https://www.nexusmods.com/baldursgate3/mods/10643)
+* [DIQ Extras] [High Priestess to the Lambent Flame - Nadinia's outfit](https://www.nexusmods.com/baldursgate3/mods/24597) `High Priestess to the Lambent Flame`
+* [DIQ Extras] [Infernal Intimates - Stockings for all](https://www.nexusmods.com/baldursgate3/mods/10653) `Infernal Intimates`
+* [DIQ Extras] [Ione's Clerical Eyeglasses](https://www.nexusmods.com/baldursgate3/mods/6981) `KAYClericalEyeglasses`
+* [DIQ Extras] [Kascayde's Lingerie - Corsets and Fishnets Galore](https://www.nexusmods.com/baldursgate3/mods/14627) `Kascayde's Lingerie v 2.0.1.0`; `Kascayde's Lingerie- CAMP Versions Addon`
+* [DIQ Extras] [Kascayde's Wardrobe of Hedonistic Debauchery](https://www.nexusmods.com/baldursgate3/mods/13983) `KascaydesWardrobe_1.2.3.0`
+* [DIQ Extras] [Lab's Boratory (Misc Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/329) `Flowy Dresses`
+* [DIQ Extras] [Lady of Space and Time - Ciri's alternative outfit](https://www.nexusmods.com/baldursgate3/mods/23723) `Lady of Space and Time - Dyeable`
+* [DIQ Extras] [Land of Reeds Samurai Armor](https://www.nexusmods.com/baldursgate3/mods/2766) `Elden Ring Samurai Armor`
+* [DIQ Extras] [Lilac and gooseberries - Yennefer of Vengerberg's wardrobe](https://www.nexusmods.com/baldursgate3/mods/24744) `Lilac and gooseberries`
+* [DIQ Extras] [lokelani's lavish livery - outfit clothes clothing dress](https://www.nexusmods.com/baldursgate3/mods/6977) `lokelani's lavish livery`
+* [DIQ Extras] [Lord Protector - Corvo Attano's outfit](https://www.nexusmods.com/baldursgate3/mods/23015) `Lord Protector`
+* [DIQ Extras] [Lucanis Dellamorte Camp Outfit BY REN](https://www.nexusmods.com/baldursgate3/mods/13916) `Lucanis camp outfit by ren`
+* [DIQ Extras] [Luminous Threads](https://www.nexusmods.com/baldursgate3/mods/14819) `Arcane Aegis`; `Athena's Chiton`; `Blood Hunter's Armour`; `BloomCore Outfit`; `Dragon's Snare`; `Hiwar Al Turab`; `Lady of the Spores Dress`; `Lightcrown Dress`; `Persephone's Gift`; `Sylfina's Bodysuit`; `Sylfina's Camp Clothes`; `Sylvan Songweave Dress`; `Xena's Armour`
+* [DIQ Extras] [Lunar Sorceress](https://www.nexusmods.com/baldursgate3/mods/14678)
+* [DIQ Extras] [Maxwell the Hat](https://www.nexusmods.com/baldursgate3/mods/12488)
+* [DIQ Extras] [Merigold the Fearless - Triss Merigold's alternative outfit](https://www.nexusmods.com/baldursgate3/mods/24411) `Merigold the Fearless`
+* [DIQ Extras] [Midnight Lover Set (Body 1 and 2) - DELETED](https://www.nexusmods.com/baldursgate3/mods/8665) `BW_Midnight_Lover_Set`
+* [DIQ Extras] [Mix armour - Vanilla and SBBF and Beautiful Curvy body](https://www.nexusmods.com/baldursgate3/mods/8556) `MIXARMOUR`; `MIXARMOUR 2`
+* [DIQ Extras] [Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/443)
+* [DIQ Extras] [More Helmets by Guigodead](https://www.nexusmods.com/baldursgate3/mods/12711) `More Helmets by Guigodead Part 2 Small Fix`; `More_Helmets_by_Guigodead_Part_1`
+* [DIQ Extras] [More Shields by Guigodead](https://www.nexusmods.com/baldursgate3/mods/14761) `More Shields by Guigodead 1.3.1`
+* [DIQ Extras] [Morrigan Dragon Age Set By REN](https://www.nexusmods.com/baldursgate3/mods/12366) `Morrigan Bra`; `Morrigan Outfit`
+* [DIQ Extras] [Mythral accessories](https://www.nexusmods.com/baldursgate3/mods/9214)
+* [DIQ Extras] [Night Owl Agent](https://www.nexusmods.com/baldursgate3/mods/23111)
+* [DIQ Extras] [Nymph's outfit](https://www.nexusmods.com/baldursgate3/mods/8795) `Nymph clothes`
+* [DIQ Extras] [Opalescent Threads](https://www.nexusmods.com/baldursgate3/mods/24832)
+* [DIQ Extras] [Ornamental Body Jewellery](https://www.nexusmods.com/baldursgate3/mods/17713)
+* [DIQ Extras] [Ornate Shoulders](https://www.nexusmods.com/baldursgate3/mods/17382)
+* [DIQ Extras] [Parrying Weapons](https://www.nexusmods.com/baldursgate3/mods/496)
+* [DIQ Extras] [Physics Repair Patch for Aphrodite Outfit (Patch 7)](https://www.nexusmods.com/baldursgate3/mods/13972) `AphroditePhysicsFIX_nostockings`
+* [DIQ Extras] [Radiant Threads](https://www.nexusmods.com/baldursgate3/mods/20546) `Radiant Threads AIO`
+* [DIQ Extras] [Raphael's Outfit as Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/5326) `Wearable Raphael Outfits`
+* [DIQ Extras] [Raven Queen Outfit by REN](https://www.nexusmods.com/baldursgate3/mods/14712) `Raven Queen Outfit`
+* [DIQ Extras] [Refit Patch for Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/23125) `Modular Equipment Refits`
+* [DIQ Extras] [Ronin Strawhat](https://www.nexusmods.com/baldursgate3/mods/2969)
+* [DIQ Extras] [Rose Bard Outfit](https://www.nexusmods.com/baldursgate3/mods/5512) `Rose Bard Redux`
+* [DIQ Extras] [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) `Scantily Camp Outfit - Manager`; `SCO - Addon`
+* [DIQ Extras] [Scantily Outfit Separator](https://www.nexusmods.com/baldursgate3/mods/6643)
+* [DIQ Extras] [SCO - Toolkit](https://www.nexusmods.com/baldursgate3/mods/14765) `SCO - Toolkit Version`
+* [DIQ Extras] [Seth's Glasses](https://www.nexusmods.com/baldursgate3/mods/11953)
+* [DIQ Extras] [Slutty Closet](https://www.nexusmods.com/baldursgate3/mods/9714) `Slutty Menswear`
+* [DIQ Extras] [Tail Accessories](https://www.nexusmods.com/baldursgate3/mods/22409)
+* [DIQ Extras] [Tasha's Cauldron of Outfits](https://www.nexusmods.com/baldursgate3/mods/9923)
+* [DIQ Extras] [The Brigmore Witch - Delilah Copperspoon's outfit](https://www.nexusmods.com/baldursgate3/mods/22860) `The Brigmore Witch`
+* [DIQ Extras] [The witcher - Triss' wardrobe](https://www.nexusmods.com/baldursgate3/mods/5747) `Triss wardrobe`
+* [DIQ Extras] [The Witcher - Yennefer's Wardrobe](https://www.nexusmods.com/baldursgate3/mods/5100) `Yennefer's Wardorbe`
+* [DIQ Extras] [Valkyrie Queen Armor BY REN](https://www.nexusmods.com/baldursgate3/mods/14349)
+* [DIQ Extras] [Witcher 3 Eredin Armour](https://www.nexusmods.com/baldursgate3/mods/14104) `Eredin's Armour`
+* [DIQ Extras] [Woodland Druid Outfit By REN](https://www.nexusmods.com/baldursgate3/mods/11419) `WoodElf outfit`
 
 ### Other
 
@@ -1448,26 +1659,26 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ### Dice
 
-* [Glass Gallery - A Dice Set](https://www.nexusmods.com/baldursgate3/mods/2355) `Moonlilia's Glass Gallery` **_"Moonlilia's Glass Gallery"_**.
+* [Glass Gallery - A Dice Set](https://www.nexusmods.com/baldursgate3/mods/2355) `Moonlilia's Glass Gallery`
 * [Astral Sea Dice Set](https://www.nexusmods.com/baldursgate3/mods/1266) `Astral Dice 1.4`
-* [Dark Urge Dice](https://www.nexusmods.com/baldursgate3/mods/1750) **_"Dark Urge Dice"_**.
-* [Mysterious Artifact Dice - numbered and non numbered](https://www.nexusmods.com/baldursgate3/mods/1787) `Mysterious Artifact Dice` **_"Mysterious Artifact Dice"_**.
-* [Golden Death Dice](https://www.nexusmods.com/baldursgate3/mods/1470) `Golden Death ALT Skull version` **_"Golden Death ALT Skull version"_**.
+* [Dark Urge Dice](https://www.nexusmods.com/baldursgate3/mods/1750)
+* [Mysterious Artifact Dice - numbered and non numbered](https://www.nexusmods.com/baldursgate3/mods/1787) `Mysterious Artifact Dice`
+* [Golden Death Dice](https://www.nexusmods.com/baldursgate3/mods/1470) `Golden Death ALT Skull version`
 * [Infernal Dice Set](https://www.nexusmods.com/baldursgate3/mods/1358) `Infernal Dice`
 * [Glassy Gaze - Halloween Dice Skin](https://www.nexusmods.com/baldursgate3/mods/3275) `Moonlilia's Glassy Gaze`
 * [Loviatar's Dice](https://www.nexusmods.com/baldursgate3/mods/2353)
-* [Dice Galaxy Nebula](https://www.nexusmods.com/baldursgate3/mods/1629) `Dice Galaxy Nebula No Borders`; `Dice Galaxy Nebula With Borders` **_"Dice Galaxy Nebula No Borders"_** & **_"Dice Galaxy Nebula With Borders"_**.
+* [Dice Galaxy Nebula](https://www.nexusmods.com/baldursgate3/mods/1629) `Dice Galaxy Nebula No Borders`; `Dice Galaxy Nebula With Borders`
 * [Dice of Shar](https://www.nexusmods.com/baldursgate3/mods/1865)
 * [Dice Galaxied Galaxy](https://www.nexusmods.com/baldursgate3/mods/1494) `Galaxi dice encaged by a galaxy`
 * [Storm Sorcerer Dice](https://www.nexusmods.com/baldursgate3/mods/1463)
 * [Steampunk Bronze Dice](https://www.nexusmods.com/baldursgate3/mods/1482) `Dice Steampunk Bronze`
 * [Illuminate Dice](https://www.nexusmods.com/baldursgate3/mods/1421)
 * [Bane Spell Dice](https://www.nexusmods.com/baldursgate3/mods/2136)
-* [Wood Dice Series - Resin](https://www.nexusmods.com/baldursgate3/mods/1790) `Wood Dice - Resin Collection` **_"Wood Dice - Resin Collection"_**.
-* [Aetheryte Crystal Dice - Final Fantasy XIV Inspired Dice](https://www.nexusmods.com/baldursgate3/mods/1485) `Aetheryte Dice` **_"Aetheryte Dice"_**.
+* [Wood Dice Series - Resin](https://www.nexusmods.com/baldursgate3/mods/1790) `Wood Dice - Resin Collection`
+* [Aetheryte Crystal Dice - Final Fantasy XIV Inspired Dice](https://www.nexusmods.com/baldursgate3/mods/1485) `Aetheryte Dice`
 * [Dwarven Stone Dice](https://www.nexusmods.com/baldursgate3/mods/1216) `Dwarven Stone Dice v1.2`
-* [Dragon Dice Set](https://www.nexusmods.com/baldursgate3/mods/1408) `"Fairy Bronze"`
-* [Bhaal's Chosen](https://www.nexusmods.com/baldursgate3/mods/6499) `Acidic Bhaalspawn Dice`; `Bhaal's chosen - Bhaal Carrion`. both.
+* [Dragon Dice Set](https://www.nexusmods.com/baldursgate3/mods/1408) `Dragon Dice - Fairy Bronze`
+* [Bhaal's Chosen](https://www.nexusmods.com/baldursgate3/mods/6499) `Acidic Bhaalspawn Dice`; `Bhaal's chosen - Bhaal Carrion`
 * [Dark Justiciar Dice](https://www.nexusmods.com/baldursgate3/mods/7937)
 * [Dark Urge (Durge) Dice - Path of Nightmares - Commission (Blood Warning)](https://www.nexusmods.com/baldursgate3/mods/9080) `Path of Nightmares Dice`
 * [Feywild Dice - Commission](https://www.nexusmods.com/baldursgate3/mods/9013) `Feywild Dice`
@@ -1502,7 +1713,8 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Norbyte's BG3SE configs`\
   _ScriptExtenderUpdaterConfig.json_ & _scriptextendersettings.json_ both packaged. Previously they were packed directly into the collection but for some reason even the .zip contents would inherit my local settings, e.g.: I'd turn LUA Debugging on for everyone.
 * [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944)
-* [Goon's Dividers - Organise Your Load Order](https://www.nexusmods.com/baldursgate3/mods/17306) `Goon's Dividers`
+* [Goon's Dividers - Organise Your Load Order](https://www.nexusmods.com/baldursgate3/mods/17306) `Goon's Dividers`\
+  ❗️ File replication, a couple of unused dividers are deleted.
 * [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender`
 
 ### Community Library team
@@ -1517,7 +1729,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834) `Goon's Library`
 * [Action Resource Passives](https://www.nexusmods.com/baldursgate3/mods/8913)
 * [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
-* [Focus Core](https://www.nexusmods.com/baldursgate3/mods/7417)
+* [Focus Core](https://www.nexusmods.com/baldursgate3/mods/7417) `FocusCore`
 * [Object Character Support](https://www.nexusmods.com/baldursgate3/mods/3940)
 * [Cat's Library](https://www.nexusmods.com/baldursgate3/mods/17245)
 * [AnimationUnlocker](https://www.nexusmods.com/baldursgate3/mods/16058)
