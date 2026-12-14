@@ -36,7 +36,7 @@ gitea:
 
 > [!note]
 >
-> If you are not updating mid-playthrough you can just view [🟠 Updating: Vortex & BG3MM](#-updating-vortex--bg3mm) or [🟣 Updating: Wabbajack respectively.](#-updating-wabbajack)
+> If you are not updating mid-playthrough you can just view [🟠 Updating: Vortex & BG3MM](#updating-vortex-bg3mm) or [🟣 Updating: Wabbajack respectively.](#updating-wabbajack)
 
 > [!warning]
 >
@@ -96,7 +96,7 @@ Prior to updating It is recommended that you do the following to maintain the he
    > [!tip]
    >
    > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through [Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
-5. Go through the process of downloading updates, much the same as you did previously in [📥 Step 2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#-step-2---vortex-download--installation).
+5. Go through the process of downloading updates, much the same as you did previously in [📥 Step 2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#step-2-vortex-download-installation).
 
    > [!note]
    >
@@ -110,7 +110,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
    > [!note]
    >
-   > You'll have mods grouped by **_Collection_** per the 5th step in [📥 Step 2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#-step-2---vortex-download--installation).
+   > You'll have mods grouped by **_Collection_** per the 5th step in [📥 Step 2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#step-2-vortex-download-installation).
 
    > [!warning]
    >
@@ -138,7 +138,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 > [!tip]
 >
-> If you need a refresher on the load order please view [📋 Step 3 - BG3MM: Load Order Management](02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management).
+> If you need a refresher on the load order please view [📋 Step 3 - BG3MM: Load Order Management](02-Vortex-and-BG3MM#step-3-bg3mm-load-order-management).
 
 ---
 
@@ -146,7 +146,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ## 🟣 Updating: Wabbajack
 
-To update DIQ, follow [[🟣 Wabbajack - Step 2 - Downloading Wabbajack Into its Own Directory and Installing DIQ|03-Wabbajack#step-2---downloading-wabbajack-into-its-own-directory-and-installing-diq]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
+To update DIQ, follow [[🟣 Wabbajack - Step 2 - Downloading Wabbajack Into its Own Directory and Installing DIQ|03-Wabbajack#step-2-downloading-wabbajack-into-its-own-directory-and-installing-diq]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
 
 > [!tip]
 >
@@ -211,7 +211,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 > 3. In the **_Properties_** window underneath **_Attributes_** tick the box for **_Read-only_**.
 > 4. Select **_Apply_** before exiting to save the changes.
 >
-> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer; but that's already the best practice provided in [[✅ Staying Signed Out of In-Game Accounts|01-Prerequisites#staying-signed-out-of-in-game-accounts--not-using-the-in-game-mod-manager]].
+> I'm pretty sure that [Steam](https://store.steampowered.com/about/) won't even let you launch the game while it's open, so you'll be launching directly from the game's executable or [BG3MM](https://github.com/LaughingLeader/BG3ModManager) and will have to use **_Direct Connect_** for multiplayer; but that's already the best practice provided in [[✅ Staying Signed Out of In-Game Accounts|01-Prerequisites#staying-signed-out-of-in-game-accounts-not-using-the-in-game-mod-manager]].
 
 > [!caution]
 >

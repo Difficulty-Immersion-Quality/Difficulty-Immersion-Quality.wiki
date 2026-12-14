@@ -40,7 +40,7 @@ gitea:
 
 > [!note]
 >
-> If you're a Linux user, jump to [[🐧 Unofficial Linux Support|03-Wabbajack#-unofficial-linux-support]], everyone else, continue with the installation guide below.
+> If you're a Linux user, jump to [[🐧 Unofficial Linux Support|03-Wabbajack#unofficial-linux-support]], everyone else, continue with the installation guide below.
 
 ---
 
@@ -99,7 +99,7 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
    > Please ensure you are downloading the correct modlist!
    >
    > ![Screenshot 2026-05-29 134937.png](uploads/48d7cd1414b89aa71f211e9bd827e885/Screenshot_2026-05-29_134937.png)
-6. You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Step 1 - Creating a Difficulty, Immersion, Quality Folder](#step-1---creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have your downloads folder elsewhere, but inside of the instance folder is recommended.
+6. You will then be greeted by this screen or one similar to it. For installation location, you will then select the folder we created in [Step 1 - Creating a Difficulty, Immersion, Quality Folder](#step-1-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have your downloads folder elsewhere, but inside of the instance folder is recommended.
 
    ![Screenshot 2026-05-29 135004.png](uploads/889456b5b6ad27e992316a9167a3e7b8/Screenshot_2026-05-29_135004.png)
 

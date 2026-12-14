@@ -164,7 +164,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 13. Make sure your load order is handled properly, refer to:
-    - [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]]
+    - [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#step-3-bg3mm-load-order-management]]
 
 ---
 
@@ -233,7 +233,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 1. You did something incorrectly when handling the load order in [BG3MM](https://github.com/LaughingLeader/BG3ModManager):\
    \
-   Go over [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]] again.\
+   Go over [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#step-3-bg3mm-load-order-management]] again.\
    \
    ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp)
 2. Dirty or modified installation with a bad egg mod:\
@@ -306,7 +306,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs_ and/or _BG3SE Configs - Advanced_.
 6. Right click and it and select **_Reinstall_**.
 7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
-8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]].
+8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#step-3-bg3mm-load-order-management]].
 
 ---
 
@@ -332,7 +332,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 1. Update display drivers/clean reinstall display drivers
 2. Disable both files for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827)
-3. Disable other 4k texture mods (see [📑 Optional Mods](99-Included-Mods#-optional-mods))
+3. Disable other 4k texture mods (see [📑 Optional Mods](99-Included-Mods#optional-mods))
 4. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high resolution textures.
 
 > [!note]

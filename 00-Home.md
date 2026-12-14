@@ -24,7 +24,7 @@ gitea:
 
 > [!tip]
 >
-> If you don't have an account and run into issues with Gitlab rate limiting you, there is a [backup wiki on Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home) that's got mostly intact formatting. Gitlab enforces 60 requests per hour, per IP address for "unauthenticated" traffic. For more information: https://docs.gitlab.com/user/gitlab_com/rate_limits/#sustained-limits
+> This wiki is kept in sync on both [GitLab](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/00-Home) and [Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home). If GitLab rate limits you, switch to Codeberg. GitLab allows 60 requests per hour, per IP address, for "unauthenticated" traffic (when you're not signed in). For more information: https://docs.gitlab.com/user/gitlab_com/rate_limits/#sustained-limits
 
 ---
 

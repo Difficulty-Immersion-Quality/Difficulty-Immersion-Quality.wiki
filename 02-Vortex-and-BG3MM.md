@@ -137,7 +137,7 @@ gitea:
    > Hot fixes Larian pushes typically don't break anything, if native mods or Script Extender get broken they're pretty quick to be updated. All in all, just don't assume the worst and jump the gun into downgrading when it's very likely to just be a complete waste of time.
 
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png)
-2. Read over [📑 Optional Mods](99-Included-Mods#-optional-mods) for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
+2. Read over [📑 Optional Mods](99-Included-Mods#optional-mods) for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
    This step ensures you won't have question such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"
 
    > [!tip]

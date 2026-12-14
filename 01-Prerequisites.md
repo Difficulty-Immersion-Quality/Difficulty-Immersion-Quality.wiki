@@ -317,7 +317,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
    > [!note]
    >
-   > For more information see [Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager](#staying-signed-out-of-in-game-accounts--not-using-the-in-game-mod-manager).
+   > For more information see [Staying Signed Out of In-Game Accounts + Not Using the In Game Mod Manager](#staying-signed-out-of-in-game-accounts-not-using-the-in-game-mod-manager).
 4. Launch into the game and create a new game on a clean install to generate files.
 
    > [!important]
