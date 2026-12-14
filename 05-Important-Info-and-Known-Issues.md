@@ -9,7 +9,7 @@ title: 📌 Important Info + Known Issues
 
 # :bookmark_tabs: Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[:homes: Home|00-Home]]
 
 **Installation and updating:**
 
@@ -27,7 +27,7 @@ title: 📌 Important Info + Known Issues
 **Further information:**
 
 - [[:book: Changelogs|98-Changelogs]]
-- [[🗂️ Included Mods|99-Included-Mods]]
+- [[:dividers: Included Mods|99-Included-Mods]]
 
 ---
 
@@ -283,7 +283,6 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
   2. Use [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to dismiss Gale from the party while you're _not_ at camp.
   3. Use [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to recruit Gale into the party while you're _not_ at camp, again.
 * Some of the lower city mausoleums and some other indiscriminate locations have some issues with invisible walls, "Can't reach this". [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) can be used to exit them if you're using [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884).
-* Lyrthindor can become almost unkillable and phase in and out of existence, a vanilla bug introduced in Patch #8. Just use [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827) to kill him.
 
 ---
 
@@ -298,7 +297,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 **During gameplay - Engine limits:**
 
 * Current [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) configurations are a bit bloated and can contribute to AI slowdown, NPCs skipping turns, etc. \
-  A full swap to [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) is planned for Revision 145. Spell choices will be handled via controlled randomisation of large pools that mirror the players' access to spells, creating more stable and diverse combat throughout the whole game.
+  A full swap to [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) is planned for the future. Spell choices will be handled via controlled randomisation of large pools that mirror the players' access to spells, creating more stable and diverse combat throughout the whole game.
 * There is such thing as too much, if you play with an increased party size, piles of summons, lots of auras, your game is just going to be more crash prone, especially in Act III. I personally play with a party of 4 and don't have issues, a party of 6 is probably the reasonable maximum. If your machine/game can't handle all the craziness, try reducing it some. \
   \
   This will generally come back to being a memory/CPU bottleneck, but despite hardware the game has its own limits too, and the same can be said for general AI slowdown etc.
@@ -319,7 +318,6 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
   > This might mean you actually just need to talk to companions and stuff, exhaust all other normal gameplay options before doing the following.
   1. Trade with Withers, inside his Important Objects container locate and purchase the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) if you do not have one.
   2. Use the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to travel to the next chronological section of the game.
-* There's some issues with increasing the party limit beyond 4 party members, please take note of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
 * Items looted from containers won't be auto-sorted into bags from [Simple Sorting Bags](https://www.nexusmods.com/baldursgate3/mods/7891). If items don't get auto-sorted into containers drag the bag to another character's inventory, then back again. It should suck the items up.
 * Loading a save which is mid-combat will result in [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) health boosts not being properly applied.
 * Scrolls with spell containers (multiple different version you can cast) need to be added to and cast from your hotbar to function.
@@ -329,20 +327,10 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ### **Cosmetic Issues**
 
-* Some Origin characters have messed up colours of the character creation screen. This is a side effect of them being customisable, however it's **ONLY** on the character creation screen. They will not look like this as NPC party members.\
-  \
-  Having [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899) as an optional file is a headache for compatibility, as some mods need to be patched to work alongside it such as [Origin's Gods](https://www.nexusmods.com/baldursgate3/mods/6305), so it's included in the main list. It does not take very long at all to select the appropriate eye, hair and skin colours, and to stick a beard back on to Gale. If you're not playing as one of these 4 Origin characters, or weren't going to use their default appearances, then this is entirely irrelevant to you.\
-  \
-  Note: They may not look as cooked as they do below depending on other factors, such as optional mods that alter their default appearance somewhat fixing things.\
-  \
-  **WARNING:** Wyll is a special case when it comes to Origin character editing, if he undergoes a certain transformation in Act I it will likely remove customisations made to him. He will not be further editable without resetting his appearance to his human form, which can be done via [Script Extender](https://github.com/Norbyte/bg3se). Be aware, that this will break any race/body type changing you have done and remove his devil form permanently: `Osi.RemoveTransforms("S_Player_Wyll_c774d764-4a17-48dc-b470-32ace9ce447d")`\
-  ![](https://i.postimg.cc/CKGsmgsf/origin-characters-at-home.png)
 * Selecting **_Randomise Appearance_** in character creation will likely lead to some less than desirable outcomes. For example, slots such as the Dragonborn Jaw, or Horns can be used for layering hairstyles if you wish (layering hairstyles etc. may cause physics to negatively interact with each other). There's a great number of options, and you're best to build your character piece by piece. \
   Unless you're looking for some inspiration, like I have below.![](https://i.postimg.cc/WbpYzXPP/Screenshot-2024-05-19-075923.png)
 * :underage: **In Game Nudity Toggles Not Working Properly:**\
   If a custom/modded item uses the chest/camp clothes slot and does not cover genitalia the game is generally assuming that it does. This circumvents the nudity being disabled. This may also be the case if a modded outfit does not have visuals for your race/gender.
-* Unique bodies may not display correctly on clothing which modifies the body mesh/textures, such as outfits from [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) and some from [Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97).
-* [Ellian's heads](https://www.nexusmods.com/baldursgate3/mods/2939) has both Eyes of the Beholder and non-EOTB version of the heads in one download. Since we're not using EOTB, those additional heads will have mesh textured eyes and should not be used.
 
 ---
 
