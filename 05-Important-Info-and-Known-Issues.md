@@ -289,18 +289,23 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-### Crashes, Freezes & Soft Locks
+### Crashes, Performance & Stability
+
+> [!note]
+>
+> A soft lock where you have some amount of control over the game but interactions don't properly happen is more or less just another way the game crashes. It's been more of an occurrence since Patch 7 in my experience, instead of just getting hard crashes to desktop.
 
 **During gameplay - Engine limits:**
 
 * Current [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) configurations are a bit bloated and can contribute to AI slowdown, NPCs skipping turns, etc. \
   A full swap to [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) is planned for the future. Spell choices will be handled via controlled randomisation of large pools that mirror the players' access to spells, creating more stable and diverse combat throughout the whole game.
-* There is such thing as too much, if you play with an increased party size, piles of summons, lots of auras, your game is just going to be more crash prone, especially in Act III. I personally play with a party of 4 and don't have issues, a party of 6 is probably the reasonable maximum. If your machine/game can't handle all the craziness, try reducing it some. \
+* There is such a thing as too much, if you play with an increased party size, piles of summons, lots of auras, your game is just going to be more crash prone, especially in Act III. I personally play with a party of 4 and don't have issues, a party of 6 is probably the reasonable maximum. If your machine/game can't handle all the craziness, try reducing it some. \
   \
   This will generally come back to being a memory/CPU bottleneck, but despite hardware the game has its own limits too, and the same can be said for general AI slowdown etc.
 
 **On game launch:**
 
+* Letting the game load up from scratch in the background (tabbed out or minimised) can cause predictable, intermittent stutters during gameplay that only go away with a game restart. Keep the game in focus until you reach the main menu to avoid it potentially happening.
 * Make sure your system's anti-virus is not interfering with [Script Extender](https://github.com/Norbyte/bg3se), make an exception in your firewall(s) for BG3's .exe files if need be.
 * Don't launch the game as **_Administrator_**, with the exception of the initial launch on a fresh install where it asks for elevation to install redistributable etc.
 
