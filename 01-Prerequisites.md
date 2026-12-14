@@ -99,11 +99,11 @@ The download and installation uses a substantial amount of storage space. As of 
 
 Additionally, optional mods (large texture packs and such) make up a very large portion of the estimated **\~127.7 GB** for the main collection. The four largest optional mods as of Revision 147 are probably **\~71GB**, so the total for the main collection is quite a bit smaller than advertised, for a user just using required mods or smaller optional mods.
 
-|  | [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) | [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) | Total |
-|--|------------------------------------------------------------------------|-------------------------------------------------------------------------------|-------|
-| Download | \~52.4 GB | \~18.1 GB | \~70.5 GB |
-| Installation | \~75.3 GB | \~26.0 GB | \~101.3 GB |
-| Combined | \~127.7 GB | \~44.1 GB | \~171.8 GB |
+|              | [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) | [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) | Total      |
+| ------------ | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ---------- |
+| Download     | \~52.4 GB                                                              | \~18.1 GB                                                                     | \~70.5 GB  |
+| Installation | \~75.3 GB                                                              | \~26.0 GB                                                                     | \~101.3 GB |
+| Combined     | \~127.7 GB                                                             | \~44.1 GB                                                                     | \~171.8 GB |
 
 > [!note]
 >

@@ -34,35 +34,113 @@ gitea:
 > * No support will be offered if you're using a 3rd party script to download mods
 > * Less support will be offered to customised collections, consider it voiding warranty.
 
-> [!warning]
+---
+
+## 🔎 Before Asking for Help
+
+Most problems have already been solved somewhere on this wiki, so check these first:
+
+* [ ] Your system meets every requirement in [[✅ Pre-Install: System Requirements|01-Prerequisites]], and you followed the wiki up to this point.
+* [ ] You've run [Basic Troubleshooting](06-Troubleshooting-Guides#basic-troubleshooting) and any other relevant [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]].
+* [ ] Your issue isn't accounted for in [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
+* [ ] Your issue hasn't been reported in an obvious enough fashion with another thread or [bug report](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), or in 📣 [diq-announcements](https://ptb.discord.com/channels/1174823496086470716/1278813786320535603) or 📣 [gooning-in-progress](https://ptb.discord.com/channels/1174823496086470716/1378016756114784307); assuming you're in the [Discord](https://discord.gg/baldursgoonsacks) server.
+
+---
+
+## 📍 Where to Ask
+
+| Where                                                                                              | Use it for                                                                 |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| ❗ [bg3-troubleshooting](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840) | Installation, updating, launching and performance problems.                |
+| 🐞 [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657)     | Bugs you run into while playing.                                           |
+| [Nexus bug reports](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs)          | Bugs, if you're not in the [Discord](https://discord.gg/baldursgoonsacks). |
+| [Nexus comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments)         | Quick questions. Not ideal for anything that needs back and forth.         |
+
+> [!tip]
 >
-> Before seeking assistance in [comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments), [bug reports](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), ⁠❗ [bg3-troubleshooting](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840) or ⁠🐞 [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657) threads please make sure you understand the following:
+> [Discord](https://discord.gg/baldursgoonsacks) is by far the fastest way to get help. Keep one issue per thread, and reply in your thread rather than starting a new one.
+
+---
+
+## 📝 What to Include
+
+> [!important]
 >
-> - You have a system that meets every requirement in [[✅ Pre-Install: System Requirements|01-Prerequisites]], and followed the wiki up to this point.
-> - Your issue isn't accounted for in [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
-> - Your issue hasn't been reported in an obvious enough fashion with another thread or [bug report](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), or in **⁠**📣 [diq-announcements](https://ptb.discord.com/channels/1174823496086470716/1278813786320535603) or ⁠📣 [gooning-in-progress](https://ptb.discord.com/channels/1174823496086470716/1378016756114784307); assuming you're in the [Discord](https://discord.gg/baldursgoonsacks) server.
+> Reports missing this information will be slower to resolve, or might not be resolvable at all. Copy the template below into your post and fill it in.
 
-## **Mandatory information for you to supply:**
+```
+Install method: Vortex & BG3MM / Wabbajack (and did you follow the installation guide?)
+Collection revision(s):
+Game version (patch/hotfix):
+Addon collections and optional mods used:
+Customised? (list added/removed mods with links):
+Updated mid-playthrough? (how many times, which revisions, and were updating instructions and changelog instructions followed?):
+Console commands, cheats or 3rd party programs used? (explain specifics):
+Troubleshooting guides already followed:
 
-* If you did the [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] or [[🟣 Wabbajack|03-Wabbajack]] installation, with confirmation that the installation guide was followed
-* List troubleshooting guides you followed [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
-* If you're using addon collections and/or optional mods (please list)
-* The revision numbers for the collections or Wabbajack you're using
-* The patch and hotfix numbers for the game version you're on ([here's a good reference](https://bg3.wiki/wiki/Patch_Notes), don't just say "latest")
-* Is your collection customised in any way? If so, please list adjustments you've made and hyperlink to the mod pages
-* Have you used console commands, 3rd party programs, or other utilities to modify the game state or cheat anything? Please explain specifics if so.
-* Have you updated mid-playthrough at any point? If so, how many times and which revisions?
-* If you've updated mid-playthrough have updating instructions been followed, including instructions on changelogs?
-* Your (relevant) save game(s) found in `C:\Users\(User)\AppData\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` or by putting `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` into the File Explorer address bar. Then compress the relevant folder (**NOT** just the `.lsv`) into a _.zip_ for upload.
+What happened:
+What you expected to happen:
+Steps to reproduce:
+When did it start? (after an update, a specific area, a specific action, etc.):
+```
 
-## **If your issues are related to crashes and/or performance issues:**
+**Finding the information:**
+
+* **Game version:** shown on the main menu. Match it against [the patch notes](https://bg3.wiki/wiki/Patch_Notes) to get the patch and hotfix numbers, don't just say "latest".
+* **Collection revision:** shown on the **_Collections_** tab in [Vortex](https://www.nexusmods.com/about/vortex), or in the modlist gallery in [Wabbajack](https://www.wabbajack.org/).
+* **Screenshots and video:** use actual screenshots (**_Win_**+**_Shift_**+**_S_**) instead of photos of your monitor. Include any error messages in full, and the [Script Extender](https://github.com/Norbyte/bg3se) debug console (**_Ctrl_**+**_F12_**) if it's showing red errors.
+
+---
+
+## 💾 Sharing Your Save
+
+Saves are often the quickest way for me to diagnose a problem.
+
+1. Put `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` into the File Explorer address bar.\
+   The full path is `C:\Users\(User)\AppData\Local\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story`.
+2. Find the relevant save folder. Sorting by **_Date modified_** makes it easy to find the most recent ones.
+3. Compress the whole folder (**NOT** just the `.lsv`) into a `.zip` for upload.
+
+---
+
+## 💥 Crashes and Performance Issues
+
+Also provide:
 
 * Full system specifications, both hardware and operating system. Especially important is RAM and CPU.
-* Software you run alongside the game, especially overlays
-* Is your page file (virtual memory) on the same drive as your operating system?
 
-## **If relevant (in cases of crashing typically) please be able to provide files such as:**
+  > [!tip]
+  >
+  > Press **_Win_**+**_R_**, run `dxdiag`, then select **_Save All Information..._** to create a text file with your specs that you can upload.
+* Software you run alongside the game, especially overlays.
+* Whether your page file (virtual memory) is on the same drive as your operating system.
 
-* _CrashDump - (Date/Time).dmp_ files from `Steam\steamapps\common\Baldurs Gate 3\bin` so they can be analyzed in cases of crashing.
-* [Script Extender](https://github.com/Norbyte/bg3se) runtime logs can be found in `Steam\steamapps\common\Baldurs Gate 3\bin\Big Fat Logs`, if you have the \[OPTIONAL\] _BG3SE Configs - Advanced_ enabled.
-* _Network_ and _Gold .log_ files can sometimes be a decent indicator but are very often useless to my eyes, they are also found in `Steam\steamapps\common\Baldurs Gate 3\bin`.
+---
+
+## 📂 Logs and Files
+
+If relevant (in cases of crashing typically) please be able to provide files such as:
+
+| File                              | Where to find it                                                      | Useful for                                                                                                                          |
+| --------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `CrashDump - (Date/Time).dmp`     | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Crashes.                                                                                                                            |
+| _Network_ and _Gold_ `.log` files | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Sometimes a decent indicator, but very often useless to my eyes.                                                                    |
+| `modsettings.lsx`                 | `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` | Your active load order, for missing or broken mods.                                                                                 |
+| `vortex.log`                      | `%AppData%\Vortex`                                                    | [Vortex](https://www.nexusmods.com/about/vortex) issues on the legacy UI, otherwise use a [support bundle](#vortex-support-bundle). |
+| `mo_interface.log`                | `logs` folder inside your DIQ install folder                          | [MO2](https://www.modorganizer.org/) issues on the [Wabbajack](03-Wabbajack) install.                                               |
+
+### Vortex Support Bundle
+
+For [Vortex](https://www.nexusmods.com/about/vortex) installation, deployment and other Vortex issues, a support bundle packages its log files, the current app state and any recent crash dumps into a single archive. No login details are included.
+
+1. In [Vortex](https://www.nexusmods.com/about/vortex), click your profile picture in the top right, then go to **_Help_** and select **_Create support bundle_**.
+2. Wait for [Vortex](https://www.nexusmods.com/about/vortex) to finish building the bundle.
+3. Click **_Show in folder_** once the bundle is ready, and upload the archive with your report.
+
+> [!note]
+>
+> Support bundles aren't available in the legacy [Vortex](https://www.nexusmods.com/about/vortex) UI. Either turn off _Use legacy Vortex UI_ under _Home_ \> _Settings_ \> _Theme_ to create one, or upload `vortex.log` from `%AppData%\Vortex` instead.
+
+> [!tip]
+>
+> Bugs with [Vortex](https://www.nexusmods.com/about/vortex) itself, rather than DIQ, can be reported to Nexus Mods by following [How to report a Vortex bug](https://modding.wiki/en/vortex/bug-reports).
