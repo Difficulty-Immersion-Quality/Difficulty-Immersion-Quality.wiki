@@ -278,7 +278,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 </details>
 
 * If you're experiencing 93% load issues it's probably that your virtual memory/page file isn't configured properly. [[✅ Pre-Install: System Requirements|01-Prerequisites]]
-* The ledge you walk across after the first imp fight in [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007) can have a pretty wonky camera.
+* The ledge you walk across after the first imp fight in [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007) can have a pretty wonky camera. The map doesn't accurately reflect all the traversal changes from the mod either.
 * Gale can become unable to travel after the "Starry Night" camp scene. It's avoidable by not having him in the party when doing it, but a retroactive fix is to do the following:
   1. Use [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to recruit Gale into the party while you're _not_ at camp.
   2. Use [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to dismiss Gale from the party while you're _not_ at camp.

@@ -108,9 +108,8 @@ gitea:
 
 > [!note]
 >
-> * [**JWL Histories and Occupations for Patch 7**](https://www.nexusmods.com/baldursgate3/mods/14867)
-> * [**Features from DnD 5E Planescape**](https://www.nexusmods.com/baldursgate3/mods/12096)
-> * [**Features from DnD 5E Spelljammer**](https://www.nexusmods.com/baldursgate3/mods/13195)
+> * [**JWL Histories and Occupations for Patch 7**](https://www.nexusmods.com/baldursgate3/mods/14867) `JWL Histories and Occupations Plus`
+> * [**Features from DnD 5E Spelljammer**](https://www.nexusmods.com/baldursgate3/mods/13195) `Features from DnD 5E Spelljammer - 1.1.1`
 
 > [!warning]
 >
@@ -332,18 +331,18 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 ## **Configuration**
 
-* [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) \
+* [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) `Feat Every x Level(s)`\
   Configure how many feats you want like never before!
 
 ## Vanilla Feats
 
 > [!note]
 >
-> * [**Feats Overhaul**](https://www.nexusmods.com/baldursgate3/mods/15044)
+> * [**Feats Overhaul**](https://www.nexusmods.com/baldursgate3/mods/15044) `FeatsOverhaul TavernBrawlerPatch`; `FeatsOverhaul HitDicePatch`; `FeatsOverhaul GWMPatch`
 > * [**Automatic Spell Sniper List Modifier**](https://www.nexusmods.com/baldursgate3/mods/20821)
-> * [**Savage Attacker Variants - Unarmed Spell Ranged and Thrown**](https://www.nexusmods.com/baldursgate3/mods/11834)
-> * [**War Caster (2014 and 2024)**](https://www.nexusmods.com/baldursgate3/mods/5822)
-> * [**Difficulty Immersion Quality Collection - Misc Files**](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Misc Patches_
+> * [**Savage Attacker Variants - Unarmed Spell Ranged and Thrown**](https://www.nexusmods.com/baldursgate3/mods/11834) `Savage Attacker Variants`
+> * [**War Caster (2014 and 2024)**](https://www.nexusmods.com/baldursgate3/mods/5822) `5e Spells Support`; `Lenient Rules`; `More Upcasting`; `War Caster`; `Critical Miss Retaliation`
+> * [**Difficulty Immersion Quality Collection - Misc Files**](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`
 
 <table>
 <tr>
@@ -752,10 +751,9 @@ Choose one:
 
 > [!note]
 >
-> * [**Valkrana's Skeleton Crew - Over 60 Random Undead Allies**](https://www.nexusmods.com/baldursgate3/mods/4496)
-> * [**Features from DnD 5E Planescape**](https://www.nexusmods.com/baldursgate3/mods/12096)
+> * [**Valkrana's Skeleton Crew - Over 60 Random Undead Allies**](https://www.nexusmods.com/baldursgate3/mods/4496) `VSCrew XP Enabled`; `Valkrana's Skeleton Crew Feat`
 > * [**Features from DnD 5E Spelljammer**](https://www.nexusmods.com/baldursgate3/mods/13195)
-> * [**Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases**](https://www.nexusmods.com/baldursgate3/mods/13238)
+> * [**Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases**](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Essential Feats Patch - DIQ`
 > * **...**
 
 <table>
@@ -897,4 +895,3 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 <td>Gain prof with Firearms. When you make firearm attacks within melee range, the attack rolls do not have disadvantage.</td>
 </tr>
 </table>
-

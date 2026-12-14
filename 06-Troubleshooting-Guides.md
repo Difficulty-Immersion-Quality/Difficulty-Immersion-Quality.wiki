@@ -265,7 +265,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 > First make sure your issue is not simply with one of the below [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:
 >
 > * Toggle between character movement and camera movement with **_Caps Lock_**.
-> * DIQ's `bin\NativeMods\BG3WASD.toml`, from the `Native Mod Configs file` of [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784), removes the default auto-run (**_Shift_**+**_W_**) and walk/jog toggle (**_Insert_**) keybinds.
+> * DIQ's `bin\NativeMods\BG3WASD.toml`, from the `Native Mod Configs` file of [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784), removes the default auto-run (**_Shift_**+**_W_**) and walk/jog toggle (**_Insert_**) keybinds.
 
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 2. Go to your game install's `Bin` folder, e.g. `Steam\steamapps\common\Baldurs Gate 3\Bin` and **delete** the `NativeMods` folder.
@@ -292,18 +292,18 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 ---
 
-### Script Extender Won't Update, Missing Console Window or Performance Message Spam
+### Script Extender Won't Update or Performance Message Spam
 
-The [Script Extender](https://github.com/Norbyte/bg3se) ([BG3SE](https://github.com/Norbyte/bg3se)) configuration files from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) that come packaged with the collection enable the [BG3SE](https://github.com/Norbyte/bg3se) console, as well as achievements while using mods.\
+The [Script Extender](https://github.com/Norbyte/bg3se) ([BG3SE](https://github.com/Norbyte/bg3se)) configuration files from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) that come packaged with the collection enable achievements while using mods and turn off performance message spam. The separate console window is turned off; open the debug console in game with **_Ctrl_**+**_F12_** instead (a per-session toggle).\
 \
-Not only can they be overwritten, the staging folders for them in [Vortex](https://www.nexusmods.com/about/vortex) can become infected, for lack of a better term. This means no [BG3SE](https://github.com/Norbyte/bg3se) console unless you've otherwise enabled them in via [BG3MM](https://github.com/LaughingLeader/BG3ModManager) or manually via [Norbyte's documentation](https://github.com/Norbyte/bg3se). In addition [BG3MM](https://github.com/LaughingLeader/BG3ModManager) seems to want to mess stuff up and not let settings reset, so we have to get nuclear with that.
+Not only can they be overwritten, the staging folders for them in [Vortex](https://www.nexusmods.com/about/vortex) can become infected, for lack of a better term. This means the DIQ settings won't apply unless you've otherwise set them via [BG3MM](https://github.com/LaughingLeader/BG3ModManager) or manually via [Norbyte's documentation](https://github.com/Norbyte/bg3se). In addition [BG3MM](https://github.com/LaughingLeader/BG3ModManager) seems to want to mess stuff up and not let settings reset, so we have to get nuclear with that.
 
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 2. Completely nuke your [BG3MM](https://github.com/LaughingLeader/BG3ModManager) installation.
 3. Go to your `%LocalAppData%` find the `BG3ScriptExtender` folder and delete it.
 4. Go to your game install's `Bin` folder, e.g. `Steam\steamapps\common\Baldurs Gate 3\Bin` and **delete** the `ScriptExtenderSettings.json` and `ScriptExtenderUpdaterConfig.json` files.
-5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs_ and/or _BG3SE Configs - Advanced_.
-6. Right click and it and select **_Reinstall_**.
+5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Bin Configs_.
+6. Right click it and select **_Reinstall_**.
 7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#step-3-bg3mm-load-order-management]].
 
@@ -330,26 +330,16 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 **Additional things to try:**
 
 1. Update display drivers/clean reinstall display drivers
-2. Disable both files for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827)
-3. Disable other 4k texture mods (see [📑 Optional Mods](99-Included-Mods#optional-mods))
-4. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high resolution textures.
+2. Disable [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) and any other optional high resolution texture mods (see [📑 Optional Mods](99-Included-Mods#optional-mods)). These are a common cause of flickering and pop-in.
+3. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high resolution textures.
 
 > [!note]
 >
-> The issue has been observed sporadically among users, it may even be observed happening randomly in between play sessions. Ultimately the issue is a vanilla bug as you can see in this popular GIF below, but the game also has a tendancy to dislike higher resolution textures from mods.
+> The issue has been observed sporadically among users, it may even be observed happening randomly in between play sessions. Ultimately the issue is a vanilla bug as you can see in this popular GIF below, but the game also has a tendency to dislike higher resolution textures from mods.
 >
 > ![](https://i.postimg.cc/MGrbQP6Z/baldur-s-gate-baldur-s-gate-3.gif)
 
 ---
-
-### Black or Missing
-
-[Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827) _TEXTURES_ & _VTEX to TEX_ are the relevant mod files here, this is an optional mod.
-
-![](https://i.postimg.cc/cJs6kQ1N/upscale.png)
-
-1. Make sure that both files are installed for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827).
-2. If they are and you're experiencing the issue regardless, **_right click_** and select **_reinstall_** on the **_Textures_** file, then **_deploy_** mods.
 
 ### Black textures on the environment:
 
