@@ -27,11 +27,6 @@ title: "\U0001F4D6 Changelogs"
 - [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
-**Further information:**
-
-- [[📖 Changelogs|98-Changelogs]]
-- [[🗂️ Included Mods|99-Included-Mods]]
-
 ---
 
 # Revision 144 - Patch #8/Hotfix #35 - Wow that's a lot of bugs that popped up, here's a maintenance!
@@ -1161,7 +1156,7 @@ Other:
 * Let me know in the replies if you prefer this changelog formatting with the drop downs or not.
 * Changes from Revision 139 and Revision 140 are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 
-**:question:Revision 139 Issues that are fixed with Revision 140**
+**❓Revision 139 Issues that are fixed with Revision 140**
 
 * Cosmetic items showing in vendors and with stats? Utility spells not in the container? Other overwrites not present?\
   -\>Just update **every mod that I have authored** in [Vortex](https://www.nexusmods.com/about/vortex/) so they definitely have the correct packing priority, fresh install of my multitool borked me.
@@ -1666,7 +1661,7 @@ Other:
 * [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is now included in the load order, and does not require manual handling.
 * [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) replacing [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) was delayed, intended now for Revision 139. As always, you can see a decent enough outline of what's planned on the [DIQ Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1).
 
-**:question:Why drop support for those 2 addon packs?**
+**❓Why drop support for those 2 addon packs?**
 
 * When it comes to bugs and troubleshooting I have to rule out whether or not people use those as a variable each time, overall this complicates every process of elimination
 * A number of bug reports are directly related to these mods, they tend to have more bugs and worse localisation
@@ -1682,7 +1677,7 @@ Other:
 
 g
 
-**:question:Revision 137 Issues that are fixed with Revision 139**
+**❓Revision 137 Issues that are fixed with Revision 139**
 
 * Wyll crashes the game when recruited and/or doesn't react to initiating dialogue, and Astarion pseudo-soft locks it from generic interaction (I made some oopsies.)\
   -\> Update [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Dialogue Patches` & `DIQ Misc Patches` in [Vortex](https://www.nexusmods.com/about/vortex/).
@@ -4362,7 +4357,7 @@ It's recommended to respec characters making use of the following mods into leve
 * Update BG3MM to **_1.0.11.1_** from **_1.0.10.0_**.
 * Opt-out of the Steam beta to download Patch #7.
 * If you locked BG3MM to Script Extender **_V19_** set it to **_Latest_** instead.
-* **READ: 2:Updating Guide - Collection & Game Updates:warning:for more info!**
+* **READ: 2:Updating Guide - Collection & Game Updates⚠️for more info!**
 
 ---
 
@@ -4543,7 +4538,7 @@ It's recommended to respec characters making use of the following mods into leve
 **- STAY ON PATCH #6/HOTFIX #25! It's easily done through Steam betas**\
 **- STAY ON **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** Release **[**1.0.10.0**](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)**! NOT 1.0.11.0 +**\
 **- STAY ON **[**Script Extender**](https://github.com/Norbyte/bg3se)** V19! Easily done through **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)**!**\
-**READ: _2:Updating Guide - Collection & Game Updates_:warning:for more info!**
+**READ: _2:Updating Guide - Collection & Game Updates_⚠️for more info!**
 
 **Shouldn't have to be said but if you're not intending to play an old version of the game or collection no downgrading is required, you will use the latest version of **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)**, and as of Revision 110 any changes to the **[**Script Extender**](https://github.com/Norbyte/bg3se)** version will be overwritten by the collection and the most recent release acquired on launch.**
 
@@ -5209,7 +5204,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 * **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 * I've been experimenting with the [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) config more, it really has unlimited potential. I'll be sure to nerd out on it further in the future, I recommend everyone to use Visual Studio Code and play around with customising my config to your liking! Please read the mod page and view the Github links prior to asking me questions.
-* Please report any and all bugs in **_#_:beetle:_bug-reports_** over in the [Discord](https://discord.gg/baldursgoonsacks)! Bugs are made for squishing.
+* Please report any and all bugs in **_#_🐞_bug-reports_** over in the [Discord](https://discord.gg/baldursgoonsacks)! Bugs are made for squishing.
 * I get asked lots of questions every day when the answers are already provided on the collection page. **Please read!**
 
 ---

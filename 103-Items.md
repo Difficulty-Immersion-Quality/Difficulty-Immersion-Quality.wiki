@@ -20,11 +20,6 @@ title: ⚔️ Items
 - [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
-**Further information:**
-
-- [[📖 Changelogs|98-Changelogs]]
-- [[🗂️ Included Mods|99-Included-Mods]]
-
 ---
 
 ![Wiki_Banner_60.png](uploads/Banners/Wiki_Banner_60.png)

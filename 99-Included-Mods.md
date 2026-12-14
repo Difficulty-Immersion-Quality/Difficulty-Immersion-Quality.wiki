@@ -28,11 +28,6 @@ title: "\U0001F5C2 Included Mods"
 - [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
-**Further information:**
-
-- [[📖 Changelogs|98-Changelogs]]
-- [[🗂️ Included Mods|99-Included-Mods]]
-
 ---
 
 ![Wiki_Banner_38.png](uploads/Banners/Wiki_Banner_38.png)
@@ -991,7 +986,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) \
   For all your transmogging needs, view the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
 * [Character Preset Framework (CPF)](https://www.nexusmods.com/baldursgate3/mods/19805) \
-  Save, export and import character customisation presets! Check out **_#:eyes:bg3-community-presets-transmogs_** in the [Discord](https://discord.gg/baldursgoonsacks) where you can view presets added directly to [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Community CPF Presets_, or get your presets added!
+  Save, export and import character customisation presets! Check out **_#👀bg3-community-presets-transmogs_** in the [Discord](https://discord.gg/baldursgoonsacks) where you can view presets added directly to [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _DIQ Community CPF Presets_, or get your presets added!
 * [Custom Disguise Self Appearance](https://www.nexusmods.com/baldursgate3/mods/21381)
 
 ### Colours
