@@ -113,7 +113,7 @@ This is generally done to resolve [Vortex](https://www.nexusmods.com/about/vorte
     - `modsettings.lsx`
     - `modsettings.lsx.backup`
 
-      ![](https://i.postimg.cc/mZzDDgn8/image-2025-10-10-123600121.png)
+    ![](https://i.postimg.cc/mZzDDgn8/image-2025-10-10-123600121.png)
  6. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Bin` and delete the:
     - `NativeMods` folder
     - `SDL2.dll`
@@ -125,7 +125,7 @@ This is generally done to resolve [Vortex](https://www.nexusmods.com/about/vorte
     - You might as well delete **_every_** `log` file too, and make sure there are no remnants from previously using **_Achievement Enabler_**, if you ever had it installed.
     - Any other non-vanilla files and folders not in the images below.
 
-      ![](https://i.postimg.cc/DwSMXRrk/bin.png)
+    ![](https://i.postimg.cc/DwSMXRrk/bin.png)
  7. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data` and delete the:
     - `Cursors` folder
     - `Generated` folder
@@ -143,7 +143,7 @@ This is generally done to resolve [Vortex](https://www.nexusmods.com/about/vorte
  8. Go to `SteamLibrary\steamapps\common\Baldurs Gate 3\Data\Localization` and delete:
     - Any non-vanilla files and folders not in the images below, assuming your install is in English.
 
-      ![](https://i.postimg.cc/YqfhKqjY/localisation.png)
+    ![](https://i.postimg.cc/YqfhKqjY/localisation.png)
  9. In [Steam](https://store.steampowered.com/about/), go to **_Library_**, right-click **_Baldur's Gate 3_** and select **_Properties_** -\> **_Installed Files_**, then select **_Verify integrity of game files_**. You'll need to wait for this process to complete and download any files it needs.
 
     ![](https://i.postimg.cc/gkjqJ7df/image11111111111111111111.png)

@@ -254,12 +254,12 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 3. Delete the `Baldur's Gate 3` folder inside `%LocalAppData%\Larian Studios`.
    * `C:\Users\<Your account>\AppData\Local\Larian Studios\Baldur's Gate 3`
 
-     > [!caution]
-     >
-     > If you wish to back up previous saves, manually installed mods, or configuration files, they can be found in:
-     > * `Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story`
-     > * `Larian Studios\Baldur's Gate 3\Mods`
-     > * `Larian Studios\Baldur's Gate 3\Script Extender`
+   > [!caution]
+   >
+   > If you wish to back up previous saves, manually installed mods, or configuration files, they can be found in:
+   > * `Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story`
+   > * `Larian Studios\Baldur's Gate 3\Mods`
+   > * `Larian Studios\Baldur's Gate 3\Script Extender`
 4. If you have previously modded Baldur's Gate 3 using [Norbyte's Script Extender](https://github.com/Norbyte/bg3se), also delete the `BG3ScriptExtender` folder inside the `%LocalAppData%` folder.
    * `C:\Users\<Your account>\AppData\Local\BG3ScriptExtender`
 5. Reinstall Baldur's Gate 3 via [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) into a root folder. Installing to a root folder and outside of `Program Files` or other system-managed folders ensures there won't be permission issues during your modding process.
@@ -341,7 +341,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    * `Texture filtering - Negative LOD Bias` to "Allow"
    * `Texture Filtering Quality` to "Quality" (NOT HIGH QUALITY).
 
-     If you don't do this, hair, beard, and scalp textures will just look awful.
+   If you don't do this, hair, beard, and scalp textures will just look awful.
 
    > [!tip]
    >

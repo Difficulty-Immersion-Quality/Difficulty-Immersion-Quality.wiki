@@ -145,25 +145,25 @@ By the end of the game, you'll probably be level 17-ish; you can edit the thresh
    * Just below are the related lines for health. The `StaticBoost` `0.125` means all NPCs of that type have their health increased by a flat 12.5%, and the `HealthPerLevel` of `0.090` is giving another 9% per level of the creature.
    * **Note:** `Allies` does not apply to player characters.
 
-     ```
-       {
-         "Health": {
-           "Allies": {
-             "HealthMultiplier": 0,
-             "StaticBoost": 0.125,
-             "HealthPerLevel": 0.090
-       },
-           "Bosses": {
-             "HealthMultiplier": 0,
-             "StaticBoost": 0.200,
-             "HealthPerLevel": 0.130
-       },
-           "Enemies": {
-             "HealthMultiplier": 0,
-             "StaticBoost": 0.125,
-             "HealthPerLevel": 0.090
-       }
-     ```
+   ```
+     {
+       "Health": {
+         "Allies": {
+           "HealthMultiplier": 0,
+           "StaticBoost": 0.125,
+           "HealthPerLevel": 0.090
+     },
+         "Bosses": {
+           "HealthMultiplier": 0,
+           "StaticBoost": 0.200,
+           "HealthPerLevel": 0.130
+     },
+         "Enemies": {
+           "HealthMultiplier": 0,
+           "StaticBoost": 0.125,
+           "HealthPerLevel": 0.090
+     }
+   ```
 3. [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) can be a bit much to chew on for some, even though it's not exactly just making the game harder.
    * You can turn down the global application chance in [MCM](https://www.nexusmods.com/baldursgate3/mods/9162).
    * You can adjust multipliers for players, making it more of a system that benefits you and flavours dealing damage to enemies than a simulation and difficulty mod.
