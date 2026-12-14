@@ -1,5 +1,7 @@
 ---
 title: ❗ Help and Bug Reports
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_42.png](uploads/Banners/Wiki_Banner_42.png)
 

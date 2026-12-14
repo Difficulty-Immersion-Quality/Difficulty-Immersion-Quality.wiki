@@ -1,5 +1,7 @@
 ---
 title: "\U0001F4D6 Changelogs"
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_1.png](uploads/Banners/Wiki_Banner_1.png)
 

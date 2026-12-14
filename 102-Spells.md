@@ -1,5 +1,7 @@
 ---
 title: ✨ Spells
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_25.png](uploads/Banners/Wiki_Banner_25.png)
 

@@ -1,5 +1,7 @@
 ---
 title: "\U0001F7E3 Install: Wabbajack"
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_35.png](uploads/Banners/Wiki_Banner_35.png)
 

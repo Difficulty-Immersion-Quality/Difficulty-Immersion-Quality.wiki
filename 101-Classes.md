@@ -1,5 +1,7 @@
 ---
 title: "\U0001F9D9‍♂️ Classes"
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_46.png](uploads/Banners/Wiki_Banner_46.png)
 

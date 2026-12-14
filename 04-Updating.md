@@ -1,5 +1,7 @@
 ---
 title: 📥 Updating
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_2.png](uploads/Banners/Wiki_Banner_2.png)
 

@@ -1,5 +1,7 @@
 ---
 title: '✅ Pre-Install: System Requirements'
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png)
 

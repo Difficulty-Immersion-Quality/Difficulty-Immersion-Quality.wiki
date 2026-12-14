@@ -1,5 +1,7 @@
 ---
 title: '🟠 Install: Vortex & BG3MM'
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png)
 

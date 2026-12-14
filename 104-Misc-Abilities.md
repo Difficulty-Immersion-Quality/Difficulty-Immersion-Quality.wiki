@@ -1,5 +1,7 @@
 ---
 title: Misc Abilities
+gitea:
+  meta: none
 ---
 <!--TODO: new banner-->
 

@@ -1,5 +1,7 @@
 ---
 title: 🏠 Home
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png)
 

@@ -1,5 +1,7 @@
 ---
 title: 📌 Important Info + Known Issues
+gitea:
+  meta: none
 ---
 ![Wiki_Banner_14.png](uploads/Banners/Wiki_Banner_14.png)
 
