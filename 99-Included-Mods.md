@@ -40,6 +40,8 @@ gitea:
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🎮 Gameplay
 
 ### WASD & NCT
@@ -82,6 +84,8 @@ gitea:
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🐱 Quality of Life Cheating, Convenience, Performance & Time Savers
 
 ### Goated
@@ -117,6 +121,8 @@ gitea:
 
 ---
 
+<!--TODO: new banner-->
+
 ## 📷 Models & Textures Large Files & High Resolutions
 
 > [!caution]
@@ -138,6 +144,8 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🫨 NPC Customisation
 
 ### Karlach
@@ -158,6 +166,8 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
   Overlaps with other face tattoos and makeup if you decide to customise her with [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347).
 
 ---
+
+<!--TODO: new banner-->
 
 ## 💻 User Interface
 
@@ -210,6 +220,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🧠 Advanced
 
 * [Inheritance Populator - Modders Resource](https://www.nexusmods.com/baldursgate3/mods/15147) `InheritancePop`\
@@ -230,6 +242,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 > Mods from the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) addon collection are listed alongside them, prefixed with **[DIQ Extras]**.
 
 ---
+
+<!--TODO: new banner-->
 
 ## 🎮 Gameplay
 
@@ -300,6 +314,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 * [Animating Spores Nerf](https://www.nexusmods.com/baldursgate3/mods/23275)
 
 ---
+
+<!--TODO: new banner-->
 
 ## 🐱 Quality of Life
 
@@ -399,6 +415,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
+<!--TODO: new banner-->
+
 ## ⚡ Bug Fixes, Tweaks & Patches
 
 ### Debugging tools
@@ -456,6 +474,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 * [Homebrew Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/8003)
 
 ---
+
+<!--TODO: new banner-->
 
 ## 🫂 Dialogue and cutscene Mods: Bug Fixes, Overhauls & New Content
 
@@ -611,6 +631,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🔍 Photo Mode
 
 ### Tools
@@ -638,6 +660,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🧝🏼 Races, Backgrounds & Deities
 
 ### Racials
@@ -664,6 +688,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 * [Faithful and Faithless - No Mandatory Choice of God](https://www.nexusmods.com/baldursgate3/mods/1512) `Faithful and Faithless`
 
 ---
+
+<!--TODO: new banner-->
 
 ## 🧙🏼‍♂️ Classes
 
@@ -840,6 +866,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🔆 Spells, Feats, Abilities etc.
 
 ### Configuration
@@ -950,6 +978,8 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 * [Goon's Slayer Overhaul](https://www.nexusmods.com/baldursgate3/mods/17963)
 
 ---
+
+<!--TODO: new banner-->
 
 ## 💅🏼 Character Customisation
 
@@ -1299,6 +1329,8 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🫨 NPC Customisation
 
 ### Shadowheart
@@ -1418,6 +1450,8 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 
 ---
 
+<!--TODO: new banner-->
+
 ## 💻 User Interface
 
 > [!note]
@@ -1498,6 +1532,8 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 * [Better Disguise Self Icons](https://www.nexusmods.com/baldursgate3/mods/8442)
 
 ---
+
+<!--TODO: new banner-->
 
 ## 📷 Models & Textures
 
@@ -1699,6 +1735,8 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 * [Underdark Dice - Seldarine Drow](https://www.nexusmods.com/baldursgate3/mods/8193) `Underdark Dice`
 
 ---
+
+<!--TODO: new banner-->
 
 ## 📦 Libraries & Utilities
 

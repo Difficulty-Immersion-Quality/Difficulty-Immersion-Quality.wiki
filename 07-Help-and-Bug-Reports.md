@@ -36,6 +36,8 @@ gitea:
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🔎 Before Asking for Help
 
 Most problems have already been solved somewhere on this wiki, so check these first:
@@ -47,6 +49,8 @@ Most problems have already been solved somewhere on this wiki, so check these fi
 * [ ] Your issue hasn't been reported in an obvious enough fashion with another thread or [bug report](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs).
 
 ---
+
+<!--TODO: new banner-->
 
 ## 📍 Where to Ask
 
@@ -87,6 +91,8 @@ Follow [What to Include](#what-to-include) below and be prepared to provide adeq
 
 ---
 
+<!--TODO: new banner-->
+
 ## 📝 What to Include
 
 > [!important]
@@ -117,6 +123,8 @@ When did it start? (after an update, a specific area, a specific action, etc.):
 
 ---
 
+<!--TODO: new banner-->
+
 ## 💾 Sharing Your Save
 
 Saves are often the quickest way for me to diagnose a problem.
@@ -127,6 +135,8 @@ Saves are often the quickest way for me to diagnose a problem.
 3. Compress the whole folder (**NOT** just the `.lsv`) into a `.zip` for upload.
 
 ---
+
+<!--TODO: new banner-->
 
 ## 💥 Crashes and Performance Issues
 
@@ -140,6 +150,8 @@ Also provide:
 * Whether your page file (virtual memory) is on the same drive as your operating system.
 
 ---
+
+<!--TODO: new banner-->
 
 ## 📂 Logs and Files
 

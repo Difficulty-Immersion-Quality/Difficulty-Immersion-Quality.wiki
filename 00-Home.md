@@ -57,6 +57,8 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
+<!--TODO: new banner-->
+
 ## ⚔️ Difficulty
 
 - DIQ is a list focused on bringing a greater challenge for players with a background in CRPGs, tabletop, or even those unfamiliar who just like a punch in the nuts every now and then.
@@ -64,6 +66,8 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 - It's not exceptionally difficult (haha) to reduce the difficulty DIQ brings. If that's a concern, you can see [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
 
 ---
+
+<!--TODO: new banner-->
 
 ## 🧌 Immersion
 
@@ -73,6 +77,8 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
+<!--TODO: new banner-->
+
 ## 💯 Quality
 
 - I am a mod author, and many of the authors whose mods are in the collection are also present and active within the [Discord](https://discord.gg/baldursgoonsacks), such as [osirisofinternet](https://www.nexusmods.com/baldursgate3/users/6682532) (Di Immortalis), [actualsailorcat](https://www.nexusmods.com/baldursgate3/users/78518828), [Cahooots](https://www.nexusmods.com/baldursgate3/users/50497581), [wtfbengt](https://www.nexusmods.com/baldursgate3/users/16726234), [TheWailingBard](https://www.nexusmods.com/baldursgate3/users/60264956), [sumradagnoth8](https://www.nexusmods.com/baldursgate3/users/186661377), [NellsRelo](https://www.nexusmods.com/baldursgate3/users/244952) and [Lumaterian](https://www.nexusmods.com/baldursgate3/users/193037348).
@@ -80,6 +86,8 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 - Basically every mod within the collection is unpacked and screened for compatibility and other issues before being added; files and entries are constantly compared ensuring DIQ does not suffer from too many unexpected compatibility issues.
 
 ---
+
+<!--TODO: new banner-->
 
 ## ⛓️‍💥 Additional Links
 
@@ -107,6 +115,8 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 > **Note:** [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) is included alongside DIQ in a single [Wabbajack](https://www.wabbajack.org/) download, and is not offered modularly outside of [Vortex](https://www.nexusmods.com/about/vortex).
 
 ---
+
+<!--TODO: new banner-->
 
 ## 🎲 Baldur's Gate 3
 
@@ -139,6 +149,8 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🧙 Oblivion Remastered
 
 * 🛖 [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) \
@@ -146,12 +158,16 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
+<!--TODO: new banner-->
+
 ## 🤺 Battle Brothers
 
 * ⚔️ [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) \
   A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
+
+<!--TODO: new banner-->
 
 ## 🪄 Hogwarts Legacy
 

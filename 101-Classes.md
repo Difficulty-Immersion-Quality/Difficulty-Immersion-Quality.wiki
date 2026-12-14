@@ -48,6 +48,10 @@ gitea:
 * [Huffman's Magus - A Class of Spell and Steel](https://www.nexusmods.com/baldursgate3/mods/17765) `The Magus`; `5e Spells Add-On`
 * [Inquisitor Class](https://www.nexusmods.com/baldursgate3/mods/18318) `Inquisitor`
 
+---
+
+<!--TODO: new banner-->
+
 ## Vanilla Classes
 
 ### **Barbarian Changes**

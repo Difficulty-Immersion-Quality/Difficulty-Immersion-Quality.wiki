@@ -34,6 +34,8 @@ gitea:
 
 ---
 
+<!--TODO: new banner-->
+
 ## **Vanilla Backgrounds**
 
 > [!note]
@@ -107,6 +109,8 @@ gitea:
 * **Revenge:** _When you are reduced to 0 hit points, you immediately regain hit points equal to your character level and are compelled to attack the creature that killed you for 3 turns or until it dies. You can use this feature once per Long Rest._
 
 ---
+
+<!--TODO: new banner-->
 
 ## Custom Backgrounds
 
@@ -333,10 +337,16 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 ---
 
+<!--TODO: new banner-->
+
 ## **Configuration**
 
 * [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) `Feat Every x Level(s)`\
   Configure how many feats you want like never before!
+
+---
+
+<!--TODO: new banner-->
 
 ## Vanilla Feats
 
@@ -751,6 +761,8 @@ Choose one:
 
 ---
 
+<!--TODO: new banner-->
+
 ## Custom Feats
 
 > [!note]
@@ -899,4 +911,3 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 <td>Gain prof with Firearms. When you make firearm attacks within melee range, the attack rolls do not have disadvantage.</td>
 </tr>
 </table>
-

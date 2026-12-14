@@ -346,6 +346,8 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
+<!--TODO: new banner-->
+
 ## Mod Types
 
 * All mods with a specific **_Mod Type_** are listed as such in their instructions on Vortex and below.
@@ -362,6 +364,8 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 * **_BG3 LSLib_** - Only used by the [LSLib/Divine Tool](https://github.com/Norbyte/lslib), which is not being used in this collection. (Doesn't deploy anywhere.)
 
 ---
+
+<!--TODO: new banner-->
 
 ## Folder Locations
 
@@ -396,6 +400,8 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 | `logs` folder inside your DIQ install folder | [MO2](https://www.modorganizer.org/) logs for the [Wabbajack](03-Wabbajack) install. |
 
 ---
+
+<!--TODO: new banner-->
 
 ## Mod Fixer Bad?!
 
