@@ -3,10 +3,6 @@ title: 📌 Important Info + Known Issues
 ---
 ![Wiki_Banner_14.png](uploads/Banners/Wiki_Banner_14.png)
 
-> [!note]
->
-> Under construction, not everything brought over from the collection page just yet.
-
 # 📑 Wiki Pages
 
 [[🏠 Home|00-Home]]
