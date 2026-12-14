@@ -210,7 +210,7 @@ Some general information for successfully playing modded multiplayer:
 
 No u
 
-* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex) installs, but it's very rarely the case and likely just diagnosis something that the [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install) guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
+* The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex) installs, but it's very rarely the case and likely just diagnose something that the [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install) guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
 * If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in [[✅ Pre-Install: System Requirements|01-Prerequisites]].
 * Basically everyone who fixes it does so by following my existing [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]].
 * When in doubt go full nuclear, wipe it all and start from scratch.
@@ -288,7 +288,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 > [!note]
 >
-> AI voice replacer mods and such conflict with [DVQR](https://www.nexusmods.com/baldursgate3/mods/8224), if you're customising your install with such mods you'll have to pick one or the other unless there's a functionality compatibility patch.
+> AI voice replacer mods and such conflict with [DVQR](https://www.nexusmods.com/baldursgate3/mods/8224), if you're customising your install with such mods you'll have to pick one or the other unless there's a functional compatibility patch.
 
 ---
 
@@ -341,7 +341,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 ---
 
-### Black textures on the environment:
+### Black Textures on the Environment
 
 * You're probably playing the game with Vulkan instead of DX11.
 * Your install might be dirty.

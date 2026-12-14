@@ -88,7 +88,7 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
    > [!important]
    >
    > You will likely not see the "Wabbajack CDN" section on your Wabbajack that is visible on the above screenshot. This is unimportant, as it's only for modlist authors. You can ignore this! Focus only on ensuring you are signed into your Nexus Mods account.
-5. Now is time to download and install the list. Proceed to "Browse Lists." You now must filter for "non-featured" and "NSFW" lists at the same time and clicking on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.
+5. Now is time to download and install the list. Proceed to "Browse Lists." You must filter for "non-featured" and "NSFW" lists at the same time, then click on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.
 
    ![Screenshot 2026-05-29 134747.png](uploads/133cb30ea0b5533f07114e5e987d3168/Screenshot_2026-05-29_134747.png)
 
@@ -177,11 +177,11 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 > [!tip]
 >
-> _For further information on difficulty modes check out the _[_wiki page_](https://bg3.wiki/wiki/Difficulty)_._
+> _For further information on difficulty modes check out the [wiki page](https://bg3.wiki/wiki/Difficulty)._
 
 > [!warning]
 >
-> **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby, you should do so by set up the game solo then get your homie(s) to join via **_direct connect_**.
+> **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby, you should do so by setting up the game solo then get your homie(s) to join via **_direct connect_**.
 >
 > Double check once you're in the game that **_honour ruleset_** is active.
 

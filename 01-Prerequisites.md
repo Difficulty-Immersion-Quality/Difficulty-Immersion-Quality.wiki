@@ -44,7 +44,7 @@ gitea:
 
 ---
 
-### Minimum and Recommend Specs
+### Minimum and Recommended Specs
 
 > [!important]
 >
@@ -107,7 +107,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 > [!note]
 >
-> * Unlike the [[🟣 Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] download, making it the the most friendly for a user restricted on storage space.
+> * Unlike the [[🟣 Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] download, making it the most friendly for a user restricted on storage space.
 > * The [Vortex](https://www.nexusmods.com/about/vortex) or [Wabbajack](https://www.wabbajack.org/) downloads folder can be deleted after installation in an effort to save space, but the above values must be available to begin with otherwise you cannot properly install DIQ.
 
 ---
@@ -149,19 +149,19 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 <tr>
 <th>
 
-[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Both installations
+[[🟠|02-Vortex-and-BG3MM]] [[🟣|03-Wabbajack]] Both installations
 </th>
 <th>
 
-[🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) [Wabbajack](https://www.wabbajack.org/)
+[[🟣|03-Wabbajack]] [Wabbajack](https://www.wabbajack.org/)
 </th>
 <th>
 
-[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [Vortex](https://www.nexusmods.com/about/vortex)
+[[🟠|02-Vortex-and-BG3MM]] [Vortex](https://www.nexusmods.com/about/vortex)
 </th>
 <th>
 
-[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
+[[🟠|02-Vortex-and-BG3MM]] [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
 </th>
 </tr>
 <tr>
@@ -202,7 +202,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ### 3rd Party Applications
 
-- There have been cases of 3rd party software interfering with DIQ's ability to function. E.g. an outdated [RivaTuner Server Statistics](https://www.rivatuner.org) install. Be aware of what's on your system and running in the background.
+- There have been cases of 3rd party software interfering with DIQ's ability to function. E.g. an outdated [RivaTuner Statistics Server](https://www.rivatuner.org) install. Be aware of what's on your system and running in the background.
 - Overlays are generally bad news, avoid all but the ones you cannot live without.
 - Do not use [WeMod](https://www.wemod.com) or [Cheat Engine](https://www.cheatengine.org), there's been a few occurrences of save instability and other serious bugs correlated with use of these programs; especially [Cheat Engine](https://www.cheatengine.org).
 
@@ -327,7 +327,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
    > [!tip]
    >
-   > Unless you're constantly tabbing out of the game It's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
+   > Unless you're constantly tabbing out of the game it's generally better for performance and stability, if you tab out a lot however it could lead to the opposite, causing infrequent crashing or lead to noticeable performance loss over the course of a long play session.
 
    ![](https://i.postimg.cc/FFBGjvP9/image.png)
 6. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\

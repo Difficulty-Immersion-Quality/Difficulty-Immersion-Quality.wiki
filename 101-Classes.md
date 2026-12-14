@@ -5,9 +5,9 @@ gitea:
 ---
 ![Wiki_Banner_46.png](uploads/Banners/Wiki_Banner_46.png)
 
-> [!note]
+> [!warning]
 >
-> Under construction, not everything brought over from the collection page just yet.
+> This page was originally written by community contributors. Some information may be missing or out of date.
 
 # 📑 Wiki Pages
 

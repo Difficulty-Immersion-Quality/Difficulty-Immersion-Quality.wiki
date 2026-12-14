@@ -36,13 +36,13 @@ gitea:
 
 > [!note]
 >
-> If you are not updating mid-playthrough you can just view [🟠 Updating: Vortex & BG3MM](#updating-vortex-bg3mm) or [🟣 Updating: Wabbajack respectively.](#updating-wabbajack)
+> If you are not updating mid-playthrough you can just view [🟠 Updating: Vortex & BG3MM](#updating-vortex-bg3mm) or [🟣 Updating: Wabbajack](#updating-wabbajack) respectively.
 
 > [!warning]
 >
 > Not every update will be save safe, so make sure to read, read, read!
 
-Prior to updating It is recommended that you do the following to maintain the health of an ongoing save:
+Prior to updating it is recommended that you do the following to maintain the health of an ongoing save:
 
 * [x] Deactivate ALL toggle passives on your hotbars.
 * [x] Respec all characters to level 1 Barbarians, unless the character is already a Barbarian in which case you should select Fighter; you will have to redo your builds after successfully updating. This includes companions, hirelings, Tavs and Durges, both actively in the party and at camp.
@@ -60,7 +60,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 > [!note]
 >
-> Previously [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) would be used on select mods, but it's largely unneeded since late 2025 when [Script Extender](https://github.com/Norbyte/bg3se) received and update that fixed mod validation or whatever blah blah with its achievement enabling functionality.
+> Previously [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) would be used on select mods, but it's largely unneeded since late 2025 when [Script Extender](https://github.com/Norbyte/bg3se) received an update that fixed mod validation or whatever blah blah with its achievement enabling functionality.
 
 ---
 
@@ -95,7 +95,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
    > [!tip]
    >
-   > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through [Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
+   > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts it's likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through [Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
 5. Go through the process of downloading updates, much the same as you did previously in [📥 Step 2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#step-2-vortex-download-installation).
 
    > [!note]
@@ -175,7 +175,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 > At this stage most game updates from Larian aren't going to be more than a hotfix with narrow focus, and should largely work without much of any issue. However, it's best to get confirmation from my posts or in the [Discord](https://discord.gg/baldursgoonsacks) prior to committing to updating the game to a version that the collection was not explicitly made for.
 
 - If [Steam](https://store.steampowered.com/about/) is not open, you don't use a [Steam](https://store.steampowered.com/about/) shortcut for the game executable, and you don't have **_Launch Through Steam_** enabled in [BG3MM](https://github.com/LaughingLeader/BG3ModManager), [Steam](https://store.steampowered.com/about/) will not open and no updates will be downloaded.
-- If [Steam](https://store.steampowered.com/about/) is open it **HAS** to be in in **_Offline Mode_** prior to launching the game, in addition to **_Automatic Updates_** being set to **_Only update this game when I launch it_** per the setup instructions for this collection.
+- If [Steam](https://store.steampowered.com/about/) is open it **HAS** to be in **_Offline Mode_** prior to launching the game, in addition to **_Automatic Updates_** being set to **_Only update this game when I launch it_** per the setup instructions for this collection.
 - **_Verifying integrity of game files_** will fetch files from the latest release, don't do it. If your install is cooked you'll have to use the [Steam Community :: Guide :: Rollback to a Previous Game Version](https://steamcommunity.com/sharedfiles/filedetails/?id=3023295121) guide to get previous patch/hotfix data.
 
   <details>

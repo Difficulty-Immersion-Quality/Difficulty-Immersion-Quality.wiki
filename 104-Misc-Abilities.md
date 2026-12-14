@@ -5,6 +5,10 @@ gitea:
 ---
 <!--TODO: new banner-->
 
+> [!warning]
+>
+> This page was originally written by community contributors. Some information may be missing or out of date.
+
 # 📑 Wiki Pages
 
 [[🏠 Home|00-Home]]

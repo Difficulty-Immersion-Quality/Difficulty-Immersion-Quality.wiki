@@ -5,6 +5,10 @@ gitea:
 ---
 ![Wiki_Banner_31.png](uploads/Banners/Wiki_Banner_31.png)
 
+> [!warning]
+>
+> This page was originally written by community contributors. Some information may be missing or out of date.
+
 # 📑 Wiki Pages
 
 [[🏠 Home|00-Home]]
@@ -88,9 +92,9 @@ gitea:
 * [Celestial Fury -- Classic Weapons](https://www.nexusmods.com/baldursgate3/mods/14984) `Celestial Fury`
 * [Rings of Power -- Classic Rings](https://www.nexusmods.com/baldursgate3/mods/15329) `Rings of Power`
 * [Bane's Cane - A Cane Weapon For Archduke Gortash](https://www.nexusmods.com/baldursgate3/mods/15360) `Gortash's Cane`
-* [NPC Redesign - Church of Shar by AzazeL (WIP)](https://www.nexusmods.com/baldursgate3/mods/14620) `Viconia's Mace and Shield.`
+* [NPC Redesign - Church of Shar by AzazeL (WIP)](https://www.nexusmods.com/baldursgate3/mods/14620) `Viconia's Mace and Shield`
 * [Varscona](https://www.nexusmods.com/baldursgate3/mods/2785)
-* [Maradi's Immersive Firearms](https://www.nexusmods.com/baldursgate3/mods/19508) `Maradi's Immerisive Firearms`
+* [Maradi's Immersive Firearms](https://www.nexusmods.com/baldursgate3/mods/19508)
 * [Garb of the Ghustil](https://www.nexusmods.com/baldursgate3/mods/20262)
 
 ### **Clothing & Cosmetics**

@@ -52,7 +52,7 @@ gitea:
 
 ## 💡 Step 1 - Vortex: Setup
 
-1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.
+1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if it does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.
 
    > [!warning]
    >
@@ -134,11 +134,11 @@ gitea:
    >
    > If you see a game version mismatch with the current revision, it's either a big deal or not a problem at all. If you have the latest version it's probably fine, if you have some old version of the game it's probably not. Take a look at your installed version and compare with https://bg3.wiki/wiki/Patch_notes if you're in doubt.
    >
-   > Hot fixes Larian pushes typically don't break anything, if native mods or Script Extender get broken they're pretty quick to be updated. All in all, just don't assume the worst and jump the gun into downgrading when it's very likely to just be a complete waste of time.
+   > Hotfixes Larian pushes typically don't break anything, if native mods or Script Extender get broken they're pretty quick to be updated. All in all, just don't assume the worst and jump the gun into downgrading when it's very likely to just be a complete waste of time.
 
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png)
-2. Read over [📑 Optional Mods](99-Included-Mods#optional-mods) for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
-   This step ensures you won't have question such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"
+2. Read over [📑 Optional Mods](99-Included-Mods#optional-mods) for information on each optional mod prior to installing them, they're optional for a multitude of reasons.\
+   This step ensures you won't have questions such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"
 
    > [!tip]
    >
@@ -208,7 +208,7 @@ gitea:
     > [!tip]
     >
     > Don't use [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in fullscreen, the performance is a lot better when it's windowed.
- 2. **_Under Settings_** \> **_Preferences_** \> **_General_** check that your **_Game Data Path_** and **_Game Executable Path_** are correct, and match where you installed the game.\
+ 2. Under **_Settings_** \> **_Preferences_** \> **_General_** check that your **_Game Data Path_** and **_Game Executable Path_** are correct, and match where you installed the game.\
     \
     ![](https://i.postimg.cc/FHVWQPSf/Screenshot-2024-03-22-041956.png)
 
@@ -282,7 +282,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 > [!warning]
 >
-> **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby, you should do so by set up the game solo then get your homie(s) to join via **_direct connect_**.
+> **_Honour ruleset_** won't be saved if setting up **_Custom difficulty_** in a multiplayer lobby, you should do so by setting up the game solo then get your homie(s) to join via **_direct connect_**.
 >
 > Double check once you're in the game that **_honour ruleset_** is active.
 

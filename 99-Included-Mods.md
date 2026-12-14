@@ -163,7 +163,7 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ### Core
 
-These just overwrite the main list's 16:9 inclusions. If you're playing multiplayer with someone not using an utlrawide the 16:9 mods are perfectly serviceable. Don't make your 16:9 homies install these.
+These just overwrite the main list's 16:9 inclusions. If you're playing multiplayer with someone not using an ultrawide the 16:9 mods are perfectly serviceable. Don't make your 16:9 homies install these.
 
 Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 
@@ -171,7 +171,7 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 * [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) `UW`
 * [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) `16 to 10`
 * [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) `UW`
-* [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `BCPP 16x10 4 chars 5x9 inventory.`
+* [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `BCPP 16x10 4 chars 5x9 inventory`
 * [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `BCPP UW 6 chars 6x9 inventory`
 * [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) `16to9 4x28 grid 0.86`
 * [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) `16to10 4x24 grid 0.86`
@@ -1145,7 +1145,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 * [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635) `Tasha's Cauldron of Faces (Base)`
 * [The Dragonkin](https://www.nexusmods.com/baldursgate3/mods/2818)
-* [Brithmaur's Visage](https://www.nexusmods.com/baldursgate3/mods/5976) Does not support UTCA, but doesn't really need it either.
+* [Brithmar's Visage](https://www.nexusmods.com/baldursgate3/mods/5976) Does not support UTCA, but doesn't really need it either.
 * [xx's New Female Head Preset for Human-Drow-Elf-HalfElf-Tiefling](https://www.nexusmods.com/baldursgate3/mods/3024) `Head Presets`
 * [Baldurian Beauty](https://www.nexusmods.com/baldursgate3/mods/7812) `Baldurian Beauty - Base`
 * [Kylin's Heads](https://www.nexusmods.com/baldursgate3/mods/6148)
@@ -1238,7 +1238,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 * [Laboutique (CC Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/5194) `Labo's (Tiny) Collection of Horns`
 * [Half-Tiefs (Tiefling Horns and Tail for All)](https://www.nexusmods.com/baldursgate3/mods/2538) `Half-Tiefs`
 * [Kylin's Horns](https://www.nexusmods.com/baldursgate3/mods/8681)
-* [Glizty Horns](https://www.nexusmods.com/baldursgate3/mods/8642) `Glitzy Horns 2.0`
+* [Glitzy Horns](https://www.nexusmods.com/baldursgate3/mods/8642) `Glitzy Horns 2.0`
 * [Durge's Horns - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13315)
 * [DIQ Extras] [Alternate Horns for All](https://www.nexusmods.com/baldursgate3/mods/5905)
 * [DIQ Extras] [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) `Horns of Thedas`
@@ -1284,7 +1284,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 #### Replacers
 
 * [Upscaled Tattoos (and more)](https://www.nexusmods.com/baldursgate3/mods/1703) `Upscaled Tattoos and Makeup`
-* [Odds and Ends for Lani](https://www.nexusmods.com/baldursgate3/mods/14041) `Edited Draconic Face Scales 4k.`
+* [Odds and Ends for Lani](https://www.nexusmods.com/baldursgate3/mods/14041) `Edited Draconic Face Scales 4k`
 * [Bobblehead Begone - Halfling Neck Reduction](https://www.nexusmods.com/baldursgate3/mods/2459) `Bobblehead Begone`
 * [Githyanki Ridged Spots (Body and Face) OVERHAUL](https://www.nexusmods.com/baldursgate3/mods/9058) `Githyanki Face Ridges`; `Githyanki Face Ridges - Unique NPCs`
 * [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) + `ABSolutely Normie Females Softer`; `STAV AIO Softer`
@@ -1705,8 +1705,8 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ### Essential utilities
 
-* [Script Extender](https://github.com/Norbyte/bg3se/releases) **Downloads from Github**!
-* [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Norbyte's BG3SE configs`\
+* [Script Extender](https://github.com/Norbyte/bg3se/releases) **Downloads from GitHub**!
+* [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Bin Configs`; `BG3SE Appdata Configs`\
   _ScriptExtenderUpdaterConfig.json_ & _scriptextendersettings.json_ both packaged. Previously they were packed directly into the collection but for some reason even the .zip contents would inherit my local settings, e.g.: I'd turn LUA Debugging on for everyone.
 * [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944)
 * [Goon's Dividers - Organise Your Load Order](https://www.nexusmods.com/baldursgate3/mods/17306) `Goon's Dividers`\

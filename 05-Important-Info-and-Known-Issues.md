@@ -123,7 +123,7 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 * The lower your [hit points](https://bg3.wiki/wiki/Hit_points) is the higher your chances of receiving bad injuries from taking damage, stay healed up!
 * Have a character with a high [Medicine](https://bg3.wiki/wiki/Medicine) skill, give them the Triage Kit trinket from Arron that acts as a 1/day per character injury kit.
 * Getting a boatload of injuries is worse than burning through some supplies, don't push yourself too hard by taking on encounters without adequate means or you'll get punished; plan things out, don't zug zug!
-* Avoid going [down](https://bg3.wiki/wiki/Downed_\(Condition\)). It kind of goes without saying but it's not entirely benign like it is in vanilla, and will basically guarantees an injury.
+* Avoid going [down](https://bg3.wiki/wiki/Downed_\(Condition\)). It kind of goes without saying but it's not entirely benign like it is in vanilla, and will basically guarantee an injury.
 * Don't be too shy about burning a spell slot on [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration), if the medium severity injury that can be removed by it is a bother then it's probably worth it.
 
 ### Making It Easier
@@ -134,7 +134,7 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
    >
    > There's some issues with increasing the party limit beyond 4 party members, please take note of these on the [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) mod page.
 2. [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is the primary mod controlling the increased difficulty in this collection, for some users my [configuration file](https://www.nexusmods.com/baldursgate3/mods/9784) for [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) is too much.
-   * I encourage everyone to customise this config to their liking, I highly recommend you use [Visual Studio Code](https://code.visualstudio.com) as it will let you know if you've made errors, or at least [Notepad ++](https://notepad-plus-plus.org) instead of [Notepad](https://apps.microsoft.com/detail/9msmlrh6lzf3?hl=en-US&gl=US).
+   * I encourage everyone to customise this config to their liking, I highly recommend you use [Visual Studio Code](https://code.visualstudio.com) as it will let you know if you've made errors, or at least [Notepad++](https://notepad-plus-plus.org) instead of [Notepad](https://apps.microsoft.com/detail/9msmlrh6lzf3?hl=en-US&gl=US).
    * [Configuration Explained](https://github.com/Zehtukae/combat-extender/blob/main/Source/ConfigurationExplained.json#L281) is an overview of how the config works.
    * If your [Script Extender](https://github.com/Norbyte/bg3se) console is filling up with red texts usually referring to boosts not being applied then you've made errors.
    * You can make edits to your **_CombatExtender.json_** in `%LocalAppData%\Larian Studios\Baldur's Gate 3\Script Extender` while the game is running, and load a save to apply changes. Great for testing!
@@ -184,7 +184,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 > **Highly recommended:** You don't really need to access cosmetics from Withers or elsewhere because you can just use [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) for all your transmogging needs! View the mod page for further information, there's also a tutorial video [here](https://github.com/osirisOfGit/BG3_The_Armory/wiki/Tutorial-Video)!
 
 * The "tutorial chest", which is used by the community as a dumping ground for custom items is not accessible.
-* All items included for cosmetic purposes have stats that reflect that, and are not accessible outside in the game world as it would be clutter.
+* All items included for cosmetic purposes have stats that reflect that, and are not accessible in the game world as it would be clutter.
 * All other items are distributed through the game world for immersive and balanced acquisition. This is largely done by the mods that the items come from and not something heavily patched on my end.
 
 > [!tip]
@@ -259,7 +259,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 > [!caution]
 >
-> You can't just update everything some mod files are kept on older versions, or have had their version control done improperly leading to false positives. Others will need patches, or have dependencies and such. It's important that you only update things below, or bear the risk of going further. Generally however, if it's from me, [Cahooots](https://www.nexusmods.com/baldursgate3/users/50497581), [osirisofinternet](https://www.nexusmods.com/baldursgate3/users/6682532) or [actualsailorcat](https://www.nexusmods.com/baldursgate3/users/78518828) it should be fine to update. To a lesser extent you should also feel comfortable updating mods from [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731) and [sumradagnoth8](https://www.nexusmods.com/baldursgate3/users/186661377). I will flesh out a generalised list more in the future I guess.
+> You can't just update everything; some mod files are kept on older versions, or have had their version control done improperly leading to false positives. Others will need patches, or have dependencies and such. It's important that you only update things below, or bear the risk of going further. Generally however, if it's from me, [Cahooots](https://www.nexusmods.com/baldursgate3/users/50497581), [osirisofinternet](https://www.nexusmods.com/baldursgate3/users/6682532) or [actualsailorcat](https://www.nexusmods.com/baldursgate3/users/78518828) it should be fine to update. To a lesser extent you should also feel comfortable updating mods from [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731) and [sumradagnoth8](https://www.nexusmods.com/baldursgate3/users/186661377). I will flesh out a generalised list more in the future I guess.
 
 1. Hit **_Check for Updates_**, let it do its thing.\
    ![](https://i.postimg.cc/x1YFJZdH/image-2025-11-04-164633504.png)
@@ -317,7 +317,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
   2. Use the [Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to travel to the next chronological section of the game.
 * Items looted from containers won't be auto-sorted into bags from [Simple Sorting Bags](https://www.nexusmods.com/baldursgate3/mods/7891). If items don't get auto-sorted into containers drag the bag to another character's inventory, then back again. It should suck the items up.
 * Loading a save which is mid-combat will result in [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) health boosts not being properly applied.
-* Scrolls with spell containers (multiple different version you can cast) need to be added to and cast from your hotbar to function.
+* Scrolls with spell containers (multiple different versions you can cast) need to be added to and cast from your hotbar to function.
 * The mini Grym pet reward for beating Grym 2.0 in [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) is very loud.
 
 ---

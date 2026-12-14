@@ -5,6 +5,10 @@ gitea:
 ---
 ![Wiki_Banner_52.png](uploads/Banners/Wiki_Banner_52.png)
 
+> [!warning]
+>
+> This page was originally written by community contributors. Some information may be missing or out of date.
+
 # 📑 Wiki Pages
 
 [[🏠 Home|00-Home]]
@@ -44,17 +48,17 @@ gitea:
 [**_Acolyte_**](https://bg3.wiki/wiki/Acolyte)**:**
 
 * Proficiency & Expertise in [**_Religion_**](https://bg3.wiki/wiki/Religion)
-* You know the [**_Guidance_**](https://bg3.wiki/wiki/Guidance) cantrip, and can cast the [**_Sanctuary_**](https://bg3.wiki/wiki/Sanctuary) and [**_Shield of Faith_**](https://bg3.wiki/wiki/Shield_of_Faith)_ spells once each per Long Rest._
+* You know the [**_Guidance_**](https://bg3.wiki/wiki/Guidance) cantrip, and can cast the [**_Sanctuary_**](https://bg3.wiki/wiki/Sanctuary) and [**_Shield of Faith_**](https://bg3.wiki/wiki/Shield_of_Faith) spells once each per Long Rest.
 
 [**_Charlatan_**](https://bg3.wiki/wiki/Charlatan)**:**
 
 * Proficiency & Expertise in [**_Deception_**](https://bg3.wiki/wiki/Deception)
-* You know the [**_Minor Illusion_**](https://bg3.wiki/wiki/Minor_Illusion) cantrip, [**_Disguise Self_**](https://bg3.wiki/wiki/Disguise_Self), can cast the [**_Fog Cloud_**](https://bg3.wiki/wiki/Fog_Cloud)_ spell once per Long Rest._
+* You know the [**_Minor Illusion_**](https://bg3.wiki/wiki/Minor_Illusion) cantrip, [**_Disguise Self_**](https://bg3.wiki/wiki/Disguise_Self), can cast the [**_Fog Cloud_**](https://bg3.wiki/wiki/Fog_Cloud) spell once per Long Rest.
 
 [**_Criminal_**](https://bg3.wiki/wiki/Criminal)**:**
 
-* Proficiency & Expertise in [Sleight of Hand](https://bg3.wiki/wiki/Sleight_of_Hand)
-* You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative)_ Rolls._
+* Proficiency & Expertise in [**_Sleight of Hand_**](https://bg3.wiki/wiki/Sleight_of_Hand)
+* You gain a +2 bonus to [**_Initiative_**](https://bg3.wiki/wiki/Initiative) Rolls.
 
 [**_Entertainer_**](https://bg3.wiki/wiki/Entertainer)**:**
 
@@ -80,12 +84,12 @@ gitea:
 [**_Outlander_**](https://bg3.wiki/wiki/Outlander)**:**
 
 * Proficiency & Expertise in [**_Survival_**](https://bg3.wiki/wiki/Survival)
-* You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\)) cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat)_ spell once per Long Rest._
+* You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\)) cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat) spell once per Long Rest.
 
 [**_Sage_**](https://bg3.wiki/wiki/Sage)**:**
 
 * Proficiency & Expertise in [**_Arcana_**](https://bg3.wiki/wiki/Arcana)
-* You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand) cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys)_ spell once per Long Rest._
+* You know the [**_Mage Hand_**](https://bg3.wiki/wiki/Mage_Hand) cantrip, the [**_Longstrider_**](https://bg3.wiki/wiki/Longstrider) spell, and can cast the [**_Armour of Agathys_**](https://bg3.wiki/wiki/Armour_of_Agathys) spell once per Long Rest.
 
 [**_Soldier_**](https://bg3.wiki/wiki/Soldier)**:**
 
@@ -895,4 +899,3 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 <td>Gain prof with Firearms. When you make firearm attacks within melee range, the attack rolls do not have disadvantage.</td>
 </tr>
 </table>
-

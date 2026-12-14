@@ -50,7 +50,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 > [!warning]
 >
-> * 💥 You cannot use other curator's mod lists alongside this one, stuff will break!
+> * 💥 You cannot use other curators' mod lists alongside this one, stuff will break!
 > * 🧠 Only big brained, longtime mod users, or very patient folk should attempt to customise this list!
 > * ❗ I do not recommend playing **_Honour Mode_**, it's bad enough in vanilla where bugs still exist, pile hundreds of mods on top and you're really gambling. BG3 is a long game, previous saves are a useful commodity; **instead** play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine.
 > * 🚨 New games only, don't install this collection for an existing playthrough, especially an existing modded playthrough.
@@ -87,7 +87,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 <tr>
 <th>
 
-[DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
+[DIQ GitHub Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
 
 > You can view the board for a better idea of what's in development!
 </th>
@@ -99,7 +99,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 > If you're in Australia or the UK you need to have a verified adult account to access the server.
 >
-> If you're using an IOS device you must enable adult servers for your account via the desktop version of Discord.
+> If you're using an iOS device you must enable adult servers for your account via the desktop version of Discord.
 </th>
 <th>
 
