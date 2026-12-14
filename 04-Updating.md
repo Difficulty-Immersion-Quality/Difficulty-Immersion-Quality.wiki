@@ -166,7 +166,7 @@ After you update, use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_67.png](uploads/Banners/Wiki_Banner_67.png)
 
 ## 📀 BG3 Version Control
 
@@ -220,7 +220,7 @@ After you update, use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_72.png](uploads/Banners/Wiki_Banner_72.png)
 
 ## 🖥️ Script Extender Version Control
 

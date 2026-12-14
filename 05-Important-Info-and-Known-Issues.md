@@ -59,7 +59,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_29.png](uploads/Banners/Wiki_Banner_29.png)
 
 ## 📈 Experience Curve
 
@@ -346,7 +346,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_71.png](uploads/Banners/Wiki_Banner_71.png)
 
 ## Mod Types
 
@@ -365,7 +365,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_65.png](uploads/Banners/Wiki_Banner_65.png)
 
 ## Folder Locations
 
@@ -401,7 +401,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_75.png](uploads/Banners/Wiki_Banner_75.png)
 
 ## Mod Fixer Bad?!
 

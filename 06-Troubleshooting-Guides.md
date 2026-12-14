@@ -3,9 +3,7 @@ title: ⚡ Troubleshooting Guides
 gitea:
   meta: none
 ---
-![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png)
-
-<!--TODO: new banner-->
+![Wiki_Banner_66.png](uploads/Banners/Wiki_Banner_66.png)
 
 # 📑 Wiki Pages
 
@@ -192,7 +190,7 @@ This is generally done to resolve [Vortex](https://www.nexusmods.com/about/vorte
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_68.png](uploads/Banners/Wiki_Banner_68.png)
 
 ## 👥 Multiplayer Issues & Troubleshooting
 

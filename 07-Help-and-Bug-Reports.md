@@ -24,7 +24,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_73.png](uploads/Banners/Wiki_Banner_73.png)
 
 # ❗ Help and Bug Reports
 
@@ -36,7 +36,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_54.png](uploads/Banners/Wiki_Banner_54.png)
 
 ## 🔎 Before Asking for Help
 
@@ -50,7 +50,7 @@ Most problems have already been solved somewhere on this wiki, so check these fi
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_74.png](uploads/Banners/Wiki_Banner_74.png)
 
 ## 📍 Where to Ask
 
@@ -91,7 +91,7 @@ Follow [What to Include](#what-to-include) below and be prepared to provide adeq
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_79.png](uploads/Banners/Wiki_Banner_79.png)
 
 ## 📝 What to Include
 
@@ -123,7 +123,7 @@ When did it start? (after an update, a specific area, a specific action, etc.):
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_63.png](uploads/Banners/Wiki_Banner_63.png)
 
 ## 💾 Sharing Your Save
 
@@ -136,7 +136,7 @@ Saves are often the quickest way for me to diagnose a problem.
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_69.png](uploads/Banners/Wiki_Banner_69.png)
 
 ## 💥 Crashes and Performance Issues
 
@@ -151,7 +151,7 @@ Also provide:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_76.png](uploads/Banners/Wiki_Banner_76.png)
 
 ## 📂 Logs and Files
 

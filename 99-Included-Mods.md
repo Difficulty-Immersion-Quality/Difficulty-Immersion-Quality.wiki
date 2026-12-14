@@ -40,7 +40,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_64.png](uploads/Banners/Wiki_Banner_64.png)
 
 ## 🎮 Gameplay
 
@@ -84,7 +84,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_78.png](uploads/Banners/Wiki_Banner_78.png)
 
 ## 🐱 Quality of Life Cheating, Convenience, Performance & Time Savers
 
@@ -243,7 +243,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_53.png](uploads/Banners/Wiki_Banner_53.png)
 
 ## 🎮 Gameplay
 
@@ -1533,7 +1533,7 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_77.png](uploads/Banners/Wiki_Banner_77.png)
 
 ## 📷 Models & Textures
 

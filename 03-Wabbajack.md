@@ -274,7 +274,7 @@ Currently, I (vexorant) do "unofficially" support Linux users who wish to use th
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_70.png](uploads/Banners/Wiki_Banner_70.png)
 
 ## Step 2 - Wine Prefix Configuration
 
