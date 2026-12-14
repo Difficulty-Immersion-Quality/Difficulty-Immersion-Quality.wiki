@@ -10,13 +10,13 @@ title: 🏘️ Home
 **Installation and updating:**
 
 - [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
 - [[:purple_circle: Wabbajack|03-Wabbajack]]
 - [[:inbox_tray: Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
 - [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
@@ -64,7 +64,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 - DIQ is a list focused on bringing a greater challenge for players with a background in CRPGs, tabletop, or even those unfamiliar who just like a punch in the nuts every now and then.
 - Difficulty isn't _only_ increased through the buffing of numbers, it's enhanced by the addition of systematic changes that truly change the game and the way you play it. From adjusting [help](https://www.nexusmods.com/baldursgate3/mods/10340) and [healing potions](https://www.nexusmods.com/baldursgate3/mods/15391), to [having NPCs with improved class functionality](https://www.nexusmods.com/baldursgate3/mods/15535), or adding a whole new system for [injuries, exhaustion and madness](https://www.nexusmods.com/baldursgate3/mods/14863) there should be plenty to make your playthrough challenging and satisfying.
-- It's not exceptionally difficult (haha) to reduce the difficulty DIQ brings, if that's a concern you can see [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]].
+- It's not exceptionally difficult (haha) to reduce the difficulty DIQ brings, if that's a concern you can see [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
 
 ---
 

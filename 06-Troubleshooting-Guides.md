@@ -12,13 +12,13 @@ title: ⚡ Troubleshooting Guides
 **Installation and updating:**
 
 - [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
 - [[:purple_circle: Wabbajack|03-Wabbajack]]
 - [[:inbox_tray: Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
 - [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
@@ -39,7 +39,7 @@ title: ⚡ Troubleshooting Guides
 
 > [!important]
 >
-> Refer to [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]] if these guides are not resolving any issues you're experiencing.
+> Refer to [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]] if these guides are not resolving any issues you're experiencing.
 
 ---
 
@@ -167,7 +167,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 13. Make sure your load order is handled properly, refer to:
-    - [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]]
+    - [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#clipboard-step-3---bg3mm-load-order-management]]
 
 ---
 
@@ -236,7 +236,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 1. You did something incorrectly when handling the load order in [BG3MM](https://github.com/LaughingLeader/BG3ModManager):\
    \
-   Go over [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]] again.\
+   Go over [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#clipboard-step-3---bg3mm-load-order-management]] again.\
    \
    ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp)
 2. Dirty or modified installation with a bad egg mod:\
@@ -309,7 +309,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs_ and/or _BG3SE Configs - Advanced_.
 6. Right click and it and select **_Reinstall_**.
 7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
-8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management]].
+8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#clipboard-step-3---bg3mm-load-order-management]].
 
 ---
 

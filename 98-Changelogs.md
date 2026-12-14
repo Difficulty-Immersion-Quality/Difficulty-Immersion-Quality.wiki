@@ -17,13 +17,13 @@ title: "\U0001F4D6 Changelogs"
 **Installation and updating:**
 
 - [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
 - [[:purple_circle: Wabbajack|03-Wabbajack]]
 - [[:inbox_tray: Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
 - [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 

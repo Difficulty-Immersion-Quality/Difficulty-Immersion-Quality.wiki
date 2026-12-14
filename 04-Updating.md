@@ -10,13 +10,13 @@ title: 📥 Updating
 **Installation and updating:**
 
 - [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
 - [[:purple_circle: Wabbajack|03-Wabbajack]]
 - [[:inbox_tray: Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
 - [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
@@ -99,7 +99,7 @@ Prior to updating It is recommended that you do the following to maintain the he
    > [!tip]
    >
    > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through [Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
-5. Go through the process of downloading updates, much the same as you did previously in [:inbox_tray: Step #2 - Vortex: Download & Installation](02-Vortex-&-BG3MM#inbox_tray-step-2---vortex-download--installation).
+5. Go through the process of downloading updates, much the same as you did previously in [:inbox_tray: Step #2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#inbox_tray-step-2---vortex-download--installation).
 
    > [!note]
    >
@@ -113,7 +113,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
    > [!note]
    >
-   > You'll have mods grouped by **_Collection_** per the 5th step in [:inbox_tray: Step #2 - Vortex: Download & Installation](02-Vortex-&-BG3MM#inbox_tray-step-2---vortex-download--installation).
+   > You'll have mods grouped by **_Collection_** per the 5th step in [:inbox_tray: Step #2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#inbox_tray-step-2---vortex-download--installation).
 
    > [!warning]
    >
@@ -141,7 +141,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 > [!tip]
 >
-> If you need a refresher on the load order please view [📋 Step #3 - BG3MM: Load Order Management](02-Vortex-&-BG3MM#clipboard-step-3---bg3mm-load-order-management).
+> If you need a refresher on the load order please view [📋 Step #3 - BG3MM: Load Order Management](02-Vortex-and-BG3MM#clipboard-step-3---bg3mm-load-order-management).
 
 ---
 

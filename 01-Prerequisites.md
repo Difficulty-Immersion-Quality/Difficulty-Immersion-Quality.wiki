@@ -10,13 +10,13 @@ title: '✅ Pre-Install: System Requirements'
 **Installation and updating:**
 
 - [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]]
+- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
 - [[:purple_circle: Wabbajack|03-Wabbajack]]
 - [[:inbox_tray: Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-+-Known-Issues]]
+- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
 - [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
 
@@ -110,7 +110,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 > [!note]
 >
-> * Unlike the [[:purple_circle: Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] download, making it the the most friendly for a user restricted on storage space.
+> * Unlike the [[:purple_circle: Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]] download, making it the the most friendly for a user restricted on storage space.
 > * The [Vortex](https://www.nexusmods.com/about/vortex) or [Wabbajack](https://www.wabbajack.org/) downloads folder can be deleted after installation in an effort to save space, but the above values must be available to begin with otherwise you cannot properly install DIQ.
 
 ---
@@ -152,7 +152,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 <tr>
 <th>
 
-[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [:purple_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Both installations
+[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [:purple_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Both installations
 </th>
 <th>
 
@@ -160,11 +160,11 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 </th>
 <th>
 
-[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [Vortex](https://www.nexusmods.com/about/vortex)
+[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [Vortex](https://www.nexusmods.com/about/vortex)
 </th>
 <th>
 
-[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-&-BG3MM) [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
+[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
 </th>
 </tr>
 <tr>
@@ -194,7 +194,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 * [x] Windows 10 and 11 just work.
 * [x] Linux is "unofficially" supported for the [[:purple_circle: Wabbajack|03-Wabbajack]] install. - [Discord](https://discord.gg/baldursgoonsacks) thread [# :penguin: unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
-* [ ] Linux isn't supported at all for the [[:orange_circle: Vortex & BG3MM|02-Vortex-&-BG3MM]] install.
+* [ ] Linux isn't supported at all for the [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]] install.
 * [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
 
 > [!tip]
