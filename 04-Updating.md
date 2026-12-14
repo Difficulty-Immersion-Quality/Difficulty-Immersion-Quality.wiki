@@ -141,8 +141,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
    ![](https://user-content.gitlab-static.net/fa9084560152f7e391e77737c14f5cbb0b8d95e6/68747470733a2f2f692e706f7374696d672e63632f42367a334a3732632f53637265656e73686f742d323032332d31312d32352d3038323135362e706e67){width="119" height="64"}
 
-
-11. Download and export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
+10. Download and export the new load order to the game through [BG3MM](https://github.com/LaughingLeader/BG3ModManager).
 
 > [!tip]
 >
