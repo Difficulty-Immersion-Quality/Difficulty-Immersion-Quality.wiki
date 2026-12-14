@@ -264,9 +264,8 @@ Below are the multiple potential causes of this issue and their respective fixes
 >
 > First make sure your issue is not simply with one of the below [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:
 >
-> * Auto-run, by default with **_Shift_**+**_W_**
-> * Toggle between jogging and walking, by default with **_Insert_**
-> * Toggle the mod on and off with **_Caps Lock_**.
+> * Toggle between character movement and camera movement with **_Caps Lock_**.
+> * DIQ's `bin\NativeMods\BG3WASD.toml`, from the `Native Mod Configs file` of [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784), removes the default auto-run (**_Shift_**+**_W_**) and walk/jog toggle (**_Insert_**) keybinds.
 
 1. **_Purge_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
 2. Go to your game install's `Bin` folder, e.g. `Steam\steamapps\common\Baldurs Gate 3\Bin` and **delete** the `NativeMods` folder.

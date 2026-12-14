@@ -42,12 +42,20 @@ gitea:
 >
 > You can configure many keybinds via [MCM](https://www.nexusmods.com/baldursgate3/mods/9162), and it will even tell you if there's conflicts with your base game keybinds!
 
-* [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) keybinds:
-  - Auto-run, by default with **_Shift_**+**_W_**.
-  - Toggle between jogging and walking, by default with **_Insert_**.
-  - Toggle the mod on and off with **_Caps Lock_**.
+* General keybinds:
+  - Hide and show all mod windows, including MCM and some other custom windows, with **_F10_**.
+* [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) keybinds:
+  - Open and close the menu with **_Insert_**.
+* [Script Extender (SE)](https://github.com/Norbyte/bg3se): open the debug console with **_Ctrl_**+**_F12_**. This is a per-session toggle.
 * [Better Dialogue Controls - SE](https://www.nexusmods.com/baldursgate3/mods/20908) keybinds:
-  * \-
+  - Move up and down through dialogue options with **_W_** and **_S_**.
+  - Confirm the selected option with **_E_**.
+  - Skip dialogue lines with **_Space_**.
+  - Roll dice with **_Space_**, and use Inspiration on a roll with **_E_**.
+* [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) (optional) keybinds:
+  - Toggle between character movement and camera movement with **_Caps Lock_**.
+  - Reload the mod's config with **_F11_**.
+  - The DIQ config removes the default auto-run (**_Shift_**+**_W_**) and walk/jog toggle (**_Insert_**) keybinds, so **_Insert_** stays free for MCM. You can add your own in `bin\NativeMods\BG3WASD.toml`, which comes from the `Native Mod Configs` file of [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 
 ---
 
