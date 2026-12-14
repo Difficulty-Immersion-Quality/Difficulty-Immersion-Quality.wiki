@@ -7,33 +7,33 @@ title: 📌 Important Info + Known Issues
 >
 > Under construction, not everything brought over from the collection page just yet.
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[:homes: Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
-- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
-- [[:dividers: Included Mods|99-Included-Mods]]
+- [[📖 Changelogs|98-Changelogs]]
+- [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
 ![Wiki_Banner_49.png](uploads/Banners/Wiki_Banner_49.png)
 
-# :video_game: Gameplay
+# 🎮 Gameplay
 
 > [!note]
 >
@@ -43,7 +43,7 @@ title: 📌 Important Info + Known Issues
 
 ![Wiki_Banner_36.png](uploads/Banners/Wiki_Banner_36.png)
 
-## :keyboard: Keybinds
+## ⌨️ Keybinds
 
 > [!tip]
 >
@@ -58,7 +58,7 @@ title: 📌 Important Info + Known Issues
 
 ---
 
-## :chart_with_upwards_trend: Experience Curve
+## 📈 Experience Curve
 
 The experience curve is customised in a way to allow near instant levelling up to level 3, allowing all player characters to access their subclasses, as well as making it a bit easier to reach level 5 and better face the increased challenge the collection provides; swing trading with more enemies, and more difficult enemies, is something to be avoided for most players.
 
@@ -95,7 +95,7 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 
 ![Wiki_Banner_33.png](uploads/Banners/Wiki_Banner_33.png)
 
-## :face_with_symbols_on_mouth: Difficulty: To Customise or Overcome?
+## 🤬 Difficulty: To Customise or Overcome?
 
 > [!note]
 >
@@ -170,7 +170,7 @@ By the end of the game you'll probably be level 17ish, you can edit the threshol
 
 ![Wiki_Banner_8.png](uploads/Banners/Wiki_Banner_8.png)
 
-## :package: Custom Items and Where to Find Them
+## 📦 Custom Items and Where to Find Them
 
 You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) through the power of [Trade with Withers](https://www.nexusmods.com/baldursgate3/mods/2458) and [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095)! The items primarily serve some gameplay functionality, however, cosmetic clothing and dye only show up if the [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) _No Cosmetics Patch_ is removed.
 
@@ -196,7 +196,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 
 ![Wiki_Banner_44.png](uploads/Banners/Wiki_Banner_44.png)
 
-## :tv: User Interface & Looting
+## 📺 User Interface & Looting
 
 ### Better Hotbar
 
@@ -239,13 +239,13 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png)
 
-# :beetle: Known Issues + Workarounds
+# 🐞 Known Issues + Workarounds
 
 ---
 
 ![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png)
 
-## :warning: Current Issues
+## ⚠️ Current Issues
 
 > [!important]
 >
@@ -256,7 +256,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 <details>
 <summary>
 
-:question: Instructions for updating mods yourself with [Vortex](https://www.nexusmods.com/about/vortex/)
+❓ Instructions for updating mods yourself with [Vortex](https://www.nexusmods.com/about/vortex/)
 
 </summary>
 
@@ -276,7 +276,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 </details>
 
-* If you're experiencing 93% load issues it's probably that your virtual memory/page file isn't configured properly. [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
+* If you're experiencing 93% load issues it's probably that your virtual memory/page file isn't configured properly. [[✅ Pre-Install: System Requirements|01-Prerequisites]]
 * The ledge you walk across after the first imp fight in [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007) can have a pretty wonky camera.
 * Gale can become unable to travel after the "Starry Night" camp scene. It's avoidable by not having him in the party when doing it, but a retroactive fix is to do the following:
   1. Use [The Debug Book](https://www.nexusmods.com/baldursgate3/mods/2119) to recruit Gale into the party while you're _not_ at camp.
@@ -288,7 +288,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ![Wiki_Banner_51.png](uploads/Banners/Wiki_Banner_51.png)
 
-## :zap: General Issues
+## ⚡ General Issues
 
 ---
 
@@ -329,14 +329,14 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 * Selecting **_Randomise Appearance_** in character creation will likely lead to some less than desirable outcomes. For example, slots such as the Dragonborn Jaw, or Horns can be used for layering hairstyles if you wish (layering hairstyles etc. may cause physics to negatively interact with each other). There's a great number of options, and you're best to build your character piece by piece. \
   Unless you're looking for some inspiration, like I have below.![](https://i.postimg.cc/WbpYzXPP/Screenshot-2024-05-19-075923.png)
-* :underage: **In Game Nudity Toggles Not Working Properly:**\
+* 🔞 **In Game Nudity Toggles Not Working Properly:**\
   If a custom/modded item uses the chest/camp clothes slot and does not cover genitalia the game is generally assuming that it does. This circumvents the nudity being disabled. This may also be the case if a modded outfit does not have visuals for your race/gender.
 
 ---
 
 ![Wiki_Banner_28.png](uploads/Banners/Wiki_Banner_28.png)
 
-# :bookmark_tabs: Additional Information
+# 📑 Additional Information
 
 ---
 

@@ -1,28 +1,28 @@
 ---
-title: 🏘️ Home
+title: 🏠 Home
 ---
 ![Wiki_Banner_6.png](uploads/Banners/Wiki_Banner_6.png)
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
-- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
+- [[📖 Changelogs|98-Changelogs]]
 - [[🗂️ Included Mods|99-Included-Mods]]
 
 > [!tip]
@@ -33,7 +33,7 @@ title: 🏘️ Home
 
 ![Wiki_Banner_24.png](uploads/Banners/Wiki_Banner_24.png)
 
-# :muscle: Welcome to Difficulty, Immersion, Quality!
+# 💪 Welcome to Difficulty, Immersion, Quality!
 
 DIQ is an obsessively curated, patched, and polished mod list both inspired by classic CRPGs and reasonably faithful to 5th Edition D&D. The primary intention is to move BG3 away from being a theme park ride and introduce more gameplay elements one would expect of an immersive sim, elevating the already solid narrative driven RPG bones of the vanilla experience.
 
@@ -41,34 +41,34 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 > [!important]
 >
-> * :warning: If you want to mod a game you must be willing to **read**, **learn** and **commit** some time to it. Even when using a mod list in its default state you benefit from attempting to understand the **what**, **why** and **how**.
-> * :question: If you have any immediate questions they're likely already answered on this wiki.
-> * :trophy: You can earn achievements with this collection installed thanks to [Script Extender](https://github.com/Norbyte/bg3se)!
-> * :writing_hand: Many mods are not translated for languages other than English, and most mods do not come with translations natively. Some decent comprehension of English is required.
+> * ⚠️ If you want to mod a game you must be willing to **read**, **learn** and **commit** some time to it. Even when using a mod list in its default state you benefit from attempting to understand the **what**, **why** and **how**.
+> * ❓ If you have any immediate questions they're likely already answered on this wiki.
+> * 🏆 You can earn achievements with this collection installed thanks to [Script Extender](https://github.com/Norbyte/bg3se)!
+> * ✍️ Many mods are not translated for languages other than English, and most mods do not come with translations natively. Some decent comprehension of English is required.
 
 > [!caution]
 >
-> * :x: Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or collection page, do not report bugs to authors when using the collection unless you're explicitly told it's okay. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time.
-> * :white_check_mark: Report issues to me, I will diagnose things and filter more accurate information to relevant authors.
+> * ❌ Do not seek support when using the collection outside of my [Discord](https://discord.gg/baldursgoonsacks) or collection page, do not report bugs to authors when using the collection unless you're explicitly told it's okay. The folks spending their free time helping in the [Larian Studios Discord](https://discord.gg/larianstudios) will just direct you back to me, and authors don't need reports of false positives that waste their time.
+> * ✅ Report issues to me, I will diagnose things and filter more accurate information to relevant authors.
 
 > [!warning]
 >
-> * :boom: You cannot use other curator's mod lists alongside this one, stuff will break!
-> * :brain: Only big brained, longtime mod users, or very patient folk should attempt to customise this list!
-> * :exclamation: I do not recommend playing **_Honour Mode_**, it's bad enough in vanilla where bugs still exist, pile hundreds of mods on top and you're really gambling. BG3 is a long game, previous saves are a useful commodity; **instead** play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine.
-> * :rotating_light: New games only, don't install this collection for an existing playthrough, especially an existing modded playthrough.
+> * 💥 You cannot use other curator's mod lists alongside this one, stuff will break!
+> * 🧠 Only big brained, longtime mod users, or very patient folk should attempt to customise this list!
+> * ❗ I do not recommend playing **_Honour Mode_**, it's bad enough in vanilla where bugs still exist, pile hundreds of mods on top and you're really gambling. BG3 is a long game, previous saves are a useful commodity; **instead** play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine.
+> * 🚨 New games only, don't install this collection for an existing playthrough, especially an existing modded playthrough.
 
 ---
 
-## :crossed_swords: Difficulty
+## ⚔️ Difficulty
 
 - DIQ is a list focused on bringing a greater challenge for players with a background in CRPGs, tabletop, or even those unfamiliar who just like a punch in the nuts every now and then.
 - Difficulty isn't _only_ increased through the buffing of numbers, it's enhanced by the addition of systematic changes that truly change the game and the way you play it. From adjusting [help](https://www.nexusmods.com/baldursgate3/mods/10340) and [healing potions](https://www.nexusmods.com/baldursgate3/mods/15391), to [having NPCs with improved class functionality](https://www.nexusmods.com/baldursgate3/mods/15535), or adding a whole new system for [injuries, exhaustion and madness](https://www.nexusmods.com/baldursgate3/mods/14863) there should be plenty to make your playthrough challenging and satisfying.
-- It's not exceptionally difficult (haha) to reduce the difficulty DIQ brings, if that's a concern you can see [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
+- It's not exceptionally difficult (haha) to reduce the difficulty DIQ brings, if that's a concern you can see [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
 
 ---
 
-## :troll: Immersion
+## 🧌 Immersion
 
 - It's all about the little things adding up when it comes to capturing a more immersive experience. From something small like [taking off your shoes before bed](https://www.nexusmods.com/baldursgate3/mods/14726), to something creative like [Gale's Netherese affliction being more mechanically involved](https://www.nexusmods.com/baldursgate3/mods/14442) or something that really shouldn't need to be a mod, like [giving Minthara her own space](https://www.nexusmods.com/baldursgate3/mods/14148).
 - While I don't adhere to rules as written (RAW) religiously, D&D 5th Edition (2014) serves as a solid foundation for balance, and I try not to have things stray too far from it, even if it's Larian who strayed from the path in their design. You won't see a lot of 2024 stuff here as I don't like a whole lot of the changes, some are great, most are just power-creep for power-creep sake.
@@ -76,7 +76,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-## :100: Quality
+## 💯 Quality
 
 - I am a mod author, and many of the authors whose mods are in the collection are also present and active within the [Discord](https://discord.gg/baldursgoonsacks); such as [osirisofinternet](https://www.nexusmods.com/baldursgate3/users/6682532) (Di Immortalis), [actualsailorcat](https://www.nexusmods.com/baldursgate3/users/78518828), [Cahooots](https://www.nexusmods.com/baldursgate3/users/50497581), [wtfbengt](https://www.nexusmods.com/baldursgate3/users/16726234), [TheWailingBard](https://www.nexusmods.com/baldursgate3/users/60264956), [sumradagnoth8](https://www.nexusmods.com/baldursgate3/users/186661377), [NellsRelo](https://www.nexusmods.com/baldursgate3/users/244952) and [Lumaterian](https://www.nexusmods.com/baldursgate3/users/193037348).
 - Players report issues and they're continually addressed to offer the best experience possible, all players with feedback and reports are responded to, addressed and helped as is reasonable.
@@ -84,7 +84,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-## :broken_chain: Additional Links
+## ⛓️‍💥 Additional Links
 
 <table>
 <tr>
@@ -123,7 +123,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ![Wiki_Banner_48.png](uploads/Banners/Wiki_Banner_48.png)
 
-# :bookmark_tabs: All Of Goon's Nexus Collections
+# 📑 All Of Goon's Nexus Collections
 
 > [!important]
 >
@@ -133,11 +133,11 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-## :game_die: Baldur's Gate 3
+## 🎲 Baldur's Gate 3
 
-* :fire: [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) \
+* 🔥 [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) \
   My primary collection, a full overhaul of Baldur's Gate 3.
-* :white_check_mark: [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) \
+* ✅ [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) \
   A basic collection comprised of the building blocks for most mod lists.
 
 > [!note]
@@ -146,9 +146,9 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ### Supported DIQ Addons
 
-* :sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) \
+* ✨ [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) \
   A supplemental collection focused on adding more customisation options.
-* :hot_pepper: [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) \
+* 🌶️ [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) \
   A supplemental collection focused on adding _adult activities_.
 
 ### Unsupported DIQ Addons
@@ -157,30 +157,30 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 >
 > Support discontinued as of Revision 138.
 
-* :rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) \
+* 🚀 [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) \
   A supplemental collection focused on adding further build options.
-* :shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) \
+* 🛡️ [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) \
   A supplemental collection focused on adding more equipment.
 
 ---
 
-## :mage: Oblivion Remastered
+## 🧙 Oblivion Remastered
 
-* :hut: [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) \
+* 🛖 [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) \
   A currently abandoned WIP I made after release.
 
 ---
 
-## :fencer: Battle Brothers
+## 🤺 Battle Brothers
 
-* :crossed_swords: [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) \
+* ⚔️ [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) \
   A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
 
-## :magic_wand: Hogwarts Legacy
+## 🪄 Hogwarts Legacy
 
-* :zap: [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) \
+* ⚡ [You're a Gooner Harry!](https://www.nexusmods.com/games/hogwartslegacy/collections/cacnmy) \
   A small QoL list that you can still earn achievements with.
 
 ---

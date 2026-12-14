@@ -3,41 +3,41 @@ title: '🟠 Install: Vortex & BG3MM'
 ---
 ![Wiki_Banner_17.png](uploads/Banners/Wiki_Banner_17.png)
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
-- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
+- [[📖 Changelogs|98-Changelogs]]
 - [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
 ![Wiki_Banner_43.png](uploads/Banners/Wiki_Banner_43.png)
 
-# :orange_circle: Installation Guide - Vortex & BG3MM
+# 🟠 Installation Guide - Vortex & BG3MM
 
 > [!important]
 >
-> If you're looking to install DIQ via [[:purple_circle: Wabbajack|03-Wabbajack]], please see the other page. These are mutually exclusive installation methods.
+> If you're looking to install DIQ via [[🟣 Wabbajack|03-Wabbajack]], please see the other page. These are mutually exclusive installation methods.
 
 > [!warning]
 >
-> Ensure you've properly followed [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]] before continuing.
+> Ensure you've properly followed [[✅ Pre-Install: System Requirements|01-Prerequisites]] before continuing.
 >
 > This is mandatory and much more than hardware, don't just think "I have a powerful PC" and try to skip anything.
 
@@ -53,7 +53,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_9.png](uploads/Banners/Wiki_Banner_9.png)
 
-## :bulb: Step #1 - Vortex: Setup
+## 💡 Step #1 - Vortex: Setup
 
 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.
 
@@ -125,7 +125,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_13.png](uploads/Banners/Wiki_Banner_13.png)
 
-## :inbox_tray: Step #2 - Vortex: Download & Installation
+## 📥 Step #2 - Vortex: Download & Installation
 
 1. Click the orange **_Add collection_** button at the top of the [collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to begin the collection download.
 
@@ -140,7 +140,7 @@ title: '🟠 Install: Vortex & BG3MM'
    > Hot fixes Larian pushes typically don't break anything, if native mods or Script Extender get broken they're pretty quick to be updated. All in all, just don't assume the worst and jump the gun into downgrading when it's very likely to just be a complete waste of time.
 
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png)
-2. Read over [:bookmark_tabs: Optional Mods](99-Included-Mods#bookmark_tabs-optional-mods) for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
+2. Read over [📑 Optional Mods](99-Included-Mods#-optional-mods) for information on each optional mod prior installing them, they're optional for a multitude of reasons.\
    This step ensures you won't have question such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"
 
    > [!tip]
@@ -152,7 +152,7 @@ title: '🟠 Install: Vortex & BG3MM'
    > **_Deploy_** means to send the mods (or symlinks for the mods) to the game files from [Vortex](https://www.nexusmods.com/about/vortex)'s staging folders.
 
    ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
-3. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex) ([[:inbox_tray: Updating|04-Updating]] etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
+3. Both in the next step and in the future whenever you're making more changes in [Vortex](https://www.nexusmods.com/about/vortex) ([[📥 Updating|04-Updating]] etc.), verifying integrity of game files through [Steam](https://store.steampowered.com/about/), or cleaning out your game folders **ALWAYS** **_Purge_** mods prior!
 
    > [!note]
    >
@@ -172,7 +172,7 @@ title: '🟠 Install: Vortex & BG3MM'
    > [!important]
    >
    > The addon collections must be installed into the same **_profile_** in [Vortex](https://www.nexusmods.com/about/vortex).
-5. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when [[:inbox_tray: Updating|04-Updating]] the collection in the future.\
+5. Toggle the column for **_Collection_** on your [Vortex](https://www.nexusmods.com/about/vortex) **_Mods_** page, by clicking the cog icon in the top right. Click the **_Group_** icon for Collection as it will be mandatory for removing old mod files when [[📥 Updating|04-Updating]] the collection in the future.\
    Also toggle the column for **_Mod Type_** just for easier access to some of the more important mods, such as [Script Extender](https://github.com/Norbyte/bg3se), [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781), [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945) and [Native Mod Loader](https://www.nexusmods.com/baldursgate3/mods/944).\
    \
    ![](https://i.postimg.cc/rmF30Gqn/Screenshot-2024-02-29-115337.png)
@@ -189,7 +189,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_5.png](uploads/Banners/Wiki_Banner_5.png)
 
-## :clipboard: Step #3 - BG3MM: Load Order Management
+## 📋 Step #3 - BG3MM: Load Order Management
 
 > [!important]
 >
@@ -220,7 +220,7 @@ title: '🟠 Install: Vortex & BG3MM'
     Disable **_Add Missing Dependencies When Exporting_**, and enable **_DirectX 11_**.
 
     ![image_2026-11-17_061306101.png](uploads/ec1c34a40c8478cf0e667d7bb7c06b66/image_2026-11-17_061306101.png)
- 3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
+ 3. Get the `REVISION_#.JSON` file from my [Discord](https://discord.gg/baldursgoonsacks) under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** 📑 **_bg3-load-order_** or [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) (requires extraction from the `.zip` folder) and place it in `BG3ModManager_Latest\Orders` folder.\
     \
     (You may need to create the `Orders` folder yourself, or select **_Save As_** in [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to create a load order file and generate the folder.)\
     \
@@ -267,7 +267,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_21.png](uploads/Banners/Wiki_Banner_21.png)
 
-## :face_holding_back_tears: Step #4 - In Game: Creating a New Game!
+## 🥹 Step #4 - In Game: Creating a New Game!
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
@@ -293,8 +293,8 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you really enjoy and want to support the continued DIQ growth I have a [Ko-fi](https://ko-fi.com/baldursgoonsack) you can donate to!
 
-- Don't sleep on further information provided on this wiki, such as [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]] and [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]] if something goes wrong or you end up with questions.
-- Don't update mid-playthrough without reading [[:inbox_tray: Updating|04-Updating]] and [[:book: Changelogs|98-Changelogs]]!
+- Don't sleep on further information provided on this wiki, such as [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]] and [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]] if something goes wrong or you end up with questions.
+- Don't update mid-playthrough without reading [[📥 Updating|04-Updating]] and [[📖 Changelogs|98-Changelogs]]!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
@@ -306,7 +306,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 ![Wiki_Banner_20.png](uploads/Banners/Wiki_Banner_20.png)
 
-## :floppy_disk: Old: Configuration Files
+## 💾 Old: Configuration Files
 
 > [!caution]
 >
@@ -330,7 +330,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 > * And much more!
 
 1. If you haven't cleaned out old configs please delete the `Script Extender` folder inside `%LocalAppData%\Larian Studios\Baldur's Gate 3`
-2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** :bookmark_tabs: **_bg3-configs_**.
+2. You can find the files as an all in one `.zip` under [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784)**_,_** or get them from my [Discord](https://discord.gg/baldursgoonsacks), under **_=== DIFFICULTY, IMMERSION, QUALITY ===_** \> **_#_** 📑 **_bg3-configs_**.
 3. Inside the **_.zip_** folder you will see a folder called **_Script Extender_**. Extract the **_.zip_** folder into `%LocalAppData%\Larian Studios\Baldur's Gate 3`
 4. Overwrite the existing files and `Script Extender` folder if they exist, if it doesn't exist then extracting the `.zip` will create it.
 5. It should look like the following, with a bunch of different files and folders inside:\

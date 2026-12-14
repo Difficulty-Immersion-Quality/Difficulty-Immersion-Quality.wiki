@@ -5,47 +5,47 @@ title: ⚡ Troubleshooting Guides
 
 <!--TODO: new banner-->
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
-- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
+- [[📖 Changelogs|98-Changelogs]]
 - [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
 ![Wiki_Banner_23.png](uploads/Banners/Wiki_Banner_23.png)
 
-# :zap: Troubleshooting Guides
+# ⚡ Troubleshooting Guides
 
 > [!caution]
 >
-> This page is yet to be adapted to explicitly support the [[:purple_circle: Wabbajack|03-Wabbajack]] install, though some of what exists here is still relevant for it.
+> This page is yet to be adapted to explicitly support the [[🟣 Wabbajack|03-Wabbajack]] install, though some of what exists here is still relevant for it.
 
 > [!important]
 >
-> Refer to [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]] if these guides are not resolving any issues you're experiencing.
+> Refer to [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]] if these guides are not resolving any issues you're experiencing.
 
 ---
 
 ![Wiki_Banner_39.png](uploads/Banners/Wiki_Banner_39.png)
 
-## :bookmark_tabs: The Basics
+## 📑 The Basics
 
 ---
 
@@ -94,7 +94,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
 ![Wiki_Banner_41.png](uploads/Banners/Wiki_Banner_41.png)
 
-## :broom: Cleaning Out Your BG3 Game Install, Appdata and Caches
+## 🧹 Cleaning Out Your BG3 Game Install, Appdata and Caches
 
 * You can also view [How to Remove All Mods from BG3](https://wiki.bg3.community/en/Tutorials/Mod-Use/How-to-remove-mods) and [Cleaning Cache](https://steamcommunity.com/sharedfiles/filedetails/?id=3018203217), but my guide is preferable in the context of the collection.
 * File paths shown below are based on a default [Steam](https://store.steampowered.com/about/) install.
@@ -167,7 +167,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 13. Make sure your load order is handled properly, refer to:
-    - [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#clipboard-step-3---bg3mm-load-order-management]]
+    - [[📋 Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]]
 
 ---
 
@@ -197,7 +197,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
 <!--TODO: new banner-->
 
-## :busts_in_silhouette: Multiplayer Issues & Troubleshooting
+## 👥 Multiplayer Issues & Troubleshooting
 
 Patch #7 was a bad time for multiplayer, and it seems that with Patch #8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's very likely to not be an inherent issue with the collection, or the mods included in the collection.
 
@@ -214,15 +214,15 @@ Some general information for successfully playing modded multiplayer:
 No u
 
 * The following tool can help with identifying version mis-matches between [Vortex](https://www.nexusmods.com/about/vortex) installs, but it's very rarely the case and likely just diagnosis something that the [Soft Rebooting Your Vortex Collection Install](#soft-rebooting-your-vortex-collection-install) guide would otherwise fix. [https://github.com/Rykarix/bg3mmcc](https://github.com/Rykarix/bg3mmcc "https://github.com/Rykarix/bg3mmcc")
-* If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]].
-* Basically everyone who fixes it does so by following my existing [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]].
+* If someone has a dirty install it might not work, and even if it does work there might be other issues besides. It pretty well goes without saying, but this is by and large the most common reason people have problems, and it's already well covered in [[✅ Pre-Install: System Requirements|01-Prerequisites]].
+* Basically everyone who fixes it does so by following my existing [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]].
 * When in doubt go full nuclear, wipe it all and start from scratch.
 
 ---
 
 ![Wiki_Banner_56.png](uploads/Banners/Wiki_Banner_56.png)
 
-## :hammer: Stuff Is Missing or Broken
+## 🔨 Stuff Is Missing or Broken
 
 > [!tip]
 >
@@ -236,7 +236,7 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 1. You did something incorrectly when handling the load order in [BG3MM](https://github.com/LaughingLeader/BG3ModManager):\
    \
-   Go over [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#clipboard-step-3---bg3mm-load-order-management]] again.\
+   Go over [[📋 Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]] again.\
    \
    ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp)
 2. Dirty or modified installation with a bad egg mod:\
@@ -309,13 +309,13 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs_ and/or _BG3SE Configs - Advanced_.
 6. Right click and it and select **_Reinstall_**.
 7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
-8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[:clipboard: Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#clipboard-step-3---bg3mm-load-order-management]].
+8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[📋 Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]].
 
 ---
 
 ![Wiki_Banner_4.png](uploads/Banners/Wiki_Banner_4.png)
 
-## :zap: Texture Issues
+## ⚡ Texture Issues
 
 ---
 
@@ -335,7 +335,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 
 1. Update display drivers/clean reinstall display drivers
 2. Disable both files for [Upscaled Armour and Clothes Textures](https://www.nexusmods.com/baldursgate3/mods/1827)
-3. Disable other 4k texture mods (see [:bookmark_tabs: Optional Mods](99-Included-Mods#bookmark_tabs-optional-mods))
+3. Disable other 4k texture mods (see [📑 Optional Mods](99-Included-Mods#-optional-mods))
 4. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high resolution textures.
 
 > [!note]

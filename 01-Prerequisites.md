@@ -3,33 +3,33 @@ title: '✅ Pre-Install: System Requirements'
 ---
 ![Wiki_Banner_26.png](uploads/Banners/Wiki_Banner_26.png)
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
-- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
+- [[📖 Changelogs|98-Changelogs]]
 - [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
 ![Wiki_Banner_19.png](uploads/Banners/Wiki_Banner_19.png)
 
-# :white_check_mark: Pre-Install: System Requirements
+# ✅ Pre-Install: System Requirements
 
 > [!note]
 >
@@ -43,7 +43,7 @@ title: '✅ Pre-Install: System Requirements'
 
 ![Wiki_Banner_62.png](uploads/Banners/Wiki_Banner_62.png)
 
-## :computer: Hardware Requirements
+## 💻 Hardware Requirements
 
 ---
 
@@ -110,7 +110,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 > [!note]
 >
-> * Unlike the [[:purple_circle: Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]] download, making it the the most friendly for a user restricted on storage space.
+> * Unlike the [[🟣 Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] download, making it the the most friendly for a user restricted on storage space.
 > * The [Vortex](https://www.nexusmods.com/about/vortex) or [Wabbajack](https://www.wabbajack.org/) downloads folder can be deleted after installation in an effort to save space, but the above values must be available to begin with otherwise you cannot properly install DIQ.
 
 ---
@@ -137,7 +137,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ![Wiki_Banner_22.png](uploads/Banners/Wiki_Banner_22.png)
 
-## :floppy_disk: Software Requirements
+## 💾 Software Requirements
 
 ---
 
@@ -152,19 +152,19 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 <tr>
 <th>
 
-[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [:purple_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Both installations
+[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) Both installations
 </th>
 <th>
 
-[:purple_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) [Wabbajack](https://www.wabbajack.org/)
+[🟣](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/03-Wabbajack) [Wabbajack](https://www.wabbajack.org/)
 </th>
 <th>
 
-[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [Vortex](https://www.nexusmods.com/about/vortex)
+[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [Vortex](https://www.nexusmods.com/about/vortex)
 </th>
 <th>
 
-[:orange_circle:](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
+[🟠](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/02-Vortex-and-BG3MM) [**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)
 </th>
 </tr>
 <tr>
@@ -193,8 +193,8 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 ### **Supported operating systems**
 
 * [x] Windows 10 and 11 just work.
-* [x] Linux is "unofficially" supported for the [[:purple_circle: Wabbajack|03-Wabbajack]] install. - [Discord](https://discord.gg/baldursgoonsacks) thread [# :penguin: unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
-* [ ] Linux isn't supported at all for the [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]] install.
+* [x] Linux is "unofficially" supported for the [[🟣 Wabbajack|03-Wabbajack]] install. - [Discord](https://discord.gg/baldursgoonsacks) thread [# 🐧 unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)
+* [ ] Linux isn't supported at all for the [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] install.
 * [ ] Mac operating systems are not supported period, due to lack of support from [Script Extender](https://github.com/Norbyte/bg3se).
 
 > [!tip]
@@ -238,7 +238,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 ![Wiki_Banner_16.png](uploads/Banners/Wiki_Banner_16.png)
 
-## :sponge: Having and Maintaining a Clean Install
+## 🧽 Having and Maintaining a Clean Install
 
 ---
 
@@ -289,7 +289,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > If you're playing on a downgraded install you cannot **_Verify integrity of game files_** without [Steam](https://store.steampowered.com/about/) fetching files from the latest version, so in these cases skip this step.
    >
-   > For more information on updates you can view [[:inbox_tray: Updating|04-Updating]].
+   > For more information on updates you can view [[📥 Updating|04-Updating]].
 
 ---
 
@@ -301,7 +301,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > There's a good reason for this, you don't want to update the game prior to collection revisions coming out.
    >
-   > For more information on updates you can view [[:inbox_tray: Updating|04-Updating]].
+   > For more information on updates you can view [[📥 Updating|04-Updating]].
 
    ![image_2026-11-17_054416730.png](uploads/31221148d219646e5bc5c9086fdeb75d/image_2026-11-17_054416730.png)
 2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon, underneath **_General_** untick the box for **_Enable stats tracking_**.

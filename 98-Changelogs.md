@@ -10,26 +10,26 @@ title: "\U0001F4D6 Changelogs"
 
 ---
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
-- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
+- [[📖 Changelogs|98-Changelogs]]
 - [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
@@ -1677,7 +1677,7 @@ Other:
 * I have limited time, and have spent an absurd amount of it on DIQ, this would give me time back
 * The userbase in the Discord will be playing a much similar game, instead of getting build recommendations for mods they don't have installed etc. causing a fractured social experience instead of everyone just playing DIQ as intended
 * It's harder to gauge where difficulty should be for the list, when 50% of the userbase has a bunch of unintended OP crap, it robs me of good feedback
-* People can just add a class mod or whatever and come to ⁠:exclamation:**_bg3-modified-list-help_** because it's generally not rocket science to add them, with few exceptions
+* People can just add a class mod or whatever and come to ⁠❗**_bg3-modified-list-help_** because it's generally not rocket science to add them, with few exceptions
 * Realistically the addon packs were a recycling bin for crap I no longer wanted, then just became a dumping ground for things others may find cool that didn't seem like they would set the list on fire; I have no passion for them at all.
 
 g
@@ -3023,7 +3023,7 @@ It's recommended to respec characters making use of the following mods into leve
 * Read!📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 
-> Please consider supporting me on [Kofi](https://ko-fi.com/baldursgoonsack) to help me continue pumping loads of time into the collection, current mods, and future mod projects! This revision alone took dozens of hours of tedious cross referencing, patching, development and bug fixing. :face_with_spiral_eyes: Enjoy! :partying_face:
+> Please consider supporting me on [Kofi](https://ko-fi.com/baldursgoonsack) to help me continue pumping loads of time into the collection, current mods, and future mod projects! This revision alone took dozens of hours of tedious cross referencing, patching, development and bug fixing. 😵‍💫 Enjoy! 🥳
 
 ---
 
@@ -5564,7 +5564,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * [Body Switcher Tattoo's](https://www.nexusmods.com/baldursgate3/mods/7323) _Body Switcher Tattoos Pack 3_.\
   This file will overwrite [Lawful or Chaotic - Sleeve Back and Chest Body Tattoos](https://www.nexusmods.com/baldursgate3/mods/5425) if they are both installed. These body tattoo atlases are mutually exclusive.
 
-**Moved to Optional Mods: :bulb:**
+**Moved to Optional Mods: 💡**
 
 * [Magic Mirror Menu (MMM)](https://www.nexusmods.com/baldursgate3/mods/7258) Formerly _Body Tattoo Switcher_. Avoid using this GUI for anything more than body tattoos.
 
@@ -7461,7 +7461,7 @@ If destroying the items isn't enough respec all characters.
 
 # Revision 61 - Patch #5/Hotfix #16 - Mini Revision
 
-* :warning: **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. :warning:
+* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
 * Fixed those couple of mods not being set as a BG3 Replacer Mod Type in Revision #60.
 * As always, read previous changelogs when updating. Every changelog from the Revision you're on, up to the most recent.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -7494,7 +7494,7 @@ If destroying the items isn't enough respec all characters.
 
 # Revision 60 - Patch #5/Hotfix #16 - Difficulty Tweaking
 
-* :warning: **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. :warning:
+* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
 * ❗ Oopsie, I didn't set _"Githyanki Ridged Spots Body"_ & _"Githyanki Ridged Spots Face VANILLA"_ to _"BG3 Replacer"_ in Vortex.
   - You can set them to _"BG3 Replacer"_ manually by double clicking them and going to the "Mod Type" drop down menu.
   - When deploying you may be shown 'files changed', just select "Use Staging Folder" and/or "Revert Change". This isn't a big deal, so I'll just fix it next revision.
@@ -7549,7 +7549,7 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 
 # Revision 59 - Patch #5/Hotfix #16 - Warlock Tune-up
 
-* :warning: **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. :warning:
+* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
 * ✅ I was doing testing earlier and did not encounter any bugged quest items with Hotfix #16 on a new game. I hope this is the case for new collection users too, but I cannot guarantee it. Follow the troubleshooting guide under the installation instructions if you encounter issues, it has a chance of fixing it; and just about every other issue you could run into.
 * [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552) had an update just after this revision upload, I recommend updating it. (If you use it, optional mod.)
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -7600,12 +7600,12 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 
 * **Please read previous changelogs**, from the revision you are currently on, up until the most recent. Follow all instructions and recommendations.
 * I pushed out this hotfix because Gale was black from the neck down, shaders were messed up lol.
-* :warning: **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. :warning: [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
+* ⚠️ **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. ⚠️ [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
 * **Note:** UI mods are updated for HF#16 e.g. Pavelk's mods.\
   If you want to play this revision on Hotfix #15 you'll want to skip the updates for basically all of the UI mods from Revision #57. Or roll them back if you've already downloaded them. Should be easy to just select the older versions from the version dropdown on each mod.
 * Blurry ass screenshot of mods you should roll back on Patch #15. (and Better Hotbar, pretty sure)
 
-**:warning: Hotfix #16 bugs I'm aware of: :warning:**
+**⚠️ Hotfix #16 bugs I'm aware of: ⚠️**
 
 * Quest item turn ins being completely broken, gating progression.
 * Transmogging items counts as stealing. Heard it can happen from equipping items too, wasn't able to reproduce that.
@@ -7624,7 +7624,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 # Revision 57 - Patch #5/Hotfix #16 - Warning! Please read!
 
-* :warning: **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. :warning:
+* ⚠️ **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. ⚠️
 * **Note:** UI mods are updated for HF#16 e.g. Pavelk's mods.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!
 

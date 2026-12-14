@@ -3,47 +3,47 @@ title: "\U0001F7E3 Install: Wabbajack"
 ---
 ![Wiki_Banner_35.png](uploads/Banners/Wiki_Banner_35.png)
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
-- [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]]
-- [[:exclamation: Help and Bug Reports|07-Help-and-Bug-Reports]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
+- [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
+- [[📖 Changelogs|98-Changelogs]]
 - [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
 ![Wiki_Banner_3.png](uploads/Banners/Wiki_Banner_3.png)
 
-# :purple_circle: Installation Guide - Wabbajack
+# 🟣 Installation Guide - Wabbajack
 
 > [!important]
 >
-> If you're looking to install DIQ via [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]], please see the other page. These are mutually exclusive installation methods.
+> If you're looking to install DIQ via [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]], please see the other page. These are mutually exclusive installation methods.
 
 > [!warning]
 >
-> Ensure you've properly followed [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]] before continuing.
+> Ensure you've properly followed [[✅ Pre-Install: System Requirements|01-Prerequisites]] before continuing.
 >
 > This is mandatory and much more than hardware, don't just think "I have a powerful PC" and try to skip anything.
 
 > [!note]
 >
-> If you're a Linux user, jump to [[:penguin: Unofficial Linux Support|03-Wabbajack#penguin-unofficial-linux-support]], everyone else, continue with the installation guide below.
+> If you're a Linux user, jump to [[🐧 Unofficial Linux Support|03-Wabbajack#-unofficial-linux-support]], everyone else, continue with the installation guide below.
 
 ---
 
@@ -112,7 +112,7 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
 
    > [!tip]
    >
-   > Nexus Premium is heavily recommended, as outlined in [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]. This will dramatically speed up the process and make it a simple waiting game.
+   > Nexus Premium is heavily recommended, as outlined in [[✅ Pre-Install: System Requirements|01-Prerequisites]]. This will dramatically speed up the process and make it a simple waiting game.
 7. Once your installation has completed, enter your instance folder and ensure it looks like this. You may be missing the "downloads" folder if you placed the archives elsewhere during DIQ installation, and the "overwrite" folder if you have not previously installed DIQ. This is normal and fine.
 
    ![Screenshot 2026-05-29 135656.png](uploads/edaf6f435d70434fc047d14633d2d25e/Screenshot_2026-05-29_135656.png)
@@ -188,8 +188,8 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 >
 > Double check once you're in the game that **_honour ruleset_** is active.
 
-- Don't sleep on further information provided on this wiki, such as [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]] and [[:zap: Troubleshooting Guides|06-Troubleshooting-Guides]] if something goes wrong or you end up with questions.
-- Don't update mid-playthrough without reading [[:inbox_tray: Updating|04-Updating]] and [[:book: Changelogs|98-Changelogs]]!
+- Don't sleep on further information provided on this wiki, such as [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]] and [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]] if something goes wrong or you end up with questions.
+- Don't update mid-playthrough without reading [[📥 Updating|04-Updating]] and [[📖 Changelogs|98-Changelogs]]!
 - If you need further assistance or just want to be a part of the DIQ community join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports or need assistance provide as much information as possible so I, or another DIQ community member can remedy it effectively!
 
@@ -201,7 +201,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 ![Wiki_Banner_61.png](uploads/Banners/Wiki_Banner_61.png)
 
-# :penguin: Unofficial Linux Support
+# 🐧 Unofficial Linux Support
 
 > [!important]
 >
@@ -209,7 +209,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 
 Currently, I (vexorant) do "unofficially" support Linux users that wish to utilize the Wabbajack fork. There are some specific instructions these users will have to follow to use the list on Linux. I currently use the list on CachyOS. Before I get into the meat of the guide, a special thank you to UncleSlapnuts and Ashesofamind on the Baldur's Goonsacks discord for paving the path to get this list working on Linux. Without them, this unofficial guide would not exist on the Wiki. Be sure to give them your thanks if you join the discord!
 
-1. First of all, ensure you have read and followed [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]], excluding the requirements for C++ and .NET runtimes and NTFS filesystem. You will absolutely need to meet the minimum requirements to run DIQ on Linux, as it's a bit less performant than on Windows.
+1. First of all, ensure you have read and followed [[✅ Pre-Install: System Requirements|01-Prerequisites]], excluding the requirements for C++ and .NET runtimes and NTFS filesystem. You will absolutely need to meet the minimum requirements to run DIQ on Linux, as it's a bit less performant than on Windows.
 2. After that, ensure you have selected the proton compatibility layer you'd like to use in Baldur's Gate 3 on Steam and launch and run the game to the main menu at least one time. For our purposes, we will be using Proton CachyOS-Latest. You will also need Protontricks. If you are unfamiliar with Protontricks, Google is your friend! Look up how to get it.
 
    > [!warning]

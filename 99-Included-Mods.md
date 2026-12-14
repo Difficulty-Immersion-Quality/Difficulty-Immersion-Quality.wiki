@@ -11,33 +11,33 @@ title: "\U0001F5C2 Included Mods"
 >
 > You can also refer to the [collection page mods tab](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/mods), or the [Wabbajack Archive Search](https://www.wabbajack.org/search/DIQ/DIQWabbajack) as alternative methods of viewing what mods are included.
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
 - [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
+- [[📖 Changelogs|98-Changelogs]]
 - [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
 ![Wiki_Banner_38.png](uploads/Banners/Wiki_Banner_38.png)
 
-# :bookmark_tabs: Optional Mods
+# 📑 Optional Mods
 
 > [!warning]
 >
@@ -47,7 +47,7 @@ title: "\U0001F5C2 Included Mods"
 
 ---
 
-## :video_game: Gameplay
+## 🎮 Gameplay
 
 ### WASD & NCT
 
@@ -85,7 +85,7 @@ title: "\U0001F5C2 Included Mods"
 
 ---
 
-## :cat: Quality of Life Cheating, Convenience, Performance & Time Savers
+## 🐱 Quality of Life Cheating, Convenience, Performance & Time Savers
 
 ### Goated
 
@@ -120,7 +120,7 @@ title: "\U0001F5C2 Included Mods"
 
 ---
 
-## :nail_care_tone2: Customisation Tattoos, Makeup & Textures
+## 💅🏼 Customisation Tattoos, Makeup & Textures
 
 ### Body Textures
 
@@ -160,7 +160,7 @@ Below is a list of some alternatives which I will update further in the future. 
 
 ---
 
-## :camera: Models & Textures Large Files & High Resolutions
+## 📷 Models & Textures Large Files & High Resolutions
 
 > [!caution]
 >
@@ -180,7 +180,7 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ---
 
-## :shaking_face: NPC Customisation
+## 🫨 NPC Customisation
 
 ### Karlach
 
@@ -210,14 +210,14 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ---
 
-## :family_mmbb: Multiplayer
+## 👨‍👨‍👦‍👦 Multiplayer
 
 * [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353) \
   For multiplayer, you really don't need this at all unless a text chat box in multiplayer sounds good. Safe to add/remove mid-playthrough.
 
 ---
 
-## :computer: User Interface
+## 💻 User Interface
 
 ### Core
 
@@ -267,7 +267,7 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 
 ---
 
-## :brain: Advanced
+## 🧠 Advanced
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs - Advanced_.\
   Enables logging and dev outputs.
@@ -280,7 +280,7 @@ Ultrawide variants load last, so order of overwrites is: 16:9 \< 16:10 \< UW.
 
 Image
 
-# :bookmark_tabs: Main List Mods
+# 📑 Main List Mods
 
 > [!note]
 >
@@ -288,7 +288,7 @@ Image
 
 ---
 
-## :video_game: Gameplay
+## 🎮 Gameplay
 
 ### Content Expansions & Encounters
 
@@ -352,7 +352,7 @@ Image
 
 ---
 
-## :cat: Quality of Life
+## 🐱 Quality of Life
 
 ### Camera and movement
 
@@ -452,7 +452,7 @@ Image
 
 ---
 
-## :zap: Bug Fixes, Tweaks & Patches
+## ⚡ Bug Fixes, Tweaks & Patches
 
 ### Debugging tools
 
@@ -493,7 +493,7 @@ Image
 
 ---
 
-## :people_hugging: Dialogue and cutscene Mods: Bug Fixes, Overhauls & New Content
+## 🫂 Dialogue and cutscene Mods: Bug Fixes, Overhauls & New Content
 
 ### Other authors
 
@@ -639,7 +639,7 @@ Image
 
 ---
 
-## :mag: Photo Mode
+## 🔍 Photo Mode
 
 ### Tools
 
@@ -660,7 +660,7 @@ Image
 
 ---
 
-## :elf_medium_light_skin_tone: Races, Backgrounds & Deities
+## 🧝🏼 Races, Backgrounds & Deities
 
 ### Racials
 
@@ -688,7 +688,7 @@ Image
 
 ---
 
-## :man_mage_medium_light_skin_tone: Classes
+## 🧙🏼‍♂️ Classes
 
 ### Overhauls
 
@@ -866,7 +866,7 @@ Image
 
 ---
 
-## :high_brightness: Spells, Feats, Abilities etc.
+## 🔆 Spells, Feats, Abilities etc.
 
 ### Configuration
 
@@ -984,7 +984,7 @@ Image
 
 ---
 
-## :nail_care_tone2: Character Customisation
+## 💅🏼 Character Customisation
 
 More options than you'll ever need, but if it's not enough grab [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) too!
 
@@ -1237,7 +1237,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## :shaking_face: NPC Customisation
+## 🫨 NPC Customisation
 
 ### All Companions
 
@@ -1351,7 +1351,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## :computer: User Interface
+## 💻 User Interface
 
 > [!note]
 >
@@ -1435,7 +1435,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## :camera: Models & Textures
+## 📷 Models & Textures
 
 ### Environment Models
 
@@ -1522,7 +1522,7 @@ More options than you'll ever need, but if it's not enough grab [DIQ Extras](htt
 
 ---
 
-## :package: Libraries & Utilities
+## 📦 Libraries & Utilities
 
 ### Essential utilities
 

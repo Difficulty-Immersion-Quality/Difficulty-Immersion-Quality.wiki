@@ -3,33 +3,33 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 ---
 ![Wiki_Banner_52.png](uploads/Banners/Wiki_Banner_52.png)
 
-# :bookmark_tabs: Wiki Pages
+# 📑 Wiki Pages
 
-[[🏘️ Home|00-Home]]
+[[🏠 Home|00-Home]]
 
 **Installation and updating:**
 
-- [[:white_check_mark: Pre-Install: System Requirements|01-Prerequisites]]
-- [[:orange_circle: Vortex & BG3MM|02-Vortex-and-BG3MM]]
-- [[:purple_circle: Wabbajack|03-Wabbajack]]
-- [[:inbox_tray: Updating|04-Updating]]
+- [[✅ Pre-Install: System Requirements|01-Prerequisites]]
+- [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]]
+- [[🟣 Wabbajack|03-Wabbajack]]
+- [[📥 Updating|04-Updating]]
 
 **Support:**
 
-- [[:pushpin: Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
+- [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]]
 - [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
 **Further information:**
 
-- [[:book: Changelogs|98-Changelogs]]
+- [[📖 Changelogs|98-Changelogs]]
 - [[🗂️ Included Mods|99-Included-Mods]]
 
 ---
 
 ![Wiki_Banner_57.png](uploads/Banners/Wiki_Banner_57.png)
 
-# **:bookmark_tabs: Backgrounds**
+# **📑 Backgrounds**
 
 ---
 
@@ -188,7 +188,7 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 * _You had to kill to survive as a combatant in the Black Pits. Your time in the arena left you with many scars, some of which still linger._\
   **Gain:** Constitution **+1**; Wisdom **-1**\
-  :arrow_right_hook: **No ASI Patch:** [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)
+  ↪️ **No ASI Patch:** [**Relentless Endurance**](https://bg3.wiki/wiki/Relentless_Endurance)
 
 **God-Touched**
 
@@ -254,7 +254,7 @@ title: "\U0001F9DD‍♀️ Backgrounds, Races & Feats"
 
 ![Wiki_Banner_50.png](uploads/Banners/Wiki_Banner_50.png)
 
-# :troll: Races
+# 🧌 Races
 
 ---
 
@@ -329,7 +329,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 ![Wiki_Banner_45.png](uploads/Banners/Wiki_Banner_45.png)
 
-# :muscle: Feats
+# 💪 Feats
 
 ---
 
