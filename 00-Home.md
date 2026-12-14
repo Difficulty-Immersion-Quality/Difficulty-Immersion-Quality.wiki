@@ -109,10 +109,6 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 > Donations are in AUD and can be done by guest accounts.
 </th>
-<th>
-
-[Wabbajack: Load Order](https://loadorderlibrary.com/lists/difficulty-immersion-quality)
-</th>
 </tr>
 </table>
 
