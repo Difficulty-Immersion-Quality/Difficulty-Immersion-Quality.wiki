@@ -94,7 +94,7 @@ Prior to updating It is recommended that you do the following to maintain the he
    > [!tip]
    >
    > If you get this prompt under different circumstances, not in the context of updating, I'd recommend selecting **_Revert change (restore file)_**. In other contexts is likely a harmful change that's taken place, E.g.: You just verified the integrity of your game files through [Steam](https://store.steampowered.com/about/) without **_Purging_** mods prior.
-5. Go through the process of downloading updates, much the same as you did previously in [📥 Step #2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#-step-2---vortex-download--installation).
+5. Go through the process of downloading updates, much the same as you did previously in [📥 Step 2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#-step-2---vortex-download--installation).
 
    > [!note]
    >
@@ -108,7 +108,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
    > [!note]
    >
-   > You'll have mods grouped by **_Collection_** per the 5th step in [📥 Step #2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#-step-2---vortex-download--installation).
+   > You'll have mods grouped by **_Collection_** per the 5th step in [📥 Step 2 - Vortex: Download & Installation](02-Vortex-and-BG3MM#-step-2---vortex-download--installation).
 
    > [!warning]
    >
@@ -136,7 +136,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 > [!tip]
 >
-> If you need a refresher on the load order please view [📋 Step #3 - BG3MM: Load Order Management](02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management).
+> If you need a refresher on the load order please view [📋 Step 3 - BG3MM: Load Order Management](02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management).
 
 ---
 
@@ -144,7 +144,7 @@ Prior to updating It is recommended that you do the following to maintain the he
 
 ## 🟣 Updating: Wabbajack
 
-To update DIQ, follow [[🟣 Wabbajack - Step #2 - Downloading Wabbajack Into its Own Directory and Installing DIQ|03-Wabbajack#step-2---downloading-wabbajack-into-its-own-directory-and-installing-diq]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
+To update DIQ, follow [[🟣 Wabbajack - Step 2 - Downloading Wabbajack Into its Own Directory and Installing DIQ|03-Wabbajack#step-2---downloading-wabbajack-into-its-own-directory-and-installing-diq]] again. Any mods that have not been updated will not be redownloaded, and the only mods removed will be those not included in the new version of DIQ. This makes updating a fairly painless process, as all you need to do is select the same install directory you originally selected and run the [Wabbajack](https://www.wabbajack.org/) again.
 
 > [!tip]
 >
@@ -183,7 +183,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 
   </summary>
 
-  **Patch #7/Hotfix #26 files:** **Game ID:** 1086940
+  **Patch 7/Hotfix 26 files:** **Game ID:** 1086940
 
   1. (Game files) Gustav Content: **Package ID:** 1086941 **ManifestID:** 6483822355797047945\
      **Command:** `download_depot 1086940 1086941 6483822355797047945`
@@ -215,7 +215,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 >
 > If you update your game before there's a matching collection revision available it's out of my scope, and any issues which arise from playing the scrambled install are not my fault or responsibility. If the update is not benign for the functionality of the collection you will have to wait or downgrade.
 >
-> For example **_Patch #7/Hotfix #27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix #28_** came out.
+> For example **_Patch 7/Hotfix 27_** was so busted it required using a hex editor on the game's `.exe` files or using [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071). The load times were actually 20 minutes long with the hotfix having no upside for collection users in the slightest. The fix was found less than a week before **_Hotfix 28_** came out.
 
 ---
 
@@ -239,7 +239,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
 
 ---
 
-[BG3MM](https://github.com/LaughingLeader/BG3ModManager) rollback for Patch #6/Hotfix #25 [Script Extender](https://github.com/Norbyte/bg3se) compatibility:
+[BG3MM](https://github.com/LaughingLeader/BG3ModManager) rollback for Patch 6/Hotfix 25 [Script Extender](https://github.com/Norbyte/bg3se) compatibility:
 
 1. In [BG3MM](https://github.com/LaughingLeader/BG3ModManager) under **_Settings_** select **_Open Preferences_**.\
    ![](https://i.postimg.cc/FRRfV0WJ/Screenshot-2024-09-06-132322.png)
@@ -247,7 +247,7 @@ After you update use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://w
    ![](https://i.postimg.cc/Y9pPnCYF/Screenshot-2024-09-06-132402.png)
 3. Now you'll see a new tab in the **_Preferences_** window called **_Updater_**. To the right of **_Select Version_** click the drop down menu where it says **_Latest_** then select the last release of version **_19.0.0.0_**. That's it!\
    ![](https://i.postimg.cc/MpqrKG3F/Screenshot-2024-09-06-132443.png)
-4. When updating to **_Patch #7_** just set it to **_Latest_**. This doesn't download the update itself, it just allows the **_Dwrite.dll_** installed with the collection to fetch the update on game launch.
+4. When updating to **_Patch 7_** just set it to **_Latest_**. This doesn't download the update itself, it just allows the **_Dwrite.dll_** installed with the collection to fetch the update on game launch.
 
 **Ghetto Rollback:**
 

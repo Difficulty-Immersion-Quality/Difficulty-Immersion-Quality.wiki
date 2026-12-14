@@ -219,7 +219,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 * **Incorrect tooltip information**:\
   Tooltips can get stuck showing outdated information, primarily interrupts/reactions. Because of this bug the information displayed may be incorrect if it is trying to display anything dynamically. E.g. scaling damage increases after level up. Save then load the game to refresh the UI as necessary.
-* Since **_Patch #7_** many custom icons have been rendered non-functional due to the file structure changes. Lots are patched, but some action resource icons might still be defaulting to the ugly purple star despite a custom asset existing.
+* Since **_Patch 7_** many custom icons have been rendered non-functional due to the file structure changes. Lots are patched, but some action resource icons might still be defaulting to the ugly purple star despite a custom asset existing.
 * NPCs when inspected will show as having 0m Movement Speed, they still move in combat so it's definitely just cosmetic, I have no idea why and should investigate one day.
 
 > [!note]
@@ -367,12 +367,12 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ## Mod Fixer Bad?!
 
-**Post-Patch #7:**
+**Post-Patch 7:**
 
 * If a [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) bundled in a mod overwrites **_Gustav_** it won't show in the in game mod manager's load order and may cause other issues.
 * The game blocks [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts housed in **_ForceRecompile.txt_** specifically, any other **_.txt_** files will cause problems such as not being able to start a new game.
 
-**Pre-Patch #7:**
+**Pre-Patch 7:**
 
 > "Doesn't Mod Fixer cause problems? It hasn't been updated and I read on Reddit..."
 
@@ -397,7 +397,7 @@ ENDEXITSECTION
 ```
 
 There was talk about [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) being included in SE but it was never implemented. \
-**Norbyte himself:** [Do we still need ModFixer, or does v12 or 13 of SE handle that for us?#237](https://github.com/Norbyte/bg3se/issues/237)
+**Norbyte himself:** [Do we still need ModFixer, or does v12 or 13 of SE handle that for us? (Issue 237)](https://github.com/Norbyte/bg3se/issues/237)
 
 The [Baldur's Gate 3 Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) is 100% identical to every other mod fixer you will find packaged with other mods, the code has not changed since early access.\
 ![](https://i.postimg.cc/50wFvkZP/Screenshot-2024-06-20-145415.png)

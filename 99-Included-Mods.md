@@ -466,7 +466,7 @@ Image
 * [Multiclass Preferred Casting Ability Fix](https://www.nexusmods.com/baldursgate3/mods/10209) \
   Appropriately selected spellcasting modifiers for multiclass builds.
 * [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) _DVQR - Voice1_, _DVQR - Voice2_ & _DVQR - VoiceMeta_.\
-  Since Patch #6 the audio quality has been significantly worse, so bad I'll just consider it a bug.
+  Since Patch 6 the audio quality has been significantly worse, so bad I'll just consider it a bug.
 * [Wyll - Theo Solomon Banter](https://www.nexusmods.com/baldursgate3/mods/19832) \
   Restores Wyll's dialogue recorded by Theo Solomon (the current Wyll VA) instead of the early access VA.
 * [Database Cleaner](https://www.nexusmods.com/baldursgate3/mods/5612)\

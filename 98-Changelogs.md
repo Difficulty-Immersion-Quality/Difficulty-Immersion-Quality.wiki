@@ -29,7 +29,7 @@ title: "\U0001F4D6 Changelogs"
 
 ---
 
-# Revision 144 - Patch #8/Hotfix #35 - Wow that's a lot of bugs that popped up, here's a maintenance!
+# Revision 144 - Patch 8/Hotfix 35 - Wow that's a lot of bugs that popped up, here's a maintenance!
 
 * Read!📜Follow updating instructions on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page! -\> **_2. Updating Guide - Collection & Game Updates_**⚠️
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
@@ -264,7 +264,7 @@ title: "\U0001F4D6 Changelogs"
 
 ---
 
-# Revision 143 - Patch #8/Hotfix #35 - An Overdue Maintenance++ Overhaul Enhanced Feature Player Nerf Edition - No Lab Again Because I Was Doing Anything But Configuring it - BIG GOOD UPDATE!
+# Revision 143 - Patch 8/Hotfix 35 - An Overdue Maintenance++ Overhaul Enhanced Feature Player Nerf Edition - No Lab Again Because I Was Doing Anything But Configuring it - BIG GOOD UPDATE!
 
 * Read!📜Follow updating instructions on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page! -\> **_2. Updating Guide - Collection & Game Updates_** ⚠️
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
@@ -692,7 +692,7 @@ title: "\U0001F4D6 Changelogs"
 
 ---
 
-# Revision 142 - Patch #8/Hotfix #35 - Merry Christmas (No more loading screen crashes).
+# Revision 142 - Patch 8/Hotfix 35 - Merry Christmas (No more loading screen crashes).
 
 * Read!📜Follow updating instructions on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page! -\> **_2. Updating Guide - Collection & Game Updates_**⚠️
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
@@ -871,7 +871,7 @@ title: "\U0001F4D6 Changelogs"
 
 ---
 
-# Revision 141 - Patch #8/Hotfix #35 - Merry Christmas Big Maintenance++ No Lab Again.
+# Revision 141 - Patch 8/Hotfix 35 - Merry Christmas Big Maintenance++ No Lab Again.
 
 * Read!📜Follow updating instructions on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page! -\> **_2. Updating Guide - Collection & Game Updates_**⚠️
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
@@ -1142,7 +1142,7 @@ Other:
 
 ---
 
-# Revision 140 - Patch #8/Hotfix #35 - Some Maintenance and Goodies (Not the big lab update).
+# Revision 140 - Patch 8/Hotfix 35 - Some Maintenance and Goodies (Not the big lab update).
 
 * Read!📜Follow updating instructions on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page! -\> **_2. Updating Guide - Collection & Game Updates_**⚠️
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
@@ -1280,7 +1280,7 @@ Other:
 
 ---
 
-# Revision 139 - Patch #8/Hotfix #34 - Overdue and Undercooked (No Absolute's Laboratory Just Yet).
+# Revision 139 - Patch 8/Hotfix 34 - Overdue and Undercooked (No Absolute's Laboratory Just Yet).
 
 * Read! 📜 Follow updating instructions on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page! -\> **_2. Updating Guide - Collection & Game Updates_**⚠️
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
@@ -1643,7 +1643,7 @@ Other:
 
 ---
 
-# Revision 138 - Patch #8/Hotfix #34 - Some Tedious Yet Necessary Renovations.
+# Revision 138 - Patch 8/Hotfix 34 - Some Tedious Yet Necessary Renovations.
 
 * Read!📜Follow updating instructions on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page! -\> **_2. Updating Guide - Collection & Game Updates_**⚠️
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
@@ -1781,7 +1781,7 @@ g
 * [Blade of Avernus saves Karlach (Act 3 spoilers)](https://www.nexusmods.com/baldursgate3/mods/13834)
   - Included in [Origin Astarion - Docks Scene Edit](https://www.nexusmods.com/baldursgate3/mods/14852).
 * [Halsin Minthara Confrontation CFM Workaround](https://www.nexusmods.com/baldursgate3/mods/14090)
-  - For some reason this mod removes the game over screen, will return if the author can address my bug report, I don't think it happened on Patch #7.
+  - For some reason this mod removes the game over screen, will return if the author can address my bug report, I don't think it happened on Patch 7.
 * [Kiss Me Again - Unlimited Last Kisses in Endgame](https://www.nexusmods.com/baldursgate3/mods/16042)
   - Redundant.
 * [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) \
@@ -1987,7 +1987,7 @@ g
 
 ---
 
-# Revision 137 - Patch #8/Hotfix #33 - Big Chungus Maintenance+.
+# Revision 137 - Patch 8/Hotfix 33 - Big Chungus Maintenance+.
 
 * Read! 📜 Follow updating instructions! -\> 2. Updating Guide - Collection & Game Updates⚠️
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
@@ -2008,7 +2008,7 @@ g
 
 **❓Revision 137 Issues that are fixed with Revision 138**
 
-* If you've updated to Patch #8/Hotfix #34 you can probably just update the following mods in [Vortex](https://www.nexusmods.com/about/vortex/) (or MO2 is using the Wabbajack) and be fine.\
+* If you've updated to Patch 8/Hotfix 34 you can probably just update the following mods in [Vortex](https://www.nexusmods.com/about/vortex/) (or MO2 is using the Wabbajack) and be fine.\
   ❓Hit **_Check for Updates_**, let it do its thing, click the orange cloud icons to update the mods (the specific ones below, not everything), ignore dependency warning (you won't break the list), deploy mods, W![](https://i.postimg.cc/9fmcXJ1C/image-33.png)
 * If you have any issues related to [Script Extender](https://github.com/Norbyte/bg3se) please view **_3: Troubleshooting Guides_**⚡️-\>⚡️**_Script Extender Won't Update + Missing Console Window and/or Achievements_**.
 * [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) is under moderation review and cannot be downloaded. The reason for that is due to code that's not present in the current collection version of the mod, so I have no qualms in saying you can download the correct version [here from mod.io](https://g-6715.modapi.io/v1/games/6715/mods/4979078/files/6515254/download) (direct download link for 2.0.2.6), and import that into [Vortex](https://www.nexusmods.com/about/vortex/) instead. This will not complete the collection install technically, but it does practically.\
@@ -2209,7 +2209,7 @@ g
 
 ---
 
-# Revision 136 - Patch #8/Hotfix #33 - Only a few months late.
+# Revision 136 - Patch 8/Hotfix 33 - Only a few months late.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -2412,14 +2412,14 @@ g
 
 ---
 
-# Revision 135 - Patch #7/Hotfix #28 - Final Patch #7 Update.
+# Revision 135 - Patch 7/Hotfix 28 - Final Patch 7 Update.
 
 * Read!📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 
 ---
 
-* **Note:** Revision 136 is going to be the Patch #8 revision, it will be for the latest hotfix, and it will be arriving not too long after documentation is concluded for this revision. At the most, I would say Revision 136 will be released within 48 hours of the Revision 135 release. (When I announced it in [Discord](https://discord.com/invite/baldursgoonsacks) I stretched that to 72, but if it goes a little beyond that oh well.)
+* **Note:** Revision 136 is going to be the Patch 8 revision, it will be for the latest hotfix, and it will be arriving not too long after documentation is concluded for this revision. At the most, I would say Revision 136 will be released within 48 hours of the Revision 135 release. (When I announced it in [Discord](https://discord.com/invite/baldursgoonsacks) I stretched that to 72, but if it goes a little beyond that oh well.)
 
 ---
 
@@ -2713,12 +2713,12 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 134 - Patch #7/Hotfix #28 - Preparations for Patch #8.
+# Revision 134 - Patch 7/Hotfix 28 - Preparations for Patch 8.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 * **WARNING:** [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) has been downgraded from 3.3.0 to 3.2.0 in light of suspected issues with Act III saves. A patch is now included, the _MMM 3.2.0 bug fixer_, it's just a few touch ups. THIS FILE MUST BE REMOVED IF TRYING TO USE THE NEW RELEASE, 3.3.1! You must disable both the patch and main mod, and enable the newer version in Vortex, then redo load order steps.
-* Script Extender will not auto update to Patch #8 versions with this revision.
+* Script Extender will not auto update to Patch 8 versions with this revision.
 
 ---
 
@@ -2782,7 +2782,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 133 - Patch #7/Hotfix #28 - I have dreams about VS Code now.
+# Revision 133 - Patch 7/Hotfix 28 - I have dreams about VS Code now.
 
 1. 10/35 mod updates are mine
 2. 3/12 added mods are mine
@@ -2867,7 +2867,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 132 - Patch #7/Hotfix #28 - LOTS OF IN HOUSE GOODNESS! HOME MADE TASTES THE BEST!
+# Revision 132 - Patch 7/Hotfix 28 - LOTS OF IN HOUSE GOODNESS! HOME MADE TASTES THE BEST!
 
 Many WIP projects are in development, I've certainly been cooking but spreading myself a bit thin with it. 131 had some issues, though pretty easy to rectify by users I should have done a maintenance update earlier.
 
@@ -2942,7 +2942,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 131 - Patch #7/Hotfix #28 - New Game Required + A Big Mod Release!
+# Revision 131 - Patch 7/Hotfix 28 - New Game Required + A Big Mod Release!
 
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 * Had to use screenshots this time because there's no way it all fits.
@@ -3013,7 +3013,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 130 - Patch #7/Hotfix #28 - A Good Layer of Polish!
+# Revision 130 - Patch 7/Hotfix 28 - A Good Layer of Polish!
 
 * Read!📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -3076,7 +3076,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 129 - Patch #7/Hotfix #28 - New Year Maintenance!
+# Revision 129 - Patch 7/Hotfix 28 - New Year Maintenance!
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -3143,7 +3143,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 128 - Patch #7/Hotfix #28 - Merry Christmas!
+# Revision 128 - Patch 7/Hotfix 28 - Merry Christmas!
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -3222,7 +3222,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 127 - Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended P.2.
+# Revision 127 - Patch 7/Hotfix 28 - Combat: Extended, Bugs: Upended P.2.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -3237,7 +3237,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 126 - Patch #7/Hotfix #28 - Combat: Extended, Bugs: Upended.
+# Revision 126 - Patch 7/Hotfix 28 - Combat: Extended, Bugs: Upended.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -3315,7 +3315,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 125 - Patch #7/Hotfix #28 - Maintenance again.
+# Revision 125 - Patch 7/Hotfix 28 - Maintenance again.
 
 * Read!📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
@@ -3407,7 +3407,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 124 - Patch #7/Hotfix #28 - Maintenance.
+# Revision 124 - Patch 7/Hotfix 28 - Maintenance.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks).
@@ -3492,7 +3492,7 @@ Refer to Revision 124.
 
 ---
 
-# Revision 122 - Patch #7/Hotfix #28 - Collection gets gooderer.
+# Revision 122 - Patch 7/Hotfix 28 - Collection gets gooderer.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks).
@@ -3575,7 +3575,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 121 - Patch #7/Hotfix #28 - Actually tested and fixed patches this time.
+# Revision 121 - Patch 7/Hotfix 28 - Actually tested and fixed patches this time.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!
@@ -3636,7 +3636,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 120 - Patch #7/Hotfix #28 - Many fixes, and a small break for me.
+# Revision 120 - Patch 7/Hotfix 28 - Many fixes, and a small break for me.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!
@@ -3695,7 +3695,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 119 - Patch #7/Hotfix #28 - I have no free time because of you nerds.
+# Revision 119 - Patch 7/Hotfix 28 - I have no free time because of you nerds.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!\
@@ -3769,7 +3769,7 @@ Cooked update, accidental duplicate file. Refer to 119.
 
 ---
 
-# Revision 117 - Patch #7/Hotfix #28 - RIP Bugs We Out Here Patch Maxxing, Gyatt!
+# Revision 117 - Patch 7/Hotfix 28 - RIP Bugs We Out Here Patch Maxxing, Gyatt!
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!
@@ -3825,7 +3825,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 116 - Patch #7/Hotfix #28 - Looks like class icons are back on the menu boys!
+# Revision 116 - Patch 7/Hotfix 28 - Looks like class icons are back on the menu boys!
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!\
@@ -3895,7 +3895,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 115 - Patch #7/Hotfix #28 - Slaying bugs no cap on the stack.
+# Revision 115 - Patch 7/Hotfix 28 - Slaying bugs no cap on the stack.
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!
@@ -3959,11 +3959,11 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 114 - Patch #7/Hotfix #27 - One Year of DIQ Fixer Upper!
+# Revision 114 - Patch 7/Hotfix 27 - One Year of DIQ Fixer Upper!
 
 * Read! 📜
 * Update BG3MM to 1.0.11.1.
-* Either downgrade to Hotfix #26 or download and follow instructions for [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071).
+* Either downgrade to Hotfix 26 or download and follow instructions for [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071).
 * You don't have to change your Script Extender version anymore.
 * Multiplayer is a giant pain in the ass for the moment.
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Just use Revision 113 configs, clean out your configs folder prior to avoid issues, if you haven't customised any there's nothing to lose.
@@ -3999,11 +3999,11 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 113 - Patch #7/Hotfix #27 - Celebrating 1 Year of DIQ!
+# Revision 113 - Patch 7/Hotfix 27 - Celebrating 1 Year of DIQ!
 
 * Read! 📜
 * Update BG3MM to 1.0.11.1.
-* Either downgrade to Hotfix #26 or download and follow instructions for [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071).
+* Either downgrade to Hotfix 26 or download and follow instructions for [Hotfix 27 Loading time fixer](https://www.nexusmods.com/baldursgate3/mods/13071).
 * You don't have to change your Script Extender version anymore.
 * Multiplayer is a giant pain in the ass for the moment.
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks).
@@ -4100,14 +4100,14 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 112 - Patch #7/Hotfix #26 - THIS IS A TEST BUILD - Part 5!
+# Revision 112 - Patch 7/Hotfix 26 - THIS IS A TEST BUILD - Part 5!
 
 * Read! 📜
 * Update [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to 1.0.11.1.
 * You don't have to change your Script Extender version anymore.
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks).
 * Multiplayer is a giant pain in the ass for the moment.
-* Hotfix #27 has insane bugged out load times for large modlists.
+* Hotfix 27 has insane bugged out load times for large modlists.
 * The main page has not been updated with all information since revision 106.
 
 ---
@@ -4202,14 +4202,14 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 111 - Patch #7/Hotfix #26 - THIS IS A TEST BUILD - Part 4!
+# Revision 111 - Patch 7/Hotfix 26 - THIS IS A TEST BUILD - Part 4!
 
 * Read! 📜
 * Update [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to [1.0.11.1](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.11.1).
 * You don't have to change your [Script Extender](https://github.com/Norbyte/bg3se) version anymore.
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks), as always. **Use 110 Configs this time**.
-* We appear to be having multiplayer connection issues on Patch #7, guide is WIP.
-* The main page has not been updated with all changelog information and other changes since Patch #7 and Revision 107.
+* We appear to be having multiplayer connection issues on Patch 7, guide is WIP.
+* The main page has not been updated with all changelog information and other changes since Patch 7 and Revision 107.
 * Revision 112 will be out soon to iron out some more minor issues, then maybe I'll be done with "test builds".
 
 ---
@@ -4273,13 +4273,13 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 110 - Patch #7 - THIS IS A TEST BUILD - Part 3!
+# Revision 110 - Patch 7 - THIS IS A TEST BUILD - Part 3!
 
 * Read! 📜
 * Update [BG3MM](https://github.com/LaughingLeader/BG3ModManager) to [1.0.11.1](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.11.1).
 * You don't have to change your [Script Extender](https://github.com/Norbyte/bg3se) version anymore.
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks), as always.
-* We appear to be having multiplayer connection issues on Patch #7.
+* We appear to be having multiplayer connection issues on Patch 7.
 
 ---
 
@@ -4328,7 +4328,7 @@ It's recommended to respec characters making use of the following mods into leve
 **Updated: ✅**
 
 * **_Norbyte's BG3SE configs_** \
-  _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from Patch #6/Hotfix #25 downgrades.
+  _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from Patch 6/Hotfix 25 downgrades.
 * [Shadowheart Idol of Shar Kiss Bug Fix](https://www.nexusmods.com/baldursgate3/mods/7396)
 * [Dragonborn Enhanced - Patch 7](https://www.nexusmods.com/baldursgate3/mods/12064)
 * [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
@@ -4344,7 +4344,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 109 - Patch #7 - THIS IS A TEST BUILD - Part 2!
+# Revision 109 - Patch 7 - THIS IS A TEST BUILD - Part 2!
 
 * Read! 📜
 * Use the **_Revision 108_** configs and load order from [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks).
@@ -4352,10 +4352,10 @@ It's recommended to respec characters making use of the following mods into leve
 * Both new games and fresh installs are recommended!
 * If updating mid-playthrough please take every precaution and follow updating instructions like your life depends on it, even then there's no guarantees. Use Mod Uninstaller on mods moved to the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) if they include items and shit (prior to updating), such as the dye mod [Divine Colors - DELETED](https://www.nexusmods.com/baldursgate3/mods/1829) (best example of a mod with the power to cause trouble even when following all instructions).
 
-**If you're coming straight from Patch #6/Hotfix #25:**
+**If you're coming straight from Patch 6/Hotfix 25:**
 
 * Update BG3MM to **_1.0.11.1_** from **_1.0.10.0_**.
-* Opt-out of the Steam beta to download Patch #7.
+* Opt-out of the Steam beta to download Patch 7.
 * If you locked BG3MM to Script Extender **_V19_** set it to **_Latest_** instead.
 * **READ: 2:Updating Guide - Collection & Game Updates⚠️for more info!**
 
@@ -4428,7 +4428,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 108 - Patch #7 - THIS IS A TEST BUILD!
+# Revision 108 - Patch 7 - THIS IS A TEST BUILD!
 
 **Update/Version Swap: ✅**
 
@@ -4522,20 +4522,20 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 107 - Patch #6/Hotfix #25 - Last Stable Hotfix #25 Collection Update!
+# Revision 107 - Patch 6/Hotfix 25 - Last Stable Hotfix 25 Collection Update!
 
-**Attention! This is the last stable release for a game version we've been on for months. Don't ignore the collection page, I've updated lots of information in preparation for this patch #7 release of BG3.**
+**Attention! This is the last stable release for a game version we've been on for months. Don't ignore the collection page, I've updated lots of information in preparation for this patch 7 release of BG3.**
 
 * Read! 📜
 * Get updated load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Use Revision 106 configs for this revision there's no changes.
 
-**PATCH #7 TEST BUILD RELEASED! STAY ON PATCH #6/HOTFIX #25 IF YOU DON'T WISH TO BE A GUINEA PIG! Instructions below:**
+**PATCH 7 TEST BUILD RELEASED! STAY ON PATCH 6/HOTFIX 25 IF YOU DON'T WISH TO BE A GUINEA PIG! Instructions below:**
 
-**- REVISION 107 OF **[**Difficulty, Immersion, Quality**](https://next.nexusmods.com/baldursgate3/collections/pns4qv)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**\
-**- REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**\
-**- REVISION 7 OF **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)** IS THE LAST REVISION FOR PATCH #6/HOTFIX #25!**
+**- REVISION 107 OF **[**Difficulty, Immersion, Quality**](https://next.nexusmods.com/baldursgate3/collections/pns4qv)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**\
+**- REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**\
+**- REVISION 7 OF **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
 
-**- STAY ON PATCH #6/HOTFIX #25! It's easily done through Steam betas**\
+**- STAY ON PATCH 6/HOTFIX 25! It's easily done through Steam betas**\
 **- STAY ON **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** Release **[**1.0.10.0**](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)**! NOT 1.0.11.0 +**\
 **- STAY ON **[**Script Extender**](https://github.com/Norbyte/bg3se)** V19! Easily done through **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)**!**\
 **READ: _2:Updating Guide - Collection & Game Updates_⚠️for more info!**
@@ -4583,7 +4583,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 106 - Patch #6/Hotfix #25 - Hunting Bugs to Bugstinction!
+# Revision 106 - Patch 6/Hotfix 25 - Hunting Bugs to Bugstinction!
 
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks), as always.
@@ -4658,7 +4658,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 105 - Patch #6/Hotfix #25 - Wee Fixer Upper.
+# Revision 105 - Patch 6/Hotfix 25 - Wee Fixer Upper.
 
 * Read, as always! 📜
 * Vortex rules conflict between Githyanki Body Ridges and XS Sporty Sexy Map has been resolved.
@@ -4694,7 +4694,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 104 - Patch #6/Hotfix #25 - Wee Restructuring & Fixes.
+# Revision 104 - Patch 6/Hotfix 25 - Wee Restructuring & Fixes.
 
 * Read, as always! 📜
 * Oopsy! Some files from revision 103 are now optional as intended. If your lady characters grew beards this is why.
@@ -4757,7 +4757,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 103 - Patch #6/Hotfix #25 - Maintenance.
+# Revision 103 - Patch 6/Hotfix 25 - Maintenance.
 
 **❗ Just respec all your characters to level 1 Barbarians and disable all toggles to have a trouble free update. ❗**
 
@@ -4851,7 +4851,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 102 - Patch #6/Hotfix #25 - Love is in the air.
+# Revision 102 - Patch 6/Hotfix 25 - Love is in the air.
 
 **❗ These last two revisions have killed numerous bugs, we eatin' good. ❗**
 
@@ -4918,7 +4918,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 101 - Patch #6/Hotfix #25 - Where'd My Weekend Go?
+# Revision 101 - Patch 6/Hotfix 25 - Where'd My Weekend Go?
 
 **❗ Please follow updating instructions. ❗**
 
@@ -5013,7 +5013,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 100 - Patch #6/Hotfix #25 - Overdue Maintenance.
+# Revision 100 - Patch 6/Hotfix 25 - Overdue Maintenance.
 
 **❗ Please follow updating instructions. ❗**
 
@@ -5106,7 +5106,7 @@ It's recommended to respec characters making use of the following mods into leve
 
 ---
 
-# Revision 99 - Patch #6/Hotfix #25 - Holy Moly.
+# Revision 99 - Patch 6/Hotfix 25 - Holy Moly.
 
 ---
 
@@ -5198,7 +5198,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 98 - Patch #6/Hotfix #25 - RIP Mimics, hopefully just temporarily.
+# Revision 98 - Patch 6/Hotfix 25 - RIP Mimics, hopefully just temporarily.
 
 **❗ Please follow updating instructions. ❗**
 
@@ -5242,7 +5242,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 97 - Patch #6/Hotfix #25 - Many bug fixes and stuff.
+# Revision 97 - Patch 6/Hotfix 25 - Many bug fixes and stuff.
 
 **❗ Please follow updating instructions. ❗**
 
@@ -5324,7 +5324,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 96 - Patch #6/Hotfix #25 - Riposte Probably Works Again!
+# Revision 96 - Patch 6/Hotfix 25 - Riposte Probably Works Again!
 
 **❗ WARNING: PLEASE read the entire changelog. ❗**
 
@@ -5376,7 +5376,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 95 - Patch #6/Hotfix #25 - Bone Man Sells Nerfed Cosmetics at Low Low Prices!
+# Revision 95 - Patch 6/Hotfix 25 - Bone Man Sells Nerfed Cosmetics at Low Low Prices!
 
 **❗ WARNING: PLEASE read the entire changelog. ❗**
 
@@ -5451,7 +5451,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 94 - Patch #6/Hotfix #25 - Truly Bussin' Update!
+# Revision 94 - Patch 6/Hotfix 25 - Truly Bussin' Update!
 
 **❗ WARNING: PLEASE read the entire changelog. ❗**
 
@@ -5534,7 +5534,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 93 - Patch #6/Hotfix #25 - Small Fixer Upper.
+# Revision 93 - Patch 6/Hotfix 25 - Small Fixer Upper.
 
 **❗ WARNING: ❗**
 
@@ -5572,7 +5572,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 92 - Patch #6/Hotfix #25 - Some BIG Changes!
+# Revision 92 - Patch 6/Hotfix 25 - Some BIG Changes!
 
 **❗ WARNING: PLEASE read the entire changelog. ❗**
 
@@ -5640,7 +5640,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 91 - Patch #6/Hotfix #25 - Read or Get Rekt.
+# Revision 91 - Patch 6/Hotfix 25 - Read or Get Rekt.
 
 **❗️WARNING: PLEASE read the entire changelog.❗**
 
@@ -5716,7 +5716,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 90 - Patch #6/Hotfix #25 - I'm still cooking! So much more to come!
+# Revision 90 - Patch 6/Hotfix 25 - I'm still cooking! So much more to come!
 
 **❗ WARNING: ❗**
 
@@ -5772,7 +5772,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 89 - Patch #6/Hotfix #25 - Structural Changes & Maintenance.
+# Revision 89 - Patch 6/Hotfix 25 - Structural Changes & Maintenance.
 
 **WARNING: For existing playthroughs downloading the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection will be required.**
 
@@ -5837,7 +5837,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 88 - Patch #6/Hotfix #25 - Introducing the DIQ Extras collection!
+# Revision 88 - Patch 6/Hotfix 25 - Introducing the DIQ Extras collection!
 
 * I will be adding many customisation mods to, and moving quite a few from this collection to the new [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) collection. For now nothing has been moved, but be prepared to download this additional collection with following revisions; as existing playthroughs will likely require some of the files.
 
@@ -5906,7 +5906,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 87 - Patch #6/Hotfix #25 - Big Ole' Maintenance.
+# Revision 87 - Patch 6/Hotfix 25 - Big Ole' Maintenance.
 
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -5995,7 +5995,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-# Revision 86 - Patch #6/Hotfix #23 - Basically All of Sailor Cats' Mods.
+# Revision 86 - Patch 6/Hotfix 23 - Basically All of Sailor Cats' Mods.
 
 * Minor load order changes included.
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
@@ -6058,7 +6058,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 85 - Patch #6/Hotfix #23 - Maintenance.
+# Revision 85 - Patch 6/Hotfix 23 - Maintenance.
 
 * Many load order adjustments. All heads should be functioning with Unique Tav tattoos and makeup now. Progression blocking bug fixed.
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
@@ -6072,7 +6072,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 **Moved to Optional Mods:**
 
-* [Highlight (Almost) All](https://www.nexusmods.com/baldursgate3/mods/885) Highlights quite a few objects which really needn't be, there are alternatives such as [Highlight Everything Revised Tooltip](https://www.nexusmods.com/baldursgate3/mods/1493); but it's based on Patch #4 files, unsure if that's a worry. There's also [Let There Be Tooltips!](https://letsplaywithfire.com/releases/file/let-there-be-tooltips-bg3/) but I had trouble trying to add it to the collection download.
+* [Highlight (Almost) All](https://www.nexusmods.com/baldursgate3/mods/885) Highlights quite a few objects which really needn't be, there are alternatives such as [Highlight Everything Revised Tooltip](https://www.nexusmods.com/baldursgate3/mods/1493); but it's based on Patch 4 files, unsure if that's a worry. There's also [Let There Be Tooltips!](https://letsplaywithfire.com/releases/file/let-there-be-tooltips-bg3/) but I had trouble trying to add it to the collection download.
 
 **Swapped out:**
 
@@ -6096,7 +6096,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 84 - Patch #6/Hotfix #22 - Unique Tav Custom Appearance.
+# Revision 84 - Patch 6/Hotfix 22 - Unique Tav Custom Appearance.
 
 * **PLEASE swap to a vanilla head preset on ALL characters using a custom head PRIOR to updating!**
 * On existing playthroughs the Unique Tav face tattoos and makeup will not show up on your character until you Randomise Appearance.
@@ -6169,7 +6169,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 83 - Patch #6/Hotfix #22 - Further Maintenance.
+# Revision 83 - Patch 6/Hotfix 22 - Further Maintenance.
 
 ![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)
 
@@ -6215,7 +6215,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 82 - Patch #6/Hotfix #21 - Maintenance.
+# Revision 82 - Patch 6/Hotfix 21 - Maintenance.
 
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
@@ -6293,7 +6293,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 81 - Patch #6/Hotfix #21 - Missing Drip Restored.
+# Revision 81 - Patch 6/Hotfix 21 - Missing Drip Restored.
 
 * ![](https://media.discordapp.net/attachments/1177424298827329638/1217052098869465120/drip_restored.png?ex=66029f18&is=65f02a18&hm=9c9e12aa4ac701ea81f81d1d31db8646ad29710a14c27cadbb45e7974283a3ff&=&format=webp&quality=lossless&width=350&height=350) **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -6358,7 +6358,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 80 - Patch #6/Hotfix #21 - Cool stuff!
+# Revision 80 - Patch 6/Hotfix 21 - Cool stuff!
 
 * ![](https://media.discordapp.net/attachments/1177424298827329638/1215861796947361802/For_Shadowhearts_drip.png?ex=65fe4a8a&is=65ebd58a&hm=61c67901b2ca5106854fe9dfed56bab421ef121104a412648e6b43b149e03ea4&=&format=webp&quality=lossless&width=549&height=671) [CC Cleaner](https://www.nexusmods.com/baldursgate3/mods/6064) will be removed next revision due to it allegedly disabling access to some customisation options, and it not currently being needed in the collection.
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
@@ -6387,7 +6387,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 **Updated:**
 
-* [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) Patch #6 legendary actions added.
+* [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) Patch 6 legendary actions added.
 * [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) Old config is still compatible, I will customise it further later.
 * [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416)
 * [Highlight North](https://www.nexusmods.com/baldursgate3/mods/7613)
@@ -6400,7 +6400,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 79 - Patch #6/Hotfix #21 - Small update for the small update.
+# Revision 79 - Patch 6/Hotfix 21 - Small update for the small update.
 
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -6442,7 +6442,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 78 - Patch #6/Hotfix #20 - Introducing DIQ propaganda! Straight into your loading screens!
+# Revision 78 - Patch 6/Hotfix 20 - Introducing DIQ propaganda! Straight into your loading screens!
 
 * ![](https://media.discordapp.net/attachments/1177424298827329638/1215107374357024818/Read_instructions.gif?ex=65fb8bed&is=65e916ed&hm=a6aecf9294e9e16c5dc47bdde854b84601b6d3303d1310bb54c590a69f7ae105&=&width=487&height=350)**Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -6498,7 +6498,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 ---
 
-# Revision 77 - Patch #6/Hotfix #20 - Big Trouble in Little Mod.
+# Revision 77 - Patch 6/Hotfix 20 - Big Trouble in Little Mod.
 
 ![](https://media.discordapp.net/attachments/1177424298827329638/1214102352437579806/Crashes.gif?ex=65f7e3ed&is=65e56eed&hm=38b8d4ab1dcfb9034270c47978a58b5249aa53554be2f4e314a941862966b5eb&=)**Update** [Vlad's Grimoire - Spell VFX Library](https://www.nexusmods.com/baldursgate3/mods/1820) **to fix a progression blocking bug.**
 
@@ -6564,7 +6564,7 @@ Respec out of the following 3 classes prior to updating.
 
 ---
 
-# Revision 76 - Patch #6/Hotfix #20 - Maintenance.
+# Revision 76 - Patch 6/Hotfix 20 - Maintenance.
 
 I am in the process of updating the page with as much easy to read information as possible.\
 Also, I constantly get asked questions in Discord when the simple answers are provided on the collection page here. **Please read the provided information**.
@@ -6621,7 +6621,7 @@ Also, I constantly get asked questions in Discord when the simple answers are pr
 
 ---
 
-# Revision 75 - Patch #6/Hotfix #19 - Trading works well now, Pavelk strikes gold again.
+# Revision 75 - Patch 6/Hotfix 19 - Trading works well now, Pavelk strikes gold again.
 
 So there's been some drama in the modding community in regards to Larian's community management being subpar. Many mods are currently hidden on Nexus (still available for download in the collection). This may stagger updates for some mods, it's just not something I have control over. Hopefully this strike reaches its intended conclusion so we can all just get back to enjoying the mods!
 
@@ -6678,7 +6678,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 ---
 
-# Revision 74 - Patch #6/Hotfix #19 - I guess it's all working again.
+# Revision 74 - Patch 6/Hotfix 19 - I guess it's all working again.
 
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -6747,7 +6747,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 ---
 
-# Revision 73 - Patch #6 - NOT HOTFIX #18! Please wait or downgrade.
+# Revision 73 - Patch 6 - NOT HOTFIX 18! Please wait or downgrade.
 
 **Please read about the mods being removed from the collection prior to updating.**
 
@@ -6767,7 +6767,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 **Added to Optional Mods:**
 
-* [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) brought back, still needs to be updated for Patch #6 Honour changes.
+* [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) brought back, still needs to be updated for Patch 6 Honour changes.
 
 **Moved to DIQ Archive: 🗑️**
 
@@ -6833,7 +6833,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 ---
 
-# Revision 72 - Patch #5/Hotfix #17 - Maintenance, PLS READ!
+# Revision 72 - Patch 5/Hotfix 17 - Maintenance, PLS READ!
 
 * **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -6922,7 +6922,7 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 71 - Patch #5/Hotfix #17 - Instagram Models & QoL Mods.
+# Revision 71 - Patch 5/Hotfix 17 - Instagram Models & QoL Mods.
 
 **No tail? No problem! Get a new bum willie from the mirror!**
 
@@ -6987,7 +6987,7 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 70 - Patch #5/Hotfix #17 - I'm giving you chores!
+# Revision 70 - Patch 5/Hotfix 17 - I'm giving you chores!
 
 **WARNING! YOU GOTTA READ AND DO SOME STUFF BEFORE UPDATING!**
 
@@ -7051,7 +7051,7 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 69 - Patch #5/Hotfix #17 - Oops, I broke Rangers.
+# Revision 69 - Patch 5/Hotfix 17 - Oops, I broke Rangers.
 
 * ![](https://cdn.discordapp.com/attachments/1177424298827329638/1201000918968193045/8du007.jpg?ex=65c83a44&is=65b5c544&hm=75cd31b5c1bd21c3dd5d3bceac6239886978594af96f1a669a76c2f524e1025c&)**SORRY!** Ranger was busted, I've got to remove [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) until it can be patched in properly.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -7092,7 +7092,7 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 68 - Patch #5/Hotfix #17 - More Tiefling Faces Brought Back From the Void.
+# Revision 68 - Patch 5/Hotfix 17 - More Tiefling Faces Brought Back From the Void.
 
 * **SORRY!:** Ranger is busted, I've got to remove [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) until it can be patched in properly.
 * Load order has been update to **"Revision 68.5"**. I made a small oopsie.
@@ -7134,7 +7134,7 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 67 - Patch #5/Hotfix #17 - You want spells? We got spells!
+# Revision 67 - Patch 5/Hotfix 17 - You want spells? We got spells!
 
 * [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989) UPDATE IS CAUSING TEXTURE BUGS!
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -7204,13 +7204,13 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 66 - Patch #5/Hotfix #17 - Vortex did a Vortex.
+# Revision 66 - Patch 5/Hotfix 17 - Vortex did a Vortex.
 
 * Guessing a new Vortex update screwed around with how I do things, so this revision had duplicate mods, it kept some old versions around. Fixed in revision 67.
 
 ---
 
-# Revision 65 - Patch #5/Hotfix #17 - Boring Revision. Soz Not Soz.
+# Revision 65 - Patch 5/Hotfix 17 - Boring Revision. Soz Not Soz.
 
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
@@ -7268,7 +7268,7 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 64 - Patch #5/Hotfix #17 - Sorry Vanguard Enjoyers
+# Revision 64 - Patch 5/Hotfix 17 - Sorry Vanguard Enjoyers
 
 * [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) has been removed as it's prone to many conflicts. View the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) for other removed mods.
 * [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) updated to its beta version, you need to initiate the bars for each character.![](https://i.imgur.com/PcrPfzg.gif)
@@ -7336,7 +7336,7 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 63 - Patch #5/Hotfix #17 - Mostly Just Updates
+# Revision 63 - Patch 5/Hotfix 17 - Mostly Just Updates
 
 * Drop difficulty to Balanced and put it back up to Tactician when updating Stronger Bosses.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -7386,7 +7386,7 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 62 - Patch #5/Hotfix #17 - Stuff Worth Reading
+# Revision 62 - Patch 5/Hotfix 17 - Stuff Worth Reading
 
 * Controller users must download [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) _"Assets"_ 3.17.2 to stop crashes on radial menu!
 * If you are using [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) (previously optional, moving to archive) you should keep it installed for current playthroughs, even when using the updated _Stronger Bosses and Enemies_.
@@ -7454,10 +7454,10 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 61 - Patch #5/Hotfix #16 - Mini Revision
+# Revision 61 - Patch 5/Hotfix 16 - Mini Revision
 
-* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
-* Fixed those couple of mods not being set as a BG3 Replacer Mod Type in Revision #60.
+* ⚠️ **R**ead previous changelogs for information regarding Hotfix 16 issues, and optionally playing the collection on Hotfix 15. ⚠️
+* Fixed those couple of mods not being set as a BG3 Replacer Mod Type in Revision 60.
 * As always, read previous changelogs when updating. Every changelog from the Revision you're on, up to the most recent.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
@@ -7487,9 +7487,9 @@ If destroying the items isn't enough respec all characters.
 
 ---
 
-# Revision 60 - Patch #5/Hotfix #16 - Difficulty Tweaking
+# Revision 60 - Patch 5/Hotfix 16 - Difficulty Tweaking
 
-* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
+* ⚠️ **R**ead previous changelogs for information regarding Hotfix 16 issues, and optionally playing the collection on Hotfix 15. ⚠️
 * ❗ Oopsie, I didn't set _"Githyanki Ridged Spots Body"_ & _"Githyanki Ridged Spots Face VANILLA"_ to _"BG3 Replacer"_ in Vortex.
   - You can set them to _"BG3 Replacer"_ manually by double clicking them and going to the "Mod Type" drop down menu.
   - When deploying you may be shown 'files changed', just select "Use Staging Folder" and/or "Revert Change". This isn't a big deal, so I'll just fix it next revision.
@@ -7542,10 +7542,10 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 
 ---
 
-# Revision 59 - Patch #5/Hotfix #16 - Warlock Tune-up
+# Revision 59 - Patch 5/Hotfix 16 - Warlock Tune-up
 
-* ⚠️ **R**ead previous changelogs for information regarding Hotfix #16 issues, and optionally playing the collection on Hotfix #15. ⚠️
-* ✅ I was doing testing earlier and did not encounter any bugged quest items with Hotfix #16 on a new game. I hope this is the case for new collection users too, but I cannot guarantee it. Follow the troubleshooting guide under the installation instructions if you encounter issues, it has a chance of fixing it; and just about every other issue you could run into.
+* ⚠️ **R**ead previous changelogs for information regarding Hotfix 16 issues, and optionally playing the collection on Hotfix 15. ⚠️
+* ✅ I was doing testing earlier and did not encounter any bugged quest items with Hotfix 16 on a new game. I hope this is the case for new collection users too, but I cannot guarantee it. Follow the troubleshooting guide under the installation instructions if you encounter issues, it has a chance of fixing it; and just about every other issue you could run into.
 * [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552) had an update just after this revision upload, I recommend updating it. (If you use it, optional mod.)
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
@@ -7589,18 +7589,18 @@ I recommend using some of the optional difficulty mods, the balance changes to t
 
 ---
 
-# Revision 58 - Patch #5/Hotfix #16
+# Revision 58 - Patch 5/Hotfix 16
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
 * **Please read previous changelogs**, from the revision you are currently on, up until the most recent. Follow all instructions and recommendations.
 * I pushed out this hotfix because Gale was black from the neck down, shaders were messed up lol.
-* ⚠️ **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. ⚠️ [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
-* **Note:** UI mods are updated for HF#16 e.g. Pavelk's mods.\
-  If you want to play this revision on Hotfix #15 you'll want to skip the updates for basically all of the UI mods from Revision #57. Or roll them back if you've already downloaded them. Should be easy to just select the older versions from the version dropdown on each mod.
-* Blurry ass screenshot of mods you should roll back on Patch #15. (and Better Hotbar, pretty sure)
+* ⚠️ **H**otfix 16 is out, but you may wish to continue playing on Hotfix 15 due to new bugs. ⚠️ [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
+* **Note:** UI mods are updated for Hotfix 16 e.g. Pavelk's mods.\
+  If you want to play this revision on Hotfix 15 you'll want to skip the updates for basically all of the UI mods from Revision 57. Or roll them back if you've already downloaded them. Should be easy to just select the older versions from the version dropdown on each mod.
+* Blurry ass screenshot of mods you should roll back on Patch 15. (and Better Hotbar, pretty sure)
 
-**⚠️ Hotfix #16 bugs I'm aware of: ⚠️**
+**⚠️ Hotfix 16 bugs I'm aware of: ⚠️**
 
 * Quest item turn ins being completely broken, gating progression.
 * Transmogging items counts as stealing. Heard it can happen from equipping items too, wasn't able to reproduce that.
@@ -7617,10 +7617,10 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 57 - Patch #5/Hotfix #16 - Warning! Please read!
+# Revision 57 - Patch 5/Hotfix 16 - Warning! Please read!
 
-* ⚠️ **H**otfix #16 is out, but you may wish to continue playing on Hotfix #15 due to new bugs. ⚠️
-* **Note:** UI mods are updated for HF#16 e.g. Pavelk's mods.
+* ⚠️ **H**otfix 16 is out, but you may wish to continue playing on Hotfix 15 due to new bugs. ⚠️
+* **Note:** UI mods are updated for Hotfix 16 e.g. Pavelk's mods.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!
 
 **Updated Class/Spell Mods:**
@@ -7693,13 +7693,13 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 56 - Patch #5/Hotfix #15
+# Revision 56 - Patch 5/Hotfix 15
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-* **HOTFIX #16 IS OUT, PROCEED WITH CAUTION!** From limited testing things seem to be working fine, but I recommend sticking with Hotfix #15 until I release an update.
-* Hotfix #16 issue: [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
-* **REMINDER:** Patch #6 could be just around the corner, please disable auto-updates per the instructions. Do not update the game prior to a collection update being released to match the game version.
+* **HOTFIX 16 IS OUT, PROCEED WITH CAUTION!** From limited testing things seem to be working fine, but I recommend sticking with Hotfix 15 until I release an update.
+* Hotfix 16 issue: [https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/](https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/ "https://old.reddit.com/r/BaldursGate3/comments/192ifb5/hotfix_16_bug_trend_game_cant_tell_that_you_have/")
+* **REMINDER:** Patch 6 could be just around the corner, please disable auto-updates per the instructions. Do not update the game prior to a collection update being released to match the game version.
 * Fixed some buggy formatting in the instructions for Vortex. Information on optional mods can be read without causing a headache now.
 * Some mods were not set so to automatically be a replacer upon collection download, fixed that.
 
@@ -7719,7 +7719,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 55 - Patch #5/Hotfix #15
+# Revision 55 - Patch 5/Hotfix 15
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
@@ -7793,7 +7793,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 54 - Patch #5/Hotfix #15
+# Revision 54 - Patch 5/Hotfix 15
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
@@ -7853,7 +7853,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 53 - Patch #5/Hotfix #15 - WARNING: READING IS REQUIRED TO UPDATE WITHOUT ISSUES!
+# Revision 53 - Patch 5/Hotfix 15 - WARNING: READING IS REQUIRED TO UPDATE WITHOUT ISSUES!
 
 * [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) adjusts gear which NPCs use, and _should_ only apply to acts you have not been to yet. **HOWEVER:** It has been reported that base game NPC outfits which are changed by the mod can show up as generic equipment when installed in the middle of an Act. Continue using [Vanilla Weapon overhaul](https://www.nexusmods.com/baldursgate3/mods/3114) instead if needed.\
   ✅Late Act 1 or 2 recommended!\
@@ -7920,7 +7920,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 52 - Patch #5/Hotfix #15
+# Revision 52 - Patch 5/Hotfix 15
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
@@ -7977,7 +7977,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 51 - Patch #5/Hotfix #15
+# Revision 51 - Patch 5/Hotfix 15
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
@@ -8022,7 +8022,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 50 - Patch #5/Hotfix #15
+# Revision 50 - Patch 5/Hotfix 15
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
@@ -8085,12 +8085,12 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 49 - Patch #5/Hotfix #15
+# Revision 49 - Patch 5/Hotfix 15
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
 * Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), view the archive changelog.
-* Hotfix #15 has fixed the issue preventing us from loading saves with missing mods! Workarounds are no longer needed!
+* Hotfix 15 has fixed the issue preventing us from loading saves with missing mods! Workarounds are no longer needed!
 * [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) is currently under "Moderation Review", and is not present in the collection.
 * Next update should come sooner than this one. I'm in the midst of testing lots of stuff. Before anyone asks about [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312), I'm waiting on compatibility with [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376); which [StuddMuffinn101](https://www.nexusmods.com/baldursgate3/users/34789755) will be working on soon.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE PRIOR TO UPDATING! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
@@ -8150,7 +8150,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 48 - Patch #5/Hotfix #14
+# Revision 48 - Patch 5/Hotfix 14
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
@@ -8214,7 +8214,7 @@ And while I've got the opportunity lemme just say that having character limits o
 
 ---
 
-# Revision 47 - Patch #5/Hotfix #13
+# Revision 47 - Patch 5/Hotfix 13
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
@@ -8257,7 +8257,7 @@ I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO
 
 ---
 
-# Revision 46 - Patch #5/Hotfix #12
+# Revision 46 - Patch 5/Hotfix 12
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
@@ -8307,11 +8307,11 @@ I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO
 
 ---
 
-# Revision 45 - Patch #5/Hotfix #12
+# Revision 45 - Patch 5/Hotfix 12
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-* If you're on an older revision than 43 _(and on game version Hotfix #11 as you should be)_ please only update the collection to revision 43, load in and save the game. Jumping from a prior revision to Revision 44+ on Patch #5 will probably not let you load your game! (For now at least, I imagine this is something Larian will resolve.)
+* If you're on an older revision than 43 _(and on game version Hotfix 11 as you should be)_ please only update the collection to revision 43, load in and save the game. Jumping from a prior revision to Revision 44+ on Patch 5 will probably not let you load your game! (For now at least, I imagine this is something Larian will resolve.)
 * There will be 2 "mods" shown in BG3MM which are not in the load order, **_"DiceSet_06"_** & "**_Honour"_**. These are base game files, and you should leave them in "Inactive Mods".
 * Honour and custom mode untested with current mod setup.
 
@@ -8352,7 +8352,7 @@ I HIGHLY RECOMMEND RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEV
 
 ---
 
-# Revision 44 - Patch #5 - THIS IS A TEST REVISION FOR PATCH #5! EXPERIENCED MOD USERS ONLY! STAY ON HOTFIX #11 WITH REVISION #43 FOR A STABLE EXPERIENCE!
+# Revision 44 - Patch 5 - THIS IS A TEST REVISION FOR PATCH 5! EXPERIENCED MOD USERS ONLY! STAY ON HOTFIX 11 WITH REVISION 43 FOR A STABLE EXPERIENCE!
 
 **Join the **[**Discord**](https://discord.com/invite/baldursgoonsacks)** for troubleshooting assistance and bug reporting.**
 
@@ -8404,7 +8404,7 @@ I HIGHLY RECOMMEND RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEV
 
 ---
 
-# Revision 43 - Patch #4/Hotfix #11
+# Revision 43 - Patch 4/Hotfix 11
 
 **ERROR:** [Sorcerer Subclass - The Bladeweaver](https://www.nexusmods.com/baldursgate3/mods/4198) **update was causing crashes, get the new load order!**
 
@@ -8895,7 +8895,7 @@ Difficulty Plus author aware of the conflict.\
 
 # Revision 29
 
-Patch #4! Subscribe to my YT channel! New showcase dropping tomorrow, help me reach 1000 subs!
+Patch 4! Subscribe to my YT channel! New showcase dropping tomorrow, help me reach 1000 subs!
 
 ---
 
@@ -8928,7 +8928,7 @@ Cleaned up load order in a way where items tutorial chest will be broken up cate
 
 # Revision 28
 
-Patch #4! No issues on my end, let me know of any issues you have.\
+Patch 4! No issues on my end, let me know of any issues you have.\
 (And oi, subscribe to my YT channel. I'm chasing 1000 subs innit)
 
 ---
@@ -8968,7 +8968,7 @@ Updated:\
 
 ---
 
-# Revision 27 - This is a test revision, for a stable experience stay on Hotfix #9 with Revision 26! LET ME KNOW OF ANY PROBLEMS IN THE COMMENTS!
+# Revision 27 - This is a test revision, for a stable experience stay on Hotfix 9 with Revision 26! LET ME KNOW OF ANY PROBLEMS IN THE COMMENTS!
 
 * **ALWAYS** "DELETE ALL" WHEN PROMPTED BY VORTEX DURING AN UPDATE! Sort mods by collection to see if anything is left over and remove it!
 * **Note:** As a precaution I advise respeccing your character(s) to another class whenever your class/subclass gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues go back to the previous revision. Then follow the above advice. (In most cases this is not necessary)
@@ -9011,7 +9011,7 @@ Updated:\
 
 ---
 
-# Revision 26 - PATCH #3/HOTFIX #9 - STABLE RELEASE! PATCH 4 NOT CURRENTLY SUPPORTED!
+# Revision 26 - PATCH 3/HOTFIX 9 - STABLE RELEASE! PATCH 4 NOT CURRENTLY SUPPORTED!
 
 Load order reorganised to make looking through character creation options easier. \
 \

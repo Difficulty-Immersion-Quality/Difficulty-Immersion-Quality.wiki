@@ -48,7 +48,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_9.png](uploads/Banners/Wiki_Banner_9.png)
 
-## 💡 Step #1 - Vortex: Setup
+## 💡 Step 1 - Vortex: Setup
 
 1. Download and install [Vortex](https://www.nexusmods.com/about/vortex). In the **_Games_** tab, select **_Manage_** on Baldur's Gate 3. The installed path should be recognised automatically, if is does not recognise the game install location you will have to set it yourself via **_Manually Set Location_**.
 
@@ -120,7 +120,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_13.png](uploads/Banners/Wiki_Banner_13.png)
 
-## 📥 Step #2 - Vortex: Download & Installation
+## 📥 Step 2 - Vortex: Download & Installation
 
 1. Click the orange **_Add collection_** button at the top of the [collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to begin the collection download.
 
@@ -184,7 +184,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_5.png](uploads/Banners/Wiki_Banner_5.png)
 
-## 📋 Step #3 - BG3MM: Load Order Management
+## 📋 Step 3 - BG3MM: Load Order Management
 
 > [!important]
 >
@@ -197,9 +197,9 @@ title: '🟠 Install: Vortex & BG3MM'
     > [!warning]
     >
     > Make sure you have the appropriate version!\
-    > Patch #8+ - [1.0.12.0](https://github.com/LaughingLeader/BG3ModManager/releases)+\
-    > Patch #7 - [1.0.11.1](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.11.1) \
-    > Patch #6 - [1.0.10.0](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)
+    > Patch 8+ - [1.0.12.0](https://github.com/LaughingLeader/BG3ModManager/releases)+\
+    > Patch 7 - [1.0.11.1](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.11.1) \
+    > Patch 6 - [1.0.10.0](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)
 
     ![](https://i.postimg.cc/0jHzLyRC/image-2025-09-15-114606159.png)
 
@@ -262,7 +262,7 @@ title: '🟠 Install: Vortex & BG3MM'
 
 ![Wiki_Banner_21.png](uploads/Banners/Wiki_Banner_21.png)
 
-## 🥹 Step #4 - In Game: Creating a New Game!
+## 🥹 Step 4 - In Game: Creating a New Game!
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
@@ -305,7 +305,7 @@ Please **Endorse** (the thumbs up button) the collection if you enjoy it! If you
 
 > [!caution]
 >
-> This was previously step #3, but it's not really relevant as with Revision 151+ and [Vortex](https://www.nexusmods.com/about/vortex) 2.8+ the configs are natively included in Vortex. There's some things to document around that, but until then just take note of the following list to know if they're not working.
+> This was previously step 3, but it's not really relevant as with Revision 151+ and [Vortex](https://www.nexusmods.com/about/vortex) 2.8+ the configs are natively included in Vortex. There's some things to document around that, but until then just take note of the following list to know if they're not working.
 
 > [!warning]
 >

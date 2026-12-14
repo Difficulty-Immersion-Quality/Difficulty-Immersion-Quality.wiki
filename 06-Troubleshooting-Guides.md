@@ -162,7 +162,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
     ![](https://i.postimg.cc/B6z3J72c/Screenshot-2023-11-25-082156.png)
 13. Make sure your load order is handled properly, refer to:
-    - [[📋 Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]]
+    - [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]]
 
 ---
 
@@ -194,7 +194,7 @@ This is generally followed for resolving [Vortex](https://www.nexusmods.com/abou
 
 ## 👥 Multiplayer Issues & Troubleshooting
 
-Patch #7 was a bad time for multiplayer, and it seems that with Patch #8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's very likely to not be an inherent issue with the collection, or the mods included in the collection.
+Patch 7 was a bad time for multiplayer, and it seems that with Patch 8 improving Larian's mod validation and what not multiplayer has been improved also. If you're having trouble connecting to your friends, it's very likely to not be an inherent issue with the collection, or the mods included in the collection.
 
 Some general information for successfully playing modded multiplayer:
 
@@ -231,12 +231,12 @@ Below are the multiple potential causes of this issue and their respective fixes
 
 1. You did something incorrectly when handling the load order in [BG3MM](https://github.com/LaughingLeader/BG3ModManager):\
    \
-   Go over [[📋 Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]] again.\
+   Go over [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]] again.\
    \
    ![](https://i.postimg.cc/Vvsp629m/Chance-GB3-S.webp)
 2. Dirty or modified installation with a bad egg mod:\
    \
-   Patch #7 exposed many mods as having malformed UUIDs and such in their `meta.lsx` files and they simply will not work in the active load order, in addition, [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts are no longer relevant as of that patch and are destructive unless housed in a `ForceRecompile.txt` file specifically. If you've been intentionally customising your install you will have to go through a process of elimination, removing the potential causes.\
+   Patch 7 exposed many mods as having malformed UUIDs and such in their `meta.lsx` files and they simply will not work in the active load order, in addition, [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts are no longer relevant as of that patch and are destructive unless housed in a `ForceRecompile.txt` file specifically. If you've been intentionally customising your install you will have to go through a process of elimination, removing the potential causes.\
    \
    ![](https://i.postimg.cc/fTNjxY1S/image-2025-09-25-173136376.png)
 3. You need to delete any **_Debug_** profiles found in `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles`:\
@@ -304,7 +304,7 @@ Not only can they be overwritten, the staging folders for them in [Vortex](https
 5. In Vortex find [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) _BG3SE Configs_ and/or _BG3SE Configs - Advanced_.
 6. Right click and it and select **_Reinstall_**.
 7. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex).
-8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[📋 Step #3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]].
+8. Delete [BG3MM](https://github.com/LaughingLeader/BG3ModManager) in its entirety, and redo [[📋 Step 3 - BG3MM: Load Order Management|02-Vortex-and-BG3MM#-step-3---bg3mm-load-order-management]].
 
 ---
 
