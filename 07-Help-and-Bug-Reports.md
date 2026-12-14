@@ -43,22 +43,47 @@ Most problems have already been solved somewhere on this wiki, so check these fi
 * [ ] Your system meets every requirement in [[✅ Pre-Install: System Requirements|01-Prerequisites]], and you followed the wiki up to this point.
 * [ ] You've run [Basic Troubleshooting](06-Troubleshooting-Guides#basic-troubleshooting) and any other relevant [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]].
 * [ ] Your issue isn't accounted for in [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
-* [ ] Your issue hasn't been reported in an obvious enough fashion with another thread or [bug report](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs), or in 📣 [diq-announcements](https://ptb.discord.com/channels/1174823496086470716/1278813786320535603) or 📣 [gooning-in-progress](https://ptb.discord.com/channels/1174823496086470716/1378016756114784307); assuming you're in the [Discord](https://discord.gg/baldursgoonsacks) server.
+* [ ] Your issue isn't a known thing pinned as a [collection page comment](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments) or announced in 📣 [diq-announcements](https://ptb.discord.com/channels/1174823496086470716/1278813786320535603) or 📣 [goonsack-development-updates](https://ptb.discord.com/channels/1174823496086470716/1378016756114784307).
+* [ ] Your issue hasn't been reported in an obvious enough fashion with another thread or [bug report](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs).
 
 ---
 
 ## 📍 Where to Ask
 
-| Where                                                                                              | Use it for                                                                 |
-| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| ❗ [bg3-troubleshooting](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840) | Installation, updating, launching and performance problems.                |
-| 🐞 [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657)     | Bugs you run into while playing.                                           |
-| [Nexus bug reports](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs)          | Bugs, if you're not in the [Discord](https://discord.gg/baldursgoonsacks). |
-| [Nexus comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments)         | Quick questions. Not ideal for anything that needs back and forth.         |
+### Discord
+
+[Discord](https://discord.gg/baldursgoonsacks) is by far the fastest way to get help.
+
+**General help:**
+
+| Channel                                                                                                  | Use it for                                                                                        |
+| -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| ❓ [bg3-help](https://ptb.discord.com/channels/1174823496086470716/1174825029150711889)                  | Help if you *haven't* modified your installation.                                                 |
+| ❓ [bg3-modified-list-help](https://ptb.discord.com/channels/1174823496086470716/1375960621404786719)    | Help if you *have* modified your installation.                                                    |
+| 🟠 [bg3-vortex-bg3mm-support](https://ptb.discord.com/channels/1174823496086470716/1414355322700828973)  | [Vortex & BG3MM](02-Vortex-and-BG3MM) installation and mod manager assistance, not in-game stuff. |
+| 🟣 [bg3-wabbajack-mo2-support](https://ptb.discord.com/channels/1174823496086470716/1414355502514831360) | [Wabbajack](03-Wabbajack) installation and mod manager assistance, not in-game stuff.             |
+| 🐧 [unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)  | Linux on the [Wabbajack](03-Wabbajack) install.                                                   |
+
+**Formal bug reports and more thorough assistance:**
+
+Follow [What to Include](#what-to-include) below and be prepared to provide adequate information to the best of your ability, then post in the appropriate channel:
+
+| Channel                                                                                            | Use it for                                                                       |
+| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| ❗ [bg3-troubleshooting](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840) | Random crashes, performance issues, and things that may not be universal issues. |
+| 🪲 [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657)     | Specific bug reports, not user error or general help.                            |
 
 > [!tip]
 >
-> [Discord](https://discord.gg/baldursgoonsacks) is by far the fastest way to get help. Keep one issue per thread, and reply in your thread rather than starting a new one.
+> * Keep one issue per thread, and reply in your thread rather than starting a new one.
+> * Some useful slash commands: `/helpchannels` | `/difficulty` | `/summary`
+
+### Nexus Mods
+
+| Where                                                                                | Use it for                                                                 |
+| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| [Bug reports](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/bugs)  | Bugs, if you're not in the [Discord](https://discord.gg/baldursgoonsacks). |
+| [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/comments) | Quick questions. Not ideal for anything that needs back and forth.         |
 
 ---
 
