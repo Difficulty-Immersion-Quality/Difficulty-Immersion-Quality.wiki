@@ -30,7 +30,7 @@ gitea:
 
 > [!note]
 >
-> Most mods are seamlessly integrated into the game's systems, some mods are a little more unique and should be taken note of; this whole page could use a lot more information over time.
+> Most mods are seamlessly integrated into the game's systems, some mods are a little more unique and should be taken note of.
 
 ---
 
@@ -232,10 +232,6 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 * Since **_Patch 7_** many custom icons have been rendered non-functional due to the file structure changes. Lots are patched, but some action resource icons might still be defaulting to the ugly purple star despite a custom asset existing.
 * NPCs when inspected will show as having 0m Movement Speed, they still move in combat so it's definitely just cosmetic, I have no idea why and should investigate one day.
 
-> [!note]
->
-> The last one is old and I have no idea if it's still the case.
-
 ---
 
 ![Wiki_Banner_27.png](uploads/Banners/Wiki_Banner_27.png)
@@ -359,10 +355,6 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 ---
 
 ## Folder Locations
-
-> [!note]
->
-> WIP.
 
 **Script Extender related Appdata folders:**
 

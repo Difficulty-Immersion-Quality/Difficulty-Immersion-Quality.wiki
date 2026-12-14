@@ -5,10 +5,6 @@ gitea:
 ---
 ![Wiki_Banner_30.png](uploads/Banners/Wiki_Banner_30.png)
 
-> [!caution]
->
-> Ported from the old collection page, needs updating, cleaning up and refactoring.
-
 > [!tip]
 >
 > You can also refer to the [collection page mods tab](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/mods), or the [Wabbajack Archive Search](https://www.wabbajack.org/search/DIQ/DIQWabbajack) as alternative methods of viewing what mods are included.

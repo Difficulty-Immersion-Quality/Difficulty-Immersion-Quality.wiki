@@ -7,8 +7,7 @@ gitea:
 
 > [!note]
 >
-> * Formatting might be a bit scuffed from transferring all the changelogs from the collection page. Will likely be cleaned up in the future.
-> * If there's changelogs missing you can otherwise find the latest ones on the [collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/changelog).
+> If there's changelogs missing you can otherwise find the latest ones on the [collection page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/changelog).
 
 ---
 

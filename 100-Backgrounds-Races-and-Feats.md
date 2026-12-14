@@ -895,3 +895,4 @@ Gain the spell Portal Cracker which lets you create 2 portals once per SR. Choos
 <td>Gain prof with Firearms. When you make firearm attacks within melee range, the attack rolls do not have disadvantage.</td>
 </tr>
 </table>
+
