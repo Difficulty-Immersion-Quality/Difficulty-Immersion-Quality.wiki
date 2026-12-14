@@ -363,14 +363,35 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ## Folder Locations
 
-**Script Extender related Appdata folders:**
+> [!tip]
+>
+> For which of these files to provide when asking for help, and how, see [Logs and Files](07-Help-and-Bug-Reports#logs-and-files) on [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]].
 
-* [Script Extender](https://github.com/Norbyte/bg3se) itself, you'll find the SE versions from auto updates here: `%localappdata%\BG3ScriptExtender`
-* This is where you'll find all the SE configs/caches for mods using SE: `%localappdata%\Larian Studios\Baldur's Gate 3\Script Extender`
+**Game install folder:**
 
-**Crash logs and stuff:**
+| Folder                                                   | What's in it                                                                                                                                                     |
+| -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `Steam\steamapps\common\Baldurs Gate 3\bin`              | Game executables, [Script Extender](https://github.com/Norbyte/bg3se)'s `Dwrite.dll` and settings, the `NativeMods` folder, crash dumps (`.dmp`) and other logs. |
+| `Steam\steamapps\common\Baldurs Gate 3\Data`             | Game data, and loose file mods such as texture replacers.                                                                                                        |
+| `Steam\steamapps\common\Baldurs Gate 3\bin\Big Fat Logs` | [Script Extender](https://github.com/Norbyte/bg3se) runtime logs.                                                                                                |
 
-`Steam\steamapps\common\Baldurs Gate 3\bin`
+**Appdata folders:**
+
+| Folder                                                                                | What's in it                                                                                                                            |
+| ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public\Savegames\Story` | Your saves.                                                                                                                             |
+| `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public`                 | `modsettings.lsx`, your active load order.                                                                                              |
+| `%LocalAppData%\Larian Studios\Baldur's Gate 3\Mods`                                  | Mod `.pak` files.                                                                                                                       |
+| `%LocalAppData%\Larian Studios\Baldur's Gate 3\Script Extender`                       | All the configs and caches for mods using [Script Extender](https://github.com/Norbyte/bg3se).                                          |
+| `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache`                            | Temporary level cache, cleared by the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495). |
+| `%LocalAppData%\BG3ScriptExtender`                                                    | The [Script Extender](https://github.com/Norbyte/bg3se) versions downloaded by its auto updater.                                        |
+
+**Mod managers:**
+
+| Folder                                       | What's in it                                                                         |
+| -------------------------------------------- | ------------------------------------------------------------------------------------ |
+| `%AppData%\Vortex`                           | [Vortex](https://www.nexusmods.com/about/vortex) logs.                               |
+| `logs` folder inside your DIQ install folder | [MO2](https://www.modorganizer.org/) logs for the [Wabbajack](03-Wabbajack) install. |
 
 ---
 

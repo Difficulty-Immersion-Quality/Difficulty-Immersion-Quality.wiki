@@ -143,15 +143,20 @@ Also provide:
 
 ## 📂 Logs and Files
 
+> [!tip]
+>
+> For a fuller list of game, appdata and mod manager folders, see [Folder Locations](05-Important-Info-and-Known-Issues#folder-locations) on [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
+
 If relevant (in cases of crashing typically) please be able to provide files such as:
 
-| File                              | Where to find it                                                      | Useful for                                                                                                                          |
-| --------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| `CrashDump - (Date/Time).dmp`     | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Crashes.                                                                                                                            |
-| _Network_ and _Gold_ `.log` files | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Sometimes a decent indicator, but very often useless to my eyes.                                                                    |
-| `modsettings.lsx`                 | `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` | Your active load order, for missing or broken mods.                                                                                 |
-| `vortex.log`                      | `%AppData%\Vortex`                                                    | [Vortex](https://www.nexusmods.com/about/vortex) issues on the legacy UI, otherwise use a [support bundle](#vortex-support-bundle). |
-| `mo_interface.log`                | `logs` folder inside your DIQ install folder                          | [MO2](https://www.modorganizer.org/) issues on the [Wabbajack](03-Wabbajack) install.                                               |
+| File                                                             | Where to find it                                                      | Useful for                                                                                                                          |
+| ---------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `CrashDump - (Date/Time).dmp`                                    | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Crashes.                                                                                                                            |
+| _Network_ and _Gold_ `.log` files                                | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Sometimes a decent indicator, but very often useless to my eyes.                                                                    |
+| [Script Extender](https://github.com/Norbyte/bg3se) runtime logs | `Steam\steamapps\common\Baldurs Gate 3\bin\Big Fat Logs`              | Crashes and mod errors, alongside crash dumps.                                                                                      |
+| `modsettings.lsx`                                                | `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` | Your active load order, for missing or broken mods.                                                                                 |
+| `vortex.log`                                                     | `%AppData%\Vortex`                                                    | [Vortex](https://www.nexusmods.com/about/vortex) issues on the legacy UI, otherwise use a [support bundle](#vortex-support-bundle). |
+| `mo_interface.log`                                               | `logs` folder inside your DIQ install folder                          | [MO2](https://www.modorganizer.org/) issues on the [Wabbajack](03-Wabbajack) install.                                               |
 
 ### Vortex Support Bundle
 
