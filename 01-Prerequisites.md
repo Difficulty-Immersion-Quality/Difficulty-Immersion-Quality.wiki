@@ -95,15 +95,15 @@ RECOMMENDED:
 > * Video: [How to Initialize and Format a New Hard Drive in Windows 10](https://www.youtube.com/watch?v=ZxV6IcNvbek)
 > * [Learn more about the difference between SSD and HDD storage devices.](https://support.microsoft.com/en-au/windows/all-about-ssd-hdd-and-storage-types-9c6c7c59-7d1c-4611-9ba9-676d53cc0ff1)
 
-The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv), [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) is about **\~173 GB**; which is comprised of **\~71 GB** downloaded as `.zip` archives, and \~**102 GB** extracted (installed) from them.
+The download and installation uses a substantial amount of storage space. As of Revision 147 the total amount for [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) and [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) is about **\~171.8 GB**; which is comprised of **\~70.5 GB** downloaded as `.zip` archives, and **\~101.3 GB** extracted (installed) from them.
 
 Additionally, optional mods (large texture packs and such) make up a very large portion of the estimated **\~127.7 GB** for the main collection. The four largest optional mods as of Revision 147 are probably **\~71GB**, so the total for the main collection is quite a bit smaller than advertised, for a user just using required mods or smaller optional mods.
 
-|  | [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) | [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) | [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) | Total |
-|--|------------------------------------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------------------------------------|-------|
-| Download | \~52.4 GB | \~18.1 GB | \~0.515 GB | \~71 GB |
-| Installation | \~75.3 GB | \~26.0 GB | \~0.74 GB | \~102 GB |
-| Combined | \~127.7 GB | \~44.1 GB | \~1.26 GB | \~173 GB |
+|  | [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) | [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) | Total |
+|--|------------------------------------------------------------------------|-------------------------------------------------------------------------------|-------|
+| Download | \~52.4 GB | \~18.1 GB | \~70.5 GB |
+| Installation | \~75.3 GB | \~26.0 GB | \~101.3 GB |
+| Combined | \~127.7 GB | \~44.1 GB | \~171.8 GB |
 
 > [!note]
 >

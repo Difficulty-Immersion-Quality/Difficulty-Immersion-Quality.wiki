@@ -134,10 +134,9 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
 4. Once done, click "Select" to ensure that your profile becomes the active profile in MO2. You will then be returned to the main screen with your new custom profile as the newly active profile. You can verify this by seeing the name at the top as DIQ - Vex.
 
    ![Screenshot 2026-05-29 140246.png](uploads/dc2d134e8b2ca79e40a248f68142d177/Screenshot_2026-05-29_140246.png)
-5. Now you are free to select optional mods from the DIQ addon collections or optionals from the main collection. Do so by filtering the left pane in MO2 using the following tags. See the below image to identify where to type these tags into.
+5. Now you are free to select optional mods from the DIQ Extras addon collection or optionals from the main collection. Do so by filtering the left pane in MO2 using the following tags. See the below image to identify where to type these tags into.
    * **\[OPTIONAL\]** for main collection optional mods.
    * **\[EXTRAS\]** for DIQ Extras addon mods.
-   * **\[HORNY\]** for DIQ Horny addon mods.
 
    ![image.png](uploads/edf5f206c269e17b33741b2cc5ab29ea/image.png)
 
@@ -146,7 +145,7 @@ Create a folder on your machine, as close to a root as possible. I use `D:\Mod O
    > **ENSURE THAT YOU READ ALL OPTIONAL NOTES PLACED BESIDE EACH MOD IN MO2.** Do not just enable all mods for a specific tag. Notes are there for a REASON. See the below screenshot for a prime example of why you need to read my notes instead of enable all mods under a tag!
    >
    > ![image.png](uploads/5fec0f7313abe95e04852286baa7bdd6/image.png)
-6. Repeat this process for all 3 tags as desired. Once this is done, you are ready to launch DIQ! Simply press the orange "run" button next to "Start Difficulty, Immersion, Quality" in the top right of MO2.
+6. Repeat this process for both tags as desired. Once this is done, you are ready to launch DIQ! Simply press the orange "run" button next to "Start Difficulty, Immersion, Quality" in the top right of MO2.
 
    ![image.png](uploads/7a726be72be68a79f66e9faa5dd11a3d/image.png)
 
@@ -327,7 +326,7 @@ Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, wh
     This is what I've named mine:
 
     ![image.png](uploads/d5862b8bf0e2e06fc7d97cb7b3bf5a00/image.png)
-13. Once you've created that profile, select it with the button in the bottom of that window. You are now free to sort the \[OPTIONAL\], \[EXTRAS\], and \[HORNY\] mods using the "Filter" on the bottom of the left pane in MO2.
+13. Once you've created that profile, select it with the button in the bottom of that window. You are now free to sort the \[OPTIONAL\] and \[EXTRAS\] mods using the "Filter" on the bottom of the left pane in MO2.
 
     ![image.png](uploads/c86c01d336bf39c359b9b1bbef3979b3/image.png)
 
@@ -335,7 +334,7 @@ Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, wh
 
     > [!warning]
     >
-    > Make sure to read all the notes attached to each optional, extras, and horny mod. Some of them are marked as do not enable, or incompatible currently with the collection, and are only there for 1:1 parity with the main Difficulty, Immersion, Quality branch on Vortex.
+    > Make sure to read all the notes attached to each optional and extras mod. Some of them are marked as do not enable, or incompatible currently with the collection, and are only there for 1:1 parity with the main Difficulty, Immersion, Quality branch on Vortex.
 14. Once you are done getting whatever optionals you want, you are free to click the orange "Run" button to start DIQ!
 
     > [!warning]

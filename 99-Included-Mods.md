@@ -36,7 +36,7 @@ gitea:
 >
 > Do not install or enable optional mods without first reading about them!
 >
-> Same goes for my addon collections [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) but it's easier to determine if you want the addon collections at a glance as the mods included generally aren't very niche or complicated.
+> Same goes for my addon collection [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg), but it's easier to determine if you want the addon collection at a glance as the mods included generally aren't very niche or complicated.
 
 ---
 

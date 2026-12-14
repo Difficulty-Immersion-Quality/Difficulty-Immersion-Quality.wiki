@@ -103,9 +103,9 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 > [!important]
 >
-> Only [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) and its addons, [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) and [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm), have been forked to [Wabbajack](https://www.wabbajack.org/) by [Vexorant](https://www.nexusmods.com/profile/vexorant), everything else below is for [Vortex](https://www.nexusmods.com/about/vortex).
+> Only [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) and its addon, [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg), have been forked to [Wabbajack](https://www.wabbajack.org/) by [Vexorant](https://www.nexusmods.com/profile/vexorant), everything else below is for [Vortex](https://www.nexusmods.com/about/vortex).
 >
-> **Note:** The DIQ addons are included alongside DIQ in a single [Wabbajack](https://www.wabbajack.org/) download, and are not offered modularly outside of [Vortex](https://www.nexusmods.com/about/vortex).
+> **Note:** [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) is included alongside DIQ in a single [Wabbajack](https://www.wabbajack.org/) download, and is not offered modularly outside of [Vortex](https://www.nexusmods.com/about/vortex).
 
 ---
 
@@ -124,15 +124,15 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 * ✨ [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) \
   A supplemental collection focused on adding more customisation options.
-* 🌶️ [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) \
-  A supplemental collection focused on adding _adult activities_.
 
 ### Unsupported DIQ Addons
 
 > [!note]
 >
-> Support discontinued as of Revision 138.
+> Support for DIQ Horny was discontinued as of Revision 154, and for DIQ Expanded and DIQ Armoury as of Revision 138.
 
+* 🌶️ [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm) \
+  A supplemental collection focused on adding _adult activities_.
 * 🚀 [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) \
   A supplemental collection focused on adding further build options.
 * 🛡️ [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) \
