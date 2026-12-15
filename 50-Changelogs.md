@@ -361,8 +361,6 @@ gitea:
 * Added the config for [Spell List Customization Framework](https://www.nexusmods.com/baldursgate3/mods/21017) that I forgot last time. Thanks again [mikeshardmind](https://www.nexusmods.com/baldursgate3/users/103858733)!
 * Reorganised hairs a bit based on what's autosnapping (forced to load below) and what's based on race, just making it a bit less scrambled.
 * Removed some cooked mods from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg). One being my fault that it was even still there, one doing some funky stuff I did not bother to investigate the reasoning for, and the other was taken down by staff and could no longer be downloaded.
-* Please keep the positive success ratings coming if things are working for you, they do matter, and seek support if there's something wrong.
-* Still wanting to see [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) and [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347) up for 2/5 mod of the month picks if we can!
 
 ---
 
@@ -492,11 +490,7 @@ gitea:
 
 * Lots of bug fixes. Very good stuff yes.
 * Very save safe update.
-* Forgot at least one inclusion and a DIQ Extras mod was removed by staff... so Revision 153 will probably be coming sooner rather than later.
-* Vex still travelling so I still gotta get the Wabbajack up to parity, it's still at 150.2 for now.
 * Highly recommend ensuring you're updated to Vortex 2.11 (stable branch).
-* [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347) is doing good on Mod of the Month votes, but it would be nice to see [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) up there as well methinks! Help bring some more attention to it as a framework so it gets more author support.
-* Success ratings have been very low when compared with downloads, with Revision 151 having only 3% of players even casting a vote. Please keep an eye out on your notifications in Vortex, or go to the collection tab and endorse/vote!
 
 ---
 
@@ -657,7 +651,6 @@ gitea:
 * Big thanks to [SultryShea](https://www.nexusmods.com/baldursgate3/users/3289840) for making the [Halloween Dice Pack](https://www.nexusmods.com/baldursgate3/mods/25940) I failed to get included before Halloween!
 * Thanks to everyone else making cool stuff and helping! [Mazzle23](https://www.nexusmods.com/baldursgate3/users/84320463), [actualsailorcat](https://www.nexusmods.com/baldursgate3/users/78518828), [mikeshardmind](https://www.nexusmods.com/baldursgate3/users/103858733), [joow92](https://www.nexusmods.com/baldursgate3/users/792565), [MaxStrengthWizard](https://www.nexusmods.com/baldursgate3/users/25721514), and everyone else not listed because 5 hyperlinks is enough and I want to go to bed!
 * Thanks for all the folk supporting me, monetarily or otherwise. This can be pretty gruelling and time consuming and it definitely becomes a bit of a love hate thing I can't put down lmao.
-* I didn't get the maintenance out when I wanted to because I was in a bit of chaos, so success ratings didn't do as good as I would have liked. Keep hitting those ✅if it doesn't completely suck for you.
 * If Vortex deployment methods don't work it's because they broke stuff and I have a report over at [BG3 deployment broken by non-native folder not being present on a clean game install (2.8.2+?)](https://ptb.discord.com/channels/215154001799413770/1561702357161615410) in the [main Nexus Discord server](https://discord.gg/tZNJNtZqc8). But you can work around it just by manual installing the SE configs/making the Script Extender folder in the Larian/BG3 appdata.
 
 ---
@@ -2315,7 +2308,6 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 * Has not been save safe for everyone!⚠️❗️Some mods may require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating. (This is less common nowadays, see below.)
-* Changes from this revision not yet reflected on the main collection page.
 
 ---
 
@@ -2737,7 +2729,6 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 * No new configs, use Revision 141 configs.
 * No more inconsistent loading screen crashes.
-* Changes from Revision 141-142 are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 
 ---
 
@@ -2806,7 +2797,6 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 * Yeah I know, no [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) again, but I didn't want to delay maintenance again again.\
   Before the new year is now the goal, and it's realistic enough.
-* Changes from Revision 139-141 are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 * Issues with slow installations should be resolved.
 * So turns out that the vanilla game actually handled items no longer being present when you removed mods and that is was a Script Extender bug that prevented normal procedure from taking place, resulting in games crashing etc. So from now on [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) is going to be required a hell of a lot less, as this SE bug has been resolved at some point not too long ago. \
   TLDR; removing most mod from existing game don't crash game computer healthy good.
@@ -3052,7 +3042,6 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * Yeah I know, no [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) again, but I didn't want to delay maintenance again as that's been happening too much over the last couple months; reducing scope is good at times, maybe I'm learning.
 * Fixed bugs, this is what 139 basically should have been. Now all of my patches will actually take effect.
 * Let me know in the replies if you prefer this changelog formatting with the drop downs or not.
-* Changes from Revision 139 and Revision 140 are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 
 **❓Revision 139 Issues that are fixed with Revision 140**
 
@@ -3156,7 +3145,6 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * A number of mods now have dependencies set up in [Vortex](https://www.nexusmods.com/about/vortex/). This will assist people with installing optional mods that other optional mods as dependencies, and make the list a lot more customisable for the average user; as disabling a mod may provide a warning if it's a dependency for another mod. This is not universally implemented, it's just some notable ones for now. \
   ❗️**Update:** Apparently these dependencies did not come through with the collection update.
 * [Companion And NPC Face Texture Tweaks](https://www.nexusmods.com/baldursgate3/mods/36) broke for some reason, probably related to my new OS and transferring of files; I'll look at having a properly clean [Vortex](https://www.nexusmods.com/about/vortex/) environment for Revision 140; I tried troubleshooting it but it's simply not included for 139. If you want to add it (loose files version), delete the Human folder from `Generated\Public\Shared\Assets\Characters\_Models` in its staging folder, and set it to load BEFORE all the conflicts in the [Vortex](https://www.nexusmods.com/about/vortex/) rules.
-* The changes in this changelog are not yet reflected on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page.
 * Massively appreciate the continued support on my [Ko-fi](https://ko-fi.com/baldursgoonsack)! Help me reach that monthly goal maybe uwu.
 
 **❓Revision 138 Issues that are fixed with Revision 139**
@@ -4708,8 +4696,6 @@ g
 2. 3/12 added mods are mine
 3. I'm tired boss
 
-**WARNING: VIEW THE PINNED POST IN COMMENTS, OR LOOK AT THE POST DIRECTLY IN DISCORD'S #** 📣 **diq-announcements!**
-
 ---
 
 * Read! 📜
@@ -4884,7 +4870,6 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 * Had to use screenshots this time because there's no way it all fits.
 * I've been busting my ass to get this one out, sorry for the delays. Please send some love to the mod at the top of the list!
-* Revision 132 will be out soon to tie up loose ends, rebalance some stuff, and just get some stuff done I was planning for this revision but couldn't fit. It will be save safe though, unlike this one, it's something I try to avoid that's why I've done a bunch of drastic changes all at once.
 * Anyway, time for bed after the Discord announcement, enjoy y'all.
 * **Note:** There's 3 mod.io mods below which you will be prompted to download in Vortex.
 
@@ -4898,8 +4883,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 <h2>Added 📦</h2>
 
-* [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) \
-  \< ENDORSE! VOTE!
+* [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863)
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717)
 * [Might and Metal - Fighter Equipment](https://www.nexusmods.com/baldursgate3/mods/14894)
 * [Rage and Resilience - Barbarian Equipment](https://www.nexusmods.com/baldursgate3/mods/14744)
@@ -5900,7 +5884,6 @@ Cooked update, accidental duplicate file. Refer to 119.
 * Read! 📜
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks). Clean out your Script Extender (configs) folder prior to avoid unlikely issues, if you haven't customised any configs there's nothing to lose!\
   **Note:** Configs hotfixed with a 116.1 release.
-* Revision 116 mod changes not updated on section 5 and 6 of the About page yet.
 * **UPDATE:** Increased carry weight is now handled by Easy Cheat, you can toggle it on in the Mod Configuration Menu in game.
 
 ---
@@ -6333,7 +6316,6 @@ Jerinski's Heads for the Short Lads + _Patch for Unique Tav or Kaz Virtual Tav_.
 * Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks), as always. **Use 110 Configs this time**.
 * We appear to be having multiplayer connection issues on Patch 7, guide is WIP.
 * The main page has not been updated with all changelog information and other changes since Patch 7 and Revision 107.
-* Revision 112 will be out soon to iron out some more minor issues, then maybe I'll be done with "test builds".
 
 ---
 
@@ -8113,7 +8095,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8185,7 +8166,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8269,7 +8249,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ---
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8352,7 +8331,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 <h2>Patch 6/Hotfix 25 - Big Ole' Maintenance.</h2>
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8458,7 +8436,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 <h2>Patch 6/Hotfix 23 - Basically All of Sailor Cats' Mods.</h2>
 
 * Minor load order changes included.
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8542,7 +8519,6 @@ Respeccing casters may be especially sound with this update, there's a great dea
 <h2>Patch 6/Hotfix 23 - Maintenance.</h2>
 
 * Many load order adjustments. All heads should be functioning with Unique Tav tattoos and makeup now. Progression blocking bug fixed.
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8605,7 +8581,6 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 * **PLEASE swap to a vanilla head preset on ALL characters using a custom head PRIOR to updating!**
 * On existing playthroughs the Unique Tav face tattoos and makeup will not show up on your character until you Randomise Appearance.
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8705,7 +8680,6 @@ Respeccing casters may be especially sound with this update, there's a great dea
 ![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)
 
 * The Combat Extender config will continue to undergo tweaking until it's where I want it. Provide feedback on it if you wish!
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8861,7 +8835,6 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 <h2>Patch 6/Hotfix 21 - Missing Drip Restored.</h2>
 
-* ![](https://media.discordapp.net/attachments/1177424298827329638/1217052098869465120/drip_restored.png?ex=66029f18&is=65f02a18&hm=9c9e12aa4ac701ea81f81d1d31db8646ad29710a14c27cadbb45e7974283a3ff&=&format=webp&quality=lossless&width=350&height=350) **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -8951,8 +8924,6 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 <h2>Patch 6/Hotfix 21 - Cool stuff!</h2>
 
-* ![](https://media.discordapp.net/attachments/1177424298827329638/1215861796947361802/For_Shadowhearts_drip.png?ex=65fe4a8a&is=65ebd58a&hm=61c67901b2ca5106854fe9dfed56bab421ef121104a412648e6b43b149e03ea4&=&format=webp&quality=lossless&width=549&height=671) [CC Cleaner](https://www.nexusmods.com/baldursgate3/mods/6064) will be removed next revision due to it allegedly disabling access to some customisation options, and it not currently being needed in the collection.
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9014,7 +8985,6 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 <h2>Patch 6/Hotfix 21 - Small update for the small update.</h2>
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9077,7 +9047,6 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 <h2>Patch 6/Hotfix 20 - Introducing DIQ propaganda! Straight into your loading screens!</h2>
 
-* ![](https://media.discordapp.net/attachments/1177424298827329638/1215107374357024818/Read_instructions.gif?ex=65fb8bed&is=65e916ed&hm=a6aecf9294e9e16c5dc47bdde854b84601b6d3303d1310bb54c590a69f7ae105&=&width=487&height=350)**Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9159,14 +9128,11 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 <h2>Patch 6/Hotfix 20 - Big Trouble in Little Mod.</h2>
 
-![](https://media.discordapp.net/attachments/1177424298827329638/1214102352437579806/Crashes.gif?ex=65f7e3ed&is=65e56eed&hm=38b8d4ab1dcfb9034270c47978a58b5249aa53554be2f4e314a941862966b5eb&=)**Update** [Vlad's Grimoire - Spell VFX Library](https://www.nexusmods.com/baldursgate3/mods/1820) **to fix a progression blocking bug.**
-
 This update should fix reproducible crashes, which quite a number of users have experienced at Last Light Inn, and potentially other locations. Which, to date, has been the worst issue the collection has had.
 
 * BG3 Replacers have been swapped to BG3 Loose.
 * Minor load order fixes have been added.
 * Mod specific instructions improved in Vortex.
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9247,7 +9213,6 @@ Respec out of the following 3 classes prior to updating.
 I am in the process of updating the page with as much easy to read information as possible.\
 Also, I constantly get asked questions in Discord when the simple answers are provided on the collection page here. **Please read the provided information**.
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9322,7 +9287,6 @@ Also, I constantly get asked questions in Discord when the simple answers are pr
 
 So there's been some drama in the modding community in regards to Larian's community management being subpar. Many mods are currently hidden on Nexus (still available for download in the collection). This may stagger updates for some mods, it's just not something I have control over. Hopefully this strike reaches its intended conclusion so we can all just get back to enjoying the mods!
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9400,7 +9364,6 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 <h2>Patch 6/Hotfix 19 - I guess it's all working again.</h2>
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9492,7 +9455,6 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 **Please read about the mods being removed from the collection prior to updating.**
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9604,7 +9566,6 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 <h2>Patch 5/Hotfix 17 - Maintenance, PLS READ!</h2>
 
-* **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -9716,7 +9677,6 @@ If destroying the items isn't enough respec all characters.
 
 **No tail? No problem! Get a new bum willie from the mirror!**
 
-* ![](https://staticdelivery.nexusmods.com/mods/3474/images/thumbnails/6442/6442-1706992839-917510457.png) **Check out the config files, now available as an all in one download in** [Discord](https://discord.gg/baldursgoonsacks)**! (Manual install)**
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -11025,19 +10985,6 @@ On Revision 51? Read changelogs for Revision 52 onward, not just the most recent
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-**Preview for next revision:**
-
-* 😃**BIG UPDATE SHORTLY!** If you're not using [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) you can safely swap out [Vanilla Weapon OverHaul](https://www.nexusmods.com/baldursgate3/mods/3114) for [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) (Arsenal Compatible version, same load order position.)
-* [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) is a _soft_ requirement for [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376).
-* Both are optional mods.
-* [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) is safe to remove mid playthrough, but not [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376).
-* The only feature you will be missing by from [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376) without the [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) installed is armor types reducing movement speed.
-* A compatibility patch will be available at some point, and at such time [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398) will return, as I intend to remove it until then.
-* I'll finalise this coming update later, it's been a lot of testing. The reason I'm promoting making manual changes is because [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) adjusts gear which NPCs use, and will only apply to acts you have not been to yet. So if you're in act 3 it's no rush because it won't change your current playthrough, but players in nearing the end of Acts 1 and 2 may want to swap over immediately.
-
-**Regular changelog:**
-
-* Success Ratings have been getting bombed a bit, but there's not much of any feedback about issues. If the collection is working for you please give it the thumbs up when prompted, or on the collections page in Vortex. Thanks!
 * No load order is included at all with the Vortex download anymore. I cannot stand how slow Vortex is with the LSLib/Divine tool installed, but y'all should be using BG3MM for the load order anyway.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   If you do not, at worst you may crash on loading your save. At best other issues may arise, or you simply won't have access to new features.
@@ -11245,7 +11192,6 @@ On Revision 51? Read changelogs for Revision 52 onward, not just the most recent
 * Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), view the archive changelog.
 * Hotfix 15 has fixed the issue preventing us from loading saves with missing mods! Workarounds are no longer needed!
 * [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) is currently under "Moderation Review", and is not present in the collection.
-* Next update should come sooner than this one. I'm in the midst of testing lots of stuff. Before anyone asks about [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312), I'm waiting on compatibility with [Mobility Overhaul](https://www.nexusmods.com/baldursgate3/mods/2376); which [StuddMuffinn101](https://www.nexusmods.com/baldursgate3/users/34789755) will be working on soon.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE PRIOR TO UPDATING! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
 
 ---
@@ -11748,15 +11694,14 @@ Basically all of you will have [Bags Bags Bags](https://www.nexusmods.com/baldur
 
 # Revision 42
 
+<h2>Patch 4/Hotfix 11</h2>
+
 MODS NEED UPDATING TO SCRIPT EXTENDER V10! APOLOGIES IF YOU HAVE ISSUES! PLEASE BE PATIENT OR ROLL BACK SCRIPT EXTENDER TO V9! Example of how on the About page and in the [Discord](https://discord.com/invite/baldursgoonsacks). \
 Do not use [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922) functions until it is updated, or if you roll back to Script Extender V9!\
 \
 Characters with a modded Eldritch Blast from [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) will need to respec and learn it again.\
 **Note:** As a precaution I advise respeccing your character(s) to another non-caster class (Barbarian/Rogue/Fighter) whenever your class/subclass/spell list gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod changelog/instructions, follow the precaution, or wing it?)\
 \
-**Coming next revision:**\
-[Better Inventory UI (with Mark Books as Read support)](https://www.nexusmods.com/baldursgate3/mods/4597) _"Better Inventory UI Default for Improved UI Assets"_. You can install this before the next revision if you wish.
-
 ---
 
 <h2>Moved 📨</h2>
@@ -11798,6 +11743,8 @@ Characters with a modded Eldritch Blast from [Scarlet Warlock - Eldritch Blast O
 
 # Revision 41
 
+<h2>Patch 4/Hotfix 11</h2>
+
 **MODS NEED UPDATING TO SCRIPT EXTENDER V10! APOLOGIES IF YOU HAVE ISSUES! PLEASE BE PATIENT! EXPECT STABILITY IN A FEW DAYS! PLAY FORTNITE OR SOMETHING INSTEAD IF NEED BE LMAO!** DO NOT USE [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922) until it is updated, or if you roll back to Script Extender V9. Example of how in the Discord and on the About page.
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
@@ -11824,6 +11771,8 @@ Characters with a modded Eldritch Blast from [Scarlet Warlock - Eldritch Blast O
 ---
 
 # Revision 40
+
+<h2>Patch 4/Hotfix 11</h2>
 
 [Bag of Campers' Inventories - DELETED](https://www.nexusmods.com/baldursgate3/mods/3032 "Bag of Campers' Inventories - DELETED") ah yeah this mod has been deleted on Nexus, for some reason. You must have it for your existing saves, you will CTD without it. DO NOT USE THIS FOR NEW SAVES!\
 \
@@ -11883,6 +11832,8 @@ I haven't completely overhauled the load order for now, I will want to do much m
 
 # Revision 39
 
+<h2>Patch 4/Hotfix 11</h2>
+
 Don't skip reading the Revision 38 Changelog too! Always read all changelogs! From the version you're currently on, up to the most recent changelog whenever you're updating!
 
 ---
@@ -11895,6 +11846,8 @@ Don't skip reading the Revision 38 Changelog too! Always read all changelogs! Fr
 ---
 
 # Revision 38
+
+<h2>Patch 4/Hotfix 11</h2>
 
 The load order will probably be overhauled to be in line with the recommendations I've seen before revision 40 is released, check back for that in the [Discord](https://discord.com/invite/baldursgoonsacks) or on the [About page](https://next.nexusmods.com/baldursgate3/collections/pns4qv/revisions/38?tab=about).\
 \
@@ -11938,6 +11891,8 @@ The load order will probably be overhauled to be in line with the recommendation
 
 # Revision 37
 
+<h2>Patch 4/Hotfix 11</h2>
+
 [Discord](https://discord.com/invite/baldursgoonsacks) \<- Join!\
 **WARNING:** RESPEC ALL WIZARDS & SORCERERS TO LEVEL 1 BARBARIAN BEFORE UPDATING! Divine Soul is being removed due to conflict issues I cannot currently resolve. And 5E spells removed a spell from the Wizard spell list, so I'm just being cautious there.\
 \
@@ -11980,6 +11935,8 @@ The load order will probably be overhauled to be in line with the recommendation
 ---
 
 # Revision 36
+
+<h2>Patch 4/Hotfix 11</h2>
 
 [Discord](https://discord.com/invite/baldursgoonsacks) \<- Join!\
 **Warning for:** [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) "Before updating, please remove any equipped outfit or the game will crash. This is because I change in game name for some items, hopefully this will fix problem with transmog."\
@@ -12045,6 +12002,8 @@ I was going to add [Mystic Class](https://www.nexusmods.com/baldursgate3/mods/27
 
 # Revision 35
 
+<h2>Patch 4/Hotfix 11</h2>
+
 [Discord](https://discord.com/invite/baldursgoonsacks) \<- Join!\
 **The below recommendation is ESSENTIAL for Monk characters!**\
 \
@@ -12096,6 +12055,8 @@ The 2 mods below have been moved to optional mods, as [Alternate Monk - Complete
 ---
 
 # Revision 34
+
+<h2>Patch 4/Hotfix 10</h2>
 
 I've created a [Discord](https://discord.com/invite/baldursgoonsacks) because the comments section on the collection page is weaksauce.
 
@@ -12158,6 +12119,8 @@ I've created a [Discord](https://discord.com/invite/baldursgoonsacks) because th
 
 # Revision 33
 
+<h2>Patch 4/Hotfix 10</h2>
+
 All subclasses will be showing now, buggered up with revision 32. Sorry about that.\
 \
 Moved clothing mods from optional to the main download. If you don't want them just don't take them from the tutorial chest. Saves me hassle and removes clutter from the optional mods.\
@@ -12213,6 +12176,8 @@ Moved clothing mods from optional to the main download. If you don't want them j
 ---
 
 # Revision 32
+
+<h2>Patch 4/Hotfix 10</h2>
 
 [Compatibility Framework](https://www.nexusmods.com/baldursgate3/mods/1933) update has some subclasses conflicting again, if a subclass you're using/wanting to use is not showing up, place it lower in the load order. **I AM GATHERING THE PATCHES TO FIX THIS FOR REVISION 33!**
 
@@ -12272,6 +12237,8 @@ Moved clothing mods from optional to the main download. If you don't want them j
 
 # Revision 31
 
+<h2>Patch 4/Hotfix 10</h2>
+
 Accidentally moved [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) out of optional mods lol\
 \
 **WARNING FOR** [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) **OPTIONAL MOD:** If you are updating from version bellow 2.0.0.0 then you need to do a clean uninstall of the previous version, follow this step:
@@ -12321,6 +12288,8 @@ Accidentally moved [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3
 
 # Revision 30
 
+<h2>Patch 4/Hotfix 10</h2>
+
 Get the new BG3 MM load order for Dragonborn breath weapons to be functional, "Fizbans Treasury of Dragons - Dragonborn" had a conflict. Has to be loaded after "Stronger Bosses".\
 \
 [Tactician Plus](https://www.nexusmods.com/baldursgate3/mods/661) reverted to 1.4 from 1.4.1 due to incompatibility with [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) _"Damage Plus - E."_\
@@ -12332,7 +12301,7 @@ Difficulty Plus author aware of the conflict.\
 
 # Revision 29
 
-Patch 4! Subscribe to my YT channel! New showcase dropping tomorrow, help me reach 1000 subs!
+<h2>Patch 4/Hotfix 10</h2>
 
 ---
 
@@ -12379,8 +12348,9 @@ Cleaned up load order in a way where items tutorial chest will be broken up cate
 
 # Revision 28
 
-Patch 4! No issues on my end, let me know of any issues you have.\
-(And oi, subscribe to my YT channel. I'm chasing 1000 subs innit)
+<h2>Patch 4</h2>
+
+Patch 4! No issues on my end, let me know of any issues you have.
 
 ---
 
@@ -12435,7 +12405,7 @@ Added (optional mods):
 
 # Revision 27
 
-<h2>This is a test revision, for a stable experience stay on Hotfix 9 with Revision 26! LET ME KNOW OF ANY PROBLEMS IN THE COMMENTS!</h2>
+<h2>Patch 4 - This is a test revision, for a stable experience stay on Hotfix 9 with Revision 26! LET ME KNOW OF ANY PROBLEMS IN THE COMMENTS!</h2>
 
 * **ALWAYS** "DELETE ALL" WHEN PROMPTED BY VORTEX DURING AN UPDATE! Sort mods by collection to see if anything is left over and remove it!
 * **Note:** As a precaution I advise respeccing your character(s) to another class whenever your class/subclass gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues go back to the previous revision. Then follow the above advice. (In most cases this is not necessary)
@@ -12526,6 +12496,8 @@ Load order reorganised to make looking through character creation options easier
 
 # Revision 25
 
+<h2>Patch 3/Hotfix 9</h2>
+
 EDIT: I identified a load order issue, [Big Dwarven Beards](https://www.nexusmods.com/baldursgate3/mods/3810) must currently be loaded after other CC mods. Will be fixed for next revision.\
 \
 **ESSENTIAL:** You must change the difficulty down from Tactician and put it back up to Tactician for all changes to take effect from Stronger Bosses and Enemies/[Tactician Plus](https://www.nexusmods.com/baldursgate3/mods/661).\
@@ -12588,6 +12560,8 @@ Further updated per-mod instructions on Vortex.
 
 # Revision 24
 
+<h2>Patch 3/Hotfix 9</h2>
+
 **ESSENTIAL:** You must change the difficulty down from Tactician and put it back up to Tactician for all changes to take effect from [Tactician Plus](https://www.nexusmods.com/baldursgate3/mods/661).\
 \
 Instructions updated for all mods with a specific mod type; Replacer, Engine Injector etc. Added instructions for mods that should not be installed manually, and should only be installed through the collection. This is due to it extracting specific files and not all of them, in cases of mods not being Vortex friendly out of the box.\
@@ -12632,6 +12606,8 @@ Instructions updated for all mods with a specific mod type; Replacer, Engine Inj
 ---
 
 # Revision 23
+
+<h2>Patch 3/Hotfix 9</h2>
 
 **ESSENTIAL:** You must change the difficulty down from Tactician and put it back up to Tactician for all changes to take effect from [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782).\
 \
@@ -12684,6 +12660,8 @@ I was going to do the same to [Immersive AI](https://www.nexusmods.com/baldursga
 
 # Revision 22
 
+<h2>Patch 3/Hotfix 9</h2>
+
 **Note:** As a precaution I advise respeccing your character(s) to another class whenever your class/subclass gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues go back to the previous revision. Then follow the above advice. (In most cases this is not necessary) 
 
 ---
@@ -12700,6 +12678,8 @@ I was going to do the same to [Immersive AI](https://www.nexusmods.com/baldursga
 
 # Revision 21
 
+<h2>Patch 3/Hotfix 9</h2>
+
 ---
 
 <h2>Updated 🔧</h2>
@@ -12709,6 +12689,8 @@ I was going to do the same to [Immersive AI](https://www.nexusmods.com/baldursga
 ---
 
 # Revision 20
+
+<h2>Patch 3/Hotfix 9</h2>
 
 I'm aware that Immersive AI and Enemies Enhanced are in need up updates, there is some odd behaviour occurring at times in combat. I am always on the lookout for said updates, if it doesn't happen soon enough for my liking I will make some changes to the collection. Thankfully both mods in question should be completely safe to remove mid playthrough, if they're bothering you.
 
@@ -12742,6 +12724,8 @@ I'm aware that Immersive AI and Enemies Enhanced are in need up updates, there i
 ---
 
 # Revision 19
+
+<h2>Patch 3/Hotfix 9</h2>
 
 Check your potion bag for the items from Customizable Loot Aura, read the mod page. It's a super duper useful mod.\
 \
@@ -12779,6 +12763,8 @@ Whenever classes/subclasses you're using get updated I recommend respeccing out 
 
 # Revision 18
 
+<h2>Patch 3/Hotfix 9</h2>
+
 [Random Enemies](https://www.nexusmods.com/baldursgate3/mods/1964) is now an optional file.
 
 ---
@@ -12810,6 +12796,8 @@ Whenever classes/subclasses you're using get updated I recommend respeccing out 
 
 # Revision 17
 
+<h2>Patch 3/Hotfix 9</h2>
+
 ---
 
 <h2>Added 📦</h2>
@@ -12820,6 +12808,8 @@ Whenever classes/subclasses you're using get updated I recommend respeccing out 
 ---
 
 # Revision 16
+
+<h2>Patch 3/Hotfix 9</h2>
 
 Been playing quite a bit with [Random Enemies](https://www.nexusmods.com/baldursgate3/mods/1964), it's really fun even if it gives out some weird buffs from time to time. Definitely makes combat more dynamic, so I'm adding it in.\
 \
@@ -12841,6 +12831,8 @@ Soon I'll start splitting some things off as optional files, I haven't done so y
 ---
 
 # Revision 15
+
+<h2>Patch 3/Hotfix 9</h2>
 
 [Actual Green-Flame Blade (5e Spells and SCAG patch)](https://www.nexusmods.com/baldursgate3/mods/2641) got a an update and changed its VFX library dependency. The old loose files have been removed.
 
@@ -12871,6 +12863,8 @@ Soon I'll start splitting some things off as optional files, I haven't done so y
 
 # Revision 14
 
+<h2>Patch 3/Hotfix 9</h2>
+
 ---
 
 <h2>Added 📦</h2>
@@ -12895,6 +12889,8 @@ Changed:
 ---
 
 # Revision 13
+
+<h2>Patch 3/Hotfix 9</h2>
 
 ---
 
@@ -12923,6 +12919,8 @@ Changed:
 
 # Revision 12
 
+<h2>Patch 3/Hotfix 9</h2>
+
 If you're playing a Druid I recommend respeccinng out of that class/to level 1, saving, updating, loading and changing back. Just as a precaution for any potential issues.
 
 ---
@@ -12936,6 +12934,8 @@ If you're playing a Druid I recommend respeccinng out of that class/to level 1, 
 ---
 
 # Revision 11
+
+<h2>Patch 3/Hotfix 9</h2>
 
 If you're playing a Monk or Druid I recommend respeccinng out of that class/to level 1, saving, updating, loading and changing back. Just as a precaution for any potential issues. 
 
@@ -12960,6 +12960,8 @@ If you're playing a Monk or Druid I recommend respeccinng out of that class/to l
 
 # Revision 10
 
+<h2>Patch 3/Hotfix 9</h2>
+
 Exhaustion needs some explaining on how it works, it will be on the About page, under Main Features in a drop down box.
 
 ---
@@ -12981,6 +12983,8 @@ Exhaustion needs some explaining on how it works, it will be on the About page, 
 
 # Revision 9
 
+<h2>Patch 3/Hotfix 9</h2>
+
 Changed:\
 Better Containers (6x7) to Better Containers (6x7) 0.85 scale
 
@@ -12996,6 +13000,8 @@ Better Containers (6x7) to Better Containers (6x7) 0.85 scale
 ---
 
 # Revision 8
+
+<h2>Patch 3/Hotfix 9</h2>
 
 Load order has been reorganised in a way that should avoid any potential problems in the future. Class/race changes near the bottom of the list.\
 \
@@ -13026,6 +13032,8 @@ Don't update [Norbyte's Baldur's Gate 3 Script Extender](https://www.nexusmods.c
 
 # Revision 7
 
+<h2>Patch 3/Hotfix 9</h2>
+
 Green Flame Blade C and World Tooltips will show as missing upon loading. This is all good!
 
 ---
@@ -13047,6 +13055,8 @@ Changed:
 ---
 
 # Revision 6
+
+<h2>Patch 3/Hotfix 9</h2>
 
 **NOTE: Whenever updating** [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782?tab=description) **you must drop your difficulty down, then put it back up to Tactician difficulty for all changes to take effect!**
 
@@ -13086,6 +13096,8 @@ Immersive AI has had a huge update, and to try and let more of the extensive cha
 
 # Revision 5
 
+<h2>Patch 3/Hotfix 9</h2>
+
 New Rogue subclass, the Pirate! A new dice set! And a few more character customisation mods!
 
 ---
@@ -13103,6 +13115,8 @@ New Rogue subclass, the Pirate! A new dice set! And a few more character customi
 
 # Revision 4
 
+<h2>Patch 3/Hotfix 9</h2>
+
 Added a few more sweet character customisation mods!
 
 ---
@@ -13118,11 +13132,15 @@ Added a few more sweet character customisation mods!
 
 # Revision 3
 
+<h2>Patch 3/Hotfix 9</h2>
+
 Rolled back [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037?tab=description) to 2.4 and removed optional file, due to load order issues. (My mistake, will be included in Revision 5 most likely.)
 
 ---
 
 # Revision 2
+
+<h2>Patch 3/Hotfix 9</h2>
 
 ---
 
@@ -13157,5 +13175,7 @@ Rolled back [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mod
 ---
 
 # Revision 1
+
+<h2>Patch 3/Hotfix 8</h2>
 
 Initial release.
