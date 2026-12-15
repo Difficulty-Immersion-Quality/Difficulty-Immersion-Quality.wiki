@@ -79,7 +79,7 @@ gitea:
 
 * Proficiency & Expertise in [**_Performance_**](https://bg3.wiki/wiki/Performance)
 * [**_Musical Instrument Proficiency_**](https://bg3.wiki/wiki/Proficiency#Instrument_proficiency)
-* Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_\(status_group\)) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_\(status_group\)).
+* Advantage on Saving Throws against being [**_Charmed_**](https://bg3.wiki/wiki/Charmed_%28status_group%29) or [**_Frightened_**](https://bg3.wiki/wiki/Frightened_%28status_group%29).
 
 [**_Folk Hero_**](https://bg3.wiki/wiki/Folk_Hero)**:**
 
@@ -99,7 +99,7 @@ gitea:
 [**_Outlander_**](https://bg3.wiki/wiki/Outlander)**:**
 
 * Proficiency & Expertise in [**_Survival_**](https://bg3.wiki/wiki/Survival)
-* You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_\(Cantrip\)) cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat) spell once per Long Rest.
+* You know the [**_Resistance_**](https://bg3.wiki/wiki/Resistance_%28Cantrip%29) cantrip, the [**_Speak with Animals_**](https://bg3.wiki/wiki/Speak_with_Animals) spell, and can cast the [**_Expeditious Retreat_**](https://bg3.wiki/wiki/Expeditious_Retreat) spell once per Long Rest.
 
 [**_Sage_**](https://bg3.wiki/wiki/Sage)**:**
 
@@ -114,7 +114,7 @@ gitea:
 [**_Urchin_**](https://bg3.wiki/wiki/Urchin)**:**
 
 * Proficiency & Expertise in [**_Stealth_**](https://bg3.wiki/wiki/Stealth)
-* 1.5 metres (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_\(class_action\)).
+* 1.5 metres (5 feet) extra [**_Movement Speed_**](https://bg3.wiki/wiki/Resources#Movement_speed) & [**_One with Shadows_**](https://bg3.wiki/wiki/One_with_Shadows_%28class_action%29).
 
 [**_Haunted One_**](https://bg3.wiki/wiki/Haunted_One)**:**
 

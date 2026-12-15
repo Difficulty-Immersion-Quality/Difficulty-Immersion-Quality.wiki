@@ -148,8 +148,8 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
 
    ![Screenshot 2026-05-29 140246.png](uploads/dc2d134e8b2ca79e40a248f68142d177/Screenshot_2026-05-29_140246.png)
 5. Now you are free to select optional mods from the DIQ Extras addon collection or optionals from the main collection. Do so by filtering the left pane in MO2 using the following tags. See the image below to identify where to type these tags.
-   * **\[OPTIONAL\]** for main collection optional mods.
-   * **\[EXTRAS\]** for DIQ Extras addon mods.
+   * **&#91;OPTIONAL&#93;** for main collection optional mods.
+   * **&#91;EXTRAS&#93;** for DIQ Extras addon mods.
 
    ![image.png](uploads/edf5f206c269e17b33741b2cc5ab29ea/image.png)
 
@@ -341,11 +341,11 @@ Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, wh
     This is what I've named mine:
 
     ![image.png](uploads/d5862b8bf0e2e06fc7d97cb7b3bf5a00/image.png)
-13. Once you've created that profile, select it with the button at the bottom of that window. You are now free to sort the \[OPTIONAL\] and \[EXTRAS\] mods using the "Filter" at the bottom of the left pane in MO2.
+13. Once you've created that profile, select it with the button at the bottom of that window. You are now free to sort the &#91;OPTIONAL&#93; and &#91;EXTRAS&#93; mods using the "Filter" at the bottom of the left pane in MO2.
 
     ![image.png](uploads/c86c01d336bf39c359b9b1bbef3979b3/image.png)
 
-    Here is an example of what sorting for \[OPTIONAL\] looks like.
+    Here is an example of what sorting for &#91;OPTIONAL&#93; looks like.
 
     > [!warning]
     >

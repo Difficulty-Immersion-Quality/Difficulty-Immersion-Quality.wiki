@@ -787,7 +787,7 @@ gitea:
 * [Nightwarden Minthara](https://www.nexusmods.com/baldursgate3/mods/22156)
 * [Shadowheart Hair Physics](https://www.nexusmods.com/baldursgate3/mods/25795)
 * [Shadowheart Hair Tweak](https://www.nexusmods.com/baldursgate3/mods/5885) `Shadowheart Hair Tweak - De-creased`\
-  \[FILE REPLICATION] Removed the `Resources` folder with adjustments to the circlet that makes it stretch out away from her forehead and over the bangs; not very immersive.
+  &#91;FILE REPLICATION] Removed the `Resources` folder with adjustments to the circlet that makes it stretch out away from her forehead and over the bangs; not very immersive.
 * [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) `STAV AIO Softer`
 * [ABSolutely Companions](https://www.nexusmods.com/baldursgate3/mods/19073) `STAV ABSolutely Companions AIO`; `STAV ABSolutely Shadowheart Softer`
 * [Galestarion](https://www.nexusmods.com/baldursgate3/mods/23900) `STAV Galestarion`
@@ -1468,7 +1468,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Mayrina and Brothers Edits](https://www.nexusmods.com/baldursgate3/mods/20674)
 * [Barcus Wroot - Dynamic Appearances](https://www.nexusmods.com/baldursgate3/mods/21518)
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) `All in One Version (seperate paks)`\
-  \[FILE REPLICATION] Removed `LadyJannath_Restyled_a09560f1-2b86-ab4a-f2f9-f07d2a0afed6.pak` & `TheHallowleafs_Restyled_V2_2ba50661-8286-c5ba-776f-1544289685c9.pak`.
+  &#91;FILE REPLICATION] Removed `LadyJannath_Restyled_a09560f1-2b86-ab4a-f2f9-f07d2a0afed6.pak` & `TheHallowleafs_Restyled_V2_2ba50661-8286-c5ba-776f-1544289685c9.pak`.
 * [Shadowheart Concept Art Tattoos](https://www.nexusmods.com/baldursgate3/mods/18629) `ShadowheartTattoos_AIO`
 * [Nightwarden Minthara](https://www.nexusmods.com/baldursgate3/mods/22156) `Nightwarden Minthara - Adytum`
 * [Distinctive Arrows of Slaying](https://www.nexusmods.com/baldursgate3/mods/20199)
@@ -1736,7 +1736,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-* A very large portion of time went into making sure all the Vortex metadata was good, so mod names are now all formatted like `mod page name: mod file name`; they also have prefixes and affixes such as \[OPTIONAL] and \[FILE REPLICATION].
+* A very large portion of time went into making sure all the Vortex metadata was good, so mod names are now all formatted like `mod page name: mod file name`; they also have prefixes and affixes such as &#91;OPTIONAL] and &#91;FILE REPLICATION].
 * Configs were overhauled again again, with a large focus on keybind cohesion and such. Read more about it on the [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) changelog.
 * This revision wasn't really supposed to be this, but it is this. Many piles of bug fixes, removals, and VERY particular additions; a little bit of shuffling between DIQ and its addons too. I also went about changing many visual overhauls for NPCs, opting for more grounded and BG3 feeling overhauls from PoisonValentine, a valued member of the community. This revision might disappoint some people, it's a rather conservative approach, but I can't provide the best experience if I don't have standards and draw very specific lines. As always DIQ is focused on cleanliness, compatibly, functionality, cohesion, etc., "quality" is in the name and I'll do what I gotta do.
 * With Revision 145 of DIQ a higher standard was adopted for head preset inclusions, unfortunately this means many very great pieces had to be removed. I was not aware that it's seemingly not common practice to have custom skeletons for the piercing and beard placements, many authors who have brilliantly sculpted heads also have floating piercings and gaping holes in their beards. Some inclusions might still be hit and miss in spots, but the large majority should have near perfect beard and piercing placements.
@@ -1810,7 +1810,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Femme Githyanki Heads](https://www.nexusmods.com/baldursgate3/mods/14031)
 * [Resting Gith Face - Male Gith Heads and Lae'zel -](https://www.nexusmods.com/baldursgate3/mods/10173) `- RGF - UTAV`
 * [Koralina's Aesthetics - Head Collection](https://www.nexusmods.com/baldursgate3/mods/9479) \
-  \[Unique Tav version]
+  &#91;Unique Tav version]
 * [Even More Heads by Koralina](https://www.nexusmods.com/baldursgate3/mods/9826) `Even More Heads - Unique Tav`
 * [Jules' Heads](https://www.nexusmods.com/baldursgate3/mods/12136) `Jules Heads - UTAV`
 * [Egg's Heads - Jaan'Lul and Ad'Doth](https://www.nexusmods.com/baldursgate3/mods/12335) `Jaan'Lul and Ad'Doth's Head (UNIQUE TAV)`
@@ -1846,7 +1846,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Speak with Dead Rework and Tweaks](https://www.nexusmods.com/baldursgate3/mods/2144) `Speak with Dead Tweaks`
 * [Scratch and Shovel](https://www.nexusmods.com/baldursgate3/mods/3423) \
   Yeah this one just can't be removed mid-playthrough at all, if you're continuing an existing playthrough with this update you need to keep this mod.\
-  In Vortex it's named with \[PENDING REMOVAL - NOT SAFE TO REMOVE MID-PLAYTHROUGH], it will be removed pending doing bulk changes that aren't mid-playthrough friendly in the future.
+  In Vortex it's named with &#91;PENDING REMOVAL - NOT SAFE TO REMOVE MID-PLAYTHROUGH], it will be removed pending doing bulk changes that aren't mid-playthrough friendly in the future.
 
 <h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a>: 🧙🏻‍♂️</h3>
 
@@ -1903,7 +1903,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [A Nice Simple Hug - Longer Hug for Astarion - Act 2](https://www.nexusmods.com/baldursgate3/mods/21645) `HT_NiceSimpleHug`
 * [A Beautiful Webbing - Minthara's Romance Scene Unlocked](https://www.nexusmods.com/baldursgate3/mods/18685) `A Beautiful Webbing - Minthara's Romance Unlocked`
 * [Minthara Auto-Knockout](https://www.nexusmods.com/baldursgate3/mods/21836) `Minthara Auto-KO - Combined Version`; `Patch for Additional Grove Raid Dialogue Options`\
-  \[No dialogue change version]
+  &#91;No dialogue change version]
 * [Auntie Ethel Always Surrenders](https://www.nexusmods.com/baldursgate3/mods/22300) `Auntie Ethel Always Surrenders To The Party Leader`
 * [Florrick Is Not Dumb](https://www.nexusmods.com/baldursgate3/mods/19763) `FlorrickIsNotDumb`
 * [Vlaakith Portrait Dialogue Fix](https://www.nexusmods.com/baldursgate3/mods/21874)
@@ -2030,7 +2030,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Stomp that Tadpole](https://www.nexusmods.com/baldursgate3/mods/17485)
 * [Aylin Always Summons Moonlight Slivers](https://www.nexusmods.com/baldursgate3/mods/18079)
 * [BFR: Gale - Find Familiar: Tara](https://mod.io/g/baldursgate3/m/gale-find-familiar-tara#description) `Tara`\
-  \[mod.io]
+  &#91;mod.io]
 
 <h3>UI:💻</h3>
 
@@ -2067,7 +2067,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Configs`; `DIQ Misc Patches`; `DIQ Misc Patches - Overrides`; `DIQ Dialogue Patches`
 * [Goon's Dividers - Organise Your Load Order](https://www.nexusmods.com/baldursgate3/mods/17306) `Goon's Dividers`\
   Removed dividers I wasn't actually using.\
-  \[EXCLUDED FROM WABBAJACK]
+  &#91;EXCLUDED FROM WABBAJACK]
 * [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834) `Goon's Library`
 * [Adytum Nzx](https://www.nexusmods.com/baldursgate3/mods/20520)
 * [Cat's Library](https://www.nexusmods.com/baldursgate3/mods/17245)
@@ -4852,7 +4852,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 * Valkrana's Skeleton Emporium
 * Features from DnD 5E Spelljammer
 * The Ruffian - A Strength Rogue
-* The Genie Patron for Warlock + Added _GenieWarlock_ToggledWrath_.
+* The Genie Patron for Warlock + Added `GenieWarlock_ToggledWrath`.
 * The Fathomless Patron for Warlock
 * Shadow Magic - Sorcerer Subclass
 * Champion fighter PHB 2024
@@ -6298,7 +6298,7 @@ Jerinski's Heads for the Short Lads + _Patch for Unique Tav or Kaz Virtual Tav_.
 * Ghouls Simple Braid and Ponytail Hairstyle
 * Jerinski's Alt Hairs
 * P4 Bangs Bangs Everywhere
-* P4 Patches _Patches_for_VFX_Heads_.
+* P4 Patches `Patches_for_VFX_Heads`.
 
 <h3>Updated optional mods: 🔧</h3>
 
@@ -10400,7 +10400,7 @@ If destroying the items isn't enough respec all characters.
 * [Illrigger Class - MCDM's revised knight of the Nine Hells](https://www.nexusmods.com/baldursgate3/mods/5876) `Compatible with IUI Assets`\
   It won't have icons until it's included in an Improved UI - Assets update.
 * [Bhaal Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/5894) \
-  Tag will show as \[Not Found\] in the related dialogue options, apart from that it looks awesome. Something the author is looking to fix.
+  Tag will show as &#91;Not Found&#93; in the related dialogue options, apart from that it looks awesome. Something the author is looking to fix.
 
 ---
 
@@ -11700,7 +11700,7 @@ MODS NEED UPDATING TO SCRIPT EXTENDER V10! APOLOGIES IF YOU HAVE ISSUES! PLEASE 
 Do not use [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922) functions until it is updated, or if you roll back to Script Extender V9!\
 \
 Characters with a modded Eldritch Blast from [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) will need to respec and learn it again.\
-**Note:** As a precaution I advise respeccing your character(s) to another non-caster class (Barbarian/Rogue/Fighter) whenever your class/subclass/spell list gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod changelog/instructions, follow the precaution, or wing it?)\
+**Note:** As a precaution I advise respeccing your character(s) to another non-caster class (Barbarian/Rogue/Fighter) whenever your class/subclass/spell list gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod changelog/instructions, follow the precaution, or wing it?)
 
 ---
 

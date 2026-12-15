@@ -119,7 +119,7 @@ By the end of the game, you'll probably be level 17-ish; you can edit the thresh
 
 ### Optimal Strategies
 
-* Take advantage of [Sensible Ambushing - Stealth Combat Overhaul](https://www.nexusmods.com/baldursgate3/mods/13114)'s changes; get your characters [hidden](https://bg3.wiki/wiki/Hiding_\(Condition\)) before encounters, and take advantage of the environment.
+* Take advantage of [Sensible Ambushing - Stealth Combat Overhaul](https://www.nexusmods.com/baldursgate3/mods/13114)'s changes; get your characters [hidden](https://bg3.wiki/wiki/Hiding_%28Condition%29) before encounters, and take advantage of the environment.
 * Adopt a more conservative play style; spread your party members out when appropriate, and don't get tunnel vision.
 * Use lots of crowd control and preventative strategies, buffing your party and debuffing hostile NPCs; damaging [spells](https://bg3.wiki/wiki/Spells) aren't always the best spells!
 * Casters using [Concentration](https://bg3.wiki/wiki/Concentration) [spells](https://bg3.wiki/wiki/Spells) should have [Constitution](https://bg3.wiki/wiki/Constitution) [Proficiency](https://bg3.wiki/wiki/Proficiency) to succeed [Saving Throws](https://bg3.wiki/wiki/Saving_throws) more often; you can get this from numerous sources, such as gear.
@@ -138,7 +138,7 @@ By the end of the game, you'll probably be level 17-ish; you can edit the thresh
 * The lower your [hit points](https://bg3.wiki/wiki/Hit_points) are, the higher your chances of receiving bad injuries from taking damage; stay healed up!
 * Have a character with a high [Medicine](https://bg3.wiki/wiki/Medicine) skill, and give them the Triage Kit trinket from Arron, which acts as a 1/day per-character injury kit.
 * Getting a boatload of injuries is worse than burning through some supplies; don't push yourself too hard by taking on encounters without adequate means, or you'll get punished. Plan things out; don't zug zug!
-* Avoid going [down](https://bg3.wiki/wiki/Downed_\(Condition\)). It kind of goes without saying, but it's not entirely benign like it is in vanilla, and will basically guarantee an injury.
+* Avoid going [down](https://bg3.wiki/wiki/Downed_%28Condition%29). It kind of goes without saying, but it's not entirely benign like it is in vanilla, and will basically guarantee an injury.
 * Don't be too shy about burning a spell slot on [Lesser Restoration](https://bg3.wiki/wiki/Lesser_Restoration); if the medium-severity injury that can be removed by it is a bother, then it's probably worth it.
 
 ### Making It Easier
