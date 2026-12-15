@@ -11701,7 +11701,7 @@ Do not use [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922)
 \
 Characters with a modded Eldritch Blast from [Scarlet Warlock - Eldritch Blast Overhaul](https://www.nexusmods.com/baldursgate3/mods/1462) will need to respec and learn it again.\
 **Note:** As a precaution I advise respeccing your character(s) to another non-caster class (Barbarian/Rogue/Fighter) whenever your class/subclass/spell list gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod changelog/instructions, follow the precaution, or wing it?)\
-\
+
 ---
 
 <h2>Moved 📨</h2>
