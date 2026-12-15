@@ -54,9 +54,9 @@ Prior to updating, it is recommended that you do the following to maintain the h
 
 > [!important]
 >
-> Read the [[📖 Changelogs|98-Changelogs]]; not just the most recent, but all [[📖 Changelogs|98-Changelogs]] from the revision you are currently on up to the most recent.
+> Read the [[📖 Changelogs|50-Changelogs]]; not just the most recent, but all [[📖 Changelogs|50-Changelogs]] from the revision you are currently on up to the most recent.
 >
-> For mid-playthrough updating, you must follow any specific instructions found on the [[📖 Changelogs|98-Changelogs]]. This may consist of things such as respeccing character classes, unequipping items, etc.
+> For mid-playthrough updating, you must follow any specific instructions found on the [[📖 Changelogs|50-Changelogs]]. This may consist of things such as respeccing character classes, unequipping items, etc.
 
 > [!note]
 >

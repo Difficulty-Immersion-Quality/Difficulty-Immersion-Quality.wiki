@@ -185,7 +185,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 > Double-check once you're in the game that **_Honour Ruleset_** is active.
 
 - Don't sleep on further information provided on this wiki, such as [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]] and [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]], if something goes wrong or you end up with questions.
-- Don't update mid-playthrough without reading [[📥 Updating|04-Updating]] and [[📖 Changelogs|98-Changelogs]]!
+- Don't update mid-playthrough without reading [[📥 Updating|04-Updating]] and [[📖 Changelogs|50-Changelogs]]!
 - If you need further assistance or just want to be a part of the DIQ community, join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports, or need assistance, provide as much information as possible so I, or another DIQ community member, can remedy it effectively!
 

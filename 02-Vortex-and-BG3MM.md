@@ -137,7 +137,7 @@ gitea:
    > Hotfixes Larian pushes typically don't break anything; if native mods or Script Extender get broken, they're pretty quick to be updated. All in all, just don't assume the worst and jump the gun into downgrading when it's very likely to just be a complete waste of time.
 
    ![](https://i.postimg.cc/3JwyMVC7/Screenshot-2024-10-27-150805.png)
-2. Read over [📑 Optional Mods](99-Included-Mods#optional-mods) for information on each optional mod prior to installing them; they're optional for a multitude of reasons.\
+2. Read over [📑 Optional Mods](51-Included-Mods#optional-mods) for information on each optional mod prior to installing them; they're optional for a multitude of reasons.\
    This step ensures you won't have questions such as: "Why does my Tav have different tattoos?", "How can I remove this chat box?", and "Why is my main menu black?"
 
    > [!tip]
@@ -291,7 +291,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 Please **Endorse** (the thumbs-up button) the collection if you enjoy it! If you really enjoy it and want to support DIQ's continued growth, I have a [Ko-fi](https://ko-fi.com/baldursgoonsack) you can donate to!
 
 - Don't sleep on further information provided on this wiki, such as [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]] and [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]], if something goes wrong or you end up with questions.
-- Don't update mid-playthrough without reading [[📥 Updating|04-Updating]] and [[📖 Changelogs|98-Changelogs]]!
+- Don't update mid-playthrough without reading [[📥 Updating|04-Updating]] and [[📖 Changelogs|50-Changelogs]]!
 - If you need further assistance or just want to be a part of the DIQ community, join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports, or need assistance, provide as much information as possible so I, or another DIQ community member, can remedy it effectively!
 

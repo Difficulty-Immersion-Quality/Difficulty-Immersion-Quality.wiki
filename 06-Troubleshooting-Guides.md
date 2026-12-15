@@ -328,7 +328,7 @@ Not only can they be overwritten, but the staging folders for them in [Vortex](h
 **Additional things to try:**
 
 1. Update or clean reinstall your display drivers.
-2. Disable [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) and any other optional high-resolution texture mods (see [📑 Optional Mods](99-Included-Mods#optional-mods)). These are a common cause of flickering and pop-in.
+2. Disable [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) and any other optional high-resolution texture mods (see [📑 Optional Mods](51-Included-Mods#optional-mods)). These are a common cause of flickering and pop-in.
 3. Experiment with unequipping pieces of gear, primarily cosmetics from DIQ Extras with high-resolution textures.
 
 > [!note]
