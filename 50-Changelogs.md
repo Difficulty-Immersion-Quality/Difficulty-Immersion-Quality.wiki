@@ -28,6 +28,19 @@ gitea:
 - [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
+**Supplemental Information:**
+
+- [[📖 Changelogs|50-Changelogs]]
+- [[🗂 Included Mods|51-Included-Mods]]
+
+**Community Resources:**
+
+- [[🧝‍♀️ Backgrounds, Races & Feats|60-Backgrounds-Races-and-Feats]]
+- [[🧙‍♂️ Classes|61-Classes]]
+- [[✨ Spells|62-Spells]]
+- [[⚔️ Items|63-Items]]
+- [[🔮 Misc Abilities|64-Misc-Abilities]]
+
 ---
 
 # Revision 154 - Patch 8/Hotfix 36 - RIP DIQ Horny. Time to Play DIQ Instead of Playing with Your DIQ.

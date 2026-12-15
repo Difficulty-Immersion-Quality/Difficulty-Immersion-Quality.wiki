@@ -22,6 +22,19 @@ gitea:
 - [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]]
 - [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]]
 
+**Supplemental Information:**
+
+- [[📖 Changelogs|50-Changelogs]]
+- [[🗂 Included Mods|51-Included-Mods]]
+
+**Community Resources:**
+
+- [[🧝‍♀️ Backgrounds, Races & Feats|60-Backgrounds-Races-and-Feats]]
+- [[🧙‍♂️ Classes|61-Classes]]
+- [[✨ Spells|62-Spells]]
+- [[⚔️ Items|63-Items]]
+- [[🔮 Misc Abilities|64-Misc-Abilities]]
+
 > [!tip]
 >
 > This wiki is kept in sync on both [GitLab](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/00-Home) and [Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home). If GitLab rate-limits you, switch to Codeberg. GitLab allows 60 requests per hour, per IP address, for "unauthenticated" traffic (when you're not signed in). For more information: https://docs.gitlab.com/user/gitlab_com/rate_limits/#sustained-limits
