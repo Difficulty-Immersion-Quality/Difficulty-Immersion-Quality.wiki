@@ -2999,8 +2999,6 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-* Standby for changelog
-
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
 * [Basket Underwear to Underwear Slot](https://www.nexusmods.com/baldursgate3/mods/1186) \
@@ -5462,7 +5460,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 * [Myky's Tintable Piercings](https://www.nexusmods.com/baldursgate3/mods/11941) \
   Now an AIO instead of multiple files.
 * [Celestial Threads](https://www.nexusmods.com/baldursgate3/mods/12122) \
-  Now and AIO instead of multiple files.
+  Now an AIO instead of multiple files.
 * [SCO - Toolkit](https://www.nexusmods.com/baldursgate3/mods/14765)
 * [Kascayde's Lingerie - Corsets and Fishnets Galore](https://www.nexusmods.com/baldursgate3/mods/14627)
 * [Lydia's Heads - Servants of the Raven Queen (Shadar-kai)](https://www.nexusmods.com/baldursgate3/mods/11450)
@@ -6392,10 +6390,6 @@ Refer to Revision 124.
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
 <h3>Added: 💯</h3>
 
 * [PK Elven Squad](https://www.nexusmods.com/baldursgate3/mods/13641) + `uTav Patch`
@@ -6490,10 +6484,6 @@ Refer to Revision 124.
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
 <h3>Added: 💯</h3>
 
 * [Physics Hair Pack](https://www.nexusmods.com/baldursgate3/mods/13616)
@@ -6580,10 +6570,6 @@ Refer to Revision 124.
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Updated: ✅</h3>
 
@@ -6681,10 +6667,6 @@ Cooked update, accidental duplicate file. Refer to 119.
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
@@ -6785,10 +6767,6 @@ Cooked update, accidental duplicate file. Refer to 119.
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
 <h3>Updated: ✅</h3>
 
 * [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
@@ -6878,10 +6856,6 @@ Cooked update, accidental duplicate file. Refer to 119.
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
@@ -6994,10 +6968,6 @@ The following are redundant and not harmful to remove.
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
 * [Medusae's Muses (Heads for Type 1 and 3 Bodies)](https://www.nexusmods.com/baldursgate3/mods/8731)
@@ -7066,10 +7036,6 @@ The following are redundant and not harmful to remove.
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Updated: ✅</h3>
 
@@ -7191,10 +7157,6 @@ The following are redundant and not harmful to remove.
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
@@ -7325,10 +7287,6 @@ Jerinski's Heads for the Short Lads + _Patch for Unique Tav or Kaz Virtual Tav_.
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
 <h3>Updated: ✅</h3>
 
 * whoops I overwrote this changelog accidentally and have no idea what was what.
@@ -7414,10 +7372,6 @@ The following mods are not safe to remove mid-playthrough:
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Added: 💯</h3>
 
@@ -7523,10 +7477,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
@@ -7738,10 +7688,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> **REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
 * [Mantis' Face Preset Collections](https://www.nexusmods.com/baldursgate3/mods/11456) `Fantasy Presets`\
@@ -7855,23 +7801,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> Attention! This is the last stable release for a game version we've been on for months. Don't ignore the collection page, I've updated lots of information in preparation for this patch 7 release of BG3.
->
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
->
-> # **PATCH 7 TEST BUILD RELEASED! STAY ON PATCH 6/HOTFIX 25 IF YOU DON'T WISH TO BE A GUINEA PIG! Instructions below:**
->
-> **- REVISION 107 OF **[**Difficulty, Immersion, Quality**](https://next.nexusmods.com/baldursgate3/collections/pns4qv)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**\
-> **- REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**\
-> **- REVISION 7 OF **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
->
-> **- STAY ON PATCH 6/HOTFIX 25! It's easily done through Steam betas**\
-> **- STAY ON **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** Release **[**1.0.10.0**](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)**! NOT 1.0.11.0 +**\
-> **- STAY ON **[**Script Extender**](https://github.com/Norbyte/bg3se)** V19! Easily done through **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)**!**\
-> **READ: *****2:Updating Guide - Collection & Game Updates*****⚠️for more info!**
->
-> **Shouldn't have to be said but if you're not intending to play an old version of the game or collection no downgrading is required, you will use the latest version of **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)**, and as of Revision 110 any changes to the **[**Script Extender**](https://github.com/Norbyte/bg3se)** version will be overwritten by the collection and the most recent release acquired on launch.**
 
 <h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
@@ -7989,8 +7918,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
 * [Blossom's Unique Presets](https://www.nexusmods.com/baldursgate3/mods/8560) `Vol.1 - Blossom's Unique Presets`
@@ -8076,8 +8003,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
->
 > Furries rejoice
 
 <h3>Added: 💯</h3>
@@ -8171,8 +8096,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/y0iw7z">DIQ Expanded</a>: 🧙🏻‍♂️</h3>
 
@@ -8297,8 +8220,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
 
 <h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
@@ -8516,8 +8437,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-> Don't forget to buy your goodies from Withers!💯🔥💯🔥💯🔥
-
 <h3>Added: 💯</h3>
 
 * [Em's Dreads and Braids Hair](https://www.nexusmods.com/baldursgate3/mods/8477)
@@ -8656,10 +8575,6 @@ _ScriptExtenderUpdaterConfig.json_ included so people don't stay on SE V19 from 
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-> All new items except for [Drow Weaponry - Fencer](https://www.nexusmods.com/baldursgate3/mods/10873) are available through Withers!💯🔥💯🔥💯🔥
->
-> The above is a lie, I forgot to patch in MIXARMOUR 2, you can get it from the tutorial chest until I update again.
 
 <h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
@@ -8812,10 +8727,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-**❗️Please follow updating instructions.❗**
-
-* Nothing crazy this time. Please review previous changelogs if relevant. Follow updating instructions etc.
-
 <h3>Added: 💯</h3>
 
 * [Stardust Head Preset](https://www.nexusmods.com/baldursgate3/mods/10572)
@@ -8897,10 +8808,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-**❗️Please follow updating instructions.❗**
-
-* Nothing crazy this time. Please review previous changelogs if relevant. Follow updating instructions etc.
 
 <h3>Added: 💯</h3>
 
@@ -9014,10 +8921,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-**❗️Please follow updating instructions.❗**
-
-* Nothing crazy this time. Please review previous changelogs if relevant. Follow updating instructions etc.
-
 <h3>Added: 💯</h3>
 
 * [Elven Weaponry - Bladesinger](https://www.nexusmods.com/baldursgate3/mods/10090)
@@ -9112,10 +9015,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-**❗️WARNING: PLEASE read the entire changelog.❗**
-
-* Nothing crazy this time. Please review previous changelogs if relevant. Follow updating instructions etc.
 
 <h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
@@ -9235,8 +9134,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-**❗️WARNING: PLEASE read the entire changelog.❗**
 
 * If you need the files which were previously optional for your current playthrough, make sure to only download the required files from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). Do not download any optional files from the archive!
 * Alternatively, just Enable the two mods yourself in Vortex.
@@ -9379,9 +9276,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
 
-**❗️WARNING: PLEASE read the entire changelog.❗**
-
-* Nothing scary or tedious this time.
 * The links for the optional Mantis head presets need updating, sorry for the inconvenience.
 
 <h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
@@ -9542,8 +9436,6 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 ---
 
 <h2><a href="https://www.nexusmods.com/games/baldursgate3/collections/k3zucg">DIQ Extras</a> 👔</h2>
-
-**❗️WARNING: PLEASE read the entire changelog.❗**
 
 * Delete the following item if you have acquired it, by placing it inside the summoned tutorial chest.
 * ALSO make sure to at least take one **long rest** before updating, to have the item removed from vendors.\
