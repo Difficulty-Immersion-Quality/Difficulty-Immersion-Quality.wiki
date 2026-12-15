@@ -54,15 +54,15 @@ gitea:
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Feat Requirements Framework](https://www.nexusmods.com/baldursgate3/mods/26028) `FeatRequirementsFramework`
 * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Essential Feats Patch`\
   Replaced by a new `Stackable ASI Feats - Essential Feats Patch - DIQ`.
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Summon Initiative Fixer](https://www.nexusmods.com/baldursgate3/mods/8692) \
   Was just spitting a bunch of red errors mid-combat.
@@ -73,16 +73,16 @@ gitea:
 * [Mazzle and Moxi's Group Climbing Fix (SE Edition)](https://www.nexusmods.com/baldursgate3/mods/23194) `Mazzle Group Climbing 1.5.1`
 * [No Combat or Dialogue Saving - SE](https://www.nexusmods.com/baldursgate3/mods/24548) `NoCombatOrDialogueSaving`
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [JWL Drop All The Loot](https://www.nexusmods.com/baldursgate3/mods/1475) `Drop ALL The Loot`\
   I do a similar edit in DIQ Misc Patches now, with plans to make those Data.txt edits configurable.
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Player Voiced Scenes Priority](https://www.nexusmods.com/baldursgate3/mods/24564)
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353) `BG3-Text-Chat-Mod`\
   Very niche with unoptimised code, bang not really worth the buck.
@@ -93,7 +93,7 @@ gitea:
 * [Respec Tadpoles - Integrated UI](https://www.nexusmods.com/baldursgate3/mods/20538) `Respec Tadpoles`
 * [Respec Tadpoles - Better Various Widgets Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/20541) `RespecTadpolesCaitesCompPatch`
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Move Rotate and Scale Anything Gizmo](https://www.nexusmods.com/baldursgate3/mods/21922) `Mazzle GizmoLib`
 * [Mazzle's Outfit Reviewer (Court of Intense Judgment)](https://www.nexusmods.com/baldursgate3/mods/22819) `Court Of Judgment Outfit Reviewer`
@@ -103,7 +103,7 @@ gitea:
 * [Immersive Environment - Enhanced Weather](https://www.nexusmods.com/baldursgate3/mods/26407) `SGT_Immersive Environment - Act 1`; `SGT_Immersive Environment - Act 2`; `SGT_Immersive Environment - Act 3`\
   Now has an all-in-one.
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Configs - Advanced`\
   Just one set of bin folder configs now. The debug console can be opened for the session with **CTRL+F12**.
@@ -118,58 +118,58 @@ gitea:
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved to optional mods: 💯
+<h3>Moved to optional mods: 💯</h3>
 
 * [Best in Party Skills](https://www.nexusmods.com/baldursgate3/mods/20091)
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Essential Feats Patch - DIQ`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Goon's Misc Bug Fixes](https://www.nexusmods.com/baldursgate3/mods/27527)
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Shadowheart Confronts Viconia Fix](https://www.nexusmods.com/baldursgate3/mods/27196)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Depths of Faerun - Dungeons Overhaul](https://www.nexusmods.com/baldursgate3/mods/27376) `SGT_Depths Of Faerun - Dungeons Overhaul`
 * [Immersive Environment - Enhanced Weather](https://www.nexusmods.com/baldursgate3/mods/26407) `SGT_Immersive Environment - All In One`
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Tav's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21259) \
   Issues fixed, it's back!
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Spell List Customization Framework](https://www.nexusmods.com/baldursgate3/mods/21017)
 * [5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/7054)
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Cantrips`
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) `Feat Every x Level(s)`
 * [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044) `FeatsOverhaul`; `FeatsOverhaul HitDicePatch`; `FeatsOverhaul TavernBrawlerPatch`; `FeatsOverhaul GWMPatch`
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`
 * [Lone Wolf Feat - SE](https://www.nexusmods.com/baldursgate3/mods/14351)
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Expansion Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Expansion`
 * [Automatic Magical Secrets Extender](https://www.nexusmods.com/baldursgate3/mods/20247) `AutomaticMagicalSecretsExtender`
@@ -178,7 +178,7 @@ gitea:
 * [Goon's Sorcerer Overhaul](https://www.nexusmods.com/baldursgate3/mods/17657)
 * [Inquisitor Class](https://www.nexusmods.com/baldursgate3/mods/18318) `Inquisitor`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Languages of the Sword Coast](https://www.nexusmods.com/baldursgate3/mods/17594)
 * [Necromancy Reanimated (Formerly Animate Dead Plus Plus)](https://www.nexusmods.com/baldursgate3/mods/642) `Necromancy Reanimated`
@@ -195,12 +195,12 @@ gitea:
 * [Reciprocal Approval](https://www.nexusmods.com/baldursgate3/mods/26272)
 * [Slower Rosymorn Monastery Lift](https://www.nexusmods.com/baldursgate3/mods/11014) (renamed from `Slower Rosymorn Monastery Lift 1.0.0`)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Starting Equipment Selection](https://www.nexusmods.com/baldursgate3/mods/23680)
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Clothing Patches`
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) `Mod Configuration Menu`
 * [Preemptively Label Containers](https://www.nexusmods.com/baldursgate3/mods/6313) (renamed from `Preemptively Label Containers 3.2.0`)
@@ -208,7 +208,7 @@ gitea:
 * [Records - A Party Statistics Tracker](https://www.nexusmods.com/baldursgate3/mods/19021) `Records`
 * [Photo Mode Category Sorter](https://www.nexusmods.com/baldursgate3/mods/24015)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Lighty Lights and Photo Mode stuff](https://www.nexusmods.com/baldursgate3/mods/14364) `Dani Danies (Lighty Lights)` (renamed from `Dani Danies`); `Gobos and garbage`
 * [Race CC Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/22551)
@@ -218,7 +218,7 @@ gitea:
 * [Immersive Outfits](https://www.nexusmods.com/baldursgate3/mods/26445)
 * [Immersive World Maps](https://www.nexusmods.com/baldursgate3/mods/26463) `Natural`
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) (renamed from `Mod Uninstaller 1.7.1`)\
   Way faster now!
@@ -228,7 +228,7 @@ gitea:
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`; `DIQ Misc Patches - Overrides`; `BG3SE Bin Configs` (renamed from `BG3SE Configs`); `BG3SE Appdata Configs` (renamed from `Configs`)\
   Just one set of bin folder configs now. The debug console can be opened for the session with **CTRL+F12**.
 
-### Updated optional mods: 🔧
+<h3>Updated optional mods: 🔧</h3>
 
 * [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `BCPP 16x10 4 chars 5x9 inventory`; `BCPP UW 6 chars 6x9 inventory`
 * [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) `Architecture`; `Armor`; `Bodies`; `Clothing`; `Creatures`; `Decoration`; `Effects`; `Nature`; `Props`; `Weapons`
@@ -349,14 +349,14 @@ gitea:
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Remove_Toggle_Corpse_Requirements_ADPP`\
   Has been deprecated for a minute. [Necromancy Reanimated (Formerly Animate Dead Plus Plus)](https://www.nexusmods.com/baldursgate3/mods/642) keeps this previously removed functionality in an optional file these days.
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Mol Persuasion Bug Fix](https://www.nexusmods.com/baldursgate3/mods/1149)
 * [Flind - True Soul Dialogue Bug Fix](https://www.nexusmods.com/baldursgate3/mods/7307)
@@ -372,12 +372,12 @@ gitea:
 * [Minsc Dialogue Flow Fix](https://www.nexusmods.com/baldursgate3/mods/9061) \
   These are all included in [Immersive Dialogues](https://www.nexusmods.com/baldursgate3/mods/26706)  now.
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) `Shadowcasting`\
   This file in particular is just a bit visually disorienting. Most noticeable when running around a dark environment with Produce Flame, Light, etc.
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Tav's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21259) \
   There's some funkiness going on here that [Nzx](https://www.nexusmods.com/baldursgate3/users/43880642) will be looking at post v34 of [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172), with the creation of his code library. The mod will return after it's been fixed up.\
@@ -385,9 +385,9 @@ gitea:
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Immersive Dialogues](https://www.nexusmods.com/baldursgate3/mods/26706) \
   An updated compilation of [Joell560](https://www.nexusmods.com/baldursgate3/users/3509871)'s mods.
@@ -395,38 +395,38 @@ gitea:
   A replacement for [Astarion Bugbear and Ogre Dialogue Priority](https://www.nexusmods.com/baldursgate3/mods/7721) that also includes [That Barn Scene Bard Line](https://www.nexusmods.com/baldursgate3/mods/19260) from [koboldJuno](https://www.nexusmods.com/baldursgate3/users/212985388).\
   I asked the author about adding a version where the bard line requires the Baldurian tag, for better consistency with [More Amnesia for the Haunted One (Dark Urge Not Baldurian)](https://www.nexusmods.com/baldursgate3/mods/6557).
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [ZillionZ of Animations by Echo](https://www.nexusmods.com/baldursgate3/mods/26698) `ZillionZ_Of_Animations_By_Echo`\
   It's really zillions.
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Universal Pose Patcher (now with Animation support)](https://www.nexusmods.com/baldursgate3/mods/23212) `Universal Pose Patcher`
 * [Berry Lib](https://www.nexusmods.com/baldursgate3/mods/26567)
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Arcane Recovery - Spell Balance Intent and Flavor](https://www.nexusmods.com/baldursgate3/mods/19623) `Arcane Recovery`
 * [Incubate Death - Necromancy Spell](https://www.nexusmods.com/baldursgate3/mods/5716) `Incubate Death`
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Expansion Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Expansion`\
   **Downgraded** from `1.7.4.1` to `1.7.3.14` due to some unforeseen issues, probably just compatibility ones. Expansion has been going through some large changes that can be tiring to parse over, and the diffs last time weren't the most easy viewing. Will update Expansion again when I can justify spending some hours going over it in the capacity it deserves. For now, things are in a good enough place between it and the rest of DIQ's ecosystem.\
   You'll want to respec characters if you were playing Revision 152 I reckon, at least druids so you can get your proper Wildshape unlocks.
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Fall of the Valorous](https://www.nexusmods.com/baldursgate3/mods/23901) \
   ❗A bit of a shakeup here, especially with an internal name change for the Whispering Depths ravener. I'd recommend dealing with that ravener's portion of the quest first at least.\
@@ -438,17 +438,17 @@ gitea:
 * [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) `Grit and Glory - Injuries Exhaustion and Madness`\
   Injuries and exhaustion no longer removed on being downed due to an oversight.
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Starting Equipment Selection](https://www.nexusmods.com/baldursgate3/mods/23680)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Immersive Environment - Enhanced Weather](https://www.nexusmods.com/baldursgate3/mods/26407) `SGT_Immersive Environment - Act 1`
 * [Immersive Character Lighting](https://www.nexusmods.com/baldursgate3/mods/19337)
 * [Lighty Lights and Photo Mode stuff](https://www.nexusmods.com/baldursgate3/mods/14364) `Dani Danies` (renamed from `Very Dani Lighty Lights`)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Configs`
 * [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834) `Goon's Library`\
@@ -481,14 +481,14 @@ gitea:
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [RandoRuda's Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Spell List - Tasha's Mind Whip for Warlocks`\
   Deprecated.
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Smaller Lutes](https://www.nexusmods.com/baldursgate3/mods/985)
 * [Smaller Flute](https://www.nexusmods.com/baldursgate3/mods/1911) `Even Smaller Flute`
@@ -504,18 +504,18 @@ gitea:
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Goon's Movement Toggles - Relaxing Walks and Leisurely Strolls](https://www.nexusmods.com/baldursgate3/mods/26502) `Goon's Movement Toggles`\
   Made by request for the RPers who want to walk around.
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Immersive World Maps](https://www.nexusmods.com/baldursgate3/mods/26463) `Natural`
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Immersive Outfits](https://www.nexusmods.com/baldursgate3/mods/26445)
 * [Immersive Item Size](https://www.nexusmods.com/baldursgate3/mods/25671)
@@ -523,27 +523,27 @@ gitea:
   These are really cool and I did test out a number of locations, but let me know if there's any issues with overexposure in dialogue etc.
 * [Withers' Table](https://www.nexusmods.com/baldursgate3/mods/26547)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Mazzle's Outfit Reviewer (Court of Intense Judgment)](https://www.nexusmods.com/baldursgate3/mods/22819) `Court Of Judgment Outfit Reviewer`
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Spell List Customization Framework](https://www.nexusmods.com/baldursgate3/mods/21017) \
   I completely forgot to put the config [mikeshardmind](https://www.nexusmods.com/baldursgate3/users/103858733) made for DIQ. Will include it with Revision 153. Feel free to download the config directly from the mod page and just add it to Vortex. (2.8+ required for configs to work in Vortex.)
 * [Valkrana's Spellbook - 17 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Spellbook`
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Essential Feats Patch`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Partial Respec](https://www.nexusmods.com/baldursgate3/mods/24984) \
   Fixed duplicated ability bonuses and passives after a partial respec.
@@ -557,7 +557,7 @@ gitea:
 * [The Paragon](https://www.nexusmods.com/baldursgate3/mods/23169) `Paragon`\
   Bug fixes. Will need to respec if using the Regent subclass.
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) `Ultimate NPC Stat Overhaul - Core`; `Ultimate NPC Stat Overhaul - Core - Extras`; `Ultimate NPC Stat Overhaul - CX`; `Ultimate NPC Stat Overhaul - CX - Extras`\
   Literally bazillions of bug fixes.
@@ -568,7 +568,7 @@ gitea:
 * [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) `Grit and Glory - Injuries Exhaustion and Madness`\
   Many, many bug fixes.
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Goon's Gear and Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) \
   Many, many bug fixes.
@@ -577,24 +577,24 @@ gitea:
 * [Starting Equipment Selection](https://www.nexusmods.com/baldursgate3/mods/23680) \
   Bunch of bug fixes, including the wonky camera in CC and splitscreen support.
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Wyll - Theo Solomon Banter](https://www.nexusmods.com/baldursgate3/mods/19832) `Wyll - Theo Solomon Banter (.pak file)`
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Fricken FreeCam](https://www.nexusmods.com/baldursgate3/mods/22888) `FreeCam` (renamed from `FreeCam 2.6.0`)
 * [Mazzle's EZ-Documentation (MazzleDocs)](https://www.nexusmods.com/baldursgate3/mods/18883) `MazzleDocs` (renamed from `MazzleDocs 2.7..6`)
 * [Tav's Journal](https://www.nexusmods.com/baldursgate3/mods/19332) (renamed from `Tav's Journal 2.3.0`)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Flame Blade and Shadow Blade VFX Replacers](https://www.nexusmods.com/baldursgate3/mods/17357) `Shadow Blade VFX Replacer`
 * [Immersive Character Lighting](https://www.nexusmods.com/baldursgate3/mods/19337) \
   No more blinding light randomly appearing on characters.
 * [Mazzle's Everybody Blinks Naturally](https://www.nexusmods.com/baldursgate3/mods/26187) `Mazzle's Everybody Blinks`
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) `Armory`\
   NO LONGER NEED TO RELOAD AFTER TRANSMOGGING TO HAVE ACCURATE ARMOUR TYPES! YIPPEE!
@@ -602,7 +602,7 @@ gitea:
 * [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) `STAV`
 * [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`; `DIQ Misc Patches - Overrides`; `Configs`\
   Changed folder naming to match CahootPatches for easy folder comparison: "DIQhoot Patches". Meta.lsx name and UUID unchanged.
@@ -641,13 +641,13 @@ gitea:
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [The Undying Light - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/9245) `The Undying Light 1.5.0`; `The Undying Light Great Old One Tag 1.1.0`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Scratch and Shovel](https://www.nexusmods.com/baldursgate3/mods/3423) \
   ❗Probably not safe to remove while any of the touched summons are on the level. It was optional and flagged as pending for removal for a good while. Just add it back into your load order if needed.
@@ -658,17 +658,17 @@ gitea:
 * [BG3WASD Camera Follow (Fork) - Smooth Camera Modes](https://www.nexusmods.com/baldursgate3/mods/23413) `BG3WASD CameraFollow V1.2.0`\
   Not using dodgy forks anymore, back to basics!
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - 5.5e`\
   Replaced by `Heavy Weapons RAW - DIQ Edition`
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [HybridUI](https://www.nexusmods.com/baldursgate3/mods/17906) `Hybrid UI`\
   Had to be removed to bring in [Starting Equipment Selection](https://www.nexusmods.com/baldursgate3/mods/23680), but it also had a niche bug with tooltips getting stuck to the screen and stuff.
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [BG3 Texture Upscale Project (BG3TUP)](https://www.nexusmods.com/baldursgate3/mods/12402) `BG3 Texture Upscale Project (BG3TUP) 1.6`
 * [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) `Immersive World Textures - Loose files version`
@@ -693,7 +693,7 @@ gitea:
 * [Galestarion](https://www.nexusmods.com/baldursgate3/mods/23900) \
   5 mods above just swapped to be using [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) compatible stuff.
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899) + `Appearance Edit Origins`\
   Replaced by [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347). \
@@ -710,16 +710,16 @@ gitea:
 * [Githyanki Heads by BG3.Portraits](https://www.nexusmods.com/baldursgate3/mods/15132) `Githyanki Heads Unique Tav`\
   Replaced by the regular.
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Trips' Shader Pack](https://www.nexusmods.com/baldursgate3/mods/4752) `Trips' Shader Compendium`
 * [UT - KAVT - Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/20629) `UT KAVT Universal Automatic Patcher 2.1.0`
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+<h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
 * [Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/443)
 * [Parrying Weapons](https://www.nexusmods.com/baldursgate3/mods/496)
@@ -727,36 +727,36 @@ gitea:
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Essential Feats Patch`
 * [Feat Requirements Framework](https://www.nexusmods.com/baldursgate3/mods/26028) `FeatRequirementsFramework`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Partial Respec](https://www.nexusmods.com/baldursgate3/mods/24984)
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Finished Business](https://www.nexusmods.com/baldursgate3/mods/25174)
 * [Extended Boat Crew to 32](https://www.nexusmods.com/baldursgate3/mods/25546)
 * [Reciprocal Approval](https://www.nexusmods.com/baldursgate3/mods/26272)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - DIQ Edition`
 * [Starting Equipment Selection](https://www.nexusmods.com/baldursgate3/mods/23680)
 * [Apostasy (Clothing - Ayuro Collab)](https://www.nexusmods.com/baldursgate3/mods/24273) `ONYX - Apostasy`\
   Just in for [Gortash Redux - The Golden Tyrant](https://www.nexusmods.com/baldursgate3/mods/24575) visuals, patched over.
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Wyll You Sit With Me](https://www.nexusmods.com/baldursgate3/mods/18972) `HT_WyllYouSitWithMe`
 * [Goblins Protect True Souls Fixed](https://www.nexusmods.com/baldursgate3/mods/26350)
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Better Trade Menu](https://www.nexusmods.com/baldursgate3/mods/1893)
 * [BG3 Native Camera Fix](https://www.nexusmods.com/baldursgate3/mods/26249) `BG3 Camera Raycast Fix`\
@@ -764,7 +764,7 @@ gitea:
 * [Dynamic Camera Rotation Sensitivity](https://www.nexusmods.com/baldursgate3/mods/21806) `Dynamic Camera Rotation Sensitivity 1.0.0`
 * [Mazzle's FOCK (Quiet NPCs)](https://www.nexusmods.com/baldursgate3/mods/25843) `Mazzle's FOCK 1.1.1`
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [STAV - Snailzx Tattoos And VTs](https://www.nexusmods.com/baldursgate3/mods/23613) `STAV`; `STAV - VT`; `Default Genital Tattoos`
 * [Glow Eyes - Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/25103) `Glow Eyes - Universal Automatic Patcher`
@@ -784,7 +784,7 @@ gitea:
 * [Deities Dice Pack](https://www.nexusmods.com/baldursgate3/mods/23925)
 * [Halloween Dice Pack](https://www.nexusmods.com/baldursgate3/mods/25940)
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Baldur's Emporium](https://www.nexusmods.com/baldursgate3/mods/26347)
 * [Tail-less Tieflings](https://www.nexusmods.com/baldursgate3/mods/11761) `Tailless_Tieflings`
@@ -793,12 +793,12 @@ gitea:
 * [Fish Scales for STAV](https://www.nexusmods.com/baldursgate3/mods/23922) `STAVFishScales`
 * [Dragonborn Safety Net - Asset Catcher](https://www.nexusmods.com/baldursgate3/mods/26351)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Configs`; `Native Mod Configs`\
   Yep, SE configs can come inside Vortex now.
 
-### Added to optional mods: 📦
+<h3>Added to optional mods: 📦</h3>
 
 * [Hit Dice RAW](https://www.nexusmods.com/baldursgate3/mods/22898) `Hit Dice RAW - Faster Casting`
 * [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) `WASD`
@@ -807,11 +807,11 @@ gitea:
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Chiz's 5e Spells Adjustments](https://www.nexusmods.com/baldursgate3/mods/19247)
 * [5eSpells and Expansion Patch](https://www.nexusmods.com/baldursgate3/mods/22565) `5eSpells and Expansion Level 13-20 Patch`
@@ -821,7 +821,7 @@ gitea:
 * [Sights of the Seelie Overhaul](https://www.nexusmods.com/baldursgate3/mods/23318)
 * [One Levelled Spell Per Turn](https://www.nexusmods.com/baldursgate3/mods/23218) `One Levelled Spell Per Turn - 2014 RAI`
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) `Feat Every x Level(s)`
 * [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044) `FeatsOverhaul`
@@ -830,7 +830,7 @@ gitea:
 * [Valkrana's Spellbook - 17 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Impart Undeath Feat`
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Expansion Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Expansion`
 * [UA Fighting Styles](https://www.nexusmods.com/baldursgate3/mods/19693) `UAFightingStyles`
@@ -849,7 +849,7 @@ gitea:
 * [Inquisitor Class](https://www.nexusmods.com/baldursgate3/mods/18318) `Inquisitor`
 * [Huffman's Pugilist - A Streetfighting Class with Swagger to Spare](https://www.nexusmods.com/baldursgate3/mods/22635) `The Pugilist`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`; `DIQ Misc Patches - Overrides`
 * [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) `Grit and Glory - Injuries Exhaustion and Madness`; `Grit and Glory - JWL Discordant Instruments Patch`
@@ -872,7 +872,7 @@ gitea:
 * [Post-Combat Cleanup](https://www.nexusmods.com/baldursgate3/mods/21777) (renamed from `Post-Combat Cleanup 1.2.0`)
 * [Smart Autosaving](https://www.nexusmods.com/baldursgate3/mods/5899) (renamed from `Smart Autosaving 3.2.3`)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Goon's Gear and Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126)
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + `DIQ Clothing Patches`; `DIQ Starting Equipment`; `DIQ Starting Equipment - Minthara Less Magic Items Patch`
@@ -887,13 +887,13 @@ gitea:
 * [Auto Use Soap](https://www.nexusmods.com/baldursgate3/mods/6880) (renamed from `Auto Use Soap 2.0.3`)
 * [Dynamic Camp Supply Cost](https://www.nexusmods.com/baldursgate3/mods/21884) (renamed from `Dynamic Camp Supply Cost 1.0.0`)
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Epilogue bug fixes](https://www.nexusmods.com/baldursgate3/mods/14626) `HT_EpilogueFixes`
 * [Companion Gale Can Consume Shadow Weave](https://www.nexusmods.com/baldursgate3/mods/16877) \
   No longer an override.
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) `Mod Configuration Menu`
 * [Progression Preview - Full Class Progressions Shown Ingame](https://www.nexusmods.com/baldursgate3/mods/20193) `ProgressionPreview`
@@ -903,7 +903,7 @@ gitea:
 * [Tav's Journal](https://www.nexusmods.com/baldursgate3/mods/19332) `Tav's Journal 2.3.0` (renamed from `Tav's Journal 2.2.0`)
 * [Fricken FreeCam](https://www.nexusmods.com/baldursgate3/mods/22888) `FreeCam 2.6.0` (renamed from `FreeCam 2.0.2`)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Outfits Dummy Auto-Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/24419)
 * [Race CC Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/22551) (renamed from `Race CC Universal Automatic Patcher (UAP) 1.2.0`)
@@ -913,7 +913,7 @@ gitea:
 * [NPC Portrait Fixes](https://www.nexusmods.com/baldursgate3/mods/24173)
 * [Speak With Dead Always Highlights Corpses](https://www.nexusmods.com/baldursgate3/mods/22412) (renamed from `Speak With Dead Always Highlights Corpses 1.0.0`)
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) `Armory`
 * [Character Preset Framework (CPF)](https://www.nexusmods.com/baldursgate3/mods/19805) `Character Preset Framework` (renamed from `Character Preset Framework 1.8.0`)
@@ -922,7 +922,7 @@ gitea:
 * [Dragonborn Extra Tabs - Horns and Hair](https://www.nexusmods.com/baldursgate3/mods/12876)
 * [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender`
 * [Compatibility Framework](https://www.nexusmods.com/baldursgate3/mods/1933)
@@ -935,7 +935,7 @@ gitea:
 * [Move Rotate and Scale Anything Gizmo](https://www.nexusmods.com/baldursgate3/mods/21922) `Mazzle GizmoLib 2.3.4` (renamed from `EZ-Manipulator GizmoLib`)
 * [Missing Starting Passives Fixed](https://www.nexusmods.com/baldursgate3/mods/23623)
 
-### Updated optional mods: 🔧
+<h3>Updated optional mods: 🔧</h3>
 
 * [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552)
 * [Companions Panel and Camp Chest Everywhere](https://www.nexusmods.com/baldursgate3/mods/4968)
@@ -950,17 +950,17 @@ gitea:
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved to optional mods: 💯
+<h3>Moved to optional mods: 💯</h3>
 
 * [Tav's Clock](https://www.nexusmods.com/baldursgate3/mods/19886) `Tav's Clock 1.4.1`
 
 ---
 
-## Other 🔧
+<h2>Other 🔧</h2>
 
-### Swapped out:
+<h3>Swapped out:</h3>
 
 * [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007) `Early Access Nautiloid - Default Tutorial Chest`\
   Replaces the main file.
@@ -975,9 +975,9 @@ gitea:
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+<h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a>: 🧙🏻‍♂️</h3>
 
 * [Crazy Color pack](https://www.nexusmods.com/baldursgate3/mods/12868)
 
@@ -1020,20 +1020,20 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Shadowheart Cantrip Night Piercer](https://www.nexusmods.com/baldursgate3/mods/1560) `Night Piercer SE`\
   Overpowered, too accessible, destroys class identity; and I kept saying I'd patch it but just never did, so it's yeeted for now.
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Smart Cunning Action](https://www.nexusmods.com/baldursgate3/mods/8906) `SmartCunningAction`
 * [Riposte Enhanced](https://www.nexusmods.com/baldursgate3/mods/13143) `Riposte Enhanced 1.2.0`\
   Riposte is now overhauled in [Goon's Fighter Overhaul](https://www.nexusmods.com/baldursgate3/mods/17926).
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781) `WASD`\
   Replaced by [BG3WASD Camera Follow (Fork) - Smooth Camera Modes](https://www.nexusmods.com/baldursgate3/mods/23413).
@@ -1057,7 +1057,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Planescape Patch`
 * [Deity Domains and Alignment](https://www.nexusmods.com/baldursgate3/mods/16607) `Deity Domains Planescape Patch`
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Wifi potions v2 tm](https://www.nexusmods.com/baldursgate3/mods/5080) `Wifi_potions_2.0.4.0`\
   Replaced by [Wye Fey Potions](https://www.nexusmods.com/baldursgate3/mods/23323); isn't exploitable, also gives support for [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863)'s Injury Kits.
@@ -1070,17 +1070,17 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [JWL Discordant Instruments for Patch 7](https://www.nexusmods.com/baldursgate3/mods/17536) \
   Replaced by my WIP [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `JWL Discordant Instruments Enhanced Revamped`.
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Platonic Halsin - No Confession or Shy Halsin Versions](https://www.nexusmods.com/baldursgate3/mods/18583) `ShyHalsin`\
   Folk appeared to be having issues romancing Halsin at all, even when meeting all the criteria the mod lists. I investigated it in a cursory fashion, but came up short so it's just removed for now.
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Item Prefix for Sorting (add Tag)](https://www.nexusmods.com/baldursgate3/mods/21566) \
   Performance concerns around excessive use of pcalls in the lua, etc.
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patches_for_VFX_Heads`\
   Made redundant by [Head VFX Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/22716).
@@ -1091,22 +1091,22 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Mystra Midnight Lover](https://www.nexusmods.com/baldursgate3/mods/8694) \
   Replaced by [Mystra Edits - The Mother of All Magic](https://www.nexusmods.com/baldursgate3/mods/17954).
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Elledwyn Hairstyles - Autosnapping hair with custom physics (WIP) - DELETED](https://www.nexusmods.com/baldursgate3/mods/17842) `Elledwyn Hairstyles (WIP)`\
   Replaced by [Elledwyn Hairstyles (Reupload)](https://www.nexusmods.com/baldursgate3/mods/23172).
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+<h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
 * [Ellian's Hair](https://www.nexusmods.com/baldursgate3/mods/1394)
 * [Ellian's heads](https://www.nexusmods.com/baldursgate3/mods/2939) `Ellian's Heads (no requirements)`
 * [Midnight Lover Set (Body 1 and 2) - DELETED](https://www.nexusmods.com/baldursgate3/mods/8665) `BW_Midnight_Lover_Set`
 
-### Moved from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+<h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a>: 🧙🏻‍♂️</h3>
 
 * [Durge's mangled head - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/9702)
 * [Crystal Crown - Gem Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/10292)
@@ -1122,9 +1122,9 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [One Levelled Spell Per Turn](https://www.nexusmods.com/baldursgate3/mods/23218) `One Levelled Spell Per Turn - 2014 RAI`\
   This is a significant overhaul to the action economy, and a bold step towards establishing a meta that reflects the source material.\
@@ -1134,7 +1134,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Animating Spores Nerf](https://www.nexusmods.com/baldursgate3/mods/23275)
 * [Wish Spell](https://www.nexusmods.com/baldursgate3/mods/23446) `Wish`
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [War Caster (2014 and 2024)](https://www.nexusmods.com/baldursgate3/mods/5822) `Critical Miss Retaliation`\
   Huge thanks to [wesslen](https://www.nexusmods.com/baldursgate3/users/89809) for creating this so it functions alongside [Goon's Attack of Opportunity Overhaul with Optional Critical Miss AoO](https://www.nexusmods.com/baldursgate3/mods/23861).
@@ -1142,7 +1142,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
   I need to fix some semi-botched patching for this one, expect that in Revision 151.
 * [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044) `FeatsOverhaul HitDicePatch`; `FeatsOverhaul TavernBrawlerPatch`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Hit Dice RAW](https://www.nexusmods.com/baldursgate3/mods/22898) \
   ❗️If updating mid-playthrough, you might need to respec once updated to Revision 148+, even though (following best practices) you would have already done it prior. Otherwise you might not have the resources allocated from the level 1 progressions.
@@ -1153,7 +1153,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [The Paragon](https://www.nexusmods.com/baldursgate3/mods/23169) `Paragon`\
   Long time coming this one! Sorry for the late inclusion [CatDude55](https://www.nexusmods.com/baldursgate3/users/142645943)! 😭
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Early Access Nautiloid](https://www.nexusmods.com/baldursgate3/mods/23007) \
   The walkway after the first imp combat can get pretty wonky with the camera, but it's too cool to let that stop me including it for now.
@@ -1174,7 +1174,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
   A flavourful rebalance for player character humans.
 * [Mazzle and Moxi's Group Climbing Fix (SE Edition)](https://www.nexusmods.com/baldursgate3/mods/23194) `Mazzle Group Climbing 1.5.1`
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Sensible Visible Shields (Patch 8)](https://www.nexusmods.com/baldursgate3/mods/24888) `SensibleVisibleShields`
 * [Custom Smart Containers](https://www.nexusmods.com/baldursgate3/mods/24742) `CustomSmartContainers`
@@ -1188,7 +1188,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Consort's Ensemble](https://www.nexusmods.com/baldursgate3/mods/23539)
 * [Lovely Dresses](https://www.nexusmods.com/baldursgate3/mods/16161) `BW_Lovely_Dresses`
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Best in Party Skills](https://www.nexusmods.com/baldursgate3/mods/20091) \
   The toggles for stealth and sleight of hand are patched out.
@@ -1206,7 +1206,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Gale's Betrayal - Restored From Early Access](https://www.nexusmods.com/baldursgate3/mods/18561) `HT_GalesBetrayal`
 * [Endgame Lae'zel has Githyanki egg](https://www.nexusmods.com/baldursgate3/mods/23488) `Laezel has Githyanki Egg`
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Sensible Mod Info](https://www.nexusmods.com/baldursgate3/mods/24614)
 * [Photo Mode Category Sorter](https://www.nexusmods.com/baldursgate3/mods/24015)
@@ -1214,7 +1214,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Exclusive Dice](https://www.nexusmods.com/baldursgate3/mods/24525) + `Exclusive Dice - Illithid Purple`; `Exclusive Dice - Xanathar's Barter Remake`
 * [Christmas Dice Set](https://www.nexusmods.com/baldursgate3/mods/14335)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Outfits Dummy Auto-Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/24419)
 * [Race CC Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/22551) `Race CC Universal Automatic Patcher (UAP) 1.2.0`
@@ -1235,7 +1235,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Fixed Dwarven Splintmail](https://www.nexusmods.com/baldursgate3/mods/24656) `Fixed Dwarven Splintmail - Intended Colors`
 * [Blackguard's Plate Texture Fix](https://www.nexusmods.com/baldursgate3/mods/10186) `Blackguard's Plate Texture Fix 3.0`
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Clansong - Speaking Dragonborns CC Heads](https://www.nexusmods.com/baldursgate3/mods/19947)
 * [Crimson Hair Catalog Part 1](https://www.nexusmods.com/baldursgate3/mods/21659) `Hair Catalog Part 1`
@@ -1243,7 +1243,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Crimson Hair Catalog Part 3](https://www.nexusmods.com/baldursgate3/mods/23257) `Hair Catalog Part 3`
 * [Elledwyn Hairstyles (Reupload)](https://www.nexusmods.com/baldursgate3/mods/23172) `Elledwyn Hairstyles`
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [SE Console Command Atlas](https://www.nexusmods.com/baldursgate3/mods/24447) `SEConsoleCommandAtlas`\
   The power of commands at the fingertips of the masses, a revolutionary mod!
@@ -1258,7 +1258,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Baldur's Gate 3 Mod Manager - BG3ModManager (BG3MM)](https://github.com/laughingleader/bg3modmanager) \
   Included as a tool for testing, the installation instructions continue to make no mention of BG3MM being included inside of Vortex.
 
-### Added to optional mods: 📦
+<h3>Added to optional mods: 📦</h3>
 
 * [Native Camera Tweaks with GUI](https://www.nexusmods.com/baldursgate3/mods/22892) `NativeCameraTweaksGUI`\
   Can access the configuration via the **DEL** key.
@@ -1271,11 +1271,11 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [More Spell Choices and Slots - MCM](https://www.nexusmods.com/baldursgate3/mods/13472) `More Spell Choices and Slots`
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 1`; `Goon's Spell Overhaul - Level 2`; `Goon's Spell Overhaul - Level 3`; `Goon's Spell Overhaul - Level 7`; `Goon's Spell Overhaul - Misc`
@@ -1290,7 +1290,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Pernicious Thread - Necromancy Spell](https://www.nexusmods.com/baldursgate3/mods/8733) `Pernicious Thread`
 * [Swap Places Common Action](https://www.nexusmods.com/baldursgate3/mods/13120)
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) `Feat Every x Level(s)`
 * [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044) `FeatsOverhaul`; `FeatsOverhaul GWMPatch` (renamed from `FeatsOverhaul_GWMPatch`)
@@ -1299,7 +1299,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [War Caster (2014 and 2024)](https://www.nexusmods.com/baldursgate3/mods/5822) `War Caster`; `More Upcasting`; `5e Spells Support`
 * [Lone Wolf Feat - SE](https://www.nexusmods.com/baldursgate3/mods/14351)
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Expansion Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Expansion`
 * [Goon's Barbarian Overhaul](https://www.nexusmods.com/baldursgate3/mods/17654)
@@ -1339,7 +1339,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Inquisitor Class](https://www.nexusmods.com/baldursgate3/mods/18318) `Inquisitor`
 * [Marksman - A Gunslinger class](https://www.nexusmods.com/baldursgate3/mods/20477) `The Marksman class`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) \
   I did a top to bottom overhaul with some assistance from Cahoot. Many, many bugs fixed, loads of polish.\
@@ -1377,7 +1377,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Configurable Fall Damage](https://www.nexusmods.com/baldursgate3/mods/15849) `Configurable Fall Damage 1.1.1` (renamed from `Configurable Fall Damage 1.1.0`)
 * [I Surrender](https://www.nexusmods.com/baldursgate3/mods/19112)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Goon's Gear and Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) \
   Formerly named *Goon's (Gear and) Throwing Overhaul*.\
@@ -1414,7 +1414,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Asymmetrical Shadowheart Concept Outfit](https://www.nexusmods.com/baldursgate3/mods/6578) `Concept Art Shadowheart`
 * [Agile Armor](https://www.nexusmods.com/baldursgate3/mods/14565) `AgileArmor`
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Stomp that Tadpole](https://www.nexusmods.com/baldursgate3/mods/17485)
 * [Zethino Love Test Buff Fix](https://www.nexusmods.com/baldursgate3/mods/19530) `Zethino Love Test Buff Fix - Status`
@@ -1426,7 +1426,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
   Let me know if this doesn't work, because the file structure has me guessing.
 * [Wyll - Theo Solomon Banter](https://www.nexusmods.com/baldursgate3/mods/19832) `Wyll - Theo Solomon Banter (.pak file)`
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [ImpUI\_P8\_Fork (ImprovedUI)](https://www.nexusmods.com/baldursgate3/mods/16649) `ImpUI_P8_Fork - 8.0.5` (renamed from `ImpUI_P8_Fork`)
 * [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) `Mod Configuration Menu` (renamed from `Mod Configuration Menu 1.40.1`)
@@ -1440,7 +1440,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Tav's Journal](https://www.nexusmods.com/baldursgate3/mods/19332) `Tav's Journal 2.2.0` (renamed from `Tav's Journal 2.1`)
 * [Illithid Powers Consolidated (compatible with IPO2)](https://www.nexusmods.com/baldursgate3/mods/16671) `Illithid Powers Consolidated`
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Unsoiled](https://www.nexusmods.com/baldursgate3/mods/22472)
 * [Marcus Falgor Edits - The Betrayer](https://www.nexusmods.com/baldursgate3/mods/17318) \
@@ -1457,7 +1457,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Faerun Fashionistas Mega Pose Patch](https://www.nexusmods.com/baldursgate3/mods/20159) `FF Mega Patch`
 * [ZillionZ of Expressions by Echo](https://www.nexusmods.com/baldursgate3/mods/21610)
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) `Armory`
 * [Character Preset Framework (CPF)](https://www.nexusmods.com/baldursgate3/mods/19805) `Character Preset Framework 1.8.0` (renamed from `Character Preset Framework 1.7.0`)
@@ -1466,7 +1466,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Jerinski's BT1 - BT3 Heads](https://www.nexusmods.com/baldursgate3/mods/16985) `BT1 - BT3 Heads`
 * [P4 Bangs Bangs Everywhere (a Fringes and Extra Hair mod)](https://www.nexusmods.com/baldursgate3/mods/4681) `Patch 8 - P4 Bangs Bangs Everywhere`
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender`
 * [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834) `Goon's Library`\
@@ -1485,7 +1485,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [AnimationUnlocker](https://www.nexusmods.com/baldursgate3/mods/16058) \
   Has been moved in the load order right near the bottom so that it predictably functions. This mod is kinda black magic to me, and something I gotta figure out in the future.
 
-### Updated optional mods: 🔧
+<h3>Updated optional mods: 🔧</h3>
 
 * [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552) \
   Grim's brought in a new boss, some interesting loot for them, and folded a lot of my bug fixing into the official release.
@@ -1497,9 +1497,9 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Other 🔧
+<h2>Other 🔧</h2>
 
-### Mod renamed:
+<h3>Mod renamed:</h3>
 
 * [Roah Moonglow Always Escapes](https://www.nexusmods.com/baldursgate3/mods/22529) `Roah Escapes`\
   Formerly named *Roah Moonglow Escapes*.
@@ -1526,82 +1526,82 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Speak with Dead Rework and Tweaks](https://www.nexusmods.com/baldursgate3/mods/2144) `Speak with Dead Rework - Damaged Corpse Version`\
   Redundant.
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Dirt B Gone - NPC Edition](https://www.nexusmods.com/baldursgate3/mods/18263) `Nine-Fingers - Dirt B Gone`; `Quartermaster Talli - Dirt B Gone`\
   Redundant due to including them in my [Unsoiled](https://www.nexusmods.com/baldursgate3/mods/22472) configuration.
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved from optional mods to main list: 💯
+<h3>Moved from optional mods to main list: 💯</h3>
 
 * [Datamined Karlach](https://www.nexusmods.com/baldursgate3/mods/508) `Scarred Vanilla Head`
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Level 6`
 * [5eSpells and Expansion Patch](https://www.nexusmods.com/baldursgate3/mods/22565) `5eSpells and Expansion Level 13-20 Patch`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [The Pugilist - A Streetfighting Class with Swagger to Spare](https://www.nexusmods.com/baldursgate3/mods/22635) \
   Might have issues with The Old One-Two not playing the proper animation, only casting 1 attack instead of 2. Potential conflict with [BlocknMiss Differentiation](https://www.nexusmods.com/baldursgate3/mods/9646) + [AnimationUnlocker](https://www.nexusmods.com/baldursgate3/mods/16058) that needs investigating, loading [AnimationUnlocker](https://www.nexusmods.com/baldursgate3/mods/16058) may resolve it.
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Interrupted Music Performance Fixer](https://www.nexusmods.com/baldursgate3/mods/19451) `musicperformworkaround`\
   I've got my own WIP in the oven that will also fix this in addition to some other neat stuff, but it's so low prio that I'm just not touching it for the foreseeable future.
 * [Speak With Dead Always Highlights Corpses](https://www.nexusmods.com/baldursgate3/mods/22412) `Speak With Dead Always Highlights Corpses 1.0.0`
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [No Wound Flares During Party Banter](https://www.nexusmods.com/baldursgate3/mods/22614) `HT_NoWoundFlaresDuringPartyBanter`
 * [Roah Moonglow Always Escapes](https://www.nexusmods.com/baldursgate3/mods/22529) `Roah Escapes`
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Unsoiled](https://www.nexusmods.com/baldursgate3/mods/22472)
 * [Goon's Doll House - NPC Vanilla Visual Overwrites](https://www.nexusmods.com/baldursgate3/mods/19545) `Goon's Doll House - Vanilla - Mattis`\
   Mattis without dreads felt very wrong.
 
-### Added to optional mods: 💯
+<h3>Added to optional mods: 💯</h3>
 
 * [Bigger Mouse Cursors](https://www.nexusmods.com/baldursgate3/mods/3664)
 * [Auto-Knockout Story NPCs](https://www.nexusmods.com/baldursgate3/mods/22662)
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Warlock Spell List Fixer](https://www.nexusmods.com/baldursgate3/mods/11239)
 * [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Spellbook`
 * [Arcane Recovery - Spell Balance Intent and Flavor](https://www.nexusmods.com/baldursgate3/mods/19623) `Arcane Recovery`
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 3`; `Goon's Spell Overhaul - Level 4`
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044) `FeatsOverhaul`
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`
 * [War Caster (2014 and 2024)](https://www.nexusmods.com/baldursgate3/mods/5822) `War Caster`; `More Upcasting`; `5e Spells Support`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Goon's Barbarian Overhaul](https://www.nexusmods.com/baldursgate3/mods/17654)
 * [Goon's Bard Overhaul](https://www.nexusmods.com/baldursgate3/mods/17658)
@@ -1614,7 +1614,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [The Necrobroker Patron - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/19848) `Necrobroker Patron`
 * [Valkrana's Necrobroker - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/17919) `Valkrana's Necrobroker`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Deity Expansion](https://www.nexusmods.com/baldursgate3/mods/19488)
 * [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - 5.5e`\
@@ -1630,7 +1630,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Configurable Party Limit](https://www.nexusmods.com/baldursgate3/mods/11172) `Configurable Party Limit 1.2.1` (renamed from `Configurable Party Limit 1.1.0`)
 * [Post-Combat Cleanup](https://www.nexusmods.com/baldursgate3/mods/21777) `Post-Combat Cleanup 1.1.0` (renamed from `Post-Combat Cleanup 1.0.0`)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Goon's (Gear and) Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) `Goon's Gear and Throwing Overhaul`
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + `DIQ Clothing Patches`
@@ -1643,13 +1643,13 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Ciri's Clothes](https://www.nexusmods.com/baldursgate3/mods/519) \
   Should move this to DIQ Extras.
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Minthara Auto-Knockout](https://www.nexusmods.com/baldursgate3/mods/21836) `Minthara Auto-KO - Combined - No Dialogue Changes`; `Patch for Additional Grove Raid Dialogue Options`\
   Replaces `Minthara Auto-KO - Combined`.\
   Name was changed to not share a name with another existing file on the page.
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) `Immersive Loading Screens - With Vignette`
 * [Progression Preview - Full Class Progressions Shown Ingame](https://www.nexusmods.com/baldursgate3/mods/20193) `ProgressionPreview`
@@ -1659,19 +1659,19 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Mazzle's EZ-Documentation (MazzleDocs)](https://www.nexusmods.com/baldursgate3/mods/18883) `MazzleDocs 2.4.1` (renamed from `MazzleDocs 2.3.3`)
 * [Tav's Journal](https://www.nexusmods.com/baldursgate3/mods/19332) `Tav's Journal 2.1` (renamed from `Tav's Journal 2.0`)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patches_for_VFX_Heads`
 * [Such a Tease - Ornamented (a Raphael redressing mod)](https://www.nexusmods.com/baldursgate3/mods/13218) `Such a Tease - Ornamented (Raphael redressing mod)`
 * [NPC Redesign - The Emerald Grove by AzazeL (Patch 7-8)](https://www.nexusmods.com/baldursgate3/mods/14054) `5. NPC Redesign v2 (Wither's Crypt Robbers)`\
   Replaces `NPC Redesign v1.5 (Wither's Crypt Robbers)`.
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717) `Armory`
 * [Character Preset Framework (CPF)](https://www.nexusmods.com/baldursgate3/mods/19805) `Character Preset Framework 1.7.0` (renamed from `Character Preset Framework 1.6.2`)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender`
 * [Compatibility Framework](https://www.nexusmods.com/baldursgate3/mods/1933)
@@ -1684,7 +1684,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Oops All Characters with simple NPC enemy spawner](https://www.nexusmods.com/baldursgate3/mods/19914) `Oops All Characters 1.0.0`
 * [Faerun Fashionistas Mega Pose Patch](https://www.nexusmods.com/baldursgate3/mods/20159) `FF Mega Patch`
 
-### Updated optional mods: 🔧
+<h3>Updated optional mods: 🔧</h3>
 
 * [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884) `Sandi's Waypoint Only Fast Travel - No UI`
 
@@ -1721,13 +1721,13 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [RandoRuda's Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Spell List - Circle Shepherd Spells for others`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [The Alchemist](https://www.nexusmods.com/baldursgate3/mods/14175) \
   Conflicts with [Hardcore Healing Potions](https://www.nexusmods.com/baldursgate3/mods/15391) and has unintended functionality alongside [Goon's Condition and Surface Overhaul](https://www.nexusmods.com/baldursgate3/mods/17320), as well as a conflicting icon with an [Artificer class and all subclasses](https://www.nexusmods.com/baldursgate3/mods/1779) subclass icon.
@@ -1745,19 +1745,19 @@ This revision has been the sum of hundreds of hours of development, it's a big s
   Lack of proper 13+ spell lists.
 * [OneDnD Modules - Wizard](https://www.nexusmods.com/baldursgate3/mods/9661) `OneDnD Wizard - Scholar`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089) \
   Causes issues with save corruption.
 * [Multiplayer Party Swap](https://www.nexusmods.com/baldursgate3/mods/20759) \
   Can't have its menu bound to another key, very niche and likely has nobody actually using it.
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Yield to Temptation - Tutorial Chest Anti-Cheat](https://www.nexusmods.com/baldursgate3/mods/4913) \
   Did my own overwrite in DIQ Misc Patches with blackjack and hookers. People removing this mod and causing themselves issues with a non-functional tutorial level is just not something I ever want to see again. Now there's a couple injury kits and a rez scroll in there too, will probably add some other things in the future.
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Less Wrinkled Expression and Forehead for Face](https://www.nexusmods.com/baldursgate3/mods/1058) `PAK format all-in-1`\
   Doesn't work with KAVT, the VT version of the mod doesn't support appropriate file structure natively and cannot be made to work with a collection.
@@ -1779,7 +1779,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Vivid Landscapes - All in One - PAK only](https://www.nexusmods.com/baldursgate3/mods/20021) `Vivid Landscapes AiO - Loose Files - 1k`; `Vivid Landscapes AiO - Loose Files - 4k`; `Vivid Landscapes - Rough Sea - Best Performance`; `Vivid Landscapes - Rough Sea 4k`\
   The loose files for the AIO mod have been discontinued, so we're back to using the standalone mods.
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Femme Githyanki Heads](https://www.nexusmods.com/baldursgate3/mods/14031)
 * [Resting Gith Face - Male Gith Heads and Lae'zel -](https://www.nexusmods.com/baldursgate3/mods/10173) `- RGF - UTAV`
@@ -1804,7 +1804,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Ghouls Customization Compendium - Custom Heads Horns and Beards](https://www.nexusmods.com/baldursgate3/mods/2409) `Ghouls Customization Compendium - Unique Tav Patch`
 * [New Character Creation Presets - Unique Tav and KAVT Patch](https://www.nexusmods.com/baldursgate3/mods/16924) `New Character Creation Presets - Unique Tav Patch`
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [AahzLib](https://www.nexusmods.com/baldursgate3/mods/9832) `AahzLib_1.1.0`\
   No longer required by [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827).
@@ -1812,9 +1812,9 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved to optional mods: 💯
+<h3>Moved to optional mods: 💯</h3>
 
 * [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899) `Appearance Edit Origins`
 * [Speak with Dead Rework and Tweaks](https://www.nexusmods.com/baldursgate3/mods/2144) `Speak with Dead Tweaks`
@@ -1822,7 +1822,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
   Yeah this one just can't be removed mid-playthrough at all, if you're continuing an existing playthrough with this update you need to keep this mod.\
   In Vortex it's named with \[PENDING REMOVAL - NOT SAFE TO REMOVE MID-PLAYTHROUGH], it will be removed pending doing bulk changes that aren't mid-playthrough friendly in the future.
 
-### Moved from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+<h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a>: 🧙🏻‍♂️</h3>
 
 * [Stained Glass Dice](https://www.nexusmods.com/baldursgate3/mods/2214) `Stained Glass Dice - Blue`
 * [Selune Dice](https://www.nexusmods.com/baldursgate3/mods/6105)
@@ -1835,23 +1835,23 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Lolth Dice](https://www.nexusmods.com/baldursgate3/mods/11544)
 * [Crescent Brother Dice](https://www.nexusmods.com/baldursgate3/mods/11988)
 
-### Moved to [DIQ Horny](https://next.nexusmods.com/baldursgate3/collections/1uysmm): 🥵
+<h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/1uysmm">DIQ Horny</a>: 🥵</h3>
 
 * [Harpy Refined](https://www.nexusmods.com/baldursgate3/mods/2851)
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [War Caster (2014 and 2024)](https://www.nexusmods.com/baldursgate3/mods/5822) `5e Spells Support`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Leiser's Accursed Class](https://www.nexusmods.com/baldursgate3/mods/21638) `The Accursed`; `Curse of Vampirism`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Native Mod Configs`
 * [Valkrana's Skeletal Challenge - Difficulty Mod](https://www.nexusmods.com/baldursgate3/mods/5920) `Valkrana's Skeletal Challenge`\
@@ -1866,12 +1866,12 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Vendor Stock Control](https://www.nexusmods.com/baldursgate3/mods/21896) `Vendor Stock Control 1.0.0`
 * [EZ-Manipulator - Object Move-Rotate-Transform Gizmo](https://www.nexusmods.com/baldursgate3/mods/21922) `EZ-Manipulator GizmoLib`
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [SanSpidersilk Armour](https://www.nexusmods.com/baldursgate3/mods/12873) `SanSpidersilkArmor`
 * [Agile Armor](https://www.nexusmods.com/baldursgate3/mods/14565) `AgileArmor`
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Lesser Restoration - Assorted Bug Fixes](https://www.nexusmods.com/baldursgate3/mods/15125) `HT_LesserRestoration - Aeries' Gale Dekarios Patch`
 * [A Nice Simple Hug - Longer Hug for Astarion - Act 2](https://www.nexusmods.com/baldursgate3/mods/21645) `HT_NiceSimpleHug`
@@ -1882,7 +1882,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Florrick Is Not Dumb](https://www.nexusmods.com/baldursgate3/mods/19763) `FlorrickIsNotDumb`
 * [Vlaakith Portrait Dialogue Fix](https://www.nexusmods.com/baldursgate3/mods/21874)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Fix Your Incubus - Tail Animations Restored](https://www.nexusmods.com/baldursgate3/mods/21846)
 * [And Hold the Bra - A Dragonborn Underwear Mod](https://www.nexusmods.com/baldursgate3/mods/8747) `Scr_BralessDragonborn`
@@ -1902,19 +1902,19 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Vivid Landscapes - Fire and Ashes - HD Textures](https://www.nexusmods.com/baldursgate3/mods/11520) `Vivid Landscapes - Fire and Ashes - Best Choice`
 * [Vivid Landscapes - Architecture - Camp and Druid Tents - HD Textures](https://www.nexusmods.com/baldursgate3/mods/21676) `Vivid Architecture - Camp Tents - Best Choice`
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Astarion's Messy Curls](https://www.nexusmods.com/baldursgate3/mods/16903) `Non-Replacer version`
 * [Wings Character Customization - WCC](https://www.nexusmods.com/baldursgate3/mods/15257)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172) `Baldur's Gate 3 Script Extender`\
   Norbyte is now the author of the Nexus uploaded Script Extender, so I've swapped to it from the Github release for convenience.
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Starting Equipment - Minthara Less Magic Items Patch`
 * [ZillionZ of Expressions by Echo](https://www.nexusmods.com/baldursgate3/mods/21610)
 
-### Added to optional mods: 💯
+<h3>Added to optional mods: 💯</h3>
 
 * [Item Prefix for Sorting (add Tag)](https://www.nexusmods.com/baldursgate3/mods/21566)
 * [Jerinski's Alt Makeup](https://www.nexusmods.com/baldursgate3/mods/6674) `Alt Makeup - Kazstra Virtual Tav`
@@ -1926,11 +1926,11 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Misc`; `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 1`
 * [Arcane Recovery - Spell Balance Intent and Flavor](https://www.nexusmods.com/baldursgate3/mods/19623) `Arcane Recovery`
@@ -1938,14 +1938,14 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Advanced Tabletop Spells](https://www.nexusmods.com/baldursgate3/mods/14429) `AdvancedTTSpells.7z`
 * [Spells of Exandria](https://www.nexusmods.com/baldursgate3/mods/18441) `SpellsOfExandria.7z`
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044) `FeatsOverhaul`
 * [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Impart Undeath Feat`
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`
 * [War Caster (2014 and 2024)](https://www.nexusmods.com/baldursgate3/mods/5822) `War Caster`; `More Upcasting`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Goon's Barbarian Overhaul](https://www.nexusmods.com/baldursgate3/mods/17654)
 * [Goon's Cleric Overhaul](https://www.nexusmods.com/baldursgate3/mods/17471)
@@ -1960,7 +1960,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Command Undead - Necromancy Subclass Feature](https://www.nexusmods.com/baldursgate3/mods/6291) `Command Undead Level 14`
 * [Inquisitor Class](https://www.nexusmods.com/baldursgate3/mods/18318) `Inquisitor`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Ultimate Cut Content Restoration Mod](https://www.nexusmods.com/baldursgate3/mods/20353)
 * [Dialogue and Reactivity Tags (DART) Framework](https://www.nexusmods.com/baldursgate3/mods/17561)
@@ -1980,7 +1980,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Full Restore Fix](https://www.nexusmods.com/baldursgate3/mods/18642)
 * [I Surrender](https://www.nexusmods.com/baldursgate3/mods/19112)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Goon's (Gear and) Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) `Goon's Gear and Throwing Overhaul`
 * [Gale's Better Starting Gear by AzazeL (Patch 7-8)](https://www.nexusmods.com/baldursgate3/mods/15833) `1. Gale's Better Starting Gear`
@@ -1993,7 +1993,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416) `SecretScrolls.zip`
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + `DIQ Clothing Patches`; `DIQ Miscellaneous Item Patches`; `DIQ Starting Equipment`
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) `DVQR - All-in-One`\
   Replaces `DVQR - VoiceMeta`; `DVQR - Voice1`; `DVQR - Voice2`.\
@@ -2006,14 +2006,14 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [BFR: Gale - Find Familiar: Tara](https://mod.io/g/baldursgate3/m/gale-find-familiar-tara#description) `Tara`\
   \[mod.io]
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162) `Mod Configuration Menu 1.40.1`
 * [Tooltip Manager - Highlight Everything SE - MCM](https://www.nexusmods.com/baldursgate3/mods/18208) `Tooltip Manager`
 * [Dice Roulette](https://www.nexusmods.com/baldursgate3/mods/20857)
 * [Better Dialogue Controls - SE](https://www.nexusmods.com/baldursgate3/mods/20908) `Better Dialogue Controls`
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [UT - KAVT - Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/20629) `UT KAVT Universal Automatic Patcher 2.1.0`
 * [KAVT - Kazstra's Virtual Tav x Tattoo Makeup and Scar Extender](https://www.nexusmods.com/baldursgate3/mods/16325) `KAVT - Kazstra's Virtual Tav`
@@ -2029,14 +2029,14 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Florrick Restyled](https://www.nexusmods.com/baldursgate3/mods/17039) `Florricks Retinue`
 * [Barcus Wroot - Dynamic Appearances](https://www.nexusmods.com/baldursgate3/mods/21518)
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Custom Disguise Self Appearance](https://www.nexusmods.com/baldursgate3/mods/21381) `Custom Disguise Self Appearance 1.0.0.1`
 * [Tav's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21259)
 * [Shadowheart's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21060)
 * [Glitzy Horns](https://www.nexusmods.com/baldursgate3/mods/8642) `Glitzy Horns 2.0`
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Configs`; `DIQ Misc Patches`; `DIQ Misc Patches - Overrides`; `DIQ Dialogue Patches`
 * [Goon's Dividers - Organise Your Load Order](https://www.nexusmods.com/baldursgate3/mods/17306) `Goon's Dividers`\
@@ -2048,16 +2048,16 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Compatibility Framework](https://www.nexusmods.com/baldursgate3/mods/1933)
 * [Faerun Fashionistas Mega Pose Patch](https://www.nexusmods.com/baldursgate3/mods/20159) `FF Mega Patch`
 
-### Updated optional mods: 🔧
+<h3>Updated optional mods: 🔧</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `BG3SE Configs - Advanced`
 * [Ripped Physique - Body Retextures](https://www.nexusmods.com/baldursgate3/mods/13223) `Ripped Body - AIO Hairy (VT)`
 
 ---
 
-## Other 🔧
+<h2>Other 🔧</h2>
 
-### Swapped to Non-UTAV/KAVT Versions:
+<h3>Swapped to Non-UTAV/KAVT Versions:</h3>
 
 * [Hearts' Heads](https://www.nexusmods.com/baldursgate3/mods/5989) `HW_HeadEdits`\
   Replaces `HW_HeadEdits (Unique Tav)`.
@@ -2112,29 +2112,29 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
 > Any class mods you started the game as may have included custom items, and will also require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating.
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Green Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/10211) \
   No 13+ progressions.
 * [2024 Purple Dragon Knight (UA) - Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/15607) \
   Bugs.
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Grimoire](https://www.nexusmods.com/baldursgate3/mods/20671)
 * [Missed Opportunity](https://www.nexusmods.com/baldursgate3/mods/20601) \
   These mods just didn't hit the spot with me like the original [Critical Miss Has Consequences](https://www.nexusmods.com/baldursgate3/mods/1883) does, so it's making a return.
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Trade with Withers Addon - Containers](https://www.nexusmods.com/baldursgate3/mods/9397) + `No Cosmetics Patch`\
   Deprecated. Now included in [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095).
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Goon's Doll House - NPC Vanilla Visual Overwrites](https://www.nexusmods.com/baldursgate3/mods/19545) `Goon's Doll House - Vanilla - Hope`\
   There's a Hope visual overhaul included that I like.
@@ -2143,73 +2143,73 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Barcus Wroot Edit - The Unfortunate Gnome's New Threads](https://www.nexusmods.com/baldursgate3/mods/17665) `Barcus Wroot - TUG New Threads - Darker  Brown`\
   Replaced by [Barcus Wroot - Dynamic Appearances](https://www.nexusmods.com/baldursgate3/mods/21518).
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705) `Piercings with physics - Overrides vanilla`; `Piercing sets - Barbarian`; `Piercing sets - Crimsonhilt Dirks`; `Piercing sets - Orpheus`; `Piercing sets - Silvergold Gala`\
   With the nature of the Gale file's crashes not being certain I am taking the cautious approach in removing all similar piercing physics; yes I know, it's lame.
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+<h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a>: 🧙🏻‍♂️</h3>
 
 * [Elledwyn Hairstyles - Autosnapping hair with custom physics (WIP)](https://www.nexusmods.com/baldursgate3/mods/17842) \
   Dependency for [Kagha Redux - The Viper in the Grass](https://www.nexusmods.com/baldursgate3/mods/20967).
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Critical Miss Has Consequences](https://www.nexusmods.com/baldursgate3/mods/1883)
 * [Critical Miss Has Consequences FIXED](https://www.nexusmods.com/baldursgate3/mods/6050) \
   What an old ass patch lmao, will merge it into the Misc Patches at some point surely.
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + `No Cosmetics Patch`
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Astarion Act 3 Rivington Romance Fix](https://www.nexusmods.com/baldursgate3/mods/21436)
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Always Show Approvals](https://www.nexusmods.com/baldursgate3/mods/4675)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Lighty Lights and Photo Mode stuff](https://www.nexusmods.com/baldursgate3/mods/14364) \
   If you don't like the lack of artificial character lighting it can be modified in Lighty Light's MCM; but it looks great, so don't...
 * [Creature Photo Mode Fix](https://www.nexusmods.com/baldursgate3/mods/18997)
 * [Barcus Wroot - Dynamic Appearances](https://www.nexusmods.com/baldursgate3/mods/21518)
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [New eye colours (and blindness for all eyes)](https://www.nexusmods.com/baldursgate3/mods/2072) `CORE`; `HUMANISED`\
   Edited file replication to add the 100% blindness option PAKs.
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches - Overrides`
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Spell List Customization Framework](https://www.nexusmods.com/baldursgate3/mods/21017)
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Goon's Barbarian Overhaul](https://www.nexusmods.com/baldursgate3/mods/17654)
 * [Goon's Cleric Overhaul](https://www.nexusmods.com/baldursgate3/mods/17471)
@@ -2219,13 +2219,13 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Goon's Rogue Overhaul](https://www.nexusmods.com/baldursgate3/mods/17612)
 * [Valkrana's Necrobroker - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/17919)
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Valkrana's Undead Encounters - New Bosses Fights Items and Allies - Including Act 3](https://www.nexusmods.com/baldursgate3/mods/9024)
 * [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217)
 * [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) + `Ultimate NPC Stat Overhaul - Extras`
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Goon's (Gear and) Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126)
 * [Fade's Assorted Treasure Expansion - FATE](https://www.nexusmods.com/baldursgate3/mods/20745)
@@ -2238,19 +2238,19 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Veil and Venom - Rogue Equipment](https://www.nexusmods.com/baldursgate3/mods/14586)
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Clothing Patches`; `DIQ Miscellaneous Item Patches`; `DIQ Starting Equipment`
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Early Access Scenes Restored](https://www.nexusmods.com/baldursgate3/mods/16830)
 * [Little Secrets with Quil (Dark Urge Spoilers)](https://www.nexusmods.com/baldursgate3/mods/20101)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Faerun Fashionistas Mega Pose Patch](https://www.nexusmods.com/baldursgate3/mods/20159)
 * [Goon's Doll House - NPC Vanilla Visual Overwrites](https://www.nexusmods.com/baldursgate3/mods/19545) `Goon's Doll House - Vanilla - Cal`
 * [ABSolutely Companions](https://www.nexusmods.com/baldursgate3/mods/19073) `ABSolutely Minthara`
 * [NPC Redesign - The Emerald Grove by AzazeL (Patch 7-8)](https://www.nexusmods.com/baldursgate3/mods/14054) `NPC Redesign v1.6 (Tieflings)`
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [KAVT - Kazstra's Virtual Tav x Tattoo Makeup and Scar Extender](https://www.nexusmods.com/baldursgate3/mods/16325)
 * [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patches_for_VFX_Heads`
@@ -2258,13 +2258,13 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Character Preset Framework (CPF)](https://www.nexusmods.com/baldursgate3/mods/19805)
 * [UT - KAVT - Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/20629)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`
 * [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834)
 * [Cat's Library](https://www.nexusmods.com/baldursgate3/mods/17245)
 
-### Updated optional mods: 🔧
+<h3>Updated optional mods: 🔧</h3>
 
 * [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884)
 
@@ -2291,11 +2291,11 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
 > Any class mods you started the game as may have included custom items, and will also require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Frostbite Blade](https://www.nexusmods.com/baldursgate3/mods/1188) \
   A strange implementation that's a bit buggy and not cohesive with other blade cantrips.
@@ -2315,13 +2315,13 @@ This revision has been the sum of hundreds of hours of development, it's a big s
   Balance concerns, some bugs, added to spell lists that aren't exactly thematically appropriate.\
   (The VFX is epic and I have perms to do patching and such, but there's just too much to do so they're snipped for now.)
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623)
 * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Essential Feats Patch`\
   Feats that begin intruding on class features, invalidating stuff that otherwise exists to be used.
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Pirate (Homebrew Rogue Subclass)](https://www.nexusmods.com/baldursgate3/mods/3070) \
   Bit OP, invalidates Arcane Trickster.
@@ -2334,7 +2334,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Barbarian Quality of Life](https://www.nexusmods.com/baldursgate3/mods/8350) \
   Largely not needed due to changes of mine in [Goon's Barbarian Overhaul](https://www.nexusmods.com/baldursgate3/mods/17654). Might also just crash your game because of limits on entries being referenced as a "new entry" across mods.
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Approval Tweaks](https://www.nexusmods.com/baldursgate3/mods/644) `(Version A) Natural`\
   Deprecated, replaced by [Attitude Adjuster - Approval Gains SE](https://www.nexusmods.com/baldursgate3/mods/20933).
@@ -2359,7 +2359,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Just Bugs Me: QoL, item, tooltip + pedantic fixes!](https://mod.io/g/baldursgate3/m/just-bugs-me-qol-item-tooltip-pedantic-fixes#description) \
   While it does fix many bugs, it doesn't use self inheritance or merging and creates many other bugs.
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416) `SecretScrolls-Extended.zip`; `SecretScrolls-Unlocked.zip`\
   OP.
@@ -2372,70 +2372,70 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Frostbound Legendaries](https://www.nexusmods.com/baldursgate3/mods/13543) \
   OP.
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Night With Drow (Minthara Romance Alternative)](https://www.nexusmods.com/baldursgate3/mods/16213) \
   The implementation is just not super immersive, and there's some bugs with getting it to trigger anyway.
 * [Hallowleafs in Camp](https://www.nexusmods.com/baldursgate3/mods/17838) \
   Deprecated, fix included in [Check Out Of The Elfsong - Act 3 Camp Swapper](https://www.nexusmods.com/baldursgate3/mods/20316).
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Always Show Approvals](https://www.nexusmods.com/baldursgate3/mods/4675) \
   Edit: Not deprecated, will add back. Dumb dumb me.
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) `KaVT GTY F`\
   Replaced by `KAVT GTY F Smooth`.
 * [Goon's Doll House - NPC Vanilla Visual Overwrites](https://www.nexusmods.com/baldursgate3/mods/19545) `Goon's Doll House - Vanilla - Kagha`\
   Deprecated, we have [Kagha Redux - The Viper in the Grass](https://www.nexusmods.com/baldursgate3/mods/20967) now.
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Shadowheart Takes Her Hair Down At Night](https://www.nexusmods.com/baldursgate3/mods/18328) \
   Buggy and deprecated, replaced by [Shadowheart's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21060).
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Christmas Dice Set](https://www.nexusmods.com/baldursgate3/mods/14335) \
   These were left in for an entire year when they were supposed to just be there for Christmas.
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved to optional mods: 💯
+<h3>Moved to optional mods: 💯</h3>
 
 * [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884)
 * [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) `All-In-One`
 * [Alternative Shadowheart Tattoos](https://www.nexusmods.com/baldursgate3/mods/8115) `Left Arm - Breast - Chest and Back (Black Nails)`
 
-### Moved from optional mods to main list: 💯
+<h3>Moved from optional mods to main list: 💯</h3>
 
 * [Wyll's Act 3 Romance Tweaks](https://www.nexusmods.com/baldursgate3/mods/11442) \
   About time Vortex listened to me and put this in main list lol.
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+<h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
 * [HUNTRIX Head presets](https://www.nexusmods.com/baldursgate3/mods/18199) `Huntrix - UTAV`
 * [Starbound - LADS Reimagined Head Presets](https://www.nexusmods.com/baldursgate3/mods/19289) `Starbound - LADS Reimagined - UTAV`
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Spell List Customization Framework](https://www.nexusmods.com/baldursgate3/mods/21017)
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Automatic Spell Sniper List Modifier](https://www.nexusmods.com/baldursgate3/mods/20821)
 * [Gunner Feat - Immersive Firearms Series](https://www.nexusmods.com/baldursgate3/mods/20566)
 * [Forbidden Arcana - Dunamancy Feats](https://www.nexusmods.com/baldursgate3/mods/20756)
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Origin Gods SE - MCM](https://www.nexusmods.com/baldursgate3/mods/20583)
 * [Deity Domains and Alignment](https://www.nexusmods.com/baldursgate3/mods/16607) `Deity Domains Planescape Patch`
@@ -2449,7 +2449,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [5e Oath of the Watchers - Paladin Subclass Lv20 Expansion](https://www.nexusmods.com/baldursgate3/mods/18306) `OPTIONAL) 5e Spells Compatibility_Add On`
 * [Chronurgy Magic - Wizard subclass](https://www.nexusmods.com/baldursgate3/mods/21029)
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Ultimate Cut Content Restoration Mod](https://www.nexusmods.com/baldursgate3/mods/20353) + `Ultimate Cut Content Feats Add-On`
 * [Languages of the Sword Coast](https://www.nexusmods.com/baldursgate3/mods/17594)
@@ -2459,14 +2459,14 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Multiplayer Party Swap](https://www.nexusmods.com/baldursgate3/mods/20759)
 * [Better Dialogue Controls - SE](https://www.nexusmods.com/baldursgate3/mods/20908)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Fade's Assorted Treasure Expansion - FATE](https://www.nexusmods.com/baldursgate3/mods/20745)
 * [Goon's (Gear and) Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) `Church of Shar by AzazeL Patch`; `Orin the Red by AzazeL Patch`
 * [Trade with Withers Addon - Containers](https://www.nexusmods.com/baldursgate3/mods/9397) `No Cosmetics Patch`
 * [Nature's Garb](https://www.nexusmods.com/baldursgate3/mods/20253)
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Early Access Scenes Restored](https://www.nexusmods.com/baldursgate3/mods/16830)
 * [Check Out Of The Elfsong - Act 3 Camp Swapper](https://www.nexusmods.com/baldursgate3/mods/20316)
@@ -2475,7 +2475,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Hope Once More - Hope as an Endgame Ally](https://www.nexusmods.com/baldursgate3/mods/20291)
 * [Hallowleaf Epilogue Letters](https://www.nexusmods.com/baldursgate3/mods/20647)
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Respec Tadpoles - Integrated UI](https://www.nexusmods.com/baldursgate3/mods/20538)
 * [Respec Tadpoles - Better Various Widgets Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/20541)
@@ -2483,7 +2483,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Universal Max Stack GUI Fix](https://www.nexusmods.com/baldursgate3/mods/21020)
 * [Dice Roulette](https://www.nexusmods.com/baldursgate3/mods/20857)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [ToggleFX - MCM](https://www.nexusmods.com/baldursgate3/mods/20766)
 * [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) `KAVT GTY F Smooth`
@@ -2497,14 +2497,14 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Ritual Blood Cleanup](https://www.nexusmods.com/baldursgate3/mods/21301)
 * [Sunny Slums - Remove Rain From Act 3 Camp](https://www.nexusmods.com/baldursgate3/mods/21302) `SunnySlumsFarm`
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Custom Disguise Self Appearance](https://www.nexusmods.com/baldursgate3/mods/21381)
 * [Tav's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21259)
 * [Shadowheart's Nightly Hairdo](https://www.nexusmods.com/baldursgate3/mods/21060)
 * [Shadowheart Lets Her Hair Down](https://www.nexusmods.com/baldursgate3/mods/13288)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Drunken Humming](https://www.nexusmods.com/baldursgate3/mods/20345)
 * [Quick Small Animation Thingy (QSAT)](https://www.nexusmods.com/baldursgate3/mods/17737)
@@ -2518,7 +2518,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Adytum Nzx](https://www.nexusmods.com/baldursgate3/mods/20520)
 * [UT - KAVT - Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/20629)
 
-### Added to optional mods: 💯
+<h3>Added to optional mods: 💯</h3>
 
 * [Enhanced World Tooltips](https://www.nexusmods.com/baldursgate3/mods/2037) `Alt Toggle - Hide Looted`; `Hide Looted - Preview`
 * [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) `(Classic) Better Hotbar 2 UW 4x41 grid 0.86`; `(Classic) Better Hotbar 2 16to10 4x24 grid 0.86`; `(Classic) Better Hotbar 2 16to9 4x28 grid 0.86`
@@ -2526,11 +2526,11 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 1`; `Goon's Spell Overhaul - Level 2`; `Goon's Spell Overhaul - Level 3`; `Goon's Spell Overhaul - Level 4`; `Goon's Spell Overhaul - Level 5`; `Goon's Spell Overhaul - Level 7`; `Goon's Spell Overhaul - Level 8`; `Goon's Spell Overhaul - Level 9`; `Goon's Spell Overhaul - Misc`
 * [Arcane Recovery - Spell Balance Intent and Flavor](https://www.nexusmods.com/baldursgate3/mods/19623)
@@ -2542,7 +2542,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/7054)
 * [Automatic Magical Secrets Extender](https://www.nexusmods.com/baldursgate3/mods/20247)
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044)
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`
@@ -2550,7 +2550,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Lone Wolf Feat - SE](https://www.nexusmods.com/baldursgate3/mods/14351)
 * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Planescape Patch`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Deity Expansion](https://www.nexusmods.com/baldursgate3/mods/19488)
 * [Commoner Class](https://www.nexusmods.com/baldursgate3/mods/12581)
@@ -2580,7 +2580,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Goon's Wizard Overhaul](https://www.nexusmods.com/baldursgate3/mods/17659)
 * [Valkrana's Necrobroker - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/17919)
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217)
 * [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) + `Ultimate NPC Stat Overhaul - Extras`
@@ -2602,7 +2602,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Wyll - Theo Solomon Banter](https://www.nexusmods.com/baldursgate3/mods/19832)
 * [Valkrana's Undead Encounters - New Bosses Fights Items and Allies - Including Act 3](https://www.nexusmods.com/baldursgate3/mods/9024) `Valkrana's Undead Encounters`
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Auto Wares - MCM](https://www.nexusmods.com/baldursgate3/mods/18924)
 * [Hardcore Healing Potions](https://www.nexusmods.com/baldursgate3/mods/15391) + `Hardcore Healing Potions - Treasure Tables`
@@ -2624,13 +2624,13 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Trade with Withers Addon - Containers](https://www.nexusmods.com/baldursgate3/mods/9397)
 * [Labeled Container Creator](https://www.nexusmods.com/baldursgate3/mods/20228)
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Lesser Restoration - Assorted Bug Fixes](https://www.nexusmods.com/baldursgate3/mods/15125)
 * [Various Dialogue Fixes](https://www.nexusmods.com/baldursgate3/mods/17091)
 * [Little Secrets with Quil (Dark Urge Spoilers)](https://www.nexusmods.com/baldursgate3/mods/20101)
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
 * [Progression Preview - Full Class Progressions Shown Ingame](https://www.nexusmods.com/baldursgate3/mods/20193)
@@ -2641,7 +2641,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Goon's Immersive Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644)
 * [Reaction Points on Hotbar](https://www.nexusmods.com/baldursgate3/mods/13455)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726) + `ABSolutely Normie Females Softer`
 * [ABSolutely Companions](https://www.nexusmods.com/baldursgate3/mods/19073) `ABSolutely Laezel`; `ABSolutely Minthara`; `ABSolutely Shadowheart Softer`
@@ -2657,7 +2657,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Goon's Doll House - NPC Vanilla Visual Overwrites](https://www.nexusmods.com/baldursgate3/mods/19545) `Goon's Doll House - Vanilla - Bex`; `Goon's Doll House - Vanilla - Cal`; `Goon's Doll House - Vanilla - Danis`; `Goon's Doll House - Vanilla - Hope`; `Goon's Doll House - Vanilla - Lia`; `Goon's Doll House - Vanilla - Rolan`\
   Hope was supposed to be removed I think...
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899)
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717)
@@ -2666,7 +2666,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Horns of Faerun](https://www.nexusmods.com/baldursgate3/mods/466)
 * [Tepkunset Hair Collection](https://www.nexusmods.com/baldursgate3/mods/7156)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patches_for_VFX_Heads`
 * [Volition Cabinet](https://www.nexusmods.com/baldursgate3/mods/7676)
@@ -2677,7 +2677,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Passive Boost Deduplicator](https://www.nexusmods.com/baldursgate3/mods/19523)
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`; `DIQ Dialogue Patches`; `DIQ Community CPF Presets`
 
-### Updated optional mods: 🔧
+<h3>Updated optional mods: 🔧</h3>
 
 * [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183)
 * [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353)
@@ -2702,51 +2702,51 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
 > Any class mods you started the game as may have included custom items, and will also require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating.
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [The Archmage Patron - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/20162) \
   Identified as a causal link for loading screen crashes.
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved to optional mods: 💯
+<h3>Moved to optional mods: 💯</h3>
 
 * [Vivid Landscapes - All in One](https://www.nexusmods.com/baldursgate3/mods/20021) `Vivid Landscapes AiO - Loose Files - 4k`; `Vivid Landscapes - Rough Sea 4k`\
   Was never intended to be in the main list.
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Automatic Magical Secrets Extender](https://www.nexusmods.com/baldursgate3/mods/20247)
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Little Secrets with Quil (Dark Urge Spoilers)](https://www.nexusmods.com/baldursgate3/mods/20101)
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Level 3`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`
 
@@ -2772,23 +2772,23 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+<h2>Removed (<a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>) 🗑</h2>
 
 > Any class mods you started the game as may have included custom items, and will also require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating.
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Dark Urge - Rebirth](https://www.nexusmods.com/baldursgate3/mods/14598) `(Option 2) Dark Urge - Rebirth - Saving Throw`
 * [Harder Bosses on Tactician Difficulty](https://www.nexusmods.com/baldursgate3/mods/10370) `Harder Bosses no reduction (request)`; `addon Advantage`; `addon Immunities`; `addon Legendary Resistance charges`
 * [Customizable Auto Loot Aura - Item Pickup AoE for Obsessive Hoarders](https://www.nexusmods.com/baldursgate3/mods/2342) + `AoE Reduced 5`\
   Replaced by [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089).
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [5eSpells Icon fixes](https://www.nexusmods.com/baldursgate3/mods/18435) \
   Redundant.
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) `Shadowed Torches -- Performance`\
   Replaced with `Shadowed Torches -- Performance` as the base file doesn't seem to be optimal even for high end hardware, engine shits itself and the hardware doesn't do its job.
@@ -2798,33 +2798,33 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `Vivid Landscapes - Fire and Ashes 1k`; `Vivid Landscapes - Fire and Ashes 4k`
 * [Viconia Consistency](https://www.nexusmods.com/baldursgate3/mods/19582) `Main file`
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Character Appearance Editor (Charactery Character Editory Editor) (CCEE) WIP](https://www.nexusmods.com/baldursgate3/mods/17123)
 * [Neon's Assorted Hairs](https://www.nexusmods.com/baldursgate3/mods/4507)
 * [Em's Custom Hair Pack 1](https://www.nexusmods.com/baldursgate3/mods/5099)
 * [Em's Custom Hair Pack 2](https://www.nexusmods.com/baldursgate3/mods/5611)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [NPC Scanner for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/11726)
 * [Main menu music replacer - The Power (Choral)](https://www.nexusmods.com/baldursgate3/mods/13668)
 
 ---
 
-## Moved 📨
+<h2>Moved 📨</h2>
 
-### Moved to optional mods: 💯
+<h3>Moved to optional mods: 💯</h3>
 
 * [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781)
 * [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945)
 * [Companions Panel and Camp Chest Everywhere](https://www.nexusmods.com/baldursgate3/mods/4968)
 
-### Moved from optional mods to main list: 💯
+<h3>Moved from optional mods to main list: 💯</h3>
 
 * [Wyll's Act 3 Romance Tweaks](https://www.nexusmods.com/baldursgate3/mods/11442)
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+<h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
 * [Short Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5926)
 * [Long Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5705)
@@ -2832,13 +2832,13 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Added 📦
+<h2>Added 📦</h2>
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Impart Undeath Feat`
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Stargazer - Ranger Subclass](https://www.nexusmods.com/baldursgate3/mods/20251)
 * [Justicar - Rogue Subclass](https://www.nexusmods.com/baldursgate3/mods/8318) `Justicar - 5e Spells Compatibility 1.5.0`
@@ -2846,43 +2846,43 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [The Archmage Patron - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/20162)
 * [Hierophant - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/7859) `Hierophant - 5e Spells Compatibility 1.6.0`
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Goon's Vendor Overhaul - Trader Exploit Prevention](https://www.nexusmods.com/baldursgate3/mods/19741)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Maradi's Immersive Firearms](https://www.nexusmods.com/baldursgate3/mods/19508)
 * [Garb of the Ghustil](https://www.nexusmods.com/baldursgate3/mods/20262)
 * [Distinctive Arrows of Slaying](https://www.nexusmods.com/baldursgate3/mods/20199)
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [More Options for Barcus Windmill Dialogue](https://www.nexusmods.com/baldursgate3/mods/20134)
 * [Wyll - Theo Solomon Banter](https://www.nexusmods.com/baldursgate3/mods/19832)
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Progression Preview - Full Class Progressions Shown Ingame](https://www.nexusmods.com/baldursgate3/mods/20193)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [Vivid Landscapes - All in One](https://www.nexusmods.com/baldursgate3/mods/20021) `Vivid Landscapes AiO - Loose Files - 1k`; `Vivid Landscapes - Rough Sea - Best Performance`
 * [Viconia DeVir Redone - The Harbinger of Darkness](https://www.nexusmods.com/baldursgate3/mods/19774) `Viconia DeVir Redone - Younger Update`
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Character Preset Framework (CPF)](https://www.nexusmods.com/baldursgate3/mods/19805)
 * [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Community CPF Presets`
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Labeled Container Creator](https://www.nexusmods.com/baldursgate3/mods/20228)
 * [Auto Send Read Books To Camp](https://www.nexusmods.com/baldursgate3/mods/7035) \
   Disabled by default.
 * [Oops All Characters with simple NPC enemy spawner](https://www.nexusmods.com/baldursgate3/mods/19914)
 
-### Added to optional mods: 💯
+<h3>Added to optional mods: 💯</h3>
 
 * [Sandi's Waypoint Only Fast Travel](https://www.nexusmods.com/baldursgate3/mods/19884)
 * [All-In-One Collector Total (Auto Loot)](https://www.nexusmods.com/baldursgate3/mods/17089)
@@ -2892,11 +2892,11 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ---
 
-## Updated 🔧
+<h2>Updated 🔧</h2>
 
 > 📌It's recommended to respec characters making use of the following mods into level 1 Barbarians, and deactivate/remove all toggles you're able to.
 
-### Spells:✨
+<h3>Spells:✨</h3>
 
 * [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 * [Advanced Tabletop Spells](https://www.nexusmods.com/baldursgate3/mods/14429)
@@ -2906,14 +2906,14 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 2`; `Goon's Spell Overhaul - Level 3`; `Goon's Spell Overhaul - Level 4`
 * [Arcane Recovery - Spell Balance Intent and Flavor](https://www.nexusmods.com/baldursgate3/mods/19623)
 
-### Feats:💪
+<h3>Feats:💪</h3>
 
 * [Feats Overhaul](https://www.nexusmods.com/baldursgate3/mods/15044)
 * [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623)
 * [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Essential Feats Patch`
 * [Valkrana's Skeleton Crew - Over 60 Random Undead Allies](https://www.nexusmods.com/baldursgate3/mods/4496)
 
-### Classes and class features:📊
+<h3>Classes and class features:📊</h3>
 
 * [Expansion Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279)
 * [UA Fighting Styles](https://www.nexusmods.com/baldursgate3/mods/19693)
@@ -2930,7 +2930,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Hierophant - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/7859)
 * [Valkrana's Necrobroker - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/17919)
 
-### Gameplay:🧌
+<h3>Gameplay:🧌</h3>
 
 * [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863)
 * [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217)
@@ -2945,7 +2945,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193)
 * [Dialogue and Reactivity Tags (DART) Framework](https://www.nexusmods.com/baldursgate3/mods/17561)
 
-### Items:⚔️
+<h3>Items:⚔️</h3>
 
 * [Goon's Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126)
 * [Grove and Growl - Druid Equipment](https://www.nexusmods.com/baldursgate3/mods/10304)
@@ -2958,11 +2958,11 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Chaos and Control - Sorcerer Equipment](https://www.nexusmods.com/baldursgate3/mods/15116)
 * [Frostbound Legendaries](https://www.nexusmods.com/baldursgate3/mods/13543)
 
-### Dialogue and cutscenes:🤗
+<h3>Dialogue and cutscenes:🤗</h3>
 
 * [Companion Gale Can Consume Shadow Weave](https://www.nexusmods.com/baldursgate3/mods/16877)
 
-### UI:💻
+<h3>UI:💻</h3>
 
 * [Mod Configuration Menu (MCM)](https://www.nexusmods.com/baldursgate3/mods/9162)
 * [Mazzle's EZ-Documentation (MazzleDocs)](https://www.nexusmods.com/baldursgate3/mods/18883)
@@ -2971,18 +2971,18 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [Goon's Immersive Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644)
 * [Mark books as read](https://www.nexusmods.com/baldursgate3/mods/3682)
 
-### Visuals:📸
+<h3>Visuals:📸</h3>
 
 * [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patches_for_VFX_Heads`
 * [Gortash's New Look](https://www.nexusmods.com/baldursgate3/mods/18761)
 
-### Character customisation:👗
+<h3>Character customisation:👗</h3>
 
 * [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717)
 * [Myky's Hairstyles](https://www.nexusmods.com/baldursgate3/mods/16198)
 * [November Heads](https://www.nexusmods.com/baldursgate3/mods/19640)
 
-### Other:🔍
+<h3>Other:🔍</h3>
 
 * [Object Character Support](https://www.nexusmods.com/baldursgate3/mods/3940)
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Clothing Patches`
@@ -2991,7 +2991,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 * [AnimationUnlocker](https://www.nexusmods.com/baldursgate3/mods/16058)
 * [MazzleLib](https://www.nexusmods.com/baldursgate3/mods/18231)
 
-### Updated optional mods: 🔧
+<h3>Updated optional mods: 🔧</h3>
 
 * [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353)
 
