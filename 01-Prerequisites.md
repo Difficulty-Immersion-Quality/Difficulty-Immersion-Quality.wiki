@@ -118,7 +118,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 | Installation | \~75.3 GB                                                              | \~26.0 GB                                                                     | \~101.3 GB |
 | Combined     | \~127.7 GB                                                             | \~44.1 GB                                                                     | \~171.8 GB |
 
-> [!important]
+> [!warning]
 >
 > **Make sure your Windows OS (operating system) drive (usually C:) has sufficient free space, even if your modded installation is located on a separate drive.**
 >
