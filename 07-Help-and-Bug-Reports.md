@@ -134,7 +134,7 @@ When did it start? (after an update, a specific area, a specific action, etc.):
 
 * **Game version:** shown on the main menu. Match it against [the patch notes](https://bg3.wiki/wiki/Patch_Notes) to get the patch and hotfix numbers; don't just say "latest".
 * **Collection revision:** shown on the **_Collections_** tab in [Vortex](https://www.nexusmods.com/about/vortex), or in the modlist gallery in [Wabbajack](https://www.wabbajack.org/).
-* **Screenshots and video:** use actual screenshots (**_Win_**+**_Shift_**+**_S_**) instead of photos of your monitor. Include any error messages in full, and the [Script Extender](https://github.com/Norbyte/bg3se) debug console (**_Ctrl_**+**_F12_**) if it's showing red errors.
+* **Screenshots and video:** use actual screenshots (**_Win_**+**_Shift_**+**_S_**) instead of photos of your monitor. Include any error messages in full, and the [Script Extender](https://github.com/Norbyte/bg3se) runtime logs if it's showing red errors (**_Ctrl_**+**_F12_**).
 
 ---
 
@@ -167,7 +167,7 @@ When reporting crashes, freezes, or performance issues, also provide:
   > [!tip]
   >
   > Press **_Win_**+**_R_**, run `dxdiag`, then select **_Save All Information..._** to create a text file with your specifications that you can upload.
-  
+
 * Available free space on both your Windows OS drive (usually C:) and the drive containing your game/mod installation.
 * Whether your page file (virtual memory) is enabled and which drive it is located on.
 * Software you run alongside the game, especially overlays and other programs that may interact with it.
