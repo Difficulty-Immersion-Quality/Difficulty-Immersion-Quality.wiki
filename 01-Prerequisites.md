@@ -118,6 +118,14 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 | Installation | \~75.3 GB                                                              | \~26.0 GB                                                                     | \~101.3 GB |
 | Combined     | \~127.7 GB                                                             | \~44.1 GB                                                                     | \~171.8 GB |
 
+> [!important]
+>
+> **Make sure your Windows OS (operating system) drive (usually C:) has sufficient free space, even if your modded installation is located on a separate drive.**
+>
+> Windows and many applications still rely on the OS drive for temporary files, caching, virtual memory (page file), configuration data, and other background operations. If the drive becomes too full, Windows may be unable to allocate the space these processes need, potentially resulting in application errors, freezes, or unexpected crashes.
+>
+> As a general guideline, aim to keep at least **15–20% of your OS drive free** wherever practical. Do not assume that installing everything on a secondary drive removes the need for available space on your OS drive.
+
 > [!note]
 >
 > * Unlike the [[🟣 Wabbajack|03-Wabbajack]] installation, the addon collections and optional mods are not included in the main [[🟠 Vortex & BG3MM|02-Vortex-and-BG3MM]] download, making it the friendliest option for users with limited storage space.
