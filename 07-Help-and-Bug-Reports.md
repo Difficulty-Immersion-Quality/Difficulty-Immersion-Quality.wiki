@@ -3,6 +3,7 @@ title: ❗ Help and Bug Reports
 gitea:
   meta: none
 ---
+
 ![Wiki_Banner_42.png](uploads/Banners/Wiki_Banner_42.png)
 
 # 📑 Wiki Pages
@@ -45,7 +46,7 @@ gitea:
 >
 > * No support will be offered for pirated copies of the game.
 > * No support will be offered if you're using a third-party script to download mods.
-> * Less support will be offered for customised collections; consider it voiding the warranty.
+> * Support for customised collections is limited. If you've added, removed, or modified mods, be prepared to troubleshoot those changes yourself.
 
 ---
 
@@ -53,7 +54,7 @@ gitea:
 
 ## 🔎 Before Asking for Help
 
-Most problems have already been solved somewhere on this wiki, so check these first:
+Many common problems and known issues are already documented on this wiki. Before asking for help, make sure you've checked the following:
 
 * [ ] Your system meets every requirement in [[✅ Pre-Install: System Requirements|01-Prerequisites]], and you followed the wiki up to this point.
 * [ ] You've run [Basic Troubleshooting](06-Troubleshooting-Guides#basic-troubleshooting) and any other relevant [[⚡ Troubleshooting Guides|06-Troubleshooting-Guides]].
@@ -73,22 +74,22 @@ Most problems have already been solved somewhere on this wiki, so check these fi
 
 **General help:**
 
-| Channel                                                                                                  | Use it for                                                                                        |
-| -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| ❓ [bg3-help](https://ptb.discord.com/channels/1174823496086470716/1174825029150711889)                  | Help if you *haven't* modified your installation.                                                 |
-| ❓ [bg3-modified-list-help](https://ptb.discord.com/channels/1174823496086470716/1375960621404786719)    | Help if you *have* modified your installation.                                                    |
-| 🟠 [bg3-vortex-bg3mm-support](https://ptb.discord.com/channels/1174823496086470716/1414355322700828973)  | [Vortex & BG3MM](02-Vortex-and-BG3MM) installation and mod manager assistance, not in-game stuff. |
-| 🟣 [bg3-wabbajack-mo2-support](https://ptb.discord.com/channels/1174823496086470716/1414355502514831360) | [Wabbajack](03-Wabbajack) installation and mod manager assistance, not in-game stuff.             |
-| 🐧 [unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367753788)  | Linux on the [Wabbajack](03-Wabbajack) install.                                                   |
+| Channel                                                                                                  | Use it for                                                                                         |
+| -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| ❓ [bg3-help](https://ptb.discord.com/channels/1174823496086470716/1174825029150711889)                  | General help if you *haven't* modified your installation.                                          |
+| ❓ [bg3-modified-list-help](https://ptb.discord.com/channels/1174823496086470716/1375960621404786719)    | General help if you *have* modified your installation.                                             |
+| 🟠 [bg3-vortex-bg3mm-support](https://ptb.discord.com/channels/1174823496086470716/1414355322700828973)  | [Vortex & BG3MM](02-Vortex-and-BG3MM) installation and mod manager assistance, not in-game issues. |
+| 🟣 [bg3-wabbajack-mo2-support](https://ptb.discord.com/channels/1174823496086470716/1414355502514831360) | [Wabbajack](03-Wabbajack) installation and mod manager assistance, not in-game issues.             |
+| 🐧 [unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367755603)  | Linux support for the [Wabbajack](03-Wabbajack) installation.                                      |
 
 **Formal bug reports and more thorough assistance:**
 
-Follow [What to Include](#what-to-include) below and be prepared to provide adequate information to the best of your ability, then post in the appropriate channel:
+For issues that require more detailed investigation, follow [What to Include](#what-to-include) below and be prepared to provide adequate information to the best of your ability.
 
-| Channel                                                                                            | Use it for                                                                       |
-| -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| ❗ [bg3-troubleshooting](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840) | Random crashes, performance issues, and things that may not be universal issues. |
-| 🪲 [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657)     | Specific bug reports, not user error or general help.                            |
+| Channel                                                                                            | Use it for                                                                                             |
+| -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| ❗ [bg3-troubleshooting](https://ptb.discord.com/channels/1174823496086470716/1181121116127907840) | Random crashes, performance issues, and problems that may be specific to your installation or system. |
+| 🪲 [bg3-bug-reports](https://ptb.discord.com/channels/1174823496086470716/1235126096668655657)     | Specific, reproducible bugs, rather than user error or general help.                                  |
 
 > [!tip]
 >
@@ -116,6 +117,7 @@ Follow [What to Include](#what-to-include) below and be prepared to provide adeq
 Install method: Vortex & BG3MM / Wabbajack (and did you follow the installation guide?)
 Collection revision(s):
 Game version (patch/hotfix):
+Operating system:
 Addon collections and optional mods used:
 Customised? (list added/removed mods with links):
 Updated mid-playthrough? (how many times, which revisions, and were updating instructions and changelog instructions followed?):
@@ -147,20 +149,28 @@ Saves are often the quickest way for me to diagnose a problem.
 2. Find the relevant save folder. Sorting by **_Date modified_** makes it easy to find the most recent ones.
 3. Compress the whole folder (**NOT** just the `.lsv`) into a `.zip` for upload.
 
+> [!tip]
+>
+> * If your issue occurs during gameplay, try to provide a save from shortly before the problem occurs, if possible.
+> * Make sure you're providing the save that corresponds to the issue you're reporting, rather than an unrelated or significantly older save.
+
 ---
 
 ![Wiki_Banner_69.png](uploads/Banners/Wiki_Banner_69.png)
 
 ## 💥 Crashes and Performance Issues
 
-Also provide:
+When reporting crashes, freezes, or performance issues, also provide:
 
-* Full system specifications, both hardware and operating system. Especially important is RAM and CPU.
+* Full system specifications, including both hardware and operating system. RAM, CPU, and GPU specifications are particularly important.
+
   > [!tip]
   >
-  > Press **_Win_**+**_R_**, run `dxdiag`, then select **_Save All Information..._** to create a text file with your specs that you can upload.
-* Software you run alongside the game, especially overlays.
-* Whether your page file (virtual memory) is on the same drive as your operating system.
+  > Press **_Win_**+**_R_**, run `dxdiag`, then select **_Save All Information..._** to create a text file with your specifications that you can upload.
+  
+* Available free space on both your Windows OS drive (usually C:) and the drive containing your game/mod installation.
+* Whether your page file (virtual memory) is enabled and which drive it is located on.
+* Software you run alongside the game, especially overlays and other programs that may interact with it.
 
 ---
 
@@ -172,20 +182,24 @@ Also provide:
 >
 > For a fuller list of game, appdata and mod manager folders, see [Folder Locations](05-Important-Info-and-Known-Issues#folder-locations) on [[📌 Important Info + Known Issues|05-Important-Info-and-Known-Issues]].
 
-If relevant (in cases of crashing typically) please be able to provide files such as:
+If relevant (particularly when investigating crashes), please be prepared to provide files such as:
 
 | File                                                             | Where to find it                                                      | Useful for                                                                                                                          |
 | ---------------------------------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| `CrashDump - (Date/Time).dmp`                                    | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Crashes.                                                                                                                            |
-| _Network_ and _Gold_ `.log` files                                | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Sometimes a decent indicator, but very often useless to my eyes.                                                                    |
+| `CrashDump - (Date/Time).dmp`                                    | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Crashes and crash diagnosis (rarely).                                                                                               |
+| _Network_ and _Gold_ `.log` files                                | `Steam\steamapps\common\Baldurs Gate 3\bin`                           | Nothing really.                                                                                                                     |
 | [Script Extender](https://github.com/Norbyte/bg3se) runtime logs | `Steam\steamapps\common\Baldurs Gate 3\bin\Big Fat Logs`              | Crashes and mod errors, alongside crash dumps.                                                                                      |
-| `modsettings.lsx`                                                | `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` | Your active load order, for missing or broken mods.                                                                                 |
-| `vortex.log`                                                     | `%AppData%\Vortex`                                                    | [Vortex](https://www.nexusmods.com/about/vortex) issues on the legacy UI, otherwise use a [support bundle](#vortex-support-bundle). |
-| `mo_interface.log`                                               | `logs` folder inside your DIQ install folder                          | [MO2](https://www.modorganizer.org/) issues on the [Wabbajack](03-Wabbajack) install.                                               |
+| `modsettings.lsx`                                                | `%LocalAppData%\Larian Studios\Baldur's Gate 3\PlayerProfiles\Public` | Your active, exported load order. Useful for identifying discrepancies.                                                             |
+| `vortex.log`                                                     | `%AppData%\Vortex`                                                    | [Vortex](https://www.nexusmods.com/about/vortex) issues on the legacy UI; otherwise use a [support bundle](#vortex-support-bundle). |
+| `mo_interface.log`                                               | `logs` folder inside your DIQ install folder                          | [MO2](https://www.modorganizer.org/) issues on the [Wabbajack](03-Wabbajack) installation.                                          |
+
+> [!note]
+>
+> The locations above assume a standard installation. If you've installed the game or mod manager somewhere else, the relevant files may be located in a different directory.
 
 ### Vortex Support Bundle
 
-For [Vortex](https://www.nexusmods.com/about/vortex) installation, deployment and other Vortex issues, a support bundle packages its log files, the current app state and any recent crash dumps into a single archive. No login details are included.
+For [Vortex](https://www.nexusmods.com/about/vortex) installation, deployment, and other Vortex-related issues, a support bundle packages relevant log files, the current application state, and any recent crash dumps into a single archive. No login details are included.
 
 1. In [Vortex](https://www.nexusmods.com/about/vortex), click your profile picture in the top right, then go to **_Help_** and select **_Create support bundle_**.
 2. Wait for [Vortex](https://www.nexusmods.com/about/vortex) to finish building the bundle.
@@ -193,7 +207,7 @@ For [Vortex](https://www.nexusmods.com/about/vortex) installation, deployment an
 
 > [!note]
 >
-> Support bundles aren't available in the legacy [Vortex](https://www.nexusmods.com/about/vortex) UI. Either turn off _Use legacy Vortex UI_ under _Home_ \> _Settings_ \> _Theme_ to create one, or upload `vortex.log` from `%AppData%\Vortex` instead.
+> Support bundles aren't available in the legacy [Vortex](https://www.nexusmods.com/about/vortex) UI. Either turn off _Use legacy Vortex UI_ under _Home_ > _Settings_ > _Theme_ to create one, or upload `vortex.log` from `%AppData%\Vortex` instead.
 
 > [!tip]
 >
