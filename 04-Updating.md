@@ -41,12 +41,6 @@ gitea:
 
 # 📥 DIQ Updates
 
----
-
-![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png)
-
-## ✅ Pre-Update: Mid-Playthrough Updating
-
 > [!note]
 >
 > If you are not updating mid-playthrough, you can just view [🟠 Updating: Vortex & BG3MM](#updating-vortex-bg3mm) or [🟣 Updating: Wabbajack](#updating-wabbajack) respectively.
@@ -54,6 +48,12 @@ gitea:
 > [!warning]
 >
 > Not every update will be save-safe, so make sure to read, read, read!
+
+---
+
+![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png)
+
+## ✅ Pre-Update: Mid-Playthrough Updating
 
 Prior to updating, it is recommended that you do the following to maintain the health of an ongoing save:
 
