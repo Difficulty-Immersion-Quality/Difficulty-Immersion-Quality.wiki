@@ -134,7 +134,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_109.png](uploads/Banners/Wiki_Banner_109.png)
 
 ## 📷 Models & Textures Large Files & High Resolutions
 
@@ -157,7 +157,7 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_110.png](uploads/Banners/Wiki_Banner_110.png)
 
 ## 🫨 NPC Customisation
 
@@ -180,7 +180,7 @@ Some of the above mods will cause "_Some mods are redundant_" warnings in [Vorte
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_102.png](uploads/Banners/Wiki_Banner_102.png)
 
 ## 💻 User Interface
 
@@ -244,7 +244,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_104.png](uploads/Banners/Wiki_Banner_104.png)
 
 # 📑 Main List Mods
 
@@ -328,7 +328,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_103.png](uploads/Banners/Wiki_Banner_103.png)
 
 ## 🐱 Quality of Life
 
@@ -428,7 +428,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_101.png](uploads/Banners/Wiki_Banner_101.png)
 
 ## ⚡ Bug Fixes, Tweaks & Patches
 
@@ -644,7 +644,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_100.png](uploads/Banners/Wiki_Banner_100.png)
 
 ## 🔍 Photo Mode
 
@@ -702,7 +702,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_107.png](uploads/Banners/Wiki_Banner_107.png)
 
 ## 🧙🏼‍♂️ Classes
 
@@ -992,7 +992,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_106.png](uploads/Banners/Wiki_Banner_106.png)
 
 ## 💅🏼 Character Customisation
 
@@ -1342,7 +1342,7 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_99.png](uploads/Banners/Wiki_Banner_99.png)
 
 ## 🫨 NPC Customisation
 
@@ -1463,7 +1463,7 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_108.png](uploads/Banners/Wiki_Banner_108.png)
 
 ## 💻 User Interface
 
