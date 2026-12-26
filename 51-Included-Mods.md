@@ -153,7 +153,7 @@ gitea:
 * [Vivid Landscapes - Architecture - Camp and Druid Tents - HD Textures](https://www.nexusmods.com/baldursgate3/mods/21676) `Vivid Architecture - Camp Tents 4k`
 
 Some of the above mods will cause "_Some mods are redundant_" warnings in [Vortex](https://www.nexusmods.com/about/vortex/), but they can be safely ignored.\
-![](https://i.postimg.cc/SQdzByrQ/Screenshot-2024-07-28-105158.png)
+![Mods_Visuals_01.png](uploads/51-Included-Mods/Mods_Visuals_01.png)
 
 ---
 

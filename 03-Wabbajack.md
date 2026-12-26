@@ -65,7 +65,7 @@ gitea:
 
 Create a folder on your machine, as close to the root of a drive as possible. I use `D:\Mod Organizer Instances\DIQ`, but you are free to use whatever you want. This folder will be our MO2 install directory. If I refer to the install directory from here on out, this is the folder that I mean.
 
-![Screenshot 2026-05-29 132047.png](uploads/ba193396b8b8ee5ee22f0cbeb1efcc16/Screenshot_2026-05-29_132047.png)
+![Wabbajack_Step1_01.png](uploads/03-Wabbajack/Wabbajack_Step1_01.png)
 
 > [!note]
 >
@@ -81,20 +81,20 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
 
 1. Navigate to the [Wabbajack website](https://www.wabbajack.org) and download the program by clicking on the "Download Now" button.
 
-   ![Screenshot 2026-05-29 132356.png](uploads/b312926ac81d25b94920769f6ca07a25/Screenshot_2026-05-29_132356.png)
+   ![Wabbajack_Step2_01.png](uploads/03-Wabbajack/Wabbajack_Step2_01.png)
 2. Next up, move `Wabbajack.exe` into its own folder, as close to the root of your drive as possible. Here, you can see I use `D:\Wabbajack`.
 
-   ![Screenshot 2026-05-29 132702.png](uploads/5c3f3e2505eeae23d699fed34cb277c7/Screenshot_2026-05-29_132702.png)
+   ![Wabbajack_Step2_02.png](uploads/03-Wabbajack/Wabbajack_Step2_02.png)
 
    > [!important]
    >
    > You will likely not have the same folders as me. This is totally fine. DIQ compilations and other versions of Wabbajack are not important for you to have here. Always use the latest version of Wabbajack, unless specifically stated otherwise by DIQ staff.
 3. Next, open the `Wabbajack.exe` program. You will be greeted by a screen similar to this. First, we want to ensure we are logged into and authorised to use Nexus Mods via Wabbajack. To do so, navigate to the "Settings" cog in the bottom-left of the program.
 
-   ![Screenshot 2026-05-29 134520.png](uploads/bd0ec50b1a515d76c80551a09c005197/Screenshot_2026-05-29_134520.png)
+   ![Wabbajack_Step2_03.png](uploads/03-Wabbajack/Wabbajack_Step2_03.png)
 4. Next, you will see the screen below, or something similar to it. Log into Nexus Mods by clicking the "Login" button on its respective link.
 
-   ![Screenshot 2026-05-29 134606.png](uploads/117547873e7904b637d316de989da1d1/Screenshot_2026-05-29_134606.png)
+   ![Wabbajack_Step2_04.png](uploads/03-Wabbajack/Wabbajack_Step2_04.png)
 
    If you've done it correctly, you will see yourself logged in similarly to the image I've provided above.
 
@@ -103,7 +103,7 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
    > You will likely not see the "Wabbajack CDN" section that is visible in the above screenshot. This is unimportant, as it's only for modlist authors. You can ignore this! Focus only on ensuring you are signed into your Nexus Mods account.
 5. Now it's time to download and install the list. Proceed to "Browse Lists". You must filter for "non-featured" and "NSFW" lists at the same time, then click on [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)'s listing.
 
-   ![Screenshot 2026-05-29 134747.png](uploads/133cb30ea0b5533f07114e5e987d3168/Screenshot_2026-05-29_134747.png)
+   ![Wabbajack_Step2_05.png](uploads/03-Wabbajack/Wabbajack_Step2_05.png)
 
    > [!caution]
    >
@@ -111,10 +111,10 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
    >
    > Please ensure you are downloading the correct modlist!
    >
-   > ![Screenshot 2026-05-29 134937.png](uploads/48d7cd1414b89aa71f211e9bd827e885/Screenshot_2026-05-29_134937.png)
+   > ![Wabbajack_Step2_06.png](uploads/03-Wabbajack/Wabbajack_Step2_06.png)
 6. You will then be greeted by this screen or one similar to it. For the installation location, select the folder we created in [Step 1 - Creating a Difficulty, Immersion, Quality Folder](#step-1-creating-a-difficulty-immersion-quality-folder) to install the [MO2](https://www.modorganizer.org/) instance. You can have your downloads folder elsewhere, but inside the instance folder is recommended.
 
-   ![Screenshot 2026-05-29 135004.png](uploads/889456b5b6ad27e992316a9167a3e7b8/Screenshot_2026-05-29_135004.png)
+   ![Wabbajack_Step2_07.png](uploads/03-Wabbajack/Wabbajack_Step2_07.png)
 
    > [!important]
    >
@@ -125,7 +125,7 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
    > Nexus Premium is heavily recommended, as outlined in [[✅ Pre-Install: System Requirements|01-Prerequisites]]. This will dramatically speed up the process and make it a simple waiting game.
 7. Once your installation has completed, enter your instance folder and ensure it looks like this. You may be missing the "downloads" folder if you placed the archives elsewhere during DIQ installation, and the "overwrite" folder if you have not previously installed DIQ. This is normal and fine.
 
-   ![Screenshot 2026-05-29 135656.png](uploads/edaf6f435d70434fc047d14633d2d25e/Screenshot_2026-05-29_135656.png)
+   ![Wabbajack_Step2_08.png](uploads/03-Wabbajack/Wabbajack_Step2_08.png)
 
 ---
 
@@ -137,30 +137,30 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
 
 1. Look for the [MO2](https://www.modorganizer.org/) `ModOrganizer.exe` inside your [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) install folder and double-click it. You will be greeted by this screen or one that looks similar to it.
 
-   ![Screenshot 2026-05-29 135923.png](uploads/80196e76b69ef3df2bae175a9396e3be/Screenshot_2026-05-29_135923.png)
+   ![Wabbajack_Step3_01.png](uploads/03-Wabbajack/Wabbajack_Step3_01.png)
 2. We will want to create a custom profile in order to ensure our DIQ installation can be returned properly to a vanilla state if necessary. Do that by selecting the "Profile" dropdown box and clicking on \<Manage...\>.
 
-   ![Screenshot 2026-05-29 140055.png](uploads/07fb9419fccd7f6348739803551cbaec/Screenshot_2026-05-29_140055.png)
+   ![Wabbajack_Step3_02.png](uploads/03-Wabbajack/Wabbajack_Step3_02.png)
 3. After this, select the DIQ default profile and copy it. You can name this profile whatever you'd like, but I name mine "DIQ - Vex" so it's easily distinguishable from the default profile.
 
-   ![Screenshot 2026-05-29 140143.png](uploads/4b80a3180e42d207929d1df7410a59b3/Screenshot_2026-05-29_140143.png)![Screenshot 2026-05-29 140156.png](uploads/e1667f3c96e5958d43da9cbc8d922f5a/Screenshot_2026-05-29_140156.png)
+   ![Wabbajack_Step3_03.png](uploads/03-Wabbajack/Wabbajack_Step3_03.png)![Wabbajack_Step3_04.png](uploads/03-Wabbajack/Wabbajack_Step3_04.png)
 4. Once done, click "Select" to ensure that your profile becomes the active profile in MO2. You will then be returned to the main screen with your new custom profile as the newly active profile. You can verify this by seeing "DIQ - Vex" as the name at the top.
 
-   ![Screenshot 2026-05-29 140246.png](uploads/dc2d134e8b2ca79e40a248f68142d177/Screenshot_2026-05-29_140246.png)
+   ![Wabbajack_Step3_05.png](uploads/03-Wabbajack/Wabbajack_Step3_05.png)
 5. Now you are free to select optional mods from the DIQ Extras addon collection or optionals from the main collection. Do so by filtering the left pane in MO2 using the following tags. See the image below to identify where to type these tags.
    * **&#91;OPTIONAL&#93;** for main collection optional mods.
    * **&#91;EXTRAS&#93;** for DIQ Extras addon mods.
 
-   ![image.png](uploads/edf5f206c269e17b33741b2cc5ab29ea/image.png)
+   ![Wabbajack_Step3_06.png](uploads/03-Wabbajack/Wabbajack_Step3_06.png)
 
    > [!warning]
    >
    > **ENSURE THAT YOU READ ALL OPTIONAL NOTES PLACED BESIDE EACH MOD IN MO2.** Do not just enable all mods for a specific tag. Notes are there for a REASON. See the below screenshot for a prime example of why you need to read my notes instead of enabling all mods under a tag!
    >
-   > ![image.png](uploads/5fec0f7313abe95e04852286baa7bdd6/image.png)
+   > ![Wabbajack_Step3_07.png](uploads/03-Wabbajack/Wabbajack_Step3_07.png)
 6. Repeat this process for both tags as desired. Once this is done, you are ready to launch DIQ! Simply press the orange "Run" button next to "Start Difficulty, Immersion, Quality" in the top-right of MO2.
 
-   ![image.png](uploads/7a726be72be68a79f66e9faa5dd11a3d/image.png)
+   ![Wabbajack_Step3_08.png](uploads/03-Wabbajack/Wabbajack_Step3_08.png)
 
    > [!warning]
    >
@@ -181,7 +181,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 \
 **_Honour Ruleset_** does not make the game super scary; it introduces [balance changes](https://bg3.wiki/wiki/Guide:Undocumented_Patch_5_updates#Honour_mode) and gives bosses new [Legendary Actions](https://bg3.wiki/wiki/Legendary_actions). The collection is designed with this ruleset in mind, so it will provide the most consistent experience.
 
-![](https://i.postimg.cc/hvGTCQBR/custom-difficulty-options.gif)
+![Vortex_Step4_01.gif](uploads/02-Vortex-and-BG3MM/Vortex_Step4_01.gif)
 
 > [!note]
 >
@@ -202,7 +202,7 @@ Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Re
 - If you need further assistance or just want to be a part of the DIQ community, join [Discord](https://discord.gg/baldursgoonsacks)!
 - If you have any feedback, criticism, bug reports, or need assistance, provide as much information as possible so I, or another DIQ community member, can remedy it effectively!
 
-![](https://i.postimg.cc/28tjLb9L/1265981445042733066.webp)
+![Vortex_Step4_02.webp](uploads/02-Vortex-and-BG3MM/Vortex_Step4_02.webp)
 
 **THANKS AND HAVE FUN!**
 
@@ -237,9 +237,9 @@ Currently, I (vexorant) do "unofficially" support Linux users who wish to use th
    WINEDLLOVERRIDES="dwrite=n,b;bink2w64=n,b" %command% --skip-launcher
    ```
 
-   ![image.png](uploads/72643692f38faaead1bd1fb6ebdaa460/image.png)
+   ![Wabbajack_Linux_Step1_01.png](uploads/03-Wabbajack/Wabbajack_Linux_Step1_01.png)
 
-   ![image.png](uploads/efb40388f8b90011676a9027730af42d/image.png)
+   ![Wabbajack_Linux_Step1_02.png](uploads/03-Wabbajack/Wabbajack_Linux_Step1_02.png)
 2. After doing this and having your compatibility layer selected, launch the game to the main menu entirely vanilla before continuing.
 
    > [!warning]
@@ -248,7 +248,7 @@ Currently, I (vexorant) do "unofficially" support Linux users who wish to use th
 3. Next, ensure your system is entirely up to date. For my distro, which is CachyOS, that is done through the terminal using `sudo pacman -Syu`. Research what your update command is for your distro. I cannot provide this for you.
 4. Now download and install [Jackify](https://github.com/Omni-guides/Jackify) from GitHub.
 
-   ![image.png](uploads/1971535351b01fffb7c92206b537cca9/image.png)
+   ![Wabbajack_Linux_Step1_03.png](uploads/03-Wabbajack/Wabbajack_Linux_Step1_03.png)
 
    In my use case, I am using the AppImage provided in the Releases tab on the Jackify GitHub. All credit to Omniborous for this spectacular software. I keep my Jackify inside `/home/vexorant/Documents/Jackify`. You are welcome to keep it anywhere you'd like, but make sure you remember where you're placing the AppImage. As with all AppImage applications, you will have to ensure the AppImage has executable permissions. If your Jackify is in the same place as mine, your commands in the terminal to make the AppImage executable would look like this:
 
@@ -269,21 +269,21 @@ Currently, I (vexorant) do "unofficially" support Linux users who wish to use th
    >
    > When searching within Jackify, ensure that the "Show NSFW" box is ticked. If this is not selected, DIQ will not appear.
    >
-   > ![image.png](uploads/e386b36cc1fd11bd76922c5a27f856e7/image.png)
+   > ![Wabbajack_Linux_Step1_04.png](uploads/03-Wabbajack/Wabbajack_Linux_Step1_04.png)
 
    Finish this step by selecting an install and downloads directory. Mine are as shown below. Yours can be whatever you'd like.
 
-   ![image.png](uploads/a065588a7c3ab1dd6de984160ea7a898/image.png)
+   ![Wabbajack_Linux_Step1_05.png](uploads/03-Wabbajack/Wabbajack_Linux_Step1_05.png)
 6. Once the prior step looks correct, press "Start Installation". If your directories don't exist yet, Jackify will ask if you'd like to create them. Simply select "Yes".
 
-   ![image.png](uploads/a9df0db8d8fab33b10ec4c2a23b94ff4/image.png)
+   ![Wabbajack_Linux_Step1_06.png](uploads/03-Wabbajack/Wabbajack_Linux_Step1_06.png)
 
    Allow Jackify to download and install the DIQ MO2 instance for you. Upon completion, Jackify will pop up with a configuration message. We want to press "No" on this message, as we will be doing manual configuration to ensure that everything works properly.
 
-   ![image.png](uploads/cda9cf708c28a0699891b56d89636990/image.png)
+   ![Wabbajack_Linux_Step1_07.png](uploads/03-Wabbajack/Wabbajack_Linux_Step1_07.png)
 7. Finally, you can close Jackify. Once it's closed, verify that your MO2 install directory for DIQ looks like this:
 
-   ![image.png](uploads/af0aa44b514385c767d47d7be7c5b794/image.png)
+   ![Wabbajack_Linux_Step1_08.png](uploads/03-Wabbajack/Wabbajack_Linux_Step1_08.png)
 
 ---
 
@@ -293,57 +293,57 @@ Currently, I (vexorant) do "unofficially" support Linux users who wish to use th
 
 Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, which was mentioned at the beginning of this guide. If you have followed all of the steps to this point properly, you will see Baldur's Gate 3 near the top of your Protontricks window.
 
-![image.png](uploads/f1d607d3cda4b0bda513a43a4139461d/image.png)
+![Wabbajack_Linux_Step2_01.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_01.png)
 
  1. Select Baldur's Gate 3: 1086940 and press OK. You will then see the following window. Simply press OK; this is safe to ignore.
 
-    ![image.png](uploads/2f505b28d7fdffeb656bf4451dbe626a/image.png)
+    ![Wabbajack_Linux_Step2_02.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_02.png)
  2. Now select the default Wine prefix and press OK again.
 
-    ![image.png](uploads/290992f0fab03c234f11bf66bfcdacc8/image.png)
+    ![Wabbajack_Linux_Step2_03.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_03.png)
  3. Select "Install a Windows DLL or component" and press OK. A window with a lot of different options will pop up. They are sorted alphabetically.
 
     You will be looking for the following items: **dotnet6**, **dotnet7**, **dotnet8**, and **dotnet9**.
 
     All of these items will need to be installed. Click on them to highlight them in this window, and then press OK.
 
-    ![image.png](uploads/a43a91a4036a57aca0dde6b55e765684/image.png)
+    ![Wabbajack_Linux_Step2_04.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_04.png)
  4. Windows will pop up asking you to install things. Proceed as normal, installing each package by manually clicking the install buttons. Repeat this process until everything is installed into the prefix.
  5. Next, click on "Run winecfg" and OK.
 
-    ![image.png](uploads/232a01e0cd375cd58b46aab77f0ed1ca/image.png)
+    ![Wabbajack_Linux_Step2_05.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_05.png)
  6. Select the "Libraries" tab and type `dwrite.dll` into "New override for library" and click "Add". Then click "Apply" and "OK". After that, you can close out of Protontricks completely.
 
-    ![image.png](uploads/6caf16022580c9edd10595017f76262b/image.png)
+    ![Wabbajack_Linux_Step2_06.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_06.png)
  7. Now we add a shortcut to Steam to launch DIQ easily. Open Steam and add a non-Steam game. You'll be searching for your DIQ MO2 directory here.
 
-    ![image.png](uploads/5af17a55b8c1d4ff99b3e422a11cb22e/image.png)
+    ![Wabbajack_Linux_Step2_07.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_07.png)
  8. Once you've added this as a non-Steam game in Steam, right-click `ModOrganizer.exe` in your Steam library and go to "Properties". Run this program through the same compatibility layer you've selected for BG3. In our case, this is Proton CachyOS-Latest.
 
-    ![image.png](uploads/2770dda5f08c64e93027e57c7cb4ef39/image.png)
+    ![Wabbajack_Linux_Step2_08.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_08.png)
  9. Now we add the same launch options to this shortcut that we added to the BG3 executable in Steam:
 
     ```
     WINEDLLOVERRIDES="dwrite=n,b;bink2w64=n,b" %command%
     ```
 
-    ![image.png](uploads/5a5cc29bd9c86e504924ea83be42dd5c/image.png)
+    ![Wabbajack_Linux_Step2_09.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_09.png)
 
-    ![image.png](uploads/80781a58c2df8a85cdf57a38353b82ad/image.png)
+    ![Wabbajack_Linux_Step2_10.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_10.png)
 10. You can now launch this shortcut for `ModOrganizer.exe` and rename it to whatever you desire. I will rename mine to DIQ.
 
-    ![image.png](uploads/4d058a1964947fef4aa02f5712d0d76b/image.png)
+    ![Wabbajack_Linux_Step2_11.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_11.png)
 11. You will then see Baldur's Goonsack's scary face pop up on your screen, and MO2 will open. It may ask you to associate the program with NXM links. It does not matter what you select here, as it won't work without further, more in-depth configuration, which will not be covered here.
 
-    ![image.png](uploads/4f8cb30c405c59a221d8762461e59b64/image.png)
+    ![Wabbajack_Linux_Step2_12.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_12.png)
 12. I recommend you create a new profile by clicking the "Profile" dropdown box, selecting \<Manage\>, and copying the default Difficulty, Immersion, Quality profile. This is so that you don't touch the default settings in case something goes wrong.
 
     This is what I've named mine:
 
-    ![image.png](uploads/d5862b8bf0e2e06fc7d97cb7b3bf5a00/image.png)
+    ![Wabbajack_Linux_Step2_13.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_13.png)
 13. Once you've created that profile, select it with the button at the bottom of that window. You are now free to sort the &#91;OPTIONAL&#93; and &#91;EXTRAS&#93; mods using the "Filter" at the bottom of the left pane in MO2.
 
-    ![image.png](uploads/c86c01d336bf39c359b9b1bbef3979b3/image.png)
+    ![Wabbajack_Linux_Step2_14.png](uploads/03-Wabbajack/Wabbajack_Linux_Step2_14.png)
 
     Here is an example of what sorting for &#91;OPTIONAL&#93; looks like.
 

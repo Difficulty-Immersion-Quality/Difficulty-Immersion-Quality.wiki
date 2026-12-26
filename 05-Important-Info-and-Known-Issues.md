@@ -206,7 +206,7 @@ You can purchase custom items from [Withers](https://bg3.wiki/wiki/Withers) thro
 >
 > Withers doesn't have a dialogue option for trading; you have to use the button shown below.
 >
-> ![](https://i.postimg.cc/BvnHJ0BD/Screenshot-2024-05-19-062307.png)
+> ![Info_CustomItems_01.png](uploads/05-Important-Info-and-Known-Issues/Info_CustomItems_01.png)
 
 ---
 
@@ -220,7 +220,7 @@ If you're using an optional version of [Better Hotbar 2](https://www.nexusmods.c
 
 Drag all of the red shutter bars as far left as you can; the final pane will then be available. The concertina which holds toggle passives etc. in vanilla is merged into the main hotbar.
 
-![](https://i.imgur.com/PcrPfzg.gif)
+![Info_BetterHotbar_01.gif](uploads/05-Important-Info-and-Known-Issues/Info_BetterHotbar_01.gif)
 
 ### Enhanced World Tooltips
 
@@ -238,7 +238,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 5. Unequip whatever item you have in that slot so that it doesn't automatically swap to the body (if you did this accidentally, you can still get the item back using this method).
 6. Click on the empty slot and select the corpse's object to have it jump into the slot, or into your bags if you are unable to equip it for some reason.
 
-![](https://i.postimg.cc/JzNqwfBk/Untitled-design.png)
+![Info_WorldTooltips_01.png](uploads/05-Important-Info-and-Known-Issues/Info_WorldTooltips_01.png)
 
 ### Miscellaneous
 
@@ -277,9 +277,9 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 > You can't just update everything; some mod files are kept on older versions, or have had their version control done improperly, leading to false positives. Others will need patches, or have dependencies and such. It's important that you only update the things below, or bear the risk of going further. Generally, however, if it's from me, [Cahooots](https://www.nexusmods.com/baldursgate3/users/50497581), [osirisofinternet](https://www.nexusmods.com/baldursgate3/users/6682532) or [actualsailorcat](https://www.nexusmods.com/baldursgate3/users/78518828), it should be fine to update. To a lesser extent, you should also feel comfortable updating mods from [DiZ91891](https://www.nexusmods.com/baldursgate3/users/57776731) and [sumradagnoth8](https://www.nexusmods.com/baldursgate3/users/186661377). I will flesh out a generalised list more in the future, I guess.
 
 1. Hit **_Check for Updates_** and let it do its thing.\
-   ![](https://i.postimg.cc/x1YFJZdH/image-2025-11-04-164633504.png)
+   ![Info_CurrentIssues_01.png](uploads/05-Important-Info-and-Known-Issues/Info_CurrentIssues_01.png)
 2. Click the yellow/orange cloud icons next to the respective mods in the **_Version_** column.\
-   ![](https://i.postimg.cc/DZsqc2js/image-2025-11-04-164848893.png)
+   ![Info_CurrentIssues_02.png](uploads/05-Important-Info-and-Known-Issues/Info_CurrentIssues_02.png)
 3. You can ignore the dependency warning when updating the mods; you won't be breaking anything.
 4. **_Deploy_** mods in [Vortex](https://www.nexusmods.com/about/vortex/).
 5. Most of the time, you don't have to do anything in [BG3MM](https://github.com/LaughingLeader/BG3ModManager); I will specify below if you do.
@@ -347,7 +347,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 ### Cosmetic Issues
 
 * Selecting **_Randomise Appearance_** in character creation will likely lead to some less-than-desirable outcomes. For example, slots such as the Dragonborn Jaw or Horns can be used for layering hairstyles if you wish (layering hairstyles etc. may cause physics to interact negatively with each other). There are a great number of options, and you're best off building your character piece by piece. \
-  Unless you're looking for some inspiration, like I have below.![](https://i.postimg.cc/WbpYzXPP/Screenshot-2024-05-19-075923.png)
+  Unless you're looking for some inspiration, like I have below.![Info_CosmeticIssues_01.png](uploads/05-Important-Info-and-Known-Issues/Info_CosmeticIssues_01.png)
 * 🔞 **In-Game Nudity Toggles Not Working Properly:**\
   If a custom/modded item uses the chest/camp clothes slot and does not cover genitalia, the game generally assumes that it does. This circumvents nudity being disabled. This may also be the case if a modded outfit does not have visuals for your race/gender.
 
@@ -430,7 +430,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) is not included with [Script Extender](https://github.com/Norbyte/bg3se), though [Script Extender](https://github.com/Norbyte/bg3se) does patch it, making sure save data doesn't get bugged out from game updates (e.g. new kissing scenes from a recent patch not working on a pre-existing save).\
 Attempting to start a new game with [Script Extender](https://github.com/Norbyte/bg3se), a **_.PAK_** file which needs compiling, and no [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) to "recompile the story" results in the infamous image just below.
 
-![Mod_Fixer_Bad.png](uploads/Other/Mod_Fixer_Bad.png)
+![Info_ModFixer_01.png](uploads/05-Important-Info-and-Known-Issues/Info_ModFixer_01.png)
 
 Below is the entirety of [Mod Fixer's](https://www.nexusmods.com/baldursgate3/mods/141) code; it has no need for updates and is included inside hundreds of mods on Nexus.
 
@@ -451,4 +451,4 @@ There was talk about [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141
 **Norbyte himself:** [Do we still need ModFixer, or does v12 or 13 of SE handle that for us? (Issue 237)](https://github.com/Norbyte/bg3se/issues/237)
 
 The [Baldur's Gate 3 Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) is 100% identical to every other mod fixer you will find packaged with other mods; the code has not changed since Early Access.\
-![](https://i.postimg.cc/50wFvkZP/Screenshot-2024-06-20-145415.png)
+![Info_ModFixer_02.png](uploads/05-Important-Info-and-Known-Issues/Info_ModFixer_02.png)

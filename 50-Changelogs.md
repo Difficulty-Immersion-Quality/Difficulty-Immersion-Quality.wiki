@@ -2963,7 +2963,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
   Swapped to the regular version.
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) `All in One Version (seperate paks)`\
   Removed `Mayrina No More Tears` and added `Hope Restyled`.\
-  ![](https://i.postimg.cc/RZWXYW28/image-2026-02-11-015913797.png)
+  ![Changelogs_Rev143_01.png](uploads/50-Changelogs/Changelogs_Rev143_01.png)
 * [Dame Aylin Redone - Holy Sword of the Moonmaiden](https://www.nexusmods.com/baldursgate3/mods/17426) (1.0.0.7 → 1.0.0.11)
 * [Counsellor Florrick Redux - Overseer of the Dukesguard](https://www.nexusmods.com/baldursgate3/mods/19589) (1.0.0.10 → 1.0.0.14)
 * [Goon's Doll House - NPC Vanilla Visual Overwrites](https://www.nexusmods.com/baldursgate3/mods/19545) `Goon's Doll House - Vanilla - Bex` (1.0.0.0 → 1.0.1.0); `Goon's Doll House - Vanilla - Cal` (1.0.0.1 → 1.0.1.0); `Goon's Doll House - Vanilla - Danis` (1.0.0.3 → 1.0.1.0); `Goon's Doll House - Vanilla - Hope` (1.0.0.0 → 1.0.1.0); `Goon's Doll House - Vanilla - Lia` (1.0.0.0 → 1.0.1.0); `Goon's Doll House - Vanilla - Rolan` (1.0.0.0 → 1.0.1.0)\
@@ -3524,7 +3524,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
   \
   If you just HAVE to fix it for your female custom character, adjust the rules for overwrites to be as follows. \
   **Note:** You won't see `Ripped Body - AIO Hairy (VT)` unless you specifically installed that optional mod.\
-  ![](https://i.postimg.cc/j56pj6mj/Screenshot-2025-10-11-230409.png)![](https://i.postimg.cc/FFpt5ZjF/Screenshot-2025-10-11-230430.png)
+  ![Changelogs_Rev139_01.png](uploads/50-Changelogs/Changelogs_Rev139_01.png)![Changelogs_Rev139_02.png](uploads/50-Changelogs/Changelogs_Rev139_02.png)
 
 ---
 
@@ -3705,7 +3705,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 </summary>
 
-![](https://staticdelivery.nexusmods.com/mods/3474/images/19485/19485-1762015632-1386922927.jpg)
+![Changelogs_Rev139_03.webp](uploads/50-Changelogs/Changelogs_Rev139_03.webp)
 
 </details>
 
@@ -3919,7 +3919,7 @@ g
   \
   If you just HAVE to fix it for your female custom character, adjust the rules for overwrites to be as follows. \
   **Note:** You won't see `Ripped Body - AIO Hairy (VT)` unless you specifically installed that optional mod.\
-  ![](https://i.postimg.cc/j56pj6mj/Screenshot-2025-10-11-230409.png)![](https://i.postimg.cc/FFpt5ZjF/Screenshot-2025-10-11-230430.png)
+  ![Changelogs_Rev139_01.png](uploads/50-Changelogs/Changelogs_Rev139_01.png)![Changelogs_Rev139_02.png](uploads/50-Changelogs/Changelogs_Rev139_02.png)
 
 ---
 
@@ -4205,7 +4205,7 @@ g
 * [Minimal Main Menu](https://www.nexusmods.com/baldursgate3/mods/18137)
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) `All in One Version (seperate paks)`\
   Added _TheHallowleafs_Restyled_V2_.\
-  ![](https://i.postimg.cc/gkWLtJkF/Screenshot-2025-09-27-203624.png)
+  ![Changelogs_Rev138_01.png](uploads/50-Changelogs/Changelogs_Rev138_01.png)
 * [Mizora's Human Form Restored](https://www.nexusmods.com/baldursgate3/mods/16825) \
   Removed `Complete Immersion` in favour of `Wyrm's Crossing Only`.\
   When she's like astral projecting or whatever prior to the colony she shows as her human form, that's really not very immersive, I dunno. If it was just when she was in the pod it would make more sense, and there's some reported bugs besides.
@@ -4254,7 +4254,7 @@ g
 **❓Revision 137 Issues that are fixed with Revision 138**
 
 * If you've updated to Patch 8/Hotfix 34 you can probably just update the following mods in [Vortex](https://www.nexusmods.com/about/vortex/) (or MO2 is using the Wabbajack) and be fine.\
-  ❓Hit **_Check for Updates_**, let it do its thing, click the orange cloud icons to update the mods (the specific ones below, not everything), ignore dependency warning (you won't break the list), deploy mods, W![](https://i.postimg.cc/9fmcXJ1C/image-33.png)
+  ❓Hit **_Check for Updates_**, let it do its thing, click the orange cloud icons to update the mods (the specific ones below, not everything), ignore dependency warning (you won't break the list), deploy mods, W![Changelogs_Rev137_01.png](uploads/50-Changelogs/Changelogs_Rev137_01.png)
 * If you have any issues related to [Script Extender](https://github.com/Norbyte/bg3se) please view **_3: Troubleshooting Guides_**⚡️-\>⚡️**_Script Extender Won't Update + Missing Console Window and/or Achievements_**.
 * [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) is under moderation review and cannot be downloaded. The reason for that is due to code that's not present in the current collection version of the mod, so I have no qualms in saying you can download the correct version [here from mod.io](https://g-6715.modapi.io/v1/games/6715/mods/4979078/files/6515254/download) (direct download link for 2.0.2.6), and import that into [Vortex](https://www.nexusmods.com/about/vortex/) instead. This will not complete the collection install technically, but it does practically.\
   ❓You can either ignore the unfinished collection install, or set the Nexus file for [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) to "Ignore" in the collections tab of [Vortex](https://www.nexusmods.com/about/vortex/).
@@ -4262,7 +4262,7 @@ g
 * [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) needs to be manually updated to version 2.2.0.0 to prevent [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) from stacking passives provided to NPCs; which can cause them to do insane damage, have larger HP than usual, and continue stacking boost in multiple different contexts, including when they are hit, on their turn, when they take damage, etc.\
   ❓Right click it in [Vortex](https://www.nexusmods.com/about/vortex/), check for updates, click update icon, ignore dependency warning (you won't break the list), deploy mods, W
 * [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597) cooks instrument/trinket tooltips when they're equipped. It's Larian's fault and [Caites](https://www.nexusmods.com/baldursgate3/users/703937) can't fix it as of right now. Removing the mod is an option, but you lose all the good it brings too.\
-  ![](https://i.postimg.cc/764fPn7b/clZscS7.png)
+  ![Changelogs_Rev137_02.png](uploads/50-Changelogs/Changelogs_Rev137_02.png)
 
 ---
 
@@ -4443,7 +4443,7 @@ g
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Starting Equipment`
 * [Goon's Immersive Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644)
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) `All in One Version (seperate paks)`\
-  ![](https://i.postimg.cc/0jvH7vSq/Screenshot-2025-08-31-221821.png)
+  ![Changelogs_Rev137_03.png](uploads/50-Changelogs/Changelogs_Rev137_03.png)
 * [NPC Redesign - Orin the Red by AzazeL (Major Update v2.0)](https://www.nexusmods.com/baldursgate3/mods/15181) \
   No longer multiple split files.
 * [Brynna - Andrick - Edowin Edits](https://www.nexusmods.com/baldursgate3/mods/16639)
@@ -4465,7 +4465,7 @@ g
 * [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) `Shadowcasting`
 * [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) \
   Removed something I forgor.\
-  ![](https://i.postimg.cc/QMmBSnBD/Screenshot-2025-08-31-011645.png)
+  ![Changelogs_Rev137_04.png](uploads/50-Changelogs/Changelogs_Rev137_04.png)
 * skibidi
 
 ---
@@ -4910,7 +4910,7 @@ g
 * **Warning:** While the intention was for this to be a maintenance update some time ago, it turned into a full feature update. It _should_ be save safe, but I cannot guarantee it, something could have gotten past me.
 * You can safely ignore these dependency warnings:
 
-  ![](https://i.postimg.cc/pdGHtggT/image-25.png)
+  ![Changelogs_Rev135_01.png](uploads/50-Changelogs/Changelogs_Rev135_01.png)
 * As a precaution, in addition to the usual respeccing, you should unequip all items as well.
 
 ---
@@ -5227,7 +5227,7 @@ g
 * [The Leg Thing - Astarion's Act 3 Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/11460)
 * [Wyllzel Flirty Banter Restored - Wyll Cinematic Universe Mod 3 (WCU)](https://www.nexusmods.com/baldursgate3/mods/14566)
 * [Various NPCs Restyled](https://www.nexusmods.com/baldursgate3/mods/13937) \
-  ![](https://i.postimg.cc/tCSpZ9F9/Screenshot-2025-08-05-225051.png)
+  ![Changelogs_Rev135_02.png](uploads/50-Changelogs/Changelogs_Rev135_02.png)
 * [Half-Tiefs (Tiefling Horns and Tail for All)](https://www.nexusmods.com/baldursgate3/mods/2538)
 * [Astralities' Hair Color Supplement](https://www.nexusmods.com/baldursgate3/mods/2002)
 * [Astralities' Hair Color Overhaul](https://www.nexusmods.com/baldursgate3/mods/5020)
@@ -5736,7 +5736,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 <h3>Other mods:🔍</h3>
 
-![](https://i.postimg.cc/PfmX8Fhk/Screenshot-2025-03-16-201005.png)
+![Changelogs_Rev132_01.png](uploads/50-Changelogs/Changelogs_Rev132_01.png)
 
 ---
 
@@ -5879,20 +5879,20 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 <h3>Class, spell and feat mods:✨</h3>
 
-![](https://i.postimg.cc/R07CK9Py/Screenshot-2025-02-14-184301.png)
+![Changelogs_Rev131_01.png](uploads/50-Changelogs/Changelogs_Rev131_01.png)
 
 <h3>Other mods:🔍</h3>
 
 * [Minthara Moves - Halsin and Minthara tents separated](https://www.nexusmods.com/baldursgate3/mods/14148) \
   downgraded to 1.0.0
 
-![](https://i.postimg.cc/pVZZkFhX/image-2025-02-14-185307760.png)
+![Changelogs_Rev131_02.png](uploads/50-Changelogs/Changelogs_Rev131_02.png)
 
 <h3>Updated optional mods: 🔧</h3>
 
 * [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353)
 
-![](https://i.postimg.cc/kGdp83p1/Screenshot-2025-02-14-184859.png)
+![Changelogs_Rev131_03.png](uploads/50-Changelogs/Changelogs_Rev131_03.png)
 
 ---
 
@@ -7245,7 +7245,7 @@ Cooked update, accidental duplicate file. Refer to 119.
 * [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827)
 * [Clean and Furnished Camp - Lower City (Slums) - Act III](https://www.nexusmods.com/baldursgate3/mods/13137)
 * [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) `NPC_Visual_Overhaul`; `NPC_Visual_Overhaul_Update`; `NPC (all NPCs are separated)`\
-  ![](https://i.postimg.cc/d3gdKq2z/Screenshot-2024-10-25-130602.png)
+  ![Changelogs_Rev116_01.png](uploads/50-Changelogs/Changelogs_Rev116_01.png)
 * [Initiative Variants](https://www.nexusmods.com/baldursgate3/mods/1247) `D6`
 * [Elixir Rebalance - Giant Strength and Battlemage Only](https://www.nexusmods.com/baldursgate3/mods/5838) \
   Now includes Battlemage.
@@ -9198,7 +9198,7 @@ The following mods are not safe to remove mid-playthrough:
 
 You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416)' main file and make a save prior to updating mid-playthrough.
 
-![](https://i.imgur.com/ZWL1YkP.gif)
+![Changelogs_Rev99_01.gif](uploads/50-Changelogs/Changelogs_Rev99_01.gif)
 
 **THERE'S NEW CONFIG FILES!** Get them from the Discord under #📑configs or from [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784).
 
@@ -9905,7 +9905,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 **Read previous changelogs prior to updating, from the version you are currently on, up to the most recent.**
 
-![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)
+![Changelogs_Rev93_01.webp](uploads/50-Changelogs/Changelogs_Rev93_01.webp)
 
 - Pushed this small update out to remove the [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) `Main`; `BG3 Loose` makeup file, which was broken with [Vortex](https://www.nexusmods.com/about/vortex/) version 1.11.3. I'll look at fixing it later, it's a super lowkey mod, we'll live without it for now. File for removing the blood which is permanently on her face in vanilla is still present though.
 
@@ -10047,7 +10047,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * ALSO make sure to at least take one **long rest** before updating, to have the item removed from vendors.\
   IF YOU ARE UPDATING FROM **REVISION 11** UPDATE TO **REVISION 12** AND THEN **LONG REST**! Otherwise the item will not be removed from vendors.
 * It's a test file from [Meet Mythral (male gith head)](https://www.nexusmods.com/baldursgate3/mods/9023) which is now non-existent from updating the mod. Your save will not load if it's present in the game world.\
-  ![](https://i.postimg.cc/5yC4VwrT/Screenshot-2024-04-29-231004.png)
+  ![Changelogs_Rev92_01.png](uploads/50-Changelogs/Changelogs_Rev92_01.png)
 * If you have an existing playthrough, you will most likely need to download the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). You do not need to download any Optional (`Recommended`) files, just the 5 Required files. They are still present in the load order.
 
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
@@ -10171,7 +10171,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * Make sure you've deleted all associated items, by placing them in the summoned tutorial chest. (You will also have to remove the visuals from transmogged items using these models.)
 * Delete the following item if you have acquired it, by placing it inside the summoned tutorial chest. It's a test file from [Meet Mythral (male gith head)](https://www.nexusmods.com/baldursgate3/mods/9023).
 * ALSO make sure to at least take one long rest before updating, to have the item removed from vendors. It has been temporarily patched to remove the item from vendors in preparation for next revision, when the item is removed.\
-  ![](https://i.postimg.cc/5yC4VwrT/Screenshot-2024-04-29-231004.png)
+  ![Changelogs_Rev92_01.png](uploads/50-Changelogs/Changelogs_Rev92_01.png)
 
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
@@ -10283,7 +10283,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * The point of this patch is to remove all the items from vendors in the game world, you will need to LONG REST for their inventories to reset.
 * Outside of that, make sure you've deleted all associated items (by placing them in the summoned tutorial chest) prior to the next update. (You will also have to remove the visuals from transmogged items using these models.)
 * **ALSO!** Don't take this from the tutorial chest, delete it if you have. It's a test file leftover from [Meet Mythral (male gith head)](https://www.nexusmods.com/baldursgate3/mods/9023). It should be removed very soon.\
-  ![](https://i.postimg.cc/5yC4VwrT/Screenshot-2024-04-29-231004.png)
+  ![Changelogs_Rev92_01.png](uploads/50-Changelogs/Changelogs_Rev92_01.png)
 
 <h3>Moved to <a href="https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog">DIQ Archive</a>: 🗑</h3>
 
@@ -10429,7 +10429,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 * Links updated for Mantis' custom head presets, they've also been made optional files as it's inevitable the download links will break.
 * Added custom head preset mods that I missed yesterday when Vortex was mucking me around.
 * **WARNING:** Please put all of these outfits into the summoned Tutorial Chest to delete them prior to updating from ***Revision 8*** or below. (If using the outfits for transmog please clear the transmog.)\
-  ![](https://i.postimg.cc/QCmt5Nbm/Screenshot-2024-04-29-141715.png)If you have already updated, or cannot load your save please revert [Blossom's Shunned and Forgotten Collection](https://www.nexusmods.com/baldursgate3/mods/8880) to version 1 in Vortex, and disable the `NSFW Variants` addon too.
+  ![Changelogs_Rev89_01.png](uploads/50-Changelogs/Changelogs_Rev89_01.png)If you have already updated, or cannot load your save please revert [Blossom's Shunned and Forgotten Collection](https://www.nexusmods.com/baldursgate3/mods/8880) to version 1 in Vortex, and disable the `NSFW Variants` addon too.
 
 <h3>Moved from <a href="https://next.nexusmods.com/baldursgate3/collections/pns4qv">DIQ</a> to <a href="https://next.nexusmods.com/baldursgate3/collections/k3zucg">DIQ Extras</a>: 👔</h3>
 
@@ -10958,7 +10958,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
 
 <h2>Patch 6/Hotfix 22 - Further Maintenance.</h2>
 
-![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)
+![Changelogs_Rev93_01.webp](uploads/50-Changelogs/Changelogs_Rev93_01.webp)
 
 * The Combat Extender config will continue to undergo tweaking until it's where I want it. Provide feedback on it if you wish!
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -11228,7 +11228,7 @@ Respeccing casters may be especially sound with this update, there's a great dea
   Only has generic good god dialogue options, but at least it has functional tags.
 * [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) `Blood on face remove`\
   & `Main`. It should extract version `H` from `Main`.\
-  ![](https://staticdelivery.nexusmods.com/mods/3474/images/1795/1795-1693653662-101062258.jpeg)If her makeup is something other than this let me know.
+  ![Changelogs_Rev80_01.webp](uploads/50-Changelogs/Changelogs_Rev80_01.webp)If her makeup is something other than this let me know.
 * [Shadowheart's Tattoos](https://www.nexusmods.com/baldursgate3/mods/6541) `Lighter Version`\
   On clothing which modifies the body, such as outfits from [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) and some from [Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97) the tattoo will not show up correctly on the upper arm. There is nothing I can do about this.
 
@@ -12045,7 +12045,7 @@ If destroying the items isn't enough respec all characters.
 
 **WARNING! YOU GOTTA READ AND DO SOME STUFF BEFORE UPDATING!**
 
-![](https://i.imgur.com/0XqAgz6.gif)
+![Changelogs_Rev70_01.gif](uploads/50-Changelogs/Changelogs_Rev70_01.gif)
 
 * I wanted to include [Let There Be Tooltips!](https://letsplaywithfire.com/releases/file/let-there-be-tooltips-bg3/) but I couldn't get the external file to package successfully in the collection download. It is however included in the load order if you wish to use it, just drag the zip into the bottom of the Mods page on Vortex.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -12129,7 +12129,7 @@ If destroying the items isn't enough respec all characters.
 
 <h2>Patch 5/Hotfix 17 - Oops, I broke Rangers.</h2>
 
-* ![](https://cdn.discordapp.com/attachments/1177424298827329638/1201000918968193045/8du007.jpg?ex=65c83a44&is=65b5c544&hm=75cd31b5c1bd21c3dd5d3bceac6239886978594af96f1a669a76c2f524e1025c&)**SORRY!** Ranger was busted, I've got to remove [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) until it can be patched in properly.
+* **SORRY!** Ranger was busted, I've got to remove [Ranger Revised](https://www.nexusmods.com/baldursgate3/mods/3666) until it can be patched in properly.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
   However, it is often fine to update then respec to access new features/fix anything that got busted with the update.\
   If you do not, at worst you may crash on loading your save. At best you simply may not have access to new features, or it'll be completely fine.
@@ -12417,7 +12417,7 @@ If destroying the items isn't enough respec all characters.
 <h2>Patch 5/Hotfix 17 - Sorry Vanguard Enjoyers</h2>
 
 * [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) has been removed as it's prone to many conflicts. View the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) for other removed mods.
-* [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) updated to its beta version, you need to initiate the bars for each character.![](https://i.imgur.com/PcrPfzg.gif)
+* [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) updated to its beta version, you need to initiate the bars for each character.![Info_BetterHotbar_01.gif](uploads/05-Important-Info-and-Known-Issues/Info_BetterHotbar_01.gif)
 * [Plus UI](https://www.nexusmods.com/baldursgate3/mods/4273) moved to optional mods as it currently has a couple of conflicts. CC clothing toggle and choosing Arcane Archer.
 * I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**! (Or don't, _sometimes_ it's fine.)
 
@@ -12712,7 +12712,7 @@ If destroying the items isn't enough respec all characters.
 * [5e Path of the Battlerager - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/5085)
 * If you're using the old Arcane Archer Fighter Subclass you MUST respec out of it. (The one with the robed dude icon, and not the one with the purple arrow.)
 
-**![](https://staticdelivery.nexusmods.com/mods/3474/images/1747/1747-1693546125-1285007515.png)**
+**![Changelogs_Rev61_01.webp](uploads/50-Changelogs/Changelogs_Rev61_01.webp)**
 
 <h3>Other mods:🔍</h3>
 

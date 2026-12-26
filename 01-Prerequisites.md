@@ -242,14 +242,14 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 
 1. Search "hidden files" and select the following.\
    \
-   ![Hidden_Files.png](uploads/Other/Hidden_Files.png)
+   ![Prereq_FileExplorer_01.png](uploads/01-Prerequisites/Prereq_FileExplorer_01.png)
 2. **Enable "Show hidden and system files".**
 
    > [!tip]
    >
    > Seeing file extensions is very handy as well; if you don't have it enabled, you can do it now.
 
-   ![Show_File_Extensions.png](uploads/Other/Show_File_Extensions.png)
+   ![Prereq_FileExplorer_02.png](uploads/01-Prerequisites/Prereq_FileExplorer_02.png)
 
 ---
 
@@ -300,7 +300,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > I've even seen fresh installs get fixed from doing this; you are not above this step!
 
-   ![image_2026-11-17_054348745.png](uploads/c6bfcd8b04e15ee7024211dae76a8d72/image_2026-11-17_054348745.png)
+   ![Prereq_CleanInstall_01.png](uploads/01-Prerequisites/Prereq_CleanInstall_01.png)
 
    > [!caution]
    >
@@ -320,7 +320,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > For more information on updates, you can view [[📥 Updating|04-Updating]].
 
-   ![image_2026-11-17_054416730.png](uploads/31221148d219646e5bc5c9086fdeb75d/image_2026-11-17_054416730.png)
+   ![Prereq_LauncherSettings_01.png](uploads/01-Prerequisites/Prereq_LauncherSettings_01.png)
 2. Launch the game through [Steam](https://store.steampowered.com/about) or [GOG](https://www.gog.com/en) to open the **_Larian Launcher_** and select **_DirectX 11_** instead of **_Vulkan_** as your game's graphics API. Then select the **_Settings_** cog icon and, under **_General_**, untick the box for **_Enable stats tracking_**.
 
    > [!caution]
@@ -328,11 +328,11 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    > **_Vulkan_** bad.
 
    \
-   ![](https://i.postimg.cc/VLNQNzJm/image.png)
+   ![Prereq_LauncherSettings_02.png](uploads/01-Prerequisites/Prereq_LauncherSettings_02.png)
 
-   ![](https://i.postimg.cc/MpFWwv5C/image.png)
+   ![Prereq_LauncherSettings_03.png](uploads/01-Prerequisites/Prereq_LauncherSettings_03.png)
 
-   ![](https://i.postimg.cc/cChSbH65/image.png)
+   ![Prereq_LauncherSettings_04.png](uploads/01-Prerequisites/Prereq_LauncherSettings_04.png)
 3. Make sure you're not signed in to **ANY** in-game accounts, including the launcher!
 
    > [!note]
@@ -349,10 +349,10 @@ Additionally, optional mods (large texture packs and such) make up a very large 
    >
    > Unless you're constantly tabbing out of the game, it's generally better for performance and stability. If you tab out a lot, however, it could lead to the opposite, causing occasional crashes or noticeable performance loss over the course of a long play session.
 
-   ![](https://i.postimg.cc/FFBGjvP9/image.png)
+   ![Prereq_LauncherSettings_05.png](uploads/01-Prerequisites/Prereq_LauncherSettings_05.png)
 6. Under **_Video_** -\> **_Quality_** set **_Animation Level of Detail_** to **_High_**, otherwise custom heads and hair will have graphical issues.\
    \
-   ![](https://i.postimg.cc/HnxZTsBN/image.png)
+   ![Prereq_LauncherSettings_06.png](uploads/01-Prerequisites/Prereq_LauncherSettings_06.png)
 
    > [!important]
    >
@@ -376,7 +376,7 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > Make sure you're not signed in to **ANY** in-game accounts, including the launcher! If you're signed in to accounts, the game will subscribe you to collection mods that are also present on [mod.io](https://mod.io/g/baldursgate3). This can cause dirty installs, especially when updating DIQ.
 
-![Screenshot_2026-05-18_180815](uploads/2c1f581768fcc9bb84bc7fdbe6f2050b/Screenshot_2026-05-18_180815.png)
+![Prereq_SignedOut_01.png](uploads/01-Prerequisites/Prereq_SignedOut_01.png)
 
 > [!warning]
 >
@@ -397,4 +397,4 @@ Additionally, optional mods (large texture packs and such) make up a very large 
 >
 > Alternatively, you can just run the script manually before playing the game; keep it on your desktop or wherever you want!
 
-![](https://i.postimg.cc/qML7qJyM/cache-clean.png)
+![Prereq_TempFiles_01.png](uploads/01-Prerequisites/Prereq_TempFiles_01.png)
