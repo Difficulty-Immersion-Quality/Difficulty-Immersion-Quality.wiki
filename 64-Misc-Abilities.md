@@ -3,7 +3,7 @@ title: 🔮 Misc Abilities
 gitea:
   meta: none
 ---
-<!--TODO: new banner-->
+![Wiki_Banner_89.png](uploads/Banners/Wiki_Banner_89.png)
 
 > [!warning]
 >
@@ -41,7 +41,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_84.png](uploads/Banners/Wiki_Banner_84.png)
 
 # 🔮 Misc Abilities
 

@@ -70,7 +70,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_90.png](uploads/Banners/Wiki_Banner_90.png)
 
 ## ⚔️ Difficulty
 
@@ -80,7 +80,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_85.png](uploads/Banners/Wiki_Banner_85.png)
 
 ## 🧌 Immersion
 
@@ -90,7 +90,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_80.png](uploads/Banners/Wiki_Banner_80.png)
 
 ## 💯 Quality
 
@@ -100,7 +100,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_83.png](uploads/Banners/Wiki_Banner_83.png)
 
 ## ⛓️‍💥 Additional Links
 
@@ -128,8 +128,6 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 > **Note:** [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) is included alongside DIQ in a single [Wabbajack](https://www.wabbajack.org/) download, and is not offered modularly outside of [Vortex](https://www.nexusmods.com/about/vortex).
 
 ---
-
-<!--TODO: new banner-->
 
 ## 🎲 Baldur's Gate 3
 
@@ -162,8 +160,6 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-<!--TODO: new banner-->
-
 ## 🧙 Oblivion Remastered
 
 * 🛖 [Goonsack's Goon Shack](https://www.nexusmods.com/games/oblivionremastered/collections/xussuc) \
@@ -171,16 +167,12 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ---
 
-<!--TODO: new banner-->
-
 ## 🤺 Battle Brothers
 
 * ⚔️ [Battle, Brothers, Bedlam](https://www.nexusmods.com/games/battlebrothers/collections/0qgqiu) \
   A vanilla+ experience focused on making the game more accessible without tarnishing the intended game experience.
 
 ---
-
-<!--TODO: new banner-->
 
 ## 🪄 Hogwarts Legacy
 

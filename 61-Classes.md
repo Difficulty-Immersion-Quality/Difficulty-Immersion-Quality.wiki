@@ -41,7 +41,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_88.png](uploads/Banners/Wiki_Banner_88.png)
 
 # 🔧 Overhauls
 
@@ -51,7 +51,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_92.png](uploads/Banners/Wiki_Banner_92.png)
 
 # 🛠️ New Custom Classes
 
@@ -63,7 +63,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_96.png](uploads/Banners/Wiki_Banner_96.png)
 
 ## 📜 Vanilla Classes
 

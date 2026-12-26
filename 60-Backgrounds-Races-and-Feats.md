@@ -47,7 +47,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_82.png](uploads/Banners/Wiki_Banner_82.png)
 
 ## 📜 Vanilla Backgrounds
 
@@ -123,7 +123,7 @@ gitea:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_86.png](uploads/Banners/Wiki_Banner_86.png)
 
 ## 🛠️ Custom Backgrounds
 
@@ -350,7 +350,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_87.png](uploads/Banners/Wiki_Banner_87.png)
 
 ## ⚙️ Configuration
 
@@ -359,7 +359,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_91.png](uploads/Banners/Wiki_Banner_91.png)
 
 ## 📜 Vanilla Feats
 
@@ -774,7 +774,7 @@ Choose one:
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_93.png](uploads/Banners/Wiki_Banner_93.png)
 
 ## 🛠️ Custom Feats
 

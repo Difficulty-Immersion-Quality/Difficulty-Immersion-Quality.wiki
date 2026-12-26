@@ -488,7 +488,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_81.png](uploads/Banners/Wiki_Banner_81.png)
 
 ## 🫂 Dialogue and cutscene Mods: Bug Fixes, Overhauls & New Content
 
@@ -879,7 +879,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_95.png](uploads/Banners/Wiki_Banner_95.png)
 
 ## 🔆 Spells, Feats, Abilities etc.
 
@@ -1749,7 +1749,7 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_94.png](uploads/Banners/Wiki_Banner_94.png)
 
 ## 📦 Libraries & Utilities
 
