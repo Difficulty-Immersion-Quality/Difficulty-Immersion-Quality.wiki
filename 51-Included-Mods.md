@@ -673,7 +673,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_97.png](uploads/Banners/Wiki_Banner_97.png)
 
 ## 🧝🏼 Races, Backgrounds & Deities
 
