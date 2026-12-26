@@ -233,7 +233,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-<!--TODO: new banner-->
+![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png)
 
 ## 🧠 Advanced
 
@@ -244,7 +244,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-![Wiki_Banner_58.png](uploads/Banners/Wiki_Banner_58.png)
+<!--TODO: new banner-->
 
 # 📑 Main List Mods
 

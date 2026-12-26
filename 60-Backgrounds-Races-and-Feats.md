@@ -123,7 +123,7 @@ gitea:
 
 ---
 
-![Wiki_Banner_86.png](uploads/Banners/Wiki_Banner_86.png)
+![Wiki_Banner_92.png](uploads/Banners/Wiki_Banner_92.png)
 
 ## 🛠️ Custom Backgrounds
 

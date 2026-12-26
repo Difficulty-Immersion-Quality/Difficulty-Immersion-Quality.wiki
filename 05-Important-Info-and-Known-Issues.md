@@ -255,7 +255,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ---
 
-![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png)
+![Wiki_Banner_7.png](uploads/Banners/Wiki_Banner_7.png)
 
 ## ⚠️ Current Issues
 

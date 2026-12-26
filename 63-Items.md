@@ -43,6 +43,10 @@ gitea:
 
 ![Wiki_Banner_60.png](uploads/Banners/Wiki_Banner_60.png)
 
+# ⚔️ Items
+
+---
+
 ### Treasure Tables and Withers as a Merchant for Custom Items
 
 * [Trade with Withers - Fully modular and customizable trader](https://www.nexusmods.com/baldursgate3/mods/2458) `trade with withers`; `trade with withers reset inventory`

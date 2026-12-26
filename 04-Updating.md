@@ -43,7 +43,7 @@ gitea:
 
 ---
 
-![Wiki_Banner_7.png](uploads/Banners/Wiki_Banner_7.png)
+![Wiki_Banner_59.png](uploads/Banners/Wiki_Banner_59.png)
 
 ## ✅ Pre-Update: Mid-Playthrough Updating
 
