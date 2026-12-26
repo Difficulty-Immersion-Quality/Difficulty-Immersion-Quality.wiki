@@ -310,7 +310,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 >
 > A soft lock where you have some amount of control over the game but interactions don't properly happen is more or less just another way the game crashes. In my experience, it's been more of an occurrence since Patch 7, instead of just getting hard crashes to desktop.
 
-**During gameplay (engine limits):**
+#### During gameplay (engine limits)
 
 * Current [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) configurations are a bit bloated and can contribute to AI slowdown, NPCs skipping turns, etc. \
   A full swap to [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217) is planned for the future. Spell choices will be handled via controlled randomisation of large pools that mirror the players' access to spells, creating more stable and diverse combat throughout the whole game.
@@ -318,7 +318,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
   \
   This will generally come back to being a memory/CPU bottleneck, but regardless of hardware, the game has its own limits too, and the same can be said for general AI slowdown etc.
 
-**On game launch:**
+#### On game launch
 
 * Letting the game load up from scratch in the background (tabbed out or minimised) can cause predictable, intermittent stutters during gameplay that only go away with a game restart. Keep the game in focus until you reach the main menu to avoid it potentially happening.
 * Make sure your system's anti-virus is not interfering with [Script Extender](https://github.com/Norbyte/bg3se); make an exception in your firewall(s) for BG3's `.exe` files if need be.
@@ -333,7 +333,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 * Scrolls with spell containers (multiple different versions you can cast) need to be added to and cast from your hotbar to function.
 * The mini Grym pet reward for beating Grym 2.0 in [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639) is very loud.
 
-**"Someone in your party is not ready", inability to travel to a new region:**
+#### "Someone in your party is not ready", inability to travel to a new region
 
 > [!caution]
 >
@@ -361,7 +361,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ![Wiki_Banner_71.png](uploads/Banners/Wiki_Banner_71.png)
 
-## Mod Types
+## 🧩 Mod Types
 
 * All mods with a specific **_Mod Type_** are listed as such in their instructions on Vortex and below.
 * All mods should be set as their correct type automatically upon finishing the installation process.
@@ -380,13 +380,13 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ![Wiki_Banner_65.png](uploads/Banners/Wiki_Banner_65.png)
 
-## Folder Locations
+## 📂 Folder Locations
 
 > [!tip]
 >
 > For which of these files to provide when asking for help, and how, see [Logs and Files](07-Help-and-Bug-Reports#logs-and-files) on [[❗ Help and Bug Reports|07-Help-and-Bug-Reports]].
 
-**Game install folder:**
+### Game install folder
 
 | Folder                                                   | What's in it                                                                                                                                                     |
 | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -394,7 +394,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 | `Steam\steamapps\common\Baldurs Gate 3\Data`             | Game data, and loose file mods such as texture replacers.                                                                                                        |
 | `Steam\steamapps\common\Baldurs Gate 3\bin\Big Fat Logs` | [Script Extender](https://github.com/Norbyte/bg3se) runtime logs.                                                                                                |
 
-**Appdata folders:**
+### Appdata folders
 
 | Folder                                                                                | What's in it                                                                                                                            |
 | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -405,7 +405,7 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 | `%LocalAppData%\Larian Studios\Baldur's Gate 3\LevelCache`                            | Temporary level cache, cleared by the [Auto-Clean-Cache Script for Baldur's Gate 3](https://www.nexusmods.com/baldursgate3/mods/14495). |
 | `%LocalAppData%\BG3ScriptExtender`                                                    | The [Script Extender](https://github.com/Norbyte/bg3se) versions downloaded by its auto updater.                                        |
 
-**Mod managers:**
+### Mod managers
 
 | Folder                                       | What's in it                                                                         |
 | -------------------------------------------- | ------------------------------------------------------------------------------------ |
@@ -416,14 +416,14 @@ If you're using an optional version of [Enhanced World Tooltips](https://www.nex
 
 ![Wiki_Banner_75.png](uploads/Banners/Wiki_Banner_75.png)
 
-## Mod Fixer Bad?!
+## 🔧 Mod Fixer Bad?!
 
-**Post-Patch 7:**
+### Post-Patch 7
 
 * If a [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) bundled in a mod overwrites **_Gustav_**, it won't show in the in-game mod manager's load order and may cause other issues.
 * The game blocks [Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) scripts housed in **_ForceRecompile.txt_** specifically; any other **_.txt_** files will cause problems such as not being able to start a new game.
 
-**Pre-Patch 7:**
+### Pre-Patch 7
 
 > "Doesn't Mod Fixer cause problems? It hasn't been updated, and I read on Reddit..."
 

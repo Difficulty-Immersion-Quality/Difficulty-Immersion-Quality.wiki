@@ -263,7 +263,7 @@ After you update, use the [Auto-Clean-Cache Script for Baldur's Gate 3](https://
    ![Updating_SEVersion_04.png](uploads/04-Updating/Updating_SEVersion_04.png)
 4. When updating to **_Patch 7_**, just set it to **_Latest_**. This doesn't download the update itself; it just allows the **_Dwrite.dll_** installed with the collection to fetch the update on game launch.
 
-**Ghetto Rollback:**
+### Ghetto Rollback
 
 - After launching into the game, exit out and head to **_AppData \> Local \> BG3ScriptExtender \> ScriptExtender_**, then put the contents of the **_19.0.0.0_** folder into the **_20.0.0.0_** folder and overwrite.
 - Whenever you actually want to update [Script Extender](https://github.com/Norbyte/bg3se), just delete the **_19.0.0.0_** folder; the real one will be fetched on launch.

@@ -1069,7 +1069,7 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 
 * [Gnome More Clipping](https://www.nexusmods.com/baldursgate3/mods/18768)
 
-#### **All Races & Bodies**
+#### All Races & Bodies
 
 * [De-Accessorized NPC Hairstyles](https://www.nexusmods.com/baldursgate3/mods/1017) + `De-Acc Alternative Hairband Color`. 3 hairstyles.
 * [Shibariwaluigi's NPC Hair Edits](https://www.nexusmods.com/baldursgate3/mods/1435) 23 hairstyles, including 18 variations of Orin's hair.
@@ -1083,7 +1083,7 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 * [Mashed Up Hairs](https://www.nexusmods.com/baldursgate3/mods/3964) 5 hairstyles.
 * [more dreadlocs and curly hairstyles](https://www.nexusmods.com/baldursgate3/mods/4618)
 
-#### **Unsorted**
+#### Unsorted
 
 * [Vessnelle's Hair Collection](https://www.nexusmods.com/baldursgate3/mods/1420) `Vessnelle's Hair Collection pack 1`; `Vessnelle's Hair Collection pack 2`; `Vessnelle's Hair Collection pack 3`; `Vessnelle's Hair Collection pack 4`. Mostly tall races, all bodies.
 * [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213) `Tav's Hair Salon - Tav's Hairpack`. Loads of hairs. Mostly body 1.
@@ -1481,7 +1481,7 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 * [Tooltip Manager - Highlight Everything SE - MCM](https://www.nexusmods.com/baldursgate3/mods/18208) `Tooltip Manager`
 * [Better Photo Mode](https://www.nexusmods.com/baldursgate3/mods/15831) `Better Photo Mode 1.0.1`
 
-### **Main UI Elements**
+### Main UI Elements
 
 * [Better Combat Log 2](https://www.nexusmods.com/baldursgate3/mods/2212)
 * [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) `Vova's Edition`
@@ -1519,7 +1519,7 @@ More options than you'll ever need, but if it's not enough, grab [DIQ Extras](ht
 * [Preemptively Label Containers](https://www.nexusmods.com/baldursgate3/mods/6313)\
   Deactivated by default, but tweaked to match my preferences in my configs, for if you want to use it. It also applies to hover tooltips, which can be handy.
 
-### **Miscellaneous**
+### Miscellaneous
 
 * [BG2 Mouse Cursors](https://www.nexusmods.com/baldursgate3/mods/1923) \
   Changes all in-game mouse cursors to look like the ones from Baldur's Gate 2.

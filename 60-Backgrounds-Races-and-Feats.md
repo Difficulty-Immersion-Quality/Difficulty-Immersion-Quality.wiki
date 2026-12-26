@@ -43,13 +43,13 @@ gitea:
 
 ![Wiki_Banner_57.png](uploads/Banners/Wiki_Banner_57.png)
 
-# **📑 Backgrounds**
+# 📑 Backgrounds
 
 ---
 
 <!--TODO: new banner-->
 
-## **Vanilla Backgrounds**
+## 📜 Vanilla Backgrounds
 
 > [!note]
 >
@@ -125,7 +125,7 @@ gitea:
 
 <!--TODO: new banner-->
 
-## Custom Backgrounds
+## 🛠️ Custom Backgrounds
 
 > [!note]
 >
@@ -352,7 +352,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 <!--TODO: new banner-->
 
-## **Configuration**
+## ⚙️ Configuration
 
 * [Universal Feat Every X Level(s) - MCM](https://www.nexusmods.com/baldursgate3/mods/13193) `Feat Every x Level(s)`\
   Configure how many feats you want like never before!
@@ -361,7 +361,7 @@ These Dragonborn Racial and Breath Weapon changes aim to ENHANCE your dragonborn
 
 <!--TODO: new banner-->
 
-## Vanilla Feats
+## 📜 Vanilla Feats
 
 > [!note]
 >
@@ -776,7 +776,7 @@ Choose one:
 
 <!--TODO: new banner-->
 
-## Custom Feats
+## 🛠️ Custom Feats
 
 > [!note]
 >

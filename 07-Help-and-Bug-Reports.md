@@ -72,7 +72,7 @@ Many common problems and known issues are already documented on this wiki. Befor
 
 [Discord](https://discord.gg/baldursgoonsacks) is by far the fastest way to get help.
 
-**General help:**
+#### General help
 
 | Channel                                                                                                  | Use it for                                                                                         |
 | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
@@ -82,7 +82,7 @@ Many common problems and known issues are already documented on this wiki. Befor
 | 🟣 [bg3-wabbajack-mo2-support](https://ptb.discord.com/channels/1174823496086470716/1414355502514831360) | [Wabbajack](03-Wabbajack) installation and mod manager assistance, not in-game issues.             |
 | 🐧 [unofficial-linux-support](https://ptb.discord.com/channels/1174823496086470716/1491287943367755603)  | Linux support for the [Wabbajack](03-Wabbajack) installation.                                      |
 
-**Formal bug reports and more thorough assistance:**
+#### Formal bug reports and more thorough assistance
 
 For issues that require more detailed investigation, follow [What to Include](#what-to-include) below and be prepared to provide adequate information to the best of your ability.
 
@@ -130,7 +130,7 @@ Steps to reproduce:
 When did it start? (after an update, a specific area, a specific action, etc.):
 ```
 
-**Finding the information:**
+### Finding the information
 
 * **Game version:** shown on the main menu. Match it against [the patch notes](https://bg3.wiki/wiki/Patch_Notes) to get the patch and hotfix numbers; don't just say "latest".
 * **Collection revision:** shown on the **_Collections_** tab in [Vortex](https://www.nexusmods.com/about/vortex), or in the modlist gallery in [Wabbajack](https://www.wabbajack.org/).

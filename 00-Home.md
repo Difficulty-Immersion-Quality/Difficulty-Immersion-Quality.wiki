@@ -191,7 +191,7 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 ![Wiki_Banner_11.png](uploads/Banners/Wiki_Banner_11.png)
 
-# Attributions, Credits and Thanks
+# 🙏 Attributions, Credits and Thanks
 
 - [BaldursGoonsack](https://www.nexusmods.com/profile/BaldursGoonsack) - [Ko-fi](https://ko-fi.com/baldursgoonsack)
 - [Vexorant](https://www.nexusmods.com/profile/vexorant)

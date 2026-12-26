@@ -338,7 +338,7 @@ Not only can they be overwritten, but the staging folders for them in [Vortex](h
 >
 > [Nvidia Profile Inspector](https://github.com/Orbmu2k/nvidiaProfileInspector) is a cooler alternative to Nvidia Control Panel.
 
-**Additional things to try:**
+#### Additional things to try
 
 1. Update or clean reinstall your display drivers.
 2. Disable [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) and any other optional high-resolution texture mods (see [📑 Optional Mods](51-Included-Mods#optional-mods)). These are a common cause of flickering and pop-in.

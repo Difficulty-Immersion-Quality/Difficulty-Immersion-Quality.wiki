@@ -43,22 +43,22 @@ gitea:
 
 ![Wiki_Banner_60.png](uploads/Banners/Wiki_Banner_60.png)
 
-### **Treasure Tables and Withers as a Merchant for Custom Items**
+### Treasure Tables and Withers as a Merchant for Custom Items
 
 * [Trade with Withers - Fully modular and customizable trader](https://www.nexusmods.com/baldursgate3/mods/2458) `trade with withers`; `trade with withers reset inventory`
 * [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `No Cosmetics Patch`; `DIQ Clothing Patches`; `DIQ Miscellaneous Item Patches`; `DIQ Starting Equipment`; `Minthara Less Magic Items Patch`
 
-### **Crafting systems**
+### Crafting systems
 
 * [Barrel Tweaks](https://www.nexusmods.com/baldursgate3/mods/14394)
 
-### **Consumables**
+### Consumables
 
 * [Elixirs Revised](https://www.nexusmods.com/baldursgate3/mods/10073) `C`
 * [Elixir Rebalance - Giant Strength and Battlemage Only](https://www.nexusmods.com/baldursgate3/mods/5838) `ElixirsRebalanced`
 * [Distinctive Arrows of Slaying](https://www.nexusmods.com/baldursgate3/mods/20199)
 
-### **Overhauls**
+### Overhauls
 
 * [Goon's (Gear and) Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) `Church of Shar by AzazeL Patch`; `Orin the Red by AzazeL Patch`
 * [Aura of Murder Rebalanced (Bhaalist Armour and Bhaalist Cultists)](https://www.nexusmods.com/baldursgate3/mods/14890) `AuraOfMurderRebalance`
@@ -66,14 +66,14 @@ gitea:
 * [Magical Musical Instruments (for Bards etc.) (Dye Support)](https://www.nexusmods.com/baldursgate3/mods/9238) `BS-InstrumentDyeSupport (Standalone)`
 * [Markoheshkir Expanded](https://www.nexusmods.com/baldursgate3/mods/15396)
 
-### **Special**
+### Special
 
 * [JWL Deck of Many Things](https://www.nexusmods.com/baldursgate3/mods/7820) Brings the Deck of Many Things from tabletop to BG3 in as faithful a manner as can be.
 * [Companions' Packs](https://www.nexusmods.com/baldursgate3/mods/5997) Each companion has a custom personalised bag.
 * [Simple Sorting Bags](https://www.nexusmods.com/baldursgate3/mods/7891)
 * [Psychic Armory](https://www.nexusmods.com/baldursgate3/mods/14476)
 
-### **Weapons and Armour**
+### Weapons and Armour
 
 * [Valkrana's Limited Edition Bone - Necromancer Item](https://www.nexusmods.com/baldursgate3/mods/5005) `Valkrana's Limited Edition Bone`
 * [Helm's Armory - Shield and Longsword for Paladin Cleric](https://www.nexusmods.com/baldursgate3/mods/6345) `Helm's Armory`
@@ -110,7 +110,7 @@ gitea:
 * [Maradi's Immersive Firearms](https://www.nexusmods.com/baldursgate3/mods/19508)
 * [Garb of the Ghustil](https://www.nexusmods.com/baldursgate3/mods/20262)
 
-### **Clothing & Cosmetics**
+### Clothing & Cosmetics
 
 * [Knights and Dames](https://www.nexusmods.com/baldursgate3/mods/8208)
 * [Mundane Blindfold](https://www.nexusmods.com/baldursgate3/mods/2952)
@@ -212,7 +212,7 @@ gitea:
 * [DIQ Extras] [Witcher 3 Eredin Armour](https://www.nexusmods.com/baldursgate3/mods/14104) `Eredin's Armour`
 * [DIQ Extras] [Woodland Druid Outfit By REN](https://www.nexusmods.com/baldursgate3/mods/11419) `WoodElf outfit`
 
-### **Dye**
+### Dye
 
 Additional dyes can be found inside some of [havsglimt](https://www.nexusmods.com/baldursgate3/users/77184368)'s subclass mods.
 

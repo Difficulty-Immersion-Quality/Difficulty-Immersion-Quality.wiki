@@ -59,7 +59,7 @@ gitea:
 
 ![Wiki_Banner_37.png](uploads/Banners/Wiki_Banner_37.png)
 
-## Step 1 - Creating a Difficulty, Immersion, Quality Folder
+## 📁 Step 1 - Creating a Difficulty, Immersion, Quality Folder
 
 ---
 
@@ -75,7 +75,7 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
 
 ![Wiki_Banner_40.png](uploads/Banners/Wiki_Banner_40.png)
 
-## Step 2 - Downloading Wabbajack Into its Own Directory and Installing DIQ
+## 📥 Step 2 - Downloading Wabbajack Into its Own Directory and Installing DIQ
 
 ---
 
@@ -131,7 +131,7 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
 
 ![Wiki_Banner_32.png](uploads/Banners/Wiki_Banner_32.png)
 
-## Step 3 - Opening MO2, Creating a Custom Profile, and Selecting Optional Mods
+## 📋 Step 3 - Opening MO2, Creating a Custom Profile, and Selecting Optional Mods
 
 ---
 
@@ -175,7 +175,7 @@ Create a folder on your machine, as close to the root of a drive as possible. I 
 
 ![Wiki_Banner_47.png](uploads/Banners/Wiki_Banner_47.png)
 
-## Step 4 - In-Game Settings and Starting a Playthrough
+## 🥹 Step 4 - In-Game Settings and Starting a Playthrough
 
 Play the game on **_Custom Mode_**, turn **_Honour Ruleset_** on and click **_Restore Defaults_** to toggle Tactician difficulty and other custom settings of mine. From there, you can choose to edit things as you wish within the context of DIQ's intended settings as a baseline.\
 \
@@ -229,7 +229,7 @@ Currently, I (vexorant) do "unofficially" support Linux users who wish to use th
 
 ![Wiki_Banner_55.png](uploads/Banners/Wiki_Banner_55.png)
 
-## Step 1 - Time to Pull Up Your Programmer Socks
+## 🧦 Step 1 - Time to Pull Up Your Programmer Socks
 
 1. While still in Steam, add the following command to the "General" tab for Baldur's Gate 3.
 
@@ -289,7 +289,7 @@ Currently, I (vexorant) do "unofficially" support Linux users who wish to use th
 
 ![Wiki_Banner_70.png](uploads/Banners/Wiki_Banner_70.png)
 
-## Step 2 - Wine Prefix Configuration
+## 🍷 Step 2 - Wine Prefix Configuration
 
 Now it's time to manually configure a Wine prefix for DIQ. Open Protontricks, which was mentioned at the beginning of this guide. If you have followed all of the steps to this point properly, you will see Baldur's Gate 3 near the top of your Protontricks window.
 

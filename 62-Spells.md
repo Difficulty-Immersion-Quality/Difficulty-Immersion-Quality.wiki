@@ -43,16 +43,16 @@ gitea:
 
 ![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png)
 
-# Something
+# ✨ Spells
 
 ---
 
-### **Configuration**
+### Configuration
 
 * [More Spell Choices and Slots - MCM](https://www.nexusmods.com/baldursgate3/mods/13472) `More Spell Choices and Slots`\
   Configure your spell slots!
 
-### **Spell Overhauls**
+### Spell Overhauls
 
 * [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Misc`; `Cantrips`; `Level 1`; `Level 2`; `Level 3`; `Level 4`; `Level 5`; `Level 7`; `Level 8`; `Level 9`; `Goon's Spell Overhaul - Level 6`
 * [Arcane Recovery - Spell Balance Intent and Flavor](https://www.nexusmods.com/baldursgate3/mods/19623) `Arcane Recovery`
@@ -64,7 +64,7 @@ gitea:
 * [Buff Exploit Fix - MCM](https://www.nexusmods.com/baldursgate3/mods/13652) `Buff Exploit Fix`\
   No more camp buffer from outside the party.
 
-### **Spells**
+### Spells
 
 * [5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/7054)
 * [Actual Green Flame Blade (5e and SCAG patch)](https://www.nexusmods.com/baldursgate3/mods/2641) `Green Flame Blade - Version A`
@@ -74,7 +74,7 @@ gitea:
 * [True Darkness - 5e RAW](https://www.nexusmods.com/baldursgate3/mods/13542) `True Darkness - v1.3.3.0`
 * [Disguise Half-Illithid](https://www.nexusmods.com/baldursgate3/mods/17187) `Disguise Half Illithid (with Accursed Spectre Fix)`
 
-### **New Spells**
+### New Spells
 
 * [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 * [Homebrew Spells](https://www.nexusmods.com/baldursgate3/mods/473)
@@ -83,7 +83,7 @@ gitea:
 * [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258) `Valkrana's Spellbook`; `Valkrana's Spellbook Limited Lists`
 * [Spells Extra - DND 5E Library](https://www.nexusmods.com/baldursgate3/mods/11291) `Spells Extra - Library 1.5.0`
 
-### **Individual spells**
+### Individual spells
 
 * [Mirror Blade](https://www.nexusmods.com/baldursgate3/mods/480)
 * [Lunar Smite](https://www.nexusmods.com/baldursgate3/mods/10106)
@@ -92,12 +92,12 @@ gitea:
 * [5R Fount of Moonlight](https://www.nexusmods.com/baldursgate3/mods/11543)
 * [Pernicious Thread - Necromancy Spell](https://www.nexusmods.com/baldursgate3/mods/8733) `Pernicious Thread`
 
-### **Utility Spells**
+### Utility Spells
 
 * [Remove Broken Objects](https://www.nexusmods.com/baldursgate3/mods/6627) `(Spell)`
 * [Mass Unsummon](https://www.nexusmods.com/baldursgate3/mods/5870)
 
-### **Other**
+### Other
 
 * [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416) `SecretScrolls.zip`
 * [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145) `SecretScrolls-5eSpells.zip`
