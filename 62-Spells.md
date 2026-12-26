@@ -41,7 +41,7 @@ gitea:
 
 ---
 
-![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png)
+![Wiki_Banner_107.png](uploads/Banners/Wiki_Banner_107.png)
 
 # ✨ Spells
 

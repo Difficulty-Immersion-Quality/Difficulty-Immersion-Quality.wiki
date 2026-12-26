@@ -53,7 +53,7 @@ gitea:
 
 ---
 
-![Wiki_Banner_64.png](uploads/Banners/Wiki_Banner_64.png)
+![Wiki_Banner_103.png](uploads/Banners/Wiki_Banner_103.png)
 
 ## 🎮 Gameplay
 
@@ -328,7 +328,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-![Wiki_Banner_103.png](uploads/Banners/Wiki_Banner_103.png)
+![Wiki_Banner_64.png](uploads/Banners/Wiki_Banner_64.png)
 
 ## 🐱 Quality of Life
 
@@ -702,7 +702,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 ---
 
-![Wiki_Banner_107.png](uploads/Banners/Wiki_Banner_107.png)
+![Wiki_Banner_12.png](uploads/Banners/Wiki_Banner_12.png)
 
 ## 🧙🏼‍♂️ Classes
 
