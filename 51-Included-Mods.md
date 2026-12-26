@@ -250,7 +250,7 @@ Ultrawide variants load last, so the order of overwrites is: 16:9 \< 16:10 \< UW
 
 > [!note]
 >
-> Every (non-optional) mod in the collection is listed below; the only exception is when I'm delayed in adding all of the changes, which can otherwise be found in the [Changelogs](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=changelog).
+> Every (non-optional) mod in the collection is listed below; the only exception is when I'm delayed in adding all of the changes, which can otherwise be found in the [[📖 Changelogs|50-Changelogs]].
 >
 > Mods from the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) addon collection are listed alongside them, prefixed with **[DIQ Extras]**.
 
